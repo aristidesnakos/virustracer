@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-11-28T08:43:09.560Z",
+  "lastRun": "2026-11-28T20:37:29.672Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3190,8 +3190,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 2,
-      "lastAttempt": "2026-11-28T08:43:09.560Z",
+      "attempts": 3,
+      "lastAttempt": "2026-11-28T20:37:29.672Z",
       "title": "Wikipedia toll snapshot 2026-11-27: 12052 confirmed, 5908 deaths",
       "publishedAt": "2026-11-27T19:49:32Z",
       "source": "Wikipedia",
@@ -3203,8 +3203,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 1,
-      "lastAttempt": "2026-11-28T08:43:09.560Z",
+      "attempts": 2,
+      "lastAttempt": "2026-11-28T20:37:29.672Z",
       "title": "Wikipedia toll snapshot 2026-11-28: 12207 confirmed, 5982 deaths",
       "publishedAt": "2026-11-28T04:05:07Z",
       "source": "Wikipedia",
@@ -3502,8 +3502,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 4,
-      "lastAttempt": "2026-11-28T08:43:09.560Z",
+      "attempts": 5,
+      "lastAttempt": "2026-11-28T20:37:29.672Z",
       "title": "EODY weekly West Nile virus report snapshot 2026-11-26: 465 confirmed, 58 deaths",
       "publishedAt": "2026-11-26",
       "source": "EODY weekly West Nile virus report",
@@ -5578,6 +5578,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rQzZmakp5M1prZ250OVI5U0I5V2NEYmhQVW1xX09iRDg1Z1B3UmhKWWtYX041RHdWX3pPOUhNLXgzT2Rhd2d0TlZ3eGIzVk0?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh logs 8 more deaths with measles symptoms - bdnews24.com",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tMnpQYi14OGNTWlVtQjhNNFhHRkkwS2VjMW5qOGRIQ2owa0ZIS0tSOWhpYXVrdUdqREQ3SnlEOXVSSkQ2X1RKbG5kaHZRTVU?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -6609,8 +6622,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 1,
-      "lastAttempt": "2026-11-28T08:43:09.560Z",
+      "attempts": 2,
+      "lastAttempt": "2026-11-28T20:37:29.672Z",
       "title": "Uganda launches first-ever clinical trial of mRNA vaccine against Bundibugyo Ebola Virus - Today.Az",
       "publishedAt": "2026-11-28",
       "source": "Google News — Bundibugyo outbreak",
@@ -6694,6 +6707,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PX3FEWjUtRHRDaFVnNjhnT293SjU0SFVwUERKdnNEWW91dFZldUNBcjhSdzBBeWptUnEzSGJadUswM2Etb05Rc1pMc0lmR3RRdUxvWV9xWVdZa3ZQU2NR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Context-specific measles serial intervals in a postelimination United States outbreak - Nature",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ycHhqTUk1QlZzczdYcWFLVGtnSjlnRkJ1SDRjMFZMWFZxX3NIMGxQZnZtRGtXTjhnSVRUWTZvXzU3cW5JUGI0UlNoQ09CNmpaYVVrOVBabVpOZDdWMFhj0gFcQVVfeXFMUFVwNVdoRUk0WkpGRlhDMGZONHN4WFViNHdqb1hxSjR2dUVYRVUxb3BzTW9UN3FtdEJRNHFVTUVocVRjUVdONlRJdmg3d25ZTEZqRUVTNzAtYjQwd3E?oc=5": {
@@ -8607,6 +8633,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE44aHZrVGNPbE41VHpOb1M0UEV1SUsyaEdOS0FhRFNkRDBTcjBzYkg0V2Y2aDJDdDJ4NXVWQ1Q4LWxSeTYwTGx0aGUtb2hzSmZiYTlTbnB5TEhHTFBBNzlseFFhMzdsX2lTZFB2ODhVbDh0SXhEVVB0dUQtbmQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Uganda launches Africa's 1st trial of mRNA vaccine against Bundibugyo Ebola - Xinhua",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BcmNhUnZFSFRvWUtDWWRpX3hEQ2xad2lFanFDbDJ6akNsUlU3ajF5QkZieGF2Sjg5V01QY3Vfd1otS2FtOUlUYkNqYVJrNERUNy0xSDNpdGJsem55MkNTM3lkTXNKX1VIWjYxWlJZWmZyTFFyUkVDM3FJMVU?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8681,6 +8720,19 @@
       "title": "Roundup: DR Congo's Ebola cases top 9,000 as vaccine trial nears launch - Xinhua",
       "publishedAt": "2026-10-13",
       "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oZWcxSE5aUG1nTzNWRWV0TURrRk1BRjJka3FpcmV6QmY0MjBNaEk5MWpjalVNSWp2QS1lcVFxdkZ6ekkxNkRnY014R1N6Zzg0TnptZDg1WW5idk5OT0l4ZFZ6aGtMS0FTdnhIeko4ajN6RDZmamxnME1IN04?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-11-28T20:37:29.672Z",
+      "title": "Uganda launches Africa's first mRNA vaccine trial against Bundibugyo Ebola - 3News",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
@@ -9374,6 +9426,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNREx2SHk0YnVEb2hITDg2NmZYdzBrNk5QX0JoZU5sRnpXZDBiTFFadEYyOWJlTmhKYXZrR2VoT2trdWdLZDNwcEowcXlQbXB4ZUVmSEFaV2ZyVlFCYnVxaEhpaUJOVHRENnVQSHBMeG5RdHl5WWh5akx3YkRPS1A5bGFvZFU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Uganda’s Ebola vaccine trial will include children as young as one - Antigua News",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMllIbWJsSjdKTmZpTHhuU0tFWWFYbVFEMDhfODFZSnFiem5sUWwyREtkMmNRTGc2S3RrLXJnVGlwUmRDakFwbGItUGtZdnBvaVN3M3otb2dFXzJyYmI1U2NBNFNKLVdVeFBlVU9EQlhISno2Nm5ZdWN2X2ZRLUY1ajU3TnY?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -9747,6 +9812,19 @@
       "title": "U.S. loses measles elimination status - American Hospital Association",
       "publishedAt": "2026-11-17",
       "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcS1DTHdqbERhZ0VfTlctbFBoZWNVXzNrTlNQM1ZMUXU5NkdMZmFpcFg5N0o2Vm5jemlhVlZYM1pac0wxUnZEV1ppb0YwdzlJR2dEa2plZXZUenBkcVg2WGx0Tk81QjhScGRXbEtCaXlhMTNEU0JIWmpzNGtZN1dXT2FKT2lOVFk?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US Measles Cases Surpass 6,000 as Scientists Identify an Overlooked Risk Factor - Yahoo",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -10724,6 +10802,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUdVNFpSS0J0aTdHRnhrdWVRdEo3N3RQcGdZVng5XzlUSGJ1cTN3QW1HZmVHLUhhMkR1ZXdxUDVGVl9KVnhZeW9MbG4yejdwWUZsUHdnT3NYYXRhVGNiOEZsZGpTMndLR2JwOF9jU2xSWHpLWVJCZlY0c1RmSzNHUmlyS29Hbnl2azZnTU9R?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Race to contain outbreak: mRNA Ebola vaccine trial launched in Uganda - RTL Today",
+      "publishedAt": "2026-11-27",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZW9pRUNLSDJqQlQwVGZoRVMzbkJsT3ZtejJ2aGF1eExMd0Zqd3RRdDBmbWhPY3gxTWZXTEFGWGV6MWFNSVROaEw3LUFRbTYwT2NFRWRWZG9oQ3Z5TFZCNWlWUmVPN0tKclJRWVl0bE9RWmljSUJySVdPV3VWVDNubHJHSzIwb3EyazhNaWF3?oc=5": {
@@ -12338,6 +12429,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUJjTUNKRWlubVhNdThfSU5kNWI5Z3VyVWhyQkQ0SU1aaXJ4dGVRamxkNm5CQzVSN19JOWlUWmRhajFqYzEycGdsWEJET3BaWm9hVlNqUktRX1NvNUtZYmYzSlZiZURWTENrUldFR2tkTmZ4V05LeXIzV1R4MXBDbUdvSTc3MXZZT0YtMWU4eF9hWVFMYmc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "8 more children die with measles symptoms in Bangladesh - TheReport.live",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmIwSklpUmoySi1jLVBNR05nVlF4aWZTQ1djTm92d29sMXNxMGlBWkVSS1RscThQTjlXRlRsSjdUSUR4bmNhWTVFQ2NjbUNFdExCVjVyMENpX1RuU1lITlN6WU4zVFljZmJUQkNsU21NQVE3ejc2R2V3QllXWTNic3NFMXl3UG1BR2F0N0RxbTZvcjlwblAw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -13074,6 +13178,19 @@
       "lastAttempt": null,
       "title": "Ebola outbreak in DR Congo becomes largest in country's history - Head Topics",
       "publishedAt": "2026-11-07",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYmZ1cVZ1endNZnFVNV85dlhXN3BDWWhkTHYxdm5aRkhjVHFWbEplNEtMQldaOERaRDBKa01jakg3OU4zSEk1ck0wSXVVNlFTR01CRkY4NFhwNGtLQmlrOVVMM0MtSnJXbVFMRzRRUlBJTU8tZjRFZUpUckxUaFhYZi1sSnZoYS1yX0NjYTgwUlBsUkI4WFo2bUR3bw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Congo's Ebola outbreak passes 12,000 confirmed cases - Inshorts",
+      "publishedAt": "2026-11-27",
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
@@ -16524,6 +16641,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkU3Y2pjQzlqYmRLeWwyaUtuM1NoNEhHWFYxbkRsUWl5clN6NEExMk5CY2hlRTFnWHJpVzNfOTVtSDFQRHBRb3REWVJCb2x5MDhNUi1zYnYxdk1yc29Ycl93X05lelRZQnFtSkJnVXVCcmxrOFY3eVllZGRCZ3NkQW13c3B0U01TemNnQVNOVEE4Rjk0VnpqaDdXWkdNVkcxeWRXUFFockxfdGtn?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Uganda Begins Africa’s First Trial of mRNA Vaccine Against Bundibugyo Ebola Strain - SSBCrack",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGRjTmQ3a05KQlBOcFFiX1lNeFZoTWVQX2M4Tk9JekROeElHVllETFNSc2J5RUEwa0d3QUlsWXA5M2s4YkZtVDRGQVNoWmFsNndSbmFjWjgyc2NhQ1NqTTRxa190TU5tWml3N05DVHJJMV9WbVJCX3Zvd3JLVkNTN3k3LTRQUXFpcVFDN3Jxa2VQV0J5cUtTbUdaRHVRSTFFZV9QeElfS2NiX05s?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -17144,6 +17274,19 @@
       "title": "DR Congo Ebola cases pass 9,000 as efforts to curb transmission falter - Al Jazeera",
       "publishedAt": "2026-10-13",
       "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTNUdFlFOFpmcERYdUpJUW9TeUZjU0VuM29ZM1Yxc2htaWV0N1o3RUYwSkp1SU5NOGwxVGM1amFOSW16TmpqaXV5ZV9vcmJlY19jX24tSUpicUNwMUkwU0RSUXNkN21OTjAtZWFKdGxLemhVcTVFM0ZYaDE0MHFGNDl5UXU5UldIZ0ZLSTdyajNZSnpZM0hFeDI3d19uX2c5MWVnU21HWEFmY0NHSHJlQdIBtgFBVV95cUxPRklkR0pyNzlaWmdjWlQ0WHRZZHRTSU5ZVHhZN0hvUzhXMktRbVhYRGJVc092bm9yV28wSGFsR2dxT2Y2am0yQ0xpZTdJZXFNSk1HbW04YnRYQ3M1TWhGV0FuUzZuM0x4Z3pyanpLMVVMdHVaanZOYTNtS2ZYc0pYZ0s3eGVqWWdwcDFLNDJWT21sd01kRDgtX05CaGdFQm1LZG9laHJVUUxudmNpa2xzY1Z1aE1iUQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "The perfect storm behind Congo’s deadliest Ebola outbreak - Al Jazeera",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
@@ -17952,6 +18095,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUlk5dHN0WFpfaDc2LTg2UjRQTmEwTkh6WTRvODlkUlNSQ2VZaXJUcHItcDNWV2U3UkNiWGxCeE4wemRiZEU4SVlQZmZ1cTdjcnFZSklMRnBjeFNyR2p2NEVUa1ltcTk2d3E1a0hZNHQxTWY3eHQ2dmxkeVVXQ05Tb3BISjEySl9tcmVZXzVTWlVTcm1McGIyS2RacU5ESUduQVJHTnFQYTBjclBPcEtJMDYtQ1haQQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Eight die with measles symptoms in 24 hours across Bangladesh - New Age BD",
+      "publishedAt": "2026-11-28",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3VJM1hVWGh2LVBOLVVQNkxld2x3VWRKcmJjTDlyd29pdy1KZzRuT1E5MWJUNTNMTGtGdzRiSDRCWG5GVGtHLTE3eXg1eXYxeEMwT2E3STJqeGNyWkcxSk5XUWJiOWZHazFaQUZtX2pzMWVtQk1ybWlObHBmYW5YalBVU18yVGMtelF4T2tlcnlLZjd3cHhTaERnQ2Z2dFR4UVJxR1p1N3NFZUVWWmZMVHNVa0hyUdIBtgFBVV95cUxOZ3VJM1hVWGh2LVBOLVVQNkxld2x3VWRKcmJjTDlyd29pdy1KZzRuT1E5MWJUNTNMTGtGdzRiSDRCWG5GVGtHLTE3eXg1eXYxeEMwT2E3STJqeGNyWkcxSk5XUWJiOWZHazFaQUZtX2pzMWVtQk1ybWlObHBmYW5YalBVU18yVGMtelF4T2tlcnlLZjd3cHhTaERnQ2Z2dFR4UVJxR1p1N3NFZUVWWmZMVHNVa0hyUQ?oc=5": {
@@ -19795,6 +19951,19 @@
       "lastAttempt": null,
       "title": "Congo's Ebola infections surpass 9,000, government report shows - The Detroit News",
       "publishedAt": "2026-10-13",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdmIxVUlyRWk1N3JremMwaDczNlcxUl9xVENkZVVzNHIxWDhsVkszdU45eUJ2YmtCdU5pTkg3QTRzZFVPcXlVdzZlc1I0TU80dk1mZDl4MU9uUW9IWEhIZ3ljbExYeF9oRjFWb0VydjBuZUdDeEQ0OHJ6S2ZwSm9nZFZydHBjV1NTMUllT3h6VGpXV2ZjRHhGZk1kV1VYeWg4OHlSWVQzcjhKZTdmbHp1S29YRFhSaWpMVGRpLXhTN3ZHY0NtRUlaVQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-11-28T20:37:29.672Z",
+      "title": "Uganda launches Africa's first mRNA vaccine trial against Bundibugyo Ebola strain - Saudi Gazette",
+      "publishedAt": "2026-11-28",
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
