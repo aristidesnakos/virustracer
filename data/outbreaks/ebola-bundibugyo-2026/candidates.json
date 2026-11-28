@@ -1,6 +1,48 @@
 {
-  "lastExtracted": "2026-11-28T08:43:00.171Z",
+  "lastExtracted": "2026-11-28T20:37:21.809Z",
   "candidates": [
+    {
+      "id": "news-2ea4138eba80fab9",
+      "country": "Uganda",
+      "iso": "UG",
+      "flag": "🇺🇬",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Uganda launches Africa's first mRNA vaccine trial against Bundibugyo Ebola.",
+      "sourceTitle": "Uganda launches Africa's first mRNA vaccine trial against Bundibugyo Ebola - 3News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oZWcxSE5aUG1nTzNWRWV0TURrRk1BRjJka3FpcmV6QmY0MjBNaEk5MWpjalVNSWp2QS1lcVFxdkZ6ekkxNkRnY014R1N6Zzg0TnptZDg1WW5idk5OT0l4ZFZ6aGtMS0FTdnhIeko4ajN6RDZmamxnME1IN04?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-11-28",
+      "extractedAt": "2026-11-28T20:37:18.588Z"
+    },
+    {
+      "id": "news-63e7525475276ded",
+      "country": "Uganda",
+      "iso": "UG",
+      "flag": "🇺🇬",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Uganda launches Africa's 1st trial of mRNA vaccine against Bundibugyo Ebola",
+      "sourceTitle": "Uganda launches Africa's 1st trial of mRNA vaccine against Bundibugyo Ebola - Xinhua",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44aHZrVGNPbE41VHpOb1M0UEV1SUsyaEdOS0FhRFNkRDBTcjBzYkg0V2Y2aDJDdDJ4NXVWQ1Q4LWxSeTYwTGx0aGUtb2hzSmZiYTlTbnB5TEhHTFBBNzlseFFhMzdsX2lTZFB2ODhVbDh0SXhEVVB0dUQtbmQ?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-11-28",
+      "extractedAt": "2026-11-28T20:37:19.089Z"
+    },
+    {
+      "id": "news-c00f4a19a58cf70f",
+      "country": "Uganda",
+      "iso": "UG",
+      "flag": "🇺🇬",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Uganda has started the first mRNA vaccine trial against the Bundibugyo Ebola strain in Africa.",
+      "sourceTitle": "Uganda Begins Africa’s First Trial of mRNA Vaccine Against Bundibugyo Ebola Strain - SSBCrack",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkU3Y2pjQzlqYmRLeWwyaUtuM1NoNEhHWFYxbkRsUWl5clN6NEExMk5CY2hlRTFnWHJpVzNfOTVtSDFQRHBRb3REWVJCb2x5MDhNUi1zYnYxdk1yc29Ycl93X05lelRZQnFtSkJnVXVCcmxrOFY3eVllZGRCZ3NkQW13c3B0U01TemNnQVNOVEE4Rjk0VnpqaDdXWkdNVkcxeWRXUFFockxfdGtn?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-11-28",
+      "extractedAt": "2026-11-28T20:37:20.240Z"
+    },
     {
       "id": "news-998129a44fc7c7e4",
       "country": "Kenya",
@@ -816,6 +858,16 @@
     "news-eed1a6ef28a724fd",
     "news-8f6d45d5b2cce45d",
     "news-8b3996b090b4bd81",
-    "who-986a7123ccbb1bdb"
+    "who-986a7123ccbb1bdb",
+    "news-683d67883ef28f43",
+    "news-5f91e4dfc2e36125",
+    "news-63e7525475276ded",
+    "news-2ea4138eba80fab9",
+    "news-606df5d8b7d10a3d",
+    "news-c00f4a19a58cf70f",
+    "news-03c398bdf0017ad4",
+    "news-63cb7ba7421eee10",
+    "news-9a2b95823932bc3c",
+    "who-17d5f9cda0edff60"
   ]
 }

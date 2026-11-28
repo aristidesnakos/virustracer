@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-28T08:43:03.107Z",
+  "lastFetched": "2026-11-28T20:37:25.767Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -836,9 +836,22 @@
     "news-e5afeef264bde9d6",
     "news-97a593f3a9d38a60",
     "news-14987a2eaefb10ce",
-    "news-7167bef9cd2b4495"
+    "news-7167bef9cd2b4495",
+    "news-15a794d4a039548a",
+    "news-2d6c4fb7733ea217",
+    "news-85d53da2d2260d7c"
   ],
   "recentItems": [
+    {
+      "id": "news-15a794d4a039548a",
+      "title": "US Measles Cases Surpass 6,000 as Scientists Identify an Overlooked Risk Factor - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcS1DTHdqbERhZ0VfTlctbFBoZWNVXzNrTlNQM1ZMUXU5NkdMZmFpcFg5N0o2Vm5jemlhVlZYM1pac0wxUnZEV1ppb0YwdzlJR2dEa2plZXZUenBkcVg2WGx0Tk81QjhScGRXbEtCaXlhMTNEU0JIWmpzNGtZN1dXT2FKT2lOVFk?oc=5",
+      "date": "2026-11-28",
+      "source": "Google News — measles outbreak United States",
+      "summary": "US measles cases exceed 6,000 as scientists identify an overlooked risk factor. Yahoo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-189accc4c2b3f33d",
       "title": "US measles cases top 6,000 this year, CDC data show - MLQ.ai",
@@ -846,6 +859,16 @@
       "date": "2026-11-28",
       "source": "Google News — US measles cases",
       "summary": "US measles cases have exceeded 6,000 this year, according to CDC data, MLQ.ai reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-2d6c4fb7733ea217",
+      "title": "Context-specific measles serial intervals in a postelimination United States outbreak - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PX3FEWjUtRHRDaFVnNjhnT293SjU0SFVwUERKdnNEWW91dFZldUNBcjhSdzBBeWptUnEzSGJadUswM2Etb05Rc1pMc0lmR3RRdUxvWV9xWVdZa3ZQU2NR?oc=5",
+      "date": "2026-11-28",
+      "source": "Google News — measles outbreak United States",
+      "summary": "In a postelimination U.S. outbreak, measles serial intervals were context-specific. Nature reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1016,26 +1039,6 @@
       "date": "2026-11-25",
       "source": "Google News — measles outbreak United States",
       "summary": "Health experts are concerned about rising measles cases in the United States, VCU Health reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-70e518a71874c148",
-      "title": "Wisconsin, Pennsylvania Report Additional Measles Deaths as Outbreaks Spread - INDIA New England News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSm9IUl9HRmFUbjhBMEh4R0hZUDJHd1BYdDk1Q1lDSVN4bm5BSXRrTWEtVGdzREF5T2dYN0xIWTM1OHJBTS1qYlREb0o2ZllWejFUMmR3VjAwbVZQamtYUHNQdWgzQ2pRdWhEVlhMNXFodmVkNERRRFBST2lMaE52a0xPVHhXbmxMZy1NVnpEamRrXzJhdXhVWDhxczlZYlgzcF9mZl95MA?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Wisconsin and Pennsylvania reported additional measles deaths as outbreaks continued to spread. INDIA New England News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7404c21b9d331141",
-      "title": "Central Pa. doctors urge sick Pennsylvanians to skip Thanksgiving gatherings amid measles outbreak - PennLive.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTFpaFVURGF5dHo0V3lmd1BsZThmRDJLM0xSZnRWdnY1WDl4am5EMFNkMFEyX2E5aGpZb2U3NkpDWmtBemtUZkswbVpjSXJmS04zVldQSTRFeThqcUMyMnBhaF94VDBzQk45Y1dsdWFweWc3a2x3WlFZU0ZsR1Q3TklaWTdGSk9KNG9nd3BZUUdGT1R6UUFQSE00ZHcyRmxvOHl2RDRTaFlwTXFpU0V4NFhmTXQtLTZOTEcwSjVCZVFNT2haSEMybWN4b2tEUUVablZxcTM0OXFrUQ?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Doctors in central Pennsylvania are urging sick residents to skip Thanksgiving gatherings due to a measles outbreak, PennLive.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
