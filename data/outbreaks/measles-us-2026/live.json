@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-28T20:37:25.767Z",
+  "lastFetched": "2026-11-29T08:42:48.843Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -839,7 +839,14 @@
     "news-7167bef9cd2b4495",
     "news-15a794d4a039548a",
     "news-2d6c4fb7733ea217",
-    "news-85d53da2d2260d7c"
+    "news-85d53da2d2260d7c",
+    "news-01c8852517b00906",
+    "news-b36e975fa5b7203b",
+    "news-c9aef0e9362bfe82",
+    "news-a2994a4ff491d6ce",
+    "news-5115ab1f6538dfaf",
+    "news-bcf49096eef09f02",
+    "news-d6d800f0f4ef9f22"
   ],
   "recentItems": [
     {
@@ -869,6 +876,16 @@
       "date": "2026-11-28",
       "source": "Google News — measles outbreak United States",
       "summary": "In a postelimination U.S. outbreak, measles serial intervals were context-specific. Nature reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-d6d800f0f4ef9f22",
+      "title": "Tracking measles cases in the United States - KSL",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5",
+      "date": "2026-11-28",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Tracking measles cases in the United States was reported by KSL.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -993,6 +1010,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-c9aef0e9362bfe82",
+      "title": "US CDC reports nine measles-related deaths in 2026 - ETHealthworld.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXplOV9nMFQwWVpwLXNFSFBJWDVPYXBZdXZLZ2ZIdXJMWTlMVUlFWkFEQTZBZU5FSHJfd2dkRVlYUkZ5bklUTlZwX2xhaGc2eHNpazZ1UjdLek1SWEo0UTlRRG14c1FOTHJNdUJ0T1N6U3JkSnZES1FBb2RESWx1aVFPWkVtNDR0WjVoMWNiUUM4SVU5MFRBMDlUNjVYNzBRSzVfRFFfSFhzbHdhZERiTkFRaldRSVJGdWfSAb8BQVVfeXFMUEtkcWxTVmxRaXpxZGk2aTlFWDRqTlhOQXpUdGNEejA3ZHlPa0t5MnpTajZuQkRlUC1jbHRkTml1a19MbVJVTlMwaDl2R1JBaS1OUlZxSTYxQkNoTzBBZVZ6cEtPSnl1M2VfWFFidmJZUmVQOFNrU19KTUtRX1Y2Y3FqZlBRMHBuQWlUSmVaUmpwbm5KUmlMaU41b3VYTmZyVU9qdFJEdjhpRG1CbHNHOVNFNGpmOVMzLU9mcGloeDA?oc=5",
+      "date": "2026-11-26",
+      "source": "Google News — US measles cases",
+      "summary": "The US CDC reported nine measles-related deaths in 2026. ETHealthworld.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-cef970a1630edc01",
       "title": "Measles cases reach 1,679 across 46 counties in Pennsylvania, DOH says - WFMZ.com",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSk5HSVJMLWJaTlIyRWM2NVVybElxZEdSQmRUVTFOX0dJeWF4T01jYXI0emR0dHBkSjVOMko3eXRpTWZiVWRqV1pLQi0yZUxvSllrd2FuV1doRlA4bnRQRTRybkZUcHhINEYxR1BhbjVzb3RoOWpiZ0dhSDZhUmtrbDlMb3lJNW1Na2h0aEJuZUNTVHRMY2FfaFA1a2x6dnpHZ0lBWlRkTy1qaDk3TEdBWDlzRGdqLWdjQ3VRNk4yM1g2YWFVQ2x4WGpuR2U0RnNNSlhhWjNVMG5SUGo2SElSLXlLVEZJWXVFb2ZxY2Nmd2JvZW5ZVkE?oc=5",
@@ -1019,26 +1046,6 @@
       "date": "2026-11-25",
       "source": "Google News — US measles cases",
       "summary": "Pennsylvania asked the CDC for help with a measles outbreak. Cleaning & Maintenance Management reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-240a3f42e54b08df",
-      "title": "With Measles on the Rise, Some Families Are Forgoing Thanksgiving Travel - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wNnV6cmNOR2NIVXd0T2F0bVNNeFhFOWdvSGg4d0ZwUGVzZFphR2Y5MjFIQ0dvQ1M4UEFMWUZOeVRZV3hvekNVVEw3YWN6a19kZURJVVU2Y1dobnJVM2FUemZraDVRRW4zR2dkcTExN0xlUkM1NFQxdA?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — measles outbreak United States",
-      "summary": "As measles cases increase, some families are choosing not to travel for Thanksgiving. The New York Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6f872051af229893",
-      "title": "Why are health experts concerned about rising measles cases in the United States? - VCU Health",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUVvc1dkdlNBZEFaV2t3eWdMUGhwRHphUlVJeThkLXlnOVYyMWprMnMwNnc3M0xTMGVSN1Nna3hSX2VNaDVvM24wRVB1ZjljUERRUVZIQXhMZ3VCaGdsaFZJYnY4WGVsVWlGdWNjNUUycDlRTHZNMzdMLWlidmhoZEdWQUNfWTZxNFBPczc0eHRlUTZsNE12N1NGWXlZekFmRkRvQjBEbC1KVDh0SFBKTUZn?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Health experts are concerned about rising measles cases in the United States, VCU Health reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

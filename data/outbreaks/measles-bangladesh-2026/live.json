@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-28T20:37:24.197Z",
+  "lastFetched": "2026-11-29T08:42:47.285Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -569,9 +569,21 @@
     "news-315706824eeb083c",
     "news-de11905a76c54f58",
     "news-5af80ee1e42c43b5",
-    "news-832e3c81489eb03b"
+    "news-832e3c81489eb03b",
+    "news-e64edabdb1ea2b02",
+    "news-c264990e9b5cf5a1"
   ],
   "recentItems": [
+    {
+      "id": "news-e64edabdb1ea2b02",
+      "title": "Bangladesh Measles Outbreak: 8 More Children Die as Dengue Deaths Top 2025 Toll, Straining Hospitals - Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb3lKVG93c2NLQmJ5dlVPOXpPaUVocDRrRi1UMC1XMFZmVW91X0txWHluWmhsVTRublVzQ0R6OWY4V1ZCN19TVXVCemdzNVg3dUpWR1pQYW9WLVQ4OXNZVEk0N0NXMUt3SHZHTmJtS21YR0JuNFRQT3BNUDlfa2s3QXdxa2VKSlRjQ2tHdU9ydV84V3NkRVlNakxrRUxTRkpaVnZLbEU4a2tsVXVZQjJHTmxSclYyeUY2UlhQRXNXMDZQYUVOUDZCUGtydkRrOVo4MW54dEJmQU1Wal9senJKZm5jZDU?oc=5",
+      "date": "2026-11-29",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "A measles outbreak in Bangladesh killed eight more children, while dengue deaths surpassed the 2025 toll, straining hospitals. Tech Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-5af80ee1e42c43b5",
       "title": "Eight die with measles symptoms in 24 hours across Bangladesh - New Age BD",
@@ -629,6 +641,16 @@
       "date": "2026-11-27",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "The death toll from the measles outbreak reached 1,378, with seven deaths in 24 hours, Dhaka Tribune reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c264990e9b5cf5a1",
+      "title": "Seven more suspected measles deaths take toll to 1,378 - United News of Bangladesh",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTRObW80Y0hXY2MzN015czBYUlJ1VzVIWVp0QjgtS1l5UWwxRV9ZRmNwc3k1V0ZOVFhLLTFGc0xncXBzU2pCbERrTFJtZFlPOEt6bVV6cF81UmxLTHNrVGVCUklQRzFPTTRFdkhUTXlRcTJpMWJ1QTFfaGZFYVZxMXZGRzd2RkdNWU9vbS0tMWZZN1RhZ0JvRXloUTl6NWp3?oc=5",
+      "date": "2026-11-27",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Seven more suspected measles deaths brought the total to 1,378, United News of Bangladesh reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -749,26 +771,6 @@
       "date": "2026-11-24",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Measles and suspected measles deaths rose to 1,361 as nine more died, Views Bangladesh reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5b97fca31c9e31a3",
-      "title": "9 more children die with measles symptoms in Bangladesh - United News of Bangladesh",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQkRPeWowY1VGN05idnR2V2J2eUcxTEROLWNDTlZpRlBLSnlUWFpIQld6NUlsY2NjaVU4SHhCTWNlZy0yTlZETnc3Q1NaU1ZSLVlwS1B2SVhRVnRUdk1YSTBNYjloUGJ0Q2dwQUhTbFlLeXA1TzE3SEprUFVTTkg2TFk2aWR3SVNnejZjVDlBdXJNQWdDQVdrcV9fcEF0QVBDVE5V?oc=5",
-      "date": "2026-11-24",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Nine more children died with measles symptoms in Bangladesh, United News of Bangladesh reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-633cab4a5720931c",
-      "title": "Bangladesh logs 9 more suspected measles deaths - Daily Observer",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ucmhYZlAtWTQ2a0t0VjNqLWlHeWx5R0xDNVZuZ0pBY1ZUSVlTSjNXLWc2MUx5elVOcF94MXVMZ0ZXQVo2NVNhc1N3?oc=5",
-      "date": "2026-11-24",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh logged nine more suspected measles deaths, Daily Observer reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

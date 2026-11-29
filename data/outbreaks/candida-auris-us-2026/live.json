@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-28T20:37:27.893Z",
+  "lastFetched": "2026-11-29T08:43:04.948Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -225,7 +225,9 @@
     "news-bd6ee4e21d9d1592",
     "news-2027935d1453bb65",
     "news-3ba296d1f1a38a3d",
-    "news-6a9018d91e61e8f8"
+    "news-6a9018d91e61e8f8",
+    "news-783c4caba36cd7ac",
+    "news-a914936a51d420a3"
   ],
   "recentItems": [
     {
@@ -235,6 +237,16 @@
       "date": "2026-11-26",
       "source": "Google News — Candida auris cases",
       "summary": "Four more Candida auris carriers were identified at Wong Tai Sin Hospital; patients are stable and isolated, 巴士的報 reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-783c4caba36cd7ac",
+      "title": "Cases of potentially deadly fungus detected in 23 states, CDC data shows. What to know - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMitAdBVV95cUxQdVo3WWItd1hFQUpWWng5Sl9GZEVycGZQOTcwc2xQVTk4QnhQT3hkaWFBNUxzcHhqVjhMRERIanN4d200ZGRlWVBXcExja2t3MDlvRnNVeWp4a3VEX3RBSWpRLW5oRTZXUXRuRDRQVkRRb3lNV3JYZ3dfcExlYmhYQmdnUEZBZF9ibnZHTTJ0RnpYcndtZ1YweGFGR3VjQUU2ZEFvc1pHWXJzVnByWkVNaFBTTDVOU2J4dXladlBsUDZURERHZGNEOW5idnEtX2t0YUJVRGZNbEZoUHl0V3h0TXF1dGpXMGNobnBuYjFEUzA3amtRSVBLaWV3XzZkeVNtUFRqTXNxdjVScGEtTWQ4TjQ4SFVhR3BpN015OGNYR2dDc3RXdjRfRzJBUk1PckljR25reTNkcl9WSW9BT09SdlFQMmhSa3hkMmpSMnR4NjV3b2NzcTdJM2IzU0NkSmk4SjQwSlNKY0RQX1pTQThteUZiQ2JrOG02YllHWlVYenlCWUVfZEJBYlBaeDlxTlMtNHViTEtDc0p2RmhMdGFWQTRjbGN5SmZzRmMxbWNiQ3Y1ZV8zSHJRSlFvVXJRbml6NWNPV1poUFBGajk0YlQxd3RDZWUtNDJJWlppYy13RC1fU3JIS1U5QXp4QTZnOXFYWE9xMjJNRnltMTNPOW8xWFFXVHBLaUJwZzhxVFFIWkxLYkluNWZtU3ZvZlhuN2lha1NwbV9mbUZKZG9Bd0htRlVJQjR0Rm9jcU1nZlRmOEd5dnBkRDJtUTJZS21xVUJKVlh1ZHIyQzRNRFREc09ZUUVUVnFMYy1MTzU5ZWVxTkFsalM2dUFjLS1YbDFNY2p4Y2k1ZXlNZG5tb3ZkNEZPNVpXaE9qX1BfT0w0Z2Q5VUI4NmJqVDJFYUxGOFYxZXZKcnZVUnI4QVNQb196Zk0wQWJmQlV4eVFCNTh2cEJqLXVVeXlUdTdmTnFNYnZSZHU4NVU4NHNEZnY4eDVVUThXWDhXbVRpX212MGh4UDZnaDZ3TkM1NGlFNzNDQzBGc2F5bEQ4Rk1mM1pTYlBaSXR1ck9sSFd1SU9GZXk5WW5qUkFhSDlCc29VRGZHTUhnYUpnOW1DLTRBWW5xODJYelVrdExlcnZjN2lENGRSNWpCVnZNSGFrRjBEazgwR0lReEZqVml2M3VkVjQ1Y0ZoZk9EWVBjcXhwSlYwSzlZSlBUQmJnX241Y016SmtYN2E0eS1qejNVTFNOS3JkYmtLUVNuZWJnai0?oc=5",
+      "date": "2026-11-25",
+      "source": "Google News — Candida auris cases",
+      "summary": "CDC data shows cases of a potentially deadly fungus detected in 23 states, ABC7 Bay Area reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -415,16 +427,6 @@
       "date": "2026-08-12",
       "source": "Google News — Candida auris cases",
       "summary": "Drug-resistant Candida auris has been reported in 27 states with 3,437 cases for the year, Medical Daily reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-82c337e55c584b57",
-      "title": "Map Shows Where Candida Auris Fungus Outbreak Is Most Severe - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQak9yUTl3SmsyZEpKb0xTa0QzN3lMMF84SzlYekVPWHN4Z0pJUEI0bG00ajhaalVmazBMVzFkTnZsRTVVVmZkLWtTWV8zQlBPUGtLQXMybmxVa1FFSDNmZ084YXBVY01IY2oycjc3Z0MtS3h5Unk2M1NQbEZHZm9YZ0ZUYmk4Wk9hdURv?oc=5",
-      "date": "2026-08-11",
-      "source": "Google News — Candida auris cases",
-      "summary": "A map shows where the Candida auris fungus outbreak is most severe, Newsweek reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
