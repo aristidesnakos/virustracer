@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-29T08:42:48.843Z",
+  "lastFetched": "2026-11-29T20:39:05.594Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -846,9 +846,22 @@
     "news-a2994a4ff491d6ce",
     "news-5115ab1f6538dfaf",
     "news-bcf49096eef09f02",
-    "news-d6d800f0f4ef9f22"
+    "news-d6d800f0f4ef9f22",
+    "news-0536f394d32b854d",
+    "news-bf5ec1ab9bc24e45",
+    "news-3cd02bc9aeb8500f"
   ],
   "recentItems": [
+    {
+      "id": "news-3cd02bc9aeb8500f",
+      "title": "U.S. Loses Measles Elimination Status Amid Record Outbreaks and Falling Vaccination Rates - SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHlveGZTNFlTN0RveENEWGxiaGJOR1lyV2ZtYW5WS1lQTEo1Ymlka20wNnZlNUdkVlNXaVZWSDVRdWROcHptYXNQUDZka2dFdFNSN05Yb0ZvSzNHbU9KWV9LMFY1ZlM3NVV1T2g4NW9CUEVPQ01zU2ZxLW95X1FuWTk2NERydHQ3bTBHRk9OUzlidW5IaGFzc1FxREVMcTVKX2tIdTBsUk1mR2JaYzJYQ1V3SDZNdw?oc=5",
+      "date": "2026-11-29",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The U.S. lost its measles elimination status due to record outbreaks and falling vaccination rates. SSBCrack reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-15a794d4a039548a",
       "title": "US Measles Cases Surpass 6,000 as Scientists Identify an Overlooked Risk Factor - Yahoo",
@@ -1030,22 +1043,12 @@
       "summaryVersion": 2
     },
     {
-      "id": "news-16698d783578a56f",
-      "title": "Most blame government for return of measles: Poll - Axios",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UcG1JUXRUQWlVekdzZEtFb2hoSDZweTlqQk5lUHB4U0Z5bnc2Unh0eTAwLUFwT2UtT05vMno2ak1DUnVLN25ZbFI5X183MHBfQ0JuMHhBRFVtZ1U4ZTYtUjYxU0hiMWZHOEdNRUtlLTZHQW5CQkE1eF9ZRExEUFE?oc=5",
+      "id": "news-0536f394d32b854d",
+      "title": "Measles cases reach 1,679 in Pennsylvania across 46 counties - ABC27",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNFRLcEVBRWZldXR2YTFHUVRPVDloMVI5V0lPOWVSWDRYTExDbzUtTjlzaVpmMG1STnRVSFUzS0ZKMF9Cc3k2cHIzTUhENDhLazM2bVJTOUZpRFNZa01aenpOMnBFZnlwYVJ6b2lFOWxqd2drRENOSmlpLTZmbEFOUm1fY2pJeV9QYklvejNOOW1XMy1ZN19KddIBngFBVV95cUxQanJpcEZMVk1mNWJzTDlaNnB1bkYzMV9oUWdKd0stOTNYVXJtSTczVXU4cVVoT0dXQWxDOTUtbDAyU0tWaDgxenJZYnIwcHhacG4ybFFmSkRvVm0zMTFGRlRVaTN2WWNnazRHdTZCYmU3NU1KR3ZEaE81QnVJek9zWDdGVjlCR0Y2TWc1ZUx0RW1Mc1pfb2pMZFZrMFNlZw?oc=5",
       "date": "2026-11-25",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A recent Axios poll found that most people blame the government for the return of measles in the United States, as the U.S. tally now stands at 14 deaths and Washington state reports five measles outbreaks so far, with the situation “much worse.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1b96547151ee0e23",
-      "title": "Pennsylvania Asks CDC for Help With Measles Outbreak - Cleaning & Maintenance Management",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDhTdU52dXY3RmNsaV91elNCWHZVOW5iWkYxMTB3UUs0eU5DNFJYbTNqT1BpR3JEYU94T0pLSWpodTg1WFZkR3RhQk4zUVRJSWhSNHNJTkVfUUxXclp2VHRhaGt4Wjlad0s1dlktaFVQYWlzb2gxWk1tSTlCY3FYNGN2ODFGZw?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — US measles cases",
-      "summary": "Pennsylvania asked the CDC for help with a measles outbreak. Cleaning & Maintenance Management reported.",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Measles cases reached 1,679 in Pennsylvania across 46 counties, ABC27 reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
