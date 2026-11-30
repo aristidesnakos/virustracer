@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-30T09:20:14.842Z",
+  "lastFetched": "2026-11-30T20:37:48.986Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -579,7 +579,14 @@
     "news-2adbd7b79cbe9f4c",
     "news-593f3db565f2e027",
     "news-e1627f23b2a123d8",
-    "news-6145fc49cef181cd"
+    "news-6145fc49cef181cd",
+    "news-eb43af42445cf5f8",
+    "news-408d8a06cba379fd",
+    "news-67d1d9691a1cc1ff",
+    "news-cd6643d43a6ad490",
+    "news-bf4ab9a0e7d74db5",
+    "news-803df366a3a5e75d",
+    "news-0624f8d44991644f"
   ],
   "recentItems": [
     {
@@ -589,6 +596,26 @@
       "date": "2026-11-30",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "The measles outbreak in Bangladesh has killed three more people, raising the total death toll to 1,389.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-408d8a06cba379fd",
+      "title": "Measles outbreak: Death toll reaches 1,393 as 4 die in 24 hours - Dhaka Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXp2cTN0VDB4S3dQQ252TGR0RmVBSWFZYjRaNlp0TU5MNzhRcERKNmJmSFQ1ejZIR0d2SWRKZ3RZTjhQQ3lEMm1wWnFqT2NJbDlSbXdCUUxBYkttcWFLVF9UZU44M0toWEJoclNXRHJWX0lLR2xVUXFCQ3ZFd1FwLUMxcHZLTzJ5RHU5M2lWYTg1X25GUGhRUWFjVTZUTkdYSkHSAacBQVVfeXFMTjVJX2o1LTBDeXZ6NzVoTXl1UF8wRnFrcFhoTkdvU3N5ZjkxbVdGNFd0ZVVaM045QTZkazBVNTVoZTZiRlFtWlA4ekJLc3pQR01JRkZEWDV2SmFXMUpEaEMzaTktQjVRZmpXUy1hWkg0T1JLMzBiVzZfTm5wQnB2LVp6cmluRFFYeTFEUlE1UDhfTnhWVGNNOExIU0dVTHFhYUVFdlZpM0U?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "The death toll from the measles outbreak reached 1,393, with four more deaths in 24 hours, Dhaka Tribune reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-eb43af42445cf5f8",
+      "title": "1,400 people have died of measles in Bangladesh epidemic, but the tide is turning - Gavi, the Vaccine Alliance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0Zaazc3YkpoV1F4QTdGVWR4c0ZQdUZ5MDk2VkNFQTVpN1NYOHU0QkFPd0YzeUVvbjNRZkhTTV94LWplQXlFdG41YlBaR1ZCMEItOGZRbjRia0pIR3M1VC1fRGlFMEJwTThPYzlreVI4UHhQRmdWQjQxSGJXVmJ4ZE5kWTctYUU1ekRrWWNYMGdIeHIwQW1vdkpneFA?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "Measles killed 1,400 people in Bangladesh's epidemic, but the tide is turning, Gavi, the Vaccine Alliance reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -649,6 +676,16 @@
       "date": "2026-11-28",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Bangladesh logged eight more deaths with measles symptoms, bdnews24.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-67d1d9691a1cc1ff",
+      "title": "Bangladesh measles: 7 more children die in 24 hours - bdglobaltimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYURxZV9EZTZtbDd2cTdlcEhQNWF1S0pKNDFzeHpxc21JUTNZT2xBbDhNVGxUX1V4MzduLW1YV09DRTh0TVh3ZVdKNHlkSjg1Rlg5V2FsSnJKYUJUN1pHd1hJVW50NmZDUy1vUy1seEdFWEdfdWtSS2JMOW14bTR3c1VvVXpMYjg?oc=5",
+      "date": "2026-11-27",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Seven more children died from measles in Bangladesh within 24 hours, bdglobaltimes.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -749,36 +786,6 @@
       "date": "2026-11-25",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Two more children have died from suspected measles in Bangladesh, TheReport.live reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-776011c4d814c539",
-      "title": "Bangladesh measles outbreak claims 1,361 lives: Should India be worried about cross-border spread? - India TV News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZjU3ODRoeEljUEhFN2JpZG5rU1M3TlM1S1ZhNHFoUXJPUFhhVC1ZUW4tTEJKRXhkZDZlMC1BR1c4N0hXeTRYb0FUMkFyNUF3WFNTNXo4UmFYSktaWXd6M2JLeEY5OU1ZY3NVX3lROG44OHNEOGEwS294NWJmODY3aV9BQWlNWl9ZdGtGczk5TVpKelFOVjNYZVA1aGxTUVoxUlhCbFJtQW42bkszc3F2TzRWXzF5NXBvcWVfaGJHNXlaWjY2MW93V1c2LWFTYk4yZTJvNTg2aGxiTW5lUXpCYWlQc1bSAeoBQVVfeXFMTVoxbDVfSnpRRXdPeVVWMzI0VlZ3bTJzV2sxQ2d3N2Y1cld3ZG5vOFNhWXl0elJ4SXJuWGp5LUNKdUdrWWQ5d2VnTnlLQzRUSU1vTVpWWVdlTEl0d1JLVVRBTWoyQkJWNHpJal9ISzN1OVlVVnVtZDdmQzRuUzY2UkJZeWJTX1lkaVQtM24xNmJwX3FLVU82NlZkSmVYckFnUzZDYVBtaWdjaHpTNnNXZGRjSGpDMXZ6eXBUSkJrQ3NLYWkzXzY3ME1JMzJ3RzdBOVE2VEVTWFY2MnZPRmdJSnI5X3pjaWlqX1Vn?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "A measles outbreak in Bangladesh has killed 1,361 people, raising concern about possible cross-border spread to India. India TV News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-77654d0535ba5bde",
-      "title": "Measles outbreak: Death toll reaches 1,363 as two die in 24 hours - Dhaka Tribune",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWFHYU1fZ0N3QmJQdW84SXUtd0hnWEkxSE5NNU5QV21SaHpZZElUVFBYMFkwRDhUMk1sUmlRMERXOW84eVdiZ1ZZU0RjV0t0eHlReW14UUxuQm9yQlNEZHNfUF91MkpFRmVSUTR1ZjBlb1Zyd3BaaHdCaGtYcUN2OUtIWUY0LTk2TllJV2R1YlMwd3QzMGs1Z0dEWWMzOUxi0gGgAUFVX3lxTE91YUdhTV9nQ3dCYlB1bzhJdS13SGdYSTFITk01TlBXbVJoellkSVRUUFgwWTBEOFQyTWxSaVEwRFc5bzh5V2JnVllTRGNXS3R4eVF5bXhRTG5Cb3JCU0Rkc19QX3UySkVGZVJRNHVmMGVvVnJ3cFpod0Joa1hxQ3Y5S0hZRjQtOTZOWUlXZHViUzB3dDMwazVnR0RZYzM5TGI?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "At least two people died from measles in 24 hours, raising the outbreak's death toll to 1,363, Dhaka Tribune reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-803c130c74568a5b",
-      "title": "Bangladesh measles outbreak claims 1,361 lives, raises concerns for India - Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mdld4OURFNEZ3NXVOdUNZRnhCYm5KTktORGRaODBIWGo0N1lpQ1FERno4a092WDEtaHdZRmlsVWxXSEZtVllMX3FJYWloUS1LUjZKYVJxMW5nNmJTWHpDTmlIZG0?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "A measles outbreak in Bangladesh has killed 1,361 people and raised concerns for India, Daijiworld reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

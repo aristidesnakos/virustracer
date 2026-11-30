@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-30T09:20:25.879Z",
+  "lastFetched": "2026-11-30T20:37:55.342Z",
   "processedIds": [
     "news-c4223b357637948f",
     "news-accd175b841b3a3b",
@@ -126,9 +126,20 @@
     "news-af6617324d05dc72",
     "news-aa58b8d3a4d492d8",
     "news-aecb4719cc44a666",
-    "news-04ef9fbae5c80e98"
+    "news-04ef9fbae5c80e98",
+    "news-e8981c01ca18b9f7"
   ],
   "recentItems": [
+    {
+      "id": "news-e8981c01ca18b9f7",
+      "title": "Greece West Nile virus update as of November 26 - Outbreak News Today",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LX096ME15UndtMDZ1Y2lYNG10d0t1RG9sd21BTGszVVBWeU5ObnBCeUU1V1pieVI2aDZYQWVUQVBabGdPcllNY0d0R3R3elRhcFFSZldEVkRGOW1DQ0VWYjU2MC1vUy1CdEFHemNSSERSUXF5aVQyY3Fud3lYdw?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — West Nile virus Greece",
+      "summary": "Greece provided a West Nile virus update for the current season as of November 26. Outbreak News Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-04ef9fbae5c80e98",
       "title": "Greek sports journalist Antonis Panoutsos dies at 78 after West Nile virus treatment in Athens - Cyprus Inform",
@@ -316,16 +327,6 @@
       "date": "2026-09-10",
       "source": "Google News — West Nile Greece deaths",
       "summary": "West Nile virus cases in Greece have reached 324, Argophilia Travel News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a171c331dd0b4543",
-      "title": "Attica sees surge in West Nile virus transmission - eKathimerini.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFhqZkJBTGJlaHlfNFdpdjBUaldJVGNfZWY0R1o3b3lvaVhPTWJra29vdWdWVTd1MEhWX2FVV25fSFZDaGhYdkhxS3dTWThLYTVlT0cwcm52aHZvb1FsZW9sZDBBZVBMTUs4UWVPOVV3V1JBY1NBY1pZNU1ZUTVjV0lIWW9Hdw?oc=5",
-      "date": "2026-09-10",
-      "source": "Google News — West Nile virus Greece",
-      "summary": "Attica experienced a surge in West Nile virus transmission, eKathimerini.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

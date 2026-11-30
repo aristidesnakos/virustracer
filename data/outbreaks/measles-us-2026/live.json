@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-30T09:20:21.450Z",
+  "lastFetched": "2026-11-30T20:37:51.383Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -851,9 +851,92 @@
     "news-bf5ec1ab9bc24e45",
     "news-3cd02bc9aeb8500f",
     "news-eabd5e7447ccac62",
-    "news-c0c5aafc418ee469"
+    "news-c0c5aafc418ee469",
+    "news-8953d3f50be11e90",
+    "news-0b2dbd06ebf63e03",
+    "news-39f4b37bca603ef9",
+    "news-b9256a512d2064cd",
+    "news-31a380cfbe6d3899",
+    "news-83e8bdd65afde165",
+    "news-04de7b0c40a2074f",
+    "news-17b2e43a6607ae64",
+    "news-106c90b1f7fb41a3",
+    "news-a1f4be4b59580748",
+    "news-5785126f3330b795",
+    "news-a2e96383920b0140",
+    "news-bf93a95a33b19a02"
   ],
   "recentItems": [
+    {
+      "id": "news-04de7b0c40a2074f",
+      "title": "Measles is finding vaccination ‘cracks’ in US, former CDC head warns - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQellNZV9oZ05QY3gxdmc2Y1h3Q3JfRTZEMGtRR3dxNm5iYWhVNHFDRll1eU53a21HR1FBRzFPbDhGeUw0eEx0a19WbS1oTlNjaWNCUWcyQk5DOG10eWVwMWQxVGlEWlNyWDRjOGtUY2RvNWZacEhNYlVYcEhyMVk2dkc2c2JRVVVPcHNJMGp2NHE?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — US measles cases",
+      "summary": "Former CDC head warns measles is finding vaccination cracks in the US. The Independent reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-0b2dbd06ebf63e03",
+      "title": "US Measles Cases Pass 6,000 in 2026, Which States Are Reporting the Most Infections? - NCHStats",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zOWRjOFRUNU5xZkR1VUVTUXg1MnZhV25WN0JUelNDbDdHcmt5cTEyVG5GbEJkb2h4ZjNjaWJRRGZxU2xrcWZvUDJJamptSEE?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — US measles cases",
+      "summary": "US measles cases surpassed 6,000 in 2026, with some states reporting the most infections, NCHStats reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-106c90b1f7fb41a3",
+      "title": "State sees 400 measles cases this year as outbreaks in northeast Ohio continue to spread - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNDlIR1hIZFRtZUFYcDd6QW1DZHFOek5INmE5VXpPeERIXzk2RllGN1BJZTc1THdzMXZ0dmgxOTRMX3FBWmx1TFpOUzdrXzN1QUpTTnJ5RGt5NUI2a3JiOEtsYlM2T29PTWVWbGtjWEJwbzBTVDlHRUo0TFl3SDlHV1puYmd0SW1HaUYzM2tFSU1WOE5fbGlMMjNTcE9WeVRwR3pTMUYxV1lGejZidWdUVnZCMnc5UzB2TjhkVzJwYnpReEFIS1U2cE5ncnlPZS0ySDNuSnEzRnFqY0stODRKVGNVaW9kZnpISUU0NVl0aDFDeGp0MWRvWFRVTUZwcnQ0VUkybWhsZw?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — US measles cases",
+      "summary": "Ohio measles cases reach 400 as outbreaks in the northeast part of the state continue spreading, Dayton Daily News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-17b2e43a6607ae64",
+      "title": "Pennsylvania reports 1,707 measles cases as outbreak spreads - The Mighty 790 KFGO",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSk8xb3RhOFMzXy1JUmhFRWNTSDFnZFM0bDlNenRReEVidFEtbW5TaG9NOUcyY2N4aUdqdHA5enJjN1pOUm9OdmU5eWRtZEtxeTRYSW9CekJRQWZZUkFHM0dYam5DYnVPb29lajFNZzJoamxuNWZ1bzRSQlhVdHVER0h4dUl2QmhKZXJWdDFPbkFyQQ?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — US measles cases",
+      "summary": "Pennsylvania reported over 1,700 measles cases as the outbreak spreads. The Mighty 790 KFGO reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-39f4b37bca603ef9",
+      "title": "Utah's measles outbreak cools amid national surge - Axios",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV3BTMm91dkg1d3p1RVNsQVlMTnZKRzZ6TDdVaFZ5dnhjdDBMSGF5WUdMMUZHQkdjY3N3UGFEUFVTcG1uNHNLV2VmUWNFOTZFcnlxVzZ1LUs1MGdzX3RIOWttLW1FZHhWbU9XaWh2U2QtZ09YRHQ0LXVhcjlRaERlRU1KcFFKYUM2cDRHTnVVbmdkZjh1NTh6WG1seC1ueFdzd1Fycw?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — US measles cases",
+      "summary": "Utah's measles outbreak has declined while national cases are increasing, Axios reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-83e8bdd65afde165",
+      "title": "Florida measles guide: Symptoms, vaccine facts as cases climb - Palm Beach Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmV1RWJxS3RCUmNrbFlzTk9GWURpRmNWQmZpY2lzYW9iZmlXMV85VDhUWlBLeFFHWERkd3dDSDdKZkNXcHRDYjRwdkFkck9aSE9UZXEwTXFNQy1vRDlDbklFMXFHVktGRVlTaTY5eGlfdXNsT2hjQWNDX1lhV1ZKa0FzMEFYd01DY3RvSjgwYXdPUlRvdDlUYjJPRzlwOC1SX2R2OUcxV0xZUkZUOGRZYTg0NDJnV0c3?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — US measles cases",
+      "summary": "Measles cases climb in Florida, prompting a guide on symptoms and vaccine facts. Palm Beach Daily News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-bf93a95a33b19a02",
+      "title": "As measles surge in the U.S., global numbers continue to drop - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQV9IbmJUdEhGSnBZZllhTTA0aUJ0NWFHZmVQTkdleGplbkF6OVJvbTFxWEVmMDlId2VWb1JOQTA3Q2k1cGVicHNGYTFwZDFhTHRQbnVJMUtPY3BDTWtmS1RIN0pMcFlrNUQ0MlFXc2RLRWVKUTBJZ2hRQW1zRUs1QVNnaUFTY21nQTY2c0g0Y2tYZlYzTVJ3dG9SRWM0RmhoTjY1VGhn?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Measles cases are rising in the U.S. while global numbers are falling, Scientific American reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-eabd5e7447ccac62",
       "title": "US measles cases pass 6,000 as three more deaths bring this year’s toll to 14 - World Socialist Web Site",
@@ -955,6 +1038,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-a1f4be4b59580748",
+      "title": "CDC confirms ninth measles-linked death for 2026 as case count tops 6,000 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1VkSEVPOXFiS3o2QTFXaEJMQXA0ci1lU3RNLUY5Ml84MDJHdFFVMjlaR0VwS0V1UG5Hbm1SMnRCeUVncHVLSVhtLWd6ZTZLSE80YUpJZzlMZlNDSHl3c2JPbDRIQ3dXdm4wTFRQVXF0RmpnRlN4ZlBhb05NZ3pGNm5VMFJPQUVZeFE?oc=5",
+      "date": "2026-11-27",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC confirmed a ninth measles-linked death for 2026 as the case count exceeded 6,000, Seeking Alpha reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-b3b6d41e8519c854",
       "title": "Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds - WSJ",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2MtOVVfTzdhZmJEcVhnalp2NndsOFQya3ZobTFEN2RIcVVjbGpoWE52MXpIMVlTdXNqaHh2TVVvTkZnOFlPUDJjNVg5c3A4a2xBRlh0WDZacm5fSngtbmM5Vk51cmNGSmx5WHoxZm5ZSzlQZS14YWlJZlRqSTF1aFZ6OENkM3NOeTAyRnliaUx0amJieGdHcWx0Rk90MHhtMC1vMVczVzA0QjBUeENFX1pOdTZuOXM?oc=5",
@@ -971,86 +1064,6 @@
       "date": "2026-11-27",
       "source": "Google News — US measles cases",
       "summary": "Pennsylvania's measles death toll reached 9 out of 1,679 cases, exceeding the CDC's expected range of 1 to 3 per 1,000, Tech Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-daaf46ecd4ad3876",
-      "title": "New Ohio measles cases this week nearly match total from 2025 - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVW1NaHozLThscFFFeUxUaXNpZnFQXzVObGY3bC1ZNFZ3ZDEyaW5ZRDR5VFRQX3JjQ3VTM0hXRmxwTFd2cWJPcTJjd0w5a00xbWZwaGRzT2N2c2M2STRULVRUNTg5c3NPbzZxaUZKWHlsYnc0RzhZWUp6a2swbEFhT1BaLWsxemFiS1E4a05fcC1lbjVvQXgtOHk3LVJRT3k0aTlWZEU2bGtOWkU?oc=5",
-      "date": "2026-11-27",
-      "source": "Google News — measles outbreak United States",
-      "summary": "New Ohio measles cases this week are nearly as many as all of last year's total. The Columbus Dispatch reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-14987a2eaefb10ce",
-      "title": "Pennsylvania Reports Ninth Measles Death as America Confronts Resurgent Infectious Disease Threat - TrialSite News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2VxZ1hrRl83MUNCanMyN2NlLXp3LVJ5bTkxSDAtTVNKb2llS1Q2QjdrWEFKTHlwaUFzOEcyam5pVm5RNS1GLVBkdHFieU1xWTB2cjZmMVVuVTd4RXFyb2dlWHdVa3dyTFlKWWhSbXUtM3lWU3B3VUxBZ3BiREV6MXZSam84WEhEWkYwVmk2ZFg3anpscjF2SW1ibXNNS3R2QVhVMUUwYWtBaHBHenNTSjgwR2gwUm1tbWZCT19ZZXM3clpLYTZBZmgwVGlubEU1MFljTQ?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania reported a ninth measles death as the U.S. faced a resurgent infectious disease threat. TrialSite News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-315f1cf694359ba9",
-      "title": "US Measles Surge: Critical Clinical Lessons for Doctors - OC Academy",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54bGRjWmdUX3ltc3c2RUU1eUxGbXRDQUJKWnk4LUluaG9KYXN3bG9YM01aYkgzTEpNVkhLakRNUTJ1VHhVQ1NqZFhsQ1F5UE1id3YxR25nZjhqODh0RlQ5MEs4VzdhU1pFY0pCbGh5VE5GcXRYcE5oaV9lbw?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News — measles outbreak United States",
-      "summary": "The United States measles surge offers critical clinical lessons for doctors. OC Academy reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5b2a9a8f48f8b353",
-      "title": "WA doctors fret over U.S. not staying measles-free - The Lewiston Tribune",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0kxQmFoYktSM3N2SDI2c0FzOVhLcl9hbjZlSi1sZk9sX1h3SHNBYV8zNEJaY2pnVFJwaUN5cXotNV84cnB3ay1kVEliNFFPVGZFT1J0QzE3RWg5c2VrSmk5cEluR21oV3FveWtrY2ZxM2xWUldKaTIyTUg3aEdYSE51QUJPanZNdTV5a2NmQnlkUE1zODJjaA?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Washington state doctors are concerned about the United States potentially losing its measles-free status. The Lewiston Tribune reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5bca26622c4d14bd",
-      "title": "US measles cases reach 35-year high before Thanksgiving travel - https://streamlinefeed.co.ke/",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQWMtSk9KVHc4bDdSS0NQcUpsblc2dks0d3M1ZkhBMm1MVzU5dVdyM2hIZ1FmdXpFbWhidjhLOWNpaUVDTEIwY1NyVExaNE1tQVpiWloyWTJRUHBLVS1zZThodlRGWkd3YkFaOGc4Ni1xT0Jwa01YY1NUYWoybVh2SjhZTzdvRzdsa3BRak5mMTY?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News — US measles cases",
-      "summary": "US measles cases reached a 35-year high before Thanksgiving travel, https://streamlinefeed.co.ke/ reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-ac455668e5fd0b8c",
-      "title": "US measles outbreak causes major concern for expecting mothers and infants - The News International",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRWt4czZVNjhobkYyRTE2Ui1zYUlqNkZ3c2hDRXIxajlkenVJLXc2VjZXcVlvbHB4aG1EOW5MQVpPczhfSk9KbEJKV2NxYlJsSFJQUVFOX25sOE5meTBYb0VJNEVtaVZJSEdnNlpxbFhoYUF6WHpqekZNbk5pVzRGSnhqNmZtUWdQTDl3X0NlV3FlcDNxSzJ1enM1Wk84ODM5T0dIZFRLdTA5WTgyYlFfc1lQeGhkNzTSAbMBQVVfeXFMT3k0SWdVYl9ZSy1XUVlRbHo1T19vYkR4UGFRV2syQ3haaVdqZDMtSDVjbUplQ2pYcGE0aFNtU0xDT05wcm94Ri1tTGxqeHFkaV9VTUhjWnh6T1FKbmtKaWc2SUJTR0tLQkhWYW0wdWx1amRqS2RaTDB5dTRpU1BlQS1CSEUxN2FqVGdwTk5JRWpYM2NLdUU2Mzc0RWdhNlhLMWYwXzJBY3ZIUnphUFYwTDNDcHc?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A US measles outbreak is causing major concern for expecting mothers and infants, The News International reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c9aef0e9362bfe82",
-      "title": "US CDC reports nine measles-related deaths in 2026 - ETHealthworld.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXplOV9nMFQwWVpwLXNFSFBJWDVPYXBZdXZLZ2ZIdXJMWTlMVUlFWkFEQTZBZU5FSHJfd2dkRVlYUkZ5bklUTlZwX2xhaGc2eHNpazZ1UjdLek1SWEo0UTlRRG14c1FOTHJNdUJ0T1N6U3JkSnZES1FBb2RESWx1aVFPWkVtNDR0WjVoMWNiUUM4SVU5MFRBMDlUNjVYNzBRSzVfRFFfSFhzbHdhZERiTkFRaldRSVJGdWfSAb8BQVVfeXFMUEtkcWxTVmxRaXpxZGk2aTlFWDRqTlhOQXpUdGNEejA3ZHlPa0t5MnpTajZuQkRlUC1jbHRkTml1a19MbVJVTlMwaDl2R1JBaS1OUlZxSTYxQkNoTzBBZVZ6cEtPSnl1M2VfWFFidmJZUmVQOFNrU19KTUtRX1Y2Y3FqZlBRMHBuQWlUSmVaUmpwbm5KUmlMaU41b3VYTmZyVU9qdFJEdjhpRG1CbHNHOVNFNGpmOVMzLU9mcGloeDA?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News — US measles cases",
-      "summary": "The US CDC reported nine measles-related deaths in 2026. ETHealthworld.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-cef970a1630edc01",
-      "title": "Measles cases reach 1,679 across 46 counties in Pennsylvania, DOH says - WFMZ.com",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSk5HSVJMLWJaTlIyRWM2NVVybElxZEdSQmRUVTFOX0dJeWF4T01jYXI0emR0dHBkSjVOMko3eXRpTWZiVWRqV1pLQi0yZUxvSllrd2FuV1doRlA4bnRQRTRybkZUcHhINEYxR1BhbjVzb3RoOWpiZ0dhSDZhUmtrbDlMb3lJNW1Na2h0aEJuZUNTVHRMY2FfaFA1a2x6dnpHZ0lBWlRkTy1qaDk3TEdBWDlzRGdqLWdjQ3VRNk4yM1g2YWFVQ2x4WGpuR2U0RnNNSlhhWjNVMG5SUGo2SElSLXlLVEZJWXVFb2ZxY2Nmd2JvZW5ZVkE?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania's Department of Health reported 1,679 measles cases across 46 counties. WFMZ.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
