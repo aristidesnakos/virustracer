@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-29T20:39:08.831Z",
+  "lastFetched": "2026-11-30T09:20:26.313Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -227,7 +227,11 @@
     "news-3ba296d1f1a38a3d",
     "news-6a9018d91e61e8f8",
     "news-783c4caba36cd7ac",
-    "news-a914936a51d420a3"
+    "news-a914936a51d420a3",
+    "news-24daef19c27c15f6",
+    "news-a4bb4ee475438123",
+    "news-588b2d5ed09e5403",
+    "news-641ae830688ce247"
   ],
   "recentItems": [
     {
@@ -421,12 +425,12 @@
       "summaryVersion": 2
     },
     {
-      "id": "news-9ea304249128b16b",
-      "title": "Drug-Resistant Candida Auris Reaches 27 States as CDC Surveillance Count Hits 3,437 for the Year - Medical Daily",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOTZUNElJbWdzUkI0a25OV1NJaVZrRGkwdVJMa3lIODNvelljVllEd2V1NXdYSkZETGJZNlhYT0V2WXlMVkJvbU9vYlg2QndEV0diNDI4TWRlamZ0WTY5Z0lfSk5IbUtoTnNJZk9TeUlZUDNDME9tRUNxTUUweXVGWk11UVlNekZK?oc=5",
+      "id": "news-24daef19c27c15f6",
+      "title": "Drug-Resistant Fungus Cases Skyrocket: What Maryland Residents Need To Know - The BayNet",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmtSekRQS0dTUXFpSDQtbE1aMG1jWDV5OExvalNwSDlWekk5VnltYWhXVFlQWmswOFAxWXBoQUJOZjJqTmRDWkNRclZPUkd1VDdPc19USGxCcmJHSXRmRjZkNS1BU0xqTEc3TGx0T1ZXdm1BZzMxMlpCeUxKdkMyWmZZbHJXRHd0Y0lMdXRjbTB5RGNIUXUyTE1YSFRoZw?oc=5",
       "date": "2026-08-12",
-      "source": "Google News — Candida auris cases",
-      "summary": "Drug-resistant Candida auris has been reported in 27 states with 3,437 cases for the year, Medical Daily reported.",
+      "source": "Google News — Candida auris nursing home",
+      "summary": "Drug-resistant fungus cases have skyrocketed, and Maryland residents need to know about it. The BayNet reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-29T20:39:04.057Z",
+  "lastFetched": "2026-11-30T09:20:14.842Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -574,9 +574,24 @@
     "news-c264990e9b5cf5a1",
     "news-b9b693c08d3f9a00",
     "news-7f414aef32236411",
-    "news-bd889c64d950b5ef"
+    "news-bd889c64d950b5ef",
+    "news-bf00f27a566481ef",
+    "news-2adbd7b79cbe9f4c",
+    "news-593f3db565f2e027",
+    "news-e1627f23b2a123d8",
+    "news-6145fc49cef181cd"
   ],
   "recentItems": [
+    {
+      "id": "news-2adbd7b79cbe9f4c",
+      "title": "Measles outbreak in Bangladesh claims three more lives, death toll rises to 1,389 - Mid-Day",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOakkwYTRRempSd2VlanRVQzRudWcwRE9XMWd0NW92THV5R2xXZm1VX2xfb1lzZnkyelBQUFBydVZWTWZNVmQ1UTA4UnNkOWJrWC00cW9tYlV2WE9vdHZDVmk3em40RDhVMjJWUl9ENFVKNFZqTFFmaVNPWkRkOV9ETlp5WUg1YjBnQk52ZG9fS01ScnJRSFRhYThScnF2U0dwYzliZXowQ0ZtZXJ0VHdXNG9BOUZEeUk0YldEazFQT2d5dThjbkNsaHRlMGhESDJIVEE?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "The measles outbreak in Bangladesh has killed three more people, raising the total death toll to 1,389.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-7f414aef32236411",
       "title": "Bangladesh measles death toll climbs to 1,389 in 2026 - Daijiworld",
@@ -718,6 +733,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-6145fc49cef181cd",
+      "title": "Bangladesh measles outbreak claims nine more lives, death toll reaches 1,361 - Social News XYZ",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcU9pVXpYdVZFR29CVFkwM2g0bk1YZzZERl9NOWtpRzZkdEpHLVowWW5QZkthU295MmN6cGFlaTV3czFXNG1TZjV4cndfMzdac3RNeHBaRS1ucE9fZVJkTGlSSmlMYlY5akwxek9SSy1KQ3dRYXpUeVBVeFdhSjU1UFJITkRJQXRiNFZoLXN4WUFsSEd0dEYyZEZkWl9SaWNHMXZtdjBaaDl0SXV6dmlsZWJpSdIBswFBVV95cUxQcU9pVXpYdVZFR29CVFkwM2g0bk1YZzZERl9NOWtpRzZkdEpHLVowWW5QZkthU295MmN6cGFlaTV3czFXNG1TZjV4cndfMzdac3RNeHBaRS1ucE9fZVJkTGlSSmlMYlY5akwxek9SSy1KQ3dRYXpUeVBVeFdhSjU1UFJITkRJQXRiNFZoLXN4WUFsSEd0dEYyZEZkWl9SaWNHMXZtdjBaaDl0SXV6dmlsZWJpSQ?oc=5",
+      "date": "2026-11-25",
+      "source": "Google News — measles vaccination Bangladesh",
+      "summary": "Nine more people died in the Bangladesh measles outbreak, raising the toll to 1,361, Social News XYZ reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-75953c853bc8bc7d",
       "title": "2 more children die from suspected measles in Bangladesh - TheReport.live",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmIwSklpUmoySi1jLVBNR05nVlF4aWZTQ1djTm92d29sMXNxMGlBWkVSS1RscThQTjlXRlRsSjdUSUR4bmNhWTVFQ2NjbUNFdExCVjVyMENpX1RuU1lITlN6WU4zVFljZmJUQkNsU21NQVE3ejc2R2V3QllXWTNic3NFMXl3UG1BR2F0N0RxbTZvcjlwblAw?oc=5",
@@ -754,26 +779,6 @@
       "date": "2026-11-25",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "A measles outbreak in Bangladesh has killed 1,361 people and raised concerns for India, Daijiworld reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c74954a77470a7ed",
-      "title": "Bangladesh logs two more deaths with measles symptoms - bdnews24.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaEVuYWpaSmlzN3hhNVFnRTVzV3hFUTI4TWNZdGk5SWNsb1J4a0daRzNTZFpuc1dvNzNzTDdzTTFSMHpDcnhMaEotRGFEV0U?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh logs two more deaths with measles symptoms, bdnews24.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e9938c97672c2fb3",
-      "title": "Bangladesh Records Zero Measles Deaths for First Time in 8 Months - Daily Voice Of Asia",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGl4cUJsYzlZVXptVklRMEhMZjRNVU1TTWRRbGZkTlEyVzdITERvX0FXYWFEeEh3MGdna1prWUxqblNKYnRVTUFhOG5GWHBrYXoyaTJMVldweHhVbFIwT1ltQ01wNHFTQTIwZU1xZG9wX3lFb1d5UkxWNFhsT25fUzJ3QVFfcVlDN2lOajFOdl81ZHVhWUdpS2NvczdXNHMtSUgw?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "Bangladesh recorded zero measles deaths for the first time in eight months. Daily Voice Of Asia reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
