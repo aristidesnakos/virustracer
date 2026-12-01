@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-30T20:37:48.986Z",
+  "lastFetched": "2026-12-01T10:26:36.745Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -586,9 +586,20 @@
     "news-cd6643d43a6ad490",
     "news-bf4ab9a0e7d74db5",
     "news-803df366a3a5e75d",
-    "news-0624f8d44991644f"
+    "news-0624f8d44991644f",
+    "news-22e6d6e990bc3baf"
   ],
   "recentItems": [
+    {
+      "id": "news-22e6d6e990bc3baf",
+      "title": "Death toll rises to 1,389 due to measles outbreak in Bangladesh - Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1VITG1DemhBbVZGb3J4V08xREptbGRVTDhIVzF5R2VBSnhKQ24tbF9PUTBJdzVKeU1Rc1NyLXc5ZDVlMmdKSUxEdXUtdl96Sl9lSjg1YlhqX2JiVlNrQ2MtaEhRMWx5aTRZRWRhNWtsT3p1azZFOXhFamo3SXljT2JHX09PQXlxOGlHMjBYOFpyWjRHbmlJa21ybVFiWmdTMlRnc0kwem5YUQ?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "The death toll from a measles outbreak in Bangladesh has risen to 1,389. Inshorts reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-2adbd7b79cbe9f4c",
       "title": "Measles outbreak in Bangladesh claims three more lives, death toll rises to 1,389 - Mid-Day",
@@ -776,16 +787,6 @@
       "date": "2026-11-25",
       "source": "Google News — measles vaccination Bangladesh",
       "summary": "Nine more people died in the Bangladesh measles outbreak, raising the toll to 1,361, Social News XYZ reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-75953c853bc8bc7d",
-      "title": "2 more children die from suspected measles in Bangladesh - TheReport.live",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmIwSklpUmoySi1jLVBNR05nVlF4aWZTQ1djTm92d29sMXNxMGlBWkVSS1RscThQTjlXRlRsSjdUSUR4bmNhWTVFQ2NjbUNFdExCVjVyMENpX1RuU1lITlN6WU4zVFljZmJUQkNsU21NQVE3ejc2R2V3QllXWTNic3NFMXl3UG1BR2F0N0RxbTZvcjlwblAw?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Two more children have died from suspected measles in Bangladesh, TheReport.live reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

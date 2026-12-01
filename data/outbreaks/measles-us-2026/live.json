@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-30T20:37:51.383Z",
+  "lastFetched": "2026-12-01T10:26:38.632Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -864,9 +864,25 @@
     "news-a1f4be4b59580748",
     "news-5785126f3330b795",
     "news-a2e96383920b0140",
-    "news-bf93a95a33b19a02"
+    "news-bf93a95a33b19a02",
+    "news-a891091f87d2df44",
+    "cidrap-1050064d2a604af6",
+    "news-f54a0bbdcd92388f",
+    "news-44107ba59a6a9d34",
+    "news-7ea5edfadf666636",
+    "news-b6f157c4bddeecc5"
   ],
   "recentItems": [
+    {
+      "id": "cidrap-1050064d2a604af6",
+      "title": "US measles activity rises before holiday season, tops 6,000 cases",
+      "url": "https://www.cidrap.umn.edu/measles/us-measles-activity-rises-holiday-season-tops-6000-cases",
+      "date": "2026-11-30",
+      "source": "CIDRAP — measles",
+      "summary": "A cumulative total of over 6,000 measles cases has been reported in the United States, with Wisconsin emerging as a major center of virus activity.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-04de7b0c40a2074f",
       "title": "Measles is finding vaccination ‘cracks’ in US, former CDC head warns - The Independent",
@@ -918,12 +934,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-44107ba59a6a9d34",
+      "title": "Pennsylvania’s Measles Outbreak Reaches 1,707 Cases, 9 Deaths as U.S. Loses Elimination Status - Forth.News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MNDJNOS1Gdk8weVhhQjliUFR4YmVRU1RlS1JlVzgyY3puZlVtYlVhWE9SVi1FWXZBcmtZY3QweUpTekVZRkllQ1d5RW9zbDNEem5Nc053UHBKcjRCX3BmYTVn?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania's measles outbreak reached 1,707 cases and 9 deaths as the U.S. lost elimination status. Forth.News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-83e8bdd65afde165",
       "title": "Florida measles guide: Symptoms, vaccine facts as cases climb - Palm Beach Daily News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmV1RWJxS3RCUmNrbFlzTk9GWURpRmNWQmZpY2lzYW9iZmlXMV85VDhUWlBLeFFHWERkd3dDSDdKZkNXcHRDYjRwdkFkck9aSE9UZXEwTXFNQy1vRDlDbklFMXFHVktGRVlTaTY5eGlfdXNsT2hjQWNDX1lhV1ZKa0FzMEFYd01DY3RvSjgwYXdPUlRvdDlUYjJPRzlwOC1SX2R2OUcxV0xZUkZUOGRZYTg0NDJnV0c3?oc=5",
       "date": "2026-11-30",
       "source": "Google News — US measles cases",
       "summary": "Measles cases climb in Florida, prompting a guide on symptoms and vaccine facts. Palm Beach Daily News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b6f157c4bddeecc5",
+      "title": "As measles returns, Virginia needs to step up to protect children - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcDdYMnJwSFkyNGpFSlpYajkzZEZqZ1g4dXhZbzZWRFZfWC1ReU4yTlJqdFEtbHVWejY0YUZ0LVlUc3ZUNU9RbDdOOEFDRE04TzQxYWJJMmpzZ0RfTlVlLVJkUVRRZW4wS3hGUmdTOXY4WVc0VzBtcm5DZUFRbFJ6Z2wxRFdlYTdHQnVKRzBFeWdaODhqREtMaEJoMGZNUmRyR0JyTDU5NEI?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Measles has returned, and Virginia must do more to protect children, The Washington Post reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -944,6 +980,16 @@
       "date": "2026-11-30",
       "source": "Google News — US measles cases",
       "summary": "US measles cases surpass 6,000, with three additional deaths raising this year's toll to 14. World Socialist Web Site reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f54a0bbdcd92388f",
+      "title": "Florida measles guide: Symptoms, vaccine facts as cases climb - Sarasota Herald-Tribune",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDlWN3JjMDNCRlZia2E1bWZaNHFjY2hDUWJRb25rNW9UVFh4YUVOM2IwN0Q1eHQwMlZsZmhrWTJ5MGgtRnVDLWlHSmdwczJFa1lxR1hTa2lPS1FyZkNpQlVqYS1WVzdGeUxSUGtSdTNmcXJHcUo4SzZNbktsZmhpRHV0TGFVU0FGZzZUWE0zR05BT2gyUzJCdVB3ajdEYUN5VkhIMkJRa0xfaUItUlU4SEFR?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — US measles cases",
+      "summary": "A Florida guide summarizes measles symptoms and vaccine facts as case numbers increase.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1024,46 +1070,6 @@
       "date": "2026-11-27",
       "source": "Google News — measles outbreak United States",
       "summary": "A measles outbreak is accelerating in Ohio, with cases in one week nearly matching all of last year's total. WKRC reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-97a593f3a9d38a60",
-      "title": "Pennsylvania Races to Stem Measles Outbreak - Political Wire",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUtyZlliLV9XV2gwZ3k4ZzZOQ3lTUG04a245N2lTZFdQZS1Tc2R1b3pwejZuSDVMY3N0Y2FTcnlGclpmbTk2SHYyUjJDcndydFNjYlhybWFoS0h5Znh3OHllc1c3RzM4aUMxSHJkRVh4clBHY2lyV0VuRlJnSl9KMXRzTW9WQXBk?oc=5",
-      "date": "2026-11-27",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania is racing to stem a measles outbreak, Political Wire reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a1f4be4b59580748",
-      "title": "CDC confirms ninth measles-linked death for 2026 as case count tops 6,000 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1VkSEVPOXFiS3o2QTFXaEJMQXA0ci1lU3RNLUY5Ml84MDJHdFFVMjlaR0VwS0V1UG5Hbm1SMnRCeUVncHVLSVhtLWd6ZTZLSE80YUpJZzlMZlNDSHl3c2JPbDRIQ3dXdm4wTFRQVXF0RmpnRlN4ZlBhb05NZ3pGNm5VMFJPQUVZeFE?oc=5",
-      "date": "2026-11-27",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC confirmed a ninth measles-linked death for 2026 as the case count exceeded 6,000, Seeking Alpha reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b3b6d41e8519c854",
-      "title": "Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2MtOVVfTzdhZmJEcVhnalp2NndsOFQya3ZobTFEN2RIcVVjbGpoWE52MXpIMVlTdXNqaHh2TVVvTkZnOFlPUDJjNVg5c3A4a2xBRlh0WDZacm5fSngtbmM5Vk51cmNGSmx5WHoxZm5ZSzlQZS14YWlJZlRqSTF1aFZ6OENkM3NOeTAyRnliaUx0amJieGdHcWx0Rk90MHhtMC1vMVczVzA0QjBUeENFX1pOdTZuOXM?oc=5",
-      "date": "2026-11-27",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania is racing to stem a measles outbreak as Amish wedding season draws crowds, WSJ reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d65bf2a599865c37",
-      "title": "Pennsylvania Measles Deaths Reach 9 in 1,679 Cases, Above CDC's 1 to 3 Per 1,000 Range - Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOUlXN2I2RXhzZ3N1YVFuWFVuVDNQdXNqRjFlZzdBZmhyZWRRSjdGaTItYkFyaU40U2RrdEREWmRPZW1lYUdnOERRMEhfNXh1U1hhZU9EOGVBbFlnQjdmRzBRSVBRMnhPQlM4R0FBWGV5cEhKeWszYUFtcjFlWEhWLXY3bGhocDJtSUpLaENtNlZ4UUxkbDFVaXZlY0FDckVJeFBwSW81Y0I5Q1NxRnoxRjlyQzRxbWZFVy00ZERUSFFXbGhQSW5aVE1qNA?oc=5",
-      "date": "2026-11-27",
-      "source": "Google News — US measles cases",
-      "summary": "Pennsylvania's measles death toll reached 9 out of 1,679 cases, exceeding the CDC's expected range of 1 to 3 per 1,000, Tech Times reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
