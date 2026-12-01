@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-01T10:26:46.197Z",
+  "lastRun": "2026-12-01T21:49:14.719Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3216,8 +3216,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 4,
-      "lastAttempt": "2026-12-01T10:26:46.197Z",
+      "attempts": 5,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
       "title": "Wikipedia toll snapshot 2026-11-29: 12285 confirmed, 6029 deaths",
       "publishedAt": "2026-11-29T14:57:42Z",
       "source": "Wikipedia",
@@ -3912,6 +3912,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc3N3U0dNQUQtdEtITnF1dkgxSkhFbGlrdWE4SEtwd0dya2VSMk9ZWHNRSTY3Unl6RUJuZFNBV05ibWF3alFSQTZtaV93bEpRdXJkZDkyVWNoaW00bGxDMGJZSlU4MVFEcUlGemtVc2xwOWRTMi02Y3J5UmtSYXBBSTQzaDZqUXhUOTlVdjhKdEtpOWxhWnVnT1FqQ1JlTXhPSDZQd09ZNWFEVVd5ckFQandpc1VPTUpyaklQbDg4dVowZlMzUnFsTzZPYklRUHROUENv?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Trial of vaccine against strain behind DR Congo’s worst Ebola outbreak begins - Free Malaysia Today",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM2JLVjFvTW9kQTFoWktsb0Y4Q2NybXU1TmVXYUVkaHRQZ2hST2x6X3FxLTh1OFJveFBMWDdwUTR1cmRTc0FCQm8yOF9TeEhTY1k2OWRYeDF0aTBYbGNUdUlOT3dGbVZrYzZDZ09rVl9kY0dqYjUtdHZnM1lIZWhITURpVUdLei1WZzVIa0ZaTmVHeFI1OXBYZVlWeFB4ZFcwRW9rUWp1T2F0TVMxdVlhc3hTQUVnUHlKOHlBdGZ1N2o4Nm9VcURaWmcxYkZTdlFGUVV2LQ?oc=5": {
@@ -6813,6 +6826,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obTNXR3lxUzVQS0ZLTVM5TVphWDlHOFBpdDFmSG93WlhieUJid2szX2p1bzZaQ2tyQ2gxY3dILXNqZGlvcGg3QmpPVzBwMGQ0UkI1aTROLWU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
+      "title": "First vaccine designed to protect against a rare virus that causes Ebola begins testing in Congo - Africa - World - Ahram Online",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pNjJMa1dFSWJzRmlZRm1PZTduYktEMm80TnhUUlhheHJGT1JCZWVOcDJXNmZFd1VaTnNTUzFGSWRlYTNSTVZoSFBVOGd3SDNiQzJ3amd0WHg?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -6824,6 +6850,19 @@
       "source": "Google News — West Nile virus Greece",
       "kind": "news",
       "outbreak": "west-nile-greece-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tbTZnY25sOUV0RjdXOWpMekNlRXZYaFFYOEVSTFQ1Ym9NcEQ0UENyZ2Z0ekZCYjFVTGVhdDNXN3l6WW83UlZTdVRhLVQ1UHE2NmhiVlVXZWQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola vaccine trial begins in DRC as outbreak death toll exceeds 6,000 - TRT World",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xbS0zZFJtOVpSWDA5ZWxwTmtwZkk2Z2xRQzY2Yzd0aEwyWGZmLXdVX1lZZVNCRzNjNnJVQ1hicUhMWV9zOHJnUHVvNktPTW11bm5YSFBFSzY?oc=5": {
@@ -7149,6 +7188,19 @@
       "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NR2ZvTUlXN0ZLN2tRRWoyTnFia1lQZGplQkpzOWhpRE15djhLV1ZXOFF5Z3NfWWFkak9tTkFhSHUtOEhwbG9mY0lwTzF1UTBNM2QzYWpmNzlKX0FoRzlMVlh3?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles death toll in Bangladesh nears 1,400 - en.bd-pratidin.com",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xV3psRUVzem9NUzJBeUFVc0NnUW9Da1ZiZFhkSHFGUlNUREpKeGpxMU5PT1dNaFJlTWVJRlhBenM5VmFpXzNRSENPYjB6ci1HdzRUREJwR0ExYjVvaEszdjZR?oc=5": {
@@ -7656,6 +7708,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4U2g5bzVQTXVhUS1ScXk3aHVDRG1kdGZzWDdtN2thZkJzU0FOT2UyN2ZLbG90d1k1RTUwZU5BYlYyTDZuNTIyT19YVTJLYVZYRXkwZjhXM0lJa2dIZGZ3cFVyZnZES1d1?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola outbreak in Congo claims over 6,000 lives - Rolling Out",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQWZCS1FYVjU3ZnNJQzZkd2d3bWoyVUIwOV9MMTgwVWtfaHFST1p5WFQzZWhfMDU2b093Y1pvZW9nejZvRmRPeW0wTnJMOEY0SzVLU2hBQWFfQUFzT09VMFVleGJOUVVr?oc=5": {
@@ -9088,6 +9153,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6VEpfS1VSVGcxYllnQW5JcnRKVFpNZzEzdV9EdTJhbXBpUDBqaklrbUVWSGJhekIwRng4bEFMejlfMjlPTmZWMFJKN1dFdVJQV2tEelU3VV96bTZYYkljdVE4ZUhSUklOVVhjakpiNUNSaGJxclpCVEQ1aTI?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
+      "title": "Uganda Launches First African Trial of Ebola mRNA Vaccine - teleSUR English",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE03MmQ1VFBnd214LTEwMUEwTDUyMVZnelNtUGlqWmxKTm5ZWHlqcUt2WThjUU9jQmV6X2dBVW9tTmk3ZEp3d1I2bEdDUEU1SUd1X1o2enVVUDI1RTdqVE9uQlZTc2hYTmpzaGxnSzhsYjZncjJ2eEticjRsSklsUQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -9151,6 +9229,19 @@
       "source": "Google News — West Nile virus Greece",
       "kind": "news",
       "outbreak": "west-nile-greece-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NN21OVVR2RTJzRkZlY0RMdzFkamhHaEdPSEhpZDRybG8yU2xibFktRWVKZzZNMndiNU5aTXNhcVFvQ2N1WW5BNjcydWI0SVdPOEl5Z2NORF93cUl0b3VyMjkwTjY0aTJiM0RVZ1Ftd2JvSVFaUVZpM3VBcGYzdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US CDC reports 12 measles-related deaths in 2026 - Mezha.net",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VWGNBZHhEYWRNcVkwcThod2hFZ3NkX0IzTWZYcnpTSThLeENBZEgyamloT2ZOTk5xRVhtSGpPMHIzTmx4X0oxUExSNzFGVHA2U1BnRkZwUzVHdjZBclU5QjFYOGRYemNOa1lJSVZnbnc5QmVIRW1EcVlvNmZiUQ?oc=5": {
@@ -9387,6 +9478,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWHBtdzB6UWtOck1JcVprSkVUSVpBUXIzelpwWGJLX1dXQXdCLWFDd3lqVEkzVFZ3dzE2MUdjRkhoYVF0SDJlQWFvMVRXSG9BczlzT2sxVk8wZjVVS0FteURRaldySnVXUDRtU2l0cnAzZDYzelA5TUJ1N3cxSzNDYQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak - Yahoo News Singapore",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbkVpZHRCSThHVXEzcS1tZkRlMmRsWV9qZmhQNFdDbmJXcDB6b0g4eFEwcVFSRW5hUzZ2bHJXbHNrdWhGXzQ3by1jelZIaV9YaHZHRy1VVnZXZFlDdGlNZ1pkYThicjNpZ0ZXaWhsd0VhVk5nU01tOTE3U2RaYk5JSNIBhgFBVV95cUxOTTdjZTNjZlFBdjNPMnRzeUxIVHFHZHo4R1B6UnpDS2pfemlBOTRyVDgwWUVhekN5c21VbGNwbndnVTFSRFRwVnpWZERaZ2tWdC11YmNuejZVQmhrbjdMdngwZC1tdkRuWTY0ZjRiY3lYNFJwWExCM3Y5SVhpby1yc0QzYjI5dw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -9411,6 +9515,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWElxaGZoZ3FsOGYtUExOZ1VzT0JkWkJKckFGUzY1YmFaY3A4U01xUXF3bUhoLUpDOEtDM3NlekxZdHlWT1pLQ25weVRBLUlJQ0dOUUtma2pUMWRkS3FraVZydV8zUnI4RS1sUkkyRzAzMm9pdjZ2c1p3THRuaGlrMHJkNHFscF8xYnlPd2t1RmthWEZJclRaa1VpQ0JUSmVmYjJ1aUFSSGdQR0xZbzlhZmVNVV9pMVRuR0gtMktWUUdEamlLb3RmdzJBb3N6Qy1CdzFwc25RenBKU3ZZTzZ4V3pzdVJmOWlncmNDcm03S1AydmpGaDNGaU1jMUdhWEFj0gGGAkFVX3lxTFBId2RQblJpZTZRU1JxSWZ6cXRTc21PUkJfbmhyM2V6cVZMMlR3dGJqdDNMU3ZHVURSMnpqRUJHRFlWWU1wc1VOUW9YSGpEWVhnb2tDRS1UM0dONklYWUFsb0tNN2RiZ1Z3aUJJcGNBbXkxZHI5VFc4QXdhY1REbGU2VFZlX1d4OTdWUVEzb3NhSGhwdktBUFlpRm9IMWVXbnpYV1R4WldYd3I0eDRlN2pIRS16MUx0aUtBRkdqSWNna210WlJIRV9nUmhnQ2wyTmZmWVBSSXR6OWJXclVqR2pOTjRsRmNHaDVHaG1qMWcxc0dsTjFwMDN2blhZQjBOZVYtYlE1Y2c?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
+      "title": "First vaccine targeting rare Ebola virus begins human testing in Congo after outbreak kills over 6,000 - The Times of India",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRzdpVldoVnFNU05faEI4Wkh4aXY2OFRVckJZU04tZjEydGNPNWtjUjltTEowbnp2TUMyRmZrM01LOXI2TW80OEt5TXZVNzdHbjBfRVBvcUJjcGdMOTVfVGM4THZSRVNyb0ZTZHd0MU00dmlQTVRTZlJ2MGx2S3BKYTdZemNNVmtSbVRxQ2piQmpTbFMtcXVJU1A5Z045VG9qWkRDd01yVG1OLVY4NVp1T01hQzE3aFVxV2VRMy1ibGxTMXhpSTFfTGQ0RElCVENDTGdzTGE5Q1dLdzhfVGZKLVJkWUFGMGNXVzMtMzZxZFJEa3VVZWljVktiaUhUVDBY?oc=5": {
@@ -10672,6 +10789,19 @@
       "source": "Google News — Hantavirus",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUJ1TTBibkEwUDVyVldkQU5jb1ZkNmRySDN5aFdvOVpCYzlPbDBHaFZKX0VYamhLMkRna0JaZ01PQnk5OTVBcDlJXzA3UHEwVVRoaE9qRVFxM0V5Z2R4cEt0al8zVGthYjFwZGhDalZNeTZrT0pLcHF6T3NEN0JtcmdBNGdCOVduTlE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
+      "title": "Ebola Vaccine Trial Begins To Fight DR Congo’s Worst Outbreak - Arise News",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXNGbzZIUnBVUzRaVk5mSU80ZkFYMnBhYkFPUHE4OHNFanV1cHU2VndaZGQ1VE1PMXVMaFNHUWVKeDlxRFJrOVZNZTNCSkJsXzFQdzMwNUI2ZHRvVmhZVjk5QnlTcE9qQnJNMEhuR2o4bVMwV1BYc2NEcE9NNmJGSTg1WjhEc0N4NlE?oc=5": {
@@ -12013,6 +12143,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmFQeUZyYzEyMWlOVTVZWi1ySGlEUnAtakk5aGYtUW5MM0FvdC12bk1RY2IyVnd5TWVWZldqdldtb3ZKUXl3WXBrcUFPclBJbDI0TjR4NGJjTFB0Y3FTc1E5Ym52VEQ2NWlKZmUyLVJDSUFJZXlxNU05TUNpbHkwSEdYTFR6WVZINTFKY244N21Ndw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality - www.1049thewolf.com",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamU1WDVlemRqeDh6UkhsVC1qUVgzd2NDamxVWTlaUlFreVBySi1KdDMwdXhCYzUtejlpQzFhUUVtaFRWNWZ3cm9Eb2xNX0QtdDZNY0RTcEFqUmpzVmR0LVZoN0pfeF9KcUh6OUR0aGpDck1ldW1VNlg4dDNkYi1iTWlHbndXWmVNTVpUbm9xUzJfZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -13144,6 +13287,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWo1YzJuTFVzQXR2UEg2b0Q4TW9UUUkzZk5Fd0dBSzNJWHpac1ItN25VZ1AxVzlRYXAwTXN1ZXM2TlJTR1U5S2M0cm5RMk5OMk9OcDljeXMzZ3NwYlhMdGFfel9NNVppWnVXTktkRDhSYk9OSFVYVjdOSkJjQ08wdjNnamhHZUczSnZ3MncwTWwwNTY1ZGZr?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Wisconsin announces 4th death from measles this year - CBS News",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1d0ZVZyMnZYNERvUWxwcERBZGdKTV9fUHpzMU11eGxiVEU4WnFGSkhfd041b0pybFpHV2JITEFGeFBqYU5BSmtiWTZDRkpMVVJjbVZEV1I5TzdCSnNzbVRCQ2hJM1BJT1g1a0NuQU11em5SVFdiTWFXOEt5dVE4eF9uT0lfWmtMLTdaQ3NnSHE4a1ZwLXU4?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -13417,6 +13573,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODBPbXZGVU5ILWhSaFVYcnFadXV6ajItRlRPTVpqMFNWLTRHejZRX1VXcDV0SjByT3dnQ3k0UkRfUnJLZER3ZF9NX1Mta1UtcDY3QVJYS0hjSU43SU1zYWVZUm1fcUx6R2JhOVhKUEk0OWdKZ3c3ek9URm85OURPSmtMOTF6UVhPSEZyY0EzWk9iUHRYeU5uVEZ3?oc=5": {
+      "archivedUrl": "https://web.archive.org/web/20261201215024/https://peopledaily.digital/news/first-bundibugyo-ebola-vaccine-enters-efficacy-testing-in-drc",
+      "archivedAt": "2026-12-01T21:50:24Z",
+      "status": "archived",
+      "attempts": 1,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
+      "title": "First Bundibugyo Ebola vaccine enters efficacy testing in DRC - People Daily",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0lIaTlsZGRDLTg2TDNtUUstRVhZMHVveDNDQVNhbVhlNkdWTERIWWlmTWtub0wtY2RfYzJyb3g4TXVnaWFGeXZZZGoxRTg1X0o0NHFPY3VjTzBMVi15Uy1aNjVwWC1xcFFoU1F1eDJONmlhWFlWOHljelB1THZLdHZkM2xCNHJLZ243Rk16RV84cHRWS1VNVzRR0gGYAUFVX3lxTE5vNDhuUC1KMzRjMTJBQ3JWWFRRejVOWVEzMGM1d2FXNExTMU5LbUFWZXU5bVlFOTlXNnFmT1RVN2tSdVptNWc0SWVHSlBuRUZRNDlCMEFMMHFSaktWYmxCUUY5YU9YRlhLbjlFck9GYWdseWJJUnNtYXY1RkdsbVV1VFBmMDVPUW5jTWY1M3h3Q0pqdVVibzF2?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -13675,6 +13844,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWlTQ1V3UkZTbXdFU2N0ejh4ejdyYnFrQ05ZN25PRGh1SXhGYS1EZ09kaklhVlhHY0l6clZ6TFgxc0tSZU1vcXphR2xaMDl2NHI4UTFpWU1XV1Jyb3Fnc2pGYTh0Vkd1UDZxUzhwSk9WRjZySlRESkR4MWF1MEo4aTc2eGxwRWF6SmQ4ZzFWWUQ2U0NrWHBTY1NmZw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
+      "title": "Vaccine designed specifically for Bundibugyo ebolavirus enters efficacy testing in the DRC - Medical Xpress",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMDdVVUtQWGp0bTItMDVWOFRQTVU4SmJGLVdTNjJxa25EUlhNRTREOWlQV0hxMkJweHJkUWt2YUxIbUhOcm9FSm1DOUo4eVBjUGdMMGhkdms5ZU53ZlI4X1hBSVBzOFdualVFSDZxWDQzbjRWQk1xQzNPRjZVX2ljTEZQbXlkaWl1MnJIdUtzUVlYTlJ1OVZNbDR2WQ?oc=5": {
@@ -15497,6 +15679,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaldFLXViRHZ4RjlTakg2R1V2N0NGa05FdjEzV3paRmpmMEV6alp6S1NGeXpUM0Vlak9EaktHVm93QTlNWVBKOG1EVTB4bVRSaUxUa3o4YUxZZVNqSmFtNjBKbV9IMWs5ZmxrNkhOU2tTTDIxaWJsbVZveFQ5UXlpOEdpR1FxS3M0M095TXFwWWNkREFGV1JBUFBQZXMwd2Izd0xB?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "This new vaccine might be a solution for Bundibugyo ebolavirus - NewsBytes",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3dFM09PMENqa1RMQUZMVEZwMDI5cmZxVFM0djNMOE9GeGNqQXg2NXJQUmRnS2tIOTVYZGY3U2ZPNC1LUDRwSWFNbWZOa05LRzc5czlKeklPdTJHSHplN2J1ckFvZ0FBTDBWX3FRX29jSFFXVDNMRGZfMVlTVmN1RXBzcjhGMVZNcDdPTDJDWXpTWjc3R2dodUZnaTd1SlZCZE1R?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15913,6 +16108,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGhseXpDX25UWjI4ZWdFRGFKaTdGRmhFMHpycEVsVWNCWFJwZ1B5Y1c1QUpGUjg1NVhvN0tPc2hHVmljSjdkYWdobUtBRi1iRTFwX3Q5RmZXVFpQSkphU3V4RHFaRGl5WVdxQWpvVzc1YVBIU0MzNEEzbjNMNWNtaDZXOVF2ai1VWC0xTUpENVNyRzNQQnRiNUt1U1dZQ21DR2I3cQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola vaccine testing begins in Congo amid outbreak that has killed over 6,000 - Kashmir Independent Media Service",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWEJYOVE4NC0xVVBBWDlsLWRFcDVYQzBBU2tOWVB4N19pM2x4ejBhMXdqS0Jnb2xkMlFkWXpqVDQ2aF81NGotOHN6dlZNYnNxbWZmdW9ROXVGcFpZNUhiSkdlTHBhemdJVUNHc01ENWNqWTVZVVB4RGtMVkFpUDZ0aUhxWEVSeHdaVWhmczZ4UjBiWU9EYnRtYU44enNTWVF2NmtWMw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15987,6 +16195,19 @@
       "title": "'Real-life consequences': Pennsylvania Gov. Shapiro, RFK Jr. spar over measles-associated deaths - ABC News - Breaking News, Latest News and Videos",
       "publishedAt": "2026-11-02",
       "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXkyVE5fMURSaEx3V1ZGaVR3Q1Z3dnhRYmRfaUMtNm9KZFZLUVBqQjlUTEt5N1FrN0dOQno0dmFzQVhfRVpTamlnVmVMX2RDOS1QakFYNm1RcEZISmxuT01yYzRMdGJmc2ZINGdPLS1uQlZVMTZzV29WcWtNZGdOTmNydGpINnlReEFaSXgxN0Q0NE9uRXBDRVJrc1Nfa3ZRbVhHVA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC reports 12 measles-related deaths in 2026 - Honolulu Star-Advertiser",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -17035,8 +17256,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 1,
-      "lastAttempt": "2026-12-01T10:26:46.197Z",
+      "attempts": 2,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
       "title": "First vaccine targeting Bundibugyo Ebola virus enters efficacy trial in DR Congo - Capital FM Africa",
       "publishedAt": "2026-12-01",
       "source": "Google News — Bundibugyo outbreak",
@@ -17642,6 +17863,19 @@
       "outbreak": "west-nile-greece-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXRIWVNBblhUb01sXzFYWm5oYkd1V2QyMG9NYTcwa1pMcXJkYkpkeUZKTEYxa3h6VktRamZEVHlrczJ0ZTMtOW9FdXJNdGFyUWZXV3NxNXNudVZQNW1hbW8xOVgxOW54R0FRSDB0Z3hxV0JiVUpNVVFQdXNMWl9udk93aThQY2hER3VoVnkteThHellLNFZlSlJIVUdDVEtOUVhLRkMzMUQ0SlJaUWc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "U.S. measles outbreak prompts bipartisan call for more wastewater testing - The Sumter Item",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkwxajhlTURPMkdISzM2OURCUEpBc1VZTGljMEhGdFBCOGRfZUZQdGtZZHJxNjlRd2hYSEhtVU5pdEMzRjJmU0RRUzFBUUJPSDFMZnBBeXpWX3lsWmJ6TUs5dHBQOEE2VGh0WTBLYmcxOVlnRkRRY3Rpc296MUx3M1dOX2FSMWNjSVV2MXNUNGRiTkZZSHRCalhQclJKS2oxVGMybG5hVkRYWTBxVGc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -17854,8 +18088,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 1,
-      "lastAttempt": "2026-12-01T10:26:46.197Z",
+      "attempts": 2,
+      "lastAttempt": "2026-12-01T21:49:14.719Z",
       "title": "Volunteers get Ebola candidate vaccine in DR Congo as trial begins - CP24",
       "publishedAt": "2026-12-01",
       "source": "Google News — Ebola death toll",
@@ -19891,6 +20125,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzRKTDJnamJCNTFiS1l4alk4YkRhY09ab3VPWWVRZkFkcnRGeW1sQTZtaUNHaDQzUDh2Z19CYXpIOTRUSnZVZmhaTXNFckg5bFZ1SGI3S3I1MFFhRUQzWkk1S3ktU0RuanBacnU1QU1XUU0tUjJUbF9wQlFiOHRERWpiOEFHZlRNSTVqUjl3RTI1aVBYS3BmTGpwTFZaOFg5ZHNITTBqekQ3WXZQRlJaRjdSRjl3c3ZaeWtYSQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC Reports 12 Measles-Related Deaths in 2026 - Newsmax",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTmN1cWdMbnQ5Nm5saXlHdVRabE1ncE5zVmFHakhlWEhEUmhSSmRvWVNDY0ZvUE1XN0ljVjFFN1o3V2VFNmJGR3E1TFJSVkx1Wi1JY2xnVXJXUTFCSHczdGdpRVJTd2d6bXVOTHR2SkYxck1EV3kwdkJqakVLWmRsZUVXTEdHN3REWTZ6b3BRUEprYzNCXzllb1JyMmVUb04yMjlNMXZCTXZDb0NDQ3lPTEtRbXJtMVR2enFEQw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -20838,6 +21085,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb3lCaF9FUWRZaGhrWEx3TFZzcG5VdUtyYzZzX2NobUZ4QTBCaS1UODJtaUtma2dBOXZvOURZT1hkdU94SHdRcWpCeVZ1VlA1OUk5VWpFWU5FZ05KekM3bGZ0Z1dsNnJuMmsxZlRhdTJ0X0VLZDB0YWhCdjhkX2Z2YzRWYlN3Z2h0WDFUemNUdXV1Uzlhb21uTTNoZG8zSHdwaVBnWUEzMFRWU2RPbFQzbGx6RElNMV9sT01tbXhzRmRJNE1ha3c?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola death toll in DRC passes 6 000 as outbreak spreads to eight provinces - Channel Africa",
+      "publishedAt": "2026-12-01",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMixgJBVV95cUxPU3dxQ1RzXzNpbVlTcFpTNmVZdjBibl9qa2dhR1ZUUWJWejdvVV9TWXdoNWxQeTdkUWJEQkZiTTQ4YXBoMlc2TW0xWGJoelFhMU9JWi1KWTNGYXg2anhkV0RxV05kUnU3U2xQbzdLU0d5Ym1xclBGNEowMUlaem5iYnllMHE1eTRWb3J3YTVfWkJUeVk3QW9EeXAtMV9sQUQ2azVJMnVtQVU4SFM3Y3dDWFduT0ktU0tTa2FFZVlIcUFMZzdjeTdXdnhBWVlvX1lGc3lHaWt2a2JwUFBtME10TXJYY0xpVFhhU01mZ25oUGg1OHNiOGZRb3VDS0hHSUdScDRscWgwLXpEdHhfeER4SzJBX2hyOGVhVXVrczdFcUdJWVJ2RDJRbjJMWWZ6YVhhLVZ3ZDFRQlc5ZHotaDBjOUh2S0lFdw?oc=5": {
