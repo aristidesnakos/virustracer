@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-01T10:26:25.780Z",
+  "lastChecked": "2026-12-01T21:48:49.513Z",
   "snapshots": [
     {
       "date": "2026-10-29",
@@ -53,13 +53,13 @@
       "date": "2026-11-24",
       "confirmed": 6039,
       "suspected": null,
-      "deaths": 9,
+      "deaths": 12,
       "deathsDataFile": 13,
       "recovered": null,
       "source": "CDC measles cases and outbreaks page",
       "sourceUrl": "https://www.cdc.gov/measles/data-research/index.html",
-      "rawPath": "data/raw/report/cdc-measles-us-2026-11-24-836535692b75.txt",
-      "rawSha256": "836535692b75e9b5a90001c9d5435693c9c416094a8bc73a8bfc1107812fc593"
+      "rawPath": "data/raw/report/cdc-measles-us-2026-11-24-386230babe36.txt",
+      "rawSha256": "386230babe36a96fee0fedb57c1638e19cbdcb605f813c556557ae36f427b844"
     }
   ]
 }

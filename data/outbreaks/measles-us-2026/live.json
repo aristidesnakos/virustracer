@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-01T10:26:38.632Z",
+  "lastFetched": "2026-12-01T21:49:07.792Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -870,9 +870,78 @@
     "news-f54a0bbdcd92388f",
     "news-44107ba59a6a9d34",
     "news-7ea5edfadf666636",
-    "news-b6f157c4bddeecc5"
+    "news-b6f157c4bddeecc5",
+    "news-a087d92c62316d81",
+    "news-74958c328b020c73",
+    "news-0037627fa775c355",
+    "news-9903ba9192bff42a",
+    "news-74e594f84ebd7a9a",
+    "news-2c294a63856df368",
+    "news-eeffa67026dcb9bf",
+    "news-b084b9470942f00a",
+    "news-0a6fa57807b15344"
   ],
   "recentItems": [
+    {
+      "id": "news-0037627fa775c355",
+      "title": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality - www.1049thewolf.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmFQeUZyYzEyMWlOVTVZWi1ySGlEUnAtakk5aGYtUW5MM0FvdC12bk1RY2IyVnd5TWVWZldqdldtb3ZKUXl3WXBrcUFPclBJbDI0TjR4NGJjTFB0Y3FTc1E5Ym52VEQ2NWlKZmUyLVJDSUFJZXlxNU05TUNpbHkwSEdYTFR6WVZINTFKY244N21Ndw?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — US measles cases",
+      "summary": "The US CDC reported 12 measles-related deaths in 2026, with Wisconsin recording its fourth fatality. www.1049thewolf.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-0a6fa57807b15344",
+      "title": "CDC reports 12 measles-related deaths in 2026 - Honolulu Star-Advertiser",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXkyVE5fMURSaEx3V1ZGaVR3Q1Z3dnhRYmRfaUMtNm9KZFZLUVBqQjlUTEt5N1FrN0dOQno0dmFzQVhfRVpTamlnVmVMX2RDOS1QakFYNm1RcEZISmxuT01yYzRMdGJmc2ZINGdPLS1uQlZVMTZzV29WcWtNZGdOTmNydGpINnlReEFaSXgxN0Q0NE9uRXBDRVJrc1Nfa3ZRbVhHVA?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The CDC reported that measles caused twelve deaths in the United States during 2026.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-2c294a63856df368",
+      "title": "CDC Reports 12 Measles-Related Deaths in 2026 - Newsmax",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzRKTDJnamJCNTFiS1l4alk4YkRhY09ab3VPWWVRZkFkcnRGeW1sQTZtaUNHaDQzUDh2Z19CYXpIOTRUSnZVZmhaTXNFckg5bFZ1SGI3S3I1MFFhRUQzWkk1S3ktU0RuanBacnU1QU1XUU0tUjJUbF9wQlFiOHRERWpiOEFHZlRNSTVqUjl3RTI1aVBYS3BmTGpwTFZaOFg5ZHNITTBqekQ3WXZQRlJaRjdSRjl3c3ZaeWtYSQ?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC reported 12 measles-related deaths in 2026.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-74e594f84ebd7a9a",
+      "title": "US CDC reports 12 measles-related deaths in 2026 - Mezha.net",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NN21OVVR2RTJzRkZlY0RMdzFkamhHaEdPSEhpZDRybG8yU2xibFktRWVKZzZNMndiNU5aTXNhcVFvQ2N1WW5BNjcydWI0SVdPOEl5Z2NORF93cUl0b3VyMjkwTjY0aTJiM0RVZ1Ftd2JvSVFaUVZpM3VBcGYzdw?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — US measles cases",
+      "summary": "The US CDC reported 12 measles-related deaths in 2026. Mezha.net reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9903ba9192bff42a",
+      "title": "U.S. measles outbreak prompts bipartisan call for more wastewater testing - The Sumter Item",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXRIWVNBblhUb01sXzFYWm5oYkd1V2QyMG9NYTcwa1pMcXJkYkpkeUZKTEYxa3h6VktRamZEVHlrczJ0ZTMtOW9FdXJNdGFyUWZXV3NxNXNudVZQNW1hbW8xOVgxOW54R0FRSDB0Z3hxV0JiVUpNVVFQdXNMWl9udk93aThQY2hER3VoVnkteThHellLNFZlSlJIVUdDVEtOUVhLRkMzMUQ0SlJaUWc?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — US measles cases",
+      "summary": "A bipartisan call for more wastewater testing was prompted by a U.S. measles outbreak. The Sumter Item reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b084b9470942f00a",
+      "title": "Wisconsin announces 4th death from measles this year - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWo1YzJuTFVzQXR2UEg2b0Q4TW9UUUkzZk5Fd0dBSzNJWHpac1ItN25VZ1AxVzlRYXAwTXN1ZXM2TlJTR1U5S2M0cm5RMk5OMk9OcDljeXMzZ3NwYlhMdGFfel9NNVppWnVXTktkRDhSYk9OSFVYVjdOSkJjQ08wdjNnamhHZUczSnZ3MncwTWwwNTY1ZGZr?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Wisconsin announced a fourth death from measles this year, CBS News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "cidrap-1050064d2a604af6",
       "title": "US measles activity rises before holiday season, tops 6,000 cases",
@@ -1010,66 +1079,6 @@
       "date": "2026-11-28",
       "source": "Google News — measles outbreak United States",
       "summary": "US measles cases exceed 6,000 as scientists identify an overlooked risk factor. Yahoo reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-189accc4c2b3f33d",
-      "title": "US measles cases top 6,000 this year, CDC data show - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZLXFRTHBmbUdETjQ4QjRvVmEzbzZvNGFMRGZ0bXVUMjZFWEJ5WVlQMlNjYkVfelZjMm5fSnBGUXZwWDJneGN6ODlsaU5rN3Y5YlBWcGhqNlFHN3FqY0RlUEp2clJZaEY1WWx0VHk0cXM0XzI0bVB6bnpn?oc=5",
-      "date": "2026-11-28",
-      "source": "Google News — US measles cases",
-      "summary": "US measles cases have exceeded 6,000 this year, according to CDC data, MLQ.ai reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2d6c4fb7733ea217",
-      "title": "Context-specific measles serial intervals in a postelimination United States outbreak - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PX3FEWjUtRHRDaFVnNjhnT293SjU0SFVwUERKdnNEWW91dFZldUNBcjhSdzBBeWptUnEzSGJadUswM2Etb05Rc1pMc0lmR3RRdUxvWV9xWVdZa3ZQU2NR?oc=5",
-      "date": "2026-11-28",
-      "source": "Google News — measles outbreak United States",
-      "summary": "In a postelimination U.S. outbreak, measles serial intervals were context-specific. Nature reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d6d800f0f4ef9f22",
-      "title": "Tracking measles cases in the United States - KSL",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5",
-      "date": "2026-11-28",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Tracking measles cases in the United States was reported by KSL.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2648cc94dfeb934a",
-      "title": "Measles Has Killed 9 People in the US This Year, Triple Last Year’s Total, CDC Says - Men's Journal",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYllWMlg0VHQ2bXJjdDBuZmpZNGthNS1KN2lxV1ZXS2pFei0tenNFUjZtaE9MTjViSjZ1WFpnWjdtQnl6d3I3by1ZNHpEaFVRdWRPYTNPQS1PMzVTUFVaeGRGYi1Sam1BVnIzSXN5QUd1OWVHaDdQUkprNGk2aU9raklMc2Q?oc=5",
-      "date": "2026-11-27",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC says measles has killed nine people in the US this year, triple last year’s total, Men's Journal reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-46f01aaf91750cf4",
-      "title": "Unvaccinated and Dying: How Pennsylvania Became the Worst Measles Outbreak in Decades - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbnYyRHgzQVZKREpzVGl3ZDYxWkFmalpwNmRJN0kwdVN6YjZpdnNTM3JXeDkzemh0VWZFTmo0SkRha3FpeUY3VnhWc1I3eFpMQmUwT0FBTmtrd09zM3pRcmpBZXg4cnRMWTRZODhoQkpMbTdxem9seVZkdDFVNGhFTmZubmw1c3hrRkxRYnd0UQ?oc=5",
-      "date": "2026-11-27",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Unvaccinated individuals are dying as Pennsylvania becomes the worst measles outbreak in decades, Latin Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9565b110bcfdd4d2",
-      "title": "Measles outbreak accelerates in Ohio; 1 week total nearly matches all of last year - WKRC",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPM0tEN2gyQ1c5dkJoTDEzeWdEcEV0dHFwRGZVenZoMS1sZ0tZWDZpUjl4NVBkRjZXMlh3MHo3d0dLVU1NbmdJQzVYZ0Y0N3ltWFJ3cTdBb0h6Nm1ENVg1NFNpdWlFZGtadEpieWtaeWtPVVZFU24zdVdRNk9jTzJlSjNHaU1LMmluTFlhMFVnUmwxRm4xck9rZ2h4V2JFWUFwUG9Ca2NtUWw1SVRfMXg1M2w4ZjVSVENOdkgyUVRQRkxleXBTcGNIQThONGZFcGY0akl2QUFEQ1o5c0g2Z29FSlhPNjV2TFVrOHNZYlRFMXZvb2JETUFQUjJtSmtnQUpLQXB4UnBUY01scnZUR24wRXpnYUtKeFIwNGE3V1c5aElvTDFzcTJMa0ZCeTVIa2lVTDdIUjZIVVBrUW1Ca1oxeGdzSHNFSVhDMEttZzJCZmJRZ3JqQ3VPZWNBM1diUm9PT1E?oc=5",
-      "date": "2026-11-27",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A measles outbreak is accelerating in Ohio, with cases in one week nearly matching all of last year's total. WKRC reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

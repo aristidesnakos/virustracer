@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T20:37:20.242Z",
+  "lastUpdated": "2026-12-01T21:49:03.109Z",
   "signals": [
     {
       "iso": "KE",
@@ -74,11 +74,11 @@
       "country": "Uganda",
       "flag": "🇺🇬",
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "firstSourceTitle": "Ebola Spreads Beyond Congo as Death Toll Tops 4,800 - Seoul Economic Daily",
       "firstSourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWZmYUwzX1k2b3JTWXc0UTRIVHM4LXlKRVZMQVJUcGk4SFNTcXpHVWN0aHE4ZWJGSnJsRndNdVJuVUpPTjJGaXNreloteEFGem1SY0VzTFZVNFA5SUJzQ3RFd0dnQ3BtMm1jRFE0d3Z2X19MMXZGLU9zd1d3WXFmSk40Szd0ZHByanFLU19Ld2dzVVdZbDJRd0tjbGpBYms?oc=5",
       "firstSourceName": "Google News — Ebola death toll",
-      "mentions": 6,
+      "mentions": 8,
       "maxCasesMentioned": null,
       "maxDeathsMentioned": null,
       "seenIds": [
@@ -87,7 +87,9 @@
         "news-6340134081cb9382",
         "news-2ea4138eba80fab9",
         "news-63e7525475276ded",
-        "news-c00f4a19a58cf70f"
+        "news-c00f4a19a58cf70f",
+        "news-16c28fe4eaba9c22",
+        "news-d4379a5d71e2e0cf"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-01T10:26:36.745Z",
+  "lastFetched": "2026-12-01T21:49:06.137Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -587,9 +587,21 @@
     "news-bf4ab9a0e7d74db5",
     "news-803df366a3a5e75d",
     "news-0624f8d44991644f",
-    "news-22e6d6e990bc3baf"
+    "news-22e6d6e990bc3baf",
+    "news-dc36590895881a3c",
+    "news-33fe00e14b857cd5"
   ],
   "recentItems": [
+    {
+      "id": "news-dc36590895881a3c",
+      "title": "Measles death toll in Bangladesh nears 1,400 - en.bd-pratidin.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NR2ZvTUlXN0ZLN2tRRWoyTnFia1lQZGplQkpzOWhpRE15djhLV1ZXOFF5Z3NfWWFkak9tTkFhSHUtOEhwbG9mY0lwTzF1UTBNM2QzYWpmNzlKX0FoRzlMVlh3?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Measles death toll in Bangladesh is approaching 1,400.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-22e6d6e990bc3baf",
       "title": "Death toll rises to 1,389 due to measles outbreak in Bangladesh - Inshorts",
@@ -777,16 +789,6 @@
       "date": "2026-11-25",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "Bangladesh measles outbreak worsens and the death toll reaches 1,361, placing India on alert. Oneindia reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6145fc49cef181cd",
-      "title": "Bangladesh measles outbreak claims nine more lives, death toll reaches 1,361 - Social News XYZ",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcU9pVXpYdVZFR29CVFkwM2g0bk1YZzZERl9NOWtpRzZkdEpHLVowWW5QZkthU295MmN6cGFlaTV3czFXNG1TZjV4cndfMzdac3RNeHBaRS1ucE9fZVJkTGlSSmlMYlY5akwxek9SSy1KQ3dRYXpUeVBVeFdhSjU1UFJITkRJQXRiNFZoLXN4WUFsSEd0dEYyZEZkWl9SaWNHMXZtdjBaaDl0SXV6dmlsZWJpSdIBswFBVV95cUxQcU9pVXpYdVZFR29CVFkwM2g0bk1YZzZERl9NOWtpRzZkdEpHLVowWW5QZkthU295MmN6cGFlaTV3czFXNG1TZjV4cndfMzdac3RNeHBaRS1ucE9fZVJkTGlSSmlMYlY5akwxek9SSy1KQ3dRYXpUeVBVeFdhSjU1UFJITkRJQXRiNFZoLXN4WUFsSEd0dEYyZEZkWl9SaWNHMXZtdjBaaDl0SXV6dmlsZWJpSQ?oc=5",
-      "date": "2026-11-25",
-      "source": "Google News — measles vaccination Bangladesh",
-      "summary": "Nine more people died in the Bangladesh measles outbreak, raising the toll to 1,361, Social News XYZ reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
