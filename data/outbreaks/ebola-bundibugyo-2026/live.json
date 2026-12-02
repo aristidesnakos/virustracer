@@ -1,24 +1,6 @@
 {
-  "lastFetched": "2026-12-02T10:21:08.144Z",
+  "lastFetched": "2026-12-02T21:48:57.477Z",
   "processedIds": [
-    "news-86656f6079b2fd4e",
-    "news-998cfb1229058fa6",
-    "news-bb72317761695c80",
-    "news-20f73e33656820a0",
-    "news-527447322e7fffb0",
-    "news-e6fc7647362872b3",
-    "news-23d2b90686ac5976",
-    "news-23b91e3add371417",
-    "news-92da2b95c931ae9f",
-    "news-351d77a76bcaa72f",
-    "news-7bcca74a43a595dc",
-    "news-6e580e17623b5d8e",
-    "news-27419f442a343334",
-    "news-91e00d9654164074",
-    "news-f6ffd60fd1cd63dc",
-    "news-aef78f0b6380190b",
-    "news-b5d74ef921177927",
-    "news-72a904214dd3eb79",
     "news-6b9417d2da5491b3",
     "who-cd4eb4ac587ab444",
     "who-86656f6079b2fd4e",
@@ -1000,9 +982,37 @@
     "news-bcd13d6019711a6f",
     "who-292ddfa2f09d433d",
     "who-f46577efcca2f714",
-    "who-9650cfaf5a6f8b8f"
+    "who-9650cfaf5a6f8b8f",
+    "news-af8ec38936b0952d",
+    "news-9c421d1aed29a5e8",
+    "news-20100bf9f539a7ab",
+    "news-561fae235a169dbe",
+    "cidrap-ff47120ae6024dd9",
+    "news-6831603fe73efbd6",
+    "news-f1852b02bb56c543",
+    "news-af2084b5206f5b4c",
+    "news-59e11eee09a27116",
+    "news-97fd00cc21f1cd84",
+    "news-06e450d67b90cc57",
+    "news-33e4e091960e04ed",
+    "news-174df0fc16412a46",
+    "news-4a99158cec441a9a",
+    "news-c8d9f4bb3ad9a722",
+    "news-fcc8ea9e1c86ea1a",
+    "news-6eaa53e191ff5d09",
+    "who-8854e64236b9b5dd"
   ],
   "recentItems": [
+    {
+      "id": "cidrap-ff47120ae6024dd9",
+      "title": "Oxfam report shows neglect and missing aid gave Ebola outbreak a head start",
+      "url": "https://www.cidrap.umn.edu/ebola/oxfam-report-shows-neglect-and-missing-aid-gave-ebola-outbreak-head-start",
+      "date": "2026-12-02",
+      "source": "CIDRAP",
+      "summary": "Oxfam reports that slashed foreign aid to the Democratic Republic of Congo gave the 2026 Bundibugyo Ebola outbreak a head start.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-01754cedec1dc440",
       "title": "Ebola Vaccine Trial Begins in Congo: What Bundibugyo Testing Could Change - Around Prague",
@@ -1024,6 +1034,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-174df0fc16412a46",
+      "title": "DR Congo Begins Trial of First Vaccine Targeting Bundibugyo Ebola - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDhBMUZrdWN6cHdmUTY3S2xBUWJjbC15anVIMzBGQWpRM2o3UWJWYi1scks3RHFmbFYwbDMyYUJ2V25xay1zX2J2Z2FLRDF2R2wzT1FRY0dGUE1LZHVSQkV2MC1sbFJtTTBoZWZndWs3ZUsxWFBNaENlVkxGbmhsRER3WQ?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "DR Congo has begun a trial of the first vaccine targeting Bundibugyo Ebola, Latin Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-398fc2b814a45abc",
       "title": "DR Congo begins vaccine trial against Ebola strain that has killed thousands - RFI",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3NjMHJSbTFsVFZOQWlfWm1rRGVTWW4xWWJoTmtGcmZRODBkYk5SSVAxREpQLU5rMnpoR19ZclZlS3JNbTR5WFdqNWpsaDlkbTJ0RDFrekJwVGVzNUR6OExwaWp1SDVLWjJiUXAyRVZ1S2gxRXdSaWp5U2JreE5uREMzX3B2aEtkSDkxVUVqaFJsNndHMXZ4OWVLZTZnT0JQcVNBeTJnQm5odGhPSVJiT2otUUY?oc=5",
@@ -1034,12 +1054,31 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-4a99158cec441a9a",
+      "title": "Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for the Bundibugyo Ebola Response (South Africa) - fundsforNGOs - Grants and Resources for Sustainability",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSFQ3WUVCaGd1Tm1WbF9yaThIWWVMUG9mNEY1c05jVVFHQk5Fb1NVV0h1WG5aYUh1M0F6Y2drZnJYYnRsWkNYVnBfZ3RRMXIyV3E2NWtiX0xlQUpVRDlkT21RU25oU3lCeXdNNU4xSFFoOFJxZ0M5YVlfMjFWVUNyTk9xLUpEejVvMERGVDItdHBDYTZPcnhsSzVNcW52ZEwxelhrRkIwSUU5SVVpT0h6eHZvZWR0SXpuUWdEQmxnQnZKQjdvczJNT2NpMmNwWEhOR2lodTBTeGxtOHdwdTZ1VXZnVDN5c1VlVmUzVU5zNF95YUgzRVAyU0tR0gH_AUFVX3lxTE04OU9EakJXanNHSHlGY1NrVlVHQ2pMMXFWZXFWNTdVMjFla3pqay0tRW5tTEQzWTZYQ2x4QlV1azRYMy1qQW03UUtzVUp1RWpPMlJrRk1DWk52YmNGb2xXWTBlUzk5b0NxbWR5a0ZXUHk2Z0hHT0xaRHFsaGVjVG0xbkpxcXhCSmR1ZG5hZ0U2NkJOOHdWa1hKM1FRR3R0b2hiZnl1cFloR2l1M1lpVy1taVJLZHpPS29Jb2tTWTZNLUNEdjZlSlJYeHcwWG1QMGVtYWFjdDdWeUZoQU1UV2JpZlVqUzZrWmdPVHh0eWMzNHpzSVVmUjZDaE8yX3I4UQ?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for the Bundibugyo Ebola Response (South Africa) fundsforNGOs - Grants and Resources for Sustainability",
+      "summaryFallback": true
+    },
+    {
       "id": "news-5ba2644e83acbe99",
       "title": "Ebola vaccine breakthrough? Oxford, Serum Institute begin human trials amid Congo outbreak - News9live",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWNLbnhBSnNGQUZZeHRMT2ZHa2RaZjh2LUJtdE5sTHRLeHNBeUVMZFdkQzdGZEVXMnlRUWUxVkQ5dGUwYmVabzI5QTBmSG1LeWkycmJLOUYxeXEyMlNqUm9oczVfQWlWbndPSFFyNEphY1RoMElHeVpqeWVFRV9ISzlzSWxma0xaWVNuX3Vpb1ZXaDlyaGFGVVMzLTRtZFZX0gGmAUFVX3lxTE5tTks3VThYNHdVdUE4S1VGY0RJcndyTU9sRC1tUnlOYU5YTXMtSUJFVC1sQlk0OHJYR1BWbzlkS056MUZBV1lTZjI2Q01YWmFBUGUtS181SHM5S1RlcnhPRW9hek1oejM1d3hLdmExNVVkMlJEU21jeU1QcW5mRktvZnNvSnpSLXZuSWpjME5ZQkZYRjNSOXVicWVNVU05eFZoX2hRT2c?oc=5",
       "date": "2026-12-02",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Oxford and the Serum Institute began human trials of an Ebola vaccine amid the Congo outbreak. News9live reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-6831603fe73efbd6",
+      "title": "Ebola death toll in Congo exceeds 6,000 as health workers endure attacks - TMJ4 News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTlc4dXRZSnBzUkh1UGpMWE1ZR1V2V3RJdEN2eUFyRFhUYnAtekt2cEhFYzd5YVNsWWo2YlJ0UVpzdC1uMDBJNmJJRG9UbWtoeUZXQklfampPV0RIZk1qUjF6Wmk3VlRiV0dfVmpJUzNYZW10RC02aTRpZVgwcHMxZkhsUkNtcENBVFd5c2lpZEN4OGx1cEhnRVRKWmRyemZqVUVpRk51NDR2dw?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola death toll in Congo exceeds 6,000 as health workers endure attacks. TMJ4 News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1060,6 +1099,26 @@
       "date": "2026-12-02",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "A vaccine trial for the Bundibugyo Ebola strain began in the Congo outbreak zone. Urban Acres reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c8d9f4bb3ad9a722",
+      "title": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks - Daily Nation",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjVjdERyRGotdE9XTzhIajZkZ0Y5VU1qZWxyeWlLQWtDY1JkdmxRbzdhdnNETl9xNGcxY0FuVFJtMm1sZmhPejdKY0F5SUVKXzhzd0xaMHphM2FiOV9YbVdSUWRzbkkwTnN6U2ZFeEhrenpTYUNFWUVyaG5rZEh5MlptYzl2bERfSVJ2SHA0UVZISlJRTFRESU0yaXJuVHB4ckVFS2VzcUZjRlJrcDhGbGtoa09XWm5LSGRpMTFpbGhRNEY3WEE4cQ?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks, Daily Nation reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-fcc8ea9e1c86ea1a",
+      "title": "Ebola vaccine trial begins in DR Congo - PM News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZBLVBTdHAtV1RQOE9yTmJnX09hME43SVRvX3B4V1d0ZExvMElvYjFoRGc2WXBXdXduTjJXX3J5QnFzYUxjbDQybnZrdWdMRmxFQktVTGhOQ0d0a0xNVVZsUnlVbEVpNUtlVW5Sbks4cmdyRmY0ak9BZldDT29qLVdR?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "An Ebola vaccine trial has begun in DR Congo, PM News Nigeria reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1140,66 +1199,6 @@
       "date": "2026-12-01",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "A vaccine for the Bundibugyo ebolavirus has entered efficacy testing in the DRC, Medical Xpress reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-57763248ba3c9668",
-      "title": "Uganda Launches First African Trial of Ebola mRNA Vaccine - teleSUR English",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6VEpfS1VSVGcxYllnQW5JcnRKVFpNZzEzdV9EdTJhbXBpUDBqaklrbUVWSGJhekIwRng4bEFMejlfMjlPTmZWMFJKN1dFdVJQV2tEelU3VV96bTZYYkljdVE4ZUhSUklOVVhjakpiNUNSaGJxclpCVEQ1aTI?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Uganda began the first African trial of an Ebola mRNA vaccine, teleSUR English reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7cfde202f8689737",
-      "title": "Volunteers get Ebola candidate vaccine in DR Congo as trial begins - CP24",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1dRYnZnSTBlZ0d0d3l6MGNiVEpqRXhSZHVVUllraHJzaU82cEFHOUdBendHNGFQbG5wV1QtUFhGNzVCc2pmWl9meGVNa3BqcDRHQlBvNW5PbXpBT1JsTTNwOWtjOXlIWmFpMjFuZmd4N2J4ZEUxSmJscW5XSUtzaEhGYnYxTEpudTdRcEM5eHpTM0N6QzNNNmtYYnNBM3NHZFJjQ29kelJ0VEUyY1NJ?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Ebola death toll",
-      "summary": "Volunteers are receiving an Ebola candidate vaccine in DR Congo as a trial begins, CP24 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7de2f120950762d8",
-      "title": "Model Estimates Neighbouring Countries Face 73% of Bundibugyo Ebola Importation Risk - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdHlDcC1TRm9vNk55LVE5ZEpkYnJTQnl1WENKMTFIT3BQYnlLaS0zQTQ0eVAyeVdtNXpPZW01TTZZNno5ZHBzMUJ1M21hRnNEWldDY0hSOERFLWt6eWJnSDd2TFdDakl3TmRzdnBOcVhoeWhpQVJkVUFOMHBxMm02c184YWRVd3F0NVI0RmtyVndHYm9ETDJvUWJpQVltZFlmX1NqU3VwcC1TNlpC?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Model estimates neighboring countries face 73% of Bundibugyo Ebola importation risk. Bioengineer.org reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8225e15cbba65355",
-      "title": "Trial of vaccine against strain behind DR Congo’s worst Ebola outbreak begins - Free Malaysia Today",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc3N3U0dNQUQtdEtITnF1dkgxSkhFbGlrdWE4SEtwd0dya2VSMk9ZWHNRSTY3Unl6RUJuZFNBV05ibWF3alFSQTZtaV93bEpRdXJkZDkyVWNoaW00bGxDMGJZSlU4MVFEcUlGemtVc2xwOWRTMi02Y3J5UmtSYXBBSTQzaDZqUXhUOTlVdjhKdEtpOWxhWnVnT1FqQ1JlTXhPSDZQd09ZNWFEVVd5ckFQandpc1VPTUpyaklQbDg4dVowZlMzUnFsTzZPYklRUHROUENv?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A trial of a vaccine against the Ebola strain behind DR Congo’s worst outbreak has begun. Free Malaysia Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-82aa06fe748eb268",
-      "title": "First vaccine designed to protect against a rare virus that causes Ebola begins testing in Congo - LancasterOnline",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUDJzbENYTzJad0JuQXJDRmtYX0NONDdzVUNSS3VULWdMcHB4NXIzd3h2d082TzBJbVN6SDJPRlVIYjJ3NTdEWEc3Mm5ybXRYNVNYTlZjWldudHRSUVBYeUxuRWp2N3Y3bU13WDZkTkpHVTZuQm51eC12Ri0yMkRESlJQczJIci00bWlqWThUUE9Pbk1ibE15YUJMNWt0QUpmSjktUnJ3U2dYMjl5aHpPWkp4by1NdHdLQkUyd3hSZHc5dTl1VzZzbnp3TmZ2SWpldDhjMUhoTXFsYjFHRF9ia3kzNklsdmZrMUJ3a0ROZWZfOHVYQmhMbEx6RHFON1Uwd0lNTTVmQ19kOTNNWjF5WXB3?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Ebola death toll",
-      "summary": "The first vaccine designed to protect against a rare virus causing Ebola begins testing in Congo, LancasterOnline reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8337652189f2bdb7",
-      "title": "Ebola vaccine trial begins in DRC as outbreak death toll exceeds 6,000 - TRT World",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tbTZnY25sOUV0RjdXOWpMekNlRXZYaFFYOEVSTFQ1Ym9NcEQ0UENyZ2Z0ekZCYjFVTGVhdDNXN3l6WW83UlZTdVRhLVQ1UHE2NmhiVlVXZWQ?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola vaccine trial begins in DRC as outbreak death toll exceeds 6,000, TRT World reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-02T10:21:16.384Z",
+  "lastFetched": "2026-12-02T21:49:07.439Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -895,9 +895,76 @@
     "news-bb189887fccd170b",
     "news-a38901b72ee6f22a",
     "news-480589af1ae09728",
-    "news-136bbe95806e3955"
+    "news-136bbe95806e3955",
+    "news-582cd96f862f600e",
+    "news-db4cdc9ef3a27dca",
+    "news-bec30e6b5047b45a",
+    "news-fe8e0d3f154fe699",
+    "news-07925021c477e649",
+    "news-41ebe5e1657c4fbe",
+    "news-d1c83d79ee478b11",
+    "news-e83e409f0acbb971",
+    "news-1e325bc7129a2771",
+    "news-e1c7c49c8bdbbdd3",
+    "news-08bfebd0705d700e",
+    "news-15d0fea61e4b1559",
+    "news-b2679d0690d9cd81",
+    "news-bf748b213bd0935d",
+    "news-bee31f587c9a55ef",
+    "news-5b0fea26489cd95d",
+    "news-f14902ce98479ca8"
   ],
   "recentItems": [
+    {
+      "id": "news-07925021c477e649",
+      "title": "U.S. Loses Measles Elimination Status - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNDNuS01SdmRKYTU3VjBRZWllYVkzSkZPd0pMOVNZaDZPVTlOQlc3MXBaVGw5LVBLYnd5cnZpUUdXSlI3VTlRMTFlNDl1d2dQaUc4NzlMZUU5OXVLWjN6dl95ZFhRdllOM0ZTX1ZzeTJZTmRpYllhMDBVY0pBU2p1YnpPTQ?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — US measles cases",
+      "summary": "The United States lost its measles elimination status, Wisevoter reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-08bfebd0705d700e",
+      "title": "Wisconsin reports first infant death from measles contracted in womb - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNllSNnNJM0IwdEMwVHl3Tk9rWDNiSlM3WFZVMVBqdWp3ZGFlZUo5MHVnQWFaa0gyWHdQMl9qLWNlYWNyNUZoZjhfMWxGandxTEw3eVNuYlgta01MaUtKVjBiazFaRjV6LWk2Vm13clRYZGRLYmRWM2M4eXdmUDV1dUhlblIwUzZZZnJ6TEZRRXNoempOdk95X1lmR2xTSkYtazM0MWNmV1REZzFsX1VB?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Wisconsin reported an infant's first death from measles that was contracted in the womb, The Washington Post reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-15d0fea61e4b1559",
+      "title": "1 person may have spread measles at Ohio schools, other sites in 3 counties - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd3g3TGhJRnhhanVjbGl3MDFhRDh0a2JNVm40Z1BHS2F1UVcybFdTNlUxaEVNdXlQMTJWVnVZOWcyMlFuaFcwY0x0MXk5UGRjV1FiNmZZYlJPWEJmSDFla2tfYTJWdG1nRzIydW42OFM3enFiYzFCM2lkTTlJX2QxTjhsZGxwbllWUWxPM3J0bUVHTXJXS2toOW5ET2ptYTVKU2VoSVk4RVBRaENtLUx5R29fTy16cVZPWVF5a2tkUGZsQmloNGdLTXRjeVlxTzg4dDlj?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A person may have spread measles at schools and other sites in three Ohio counties, The Columbus Dispatch reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1e325bc7129a2771",
+      "title": "Wisconsin infant dies from measles passed on during pregnancy - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0FpVk13Y2VqOTBsOUdEX3JzY0gxQzhqWW8wNnNBNDJWQmhMWmhRRi1GZlhlcWFhZFBWOWRiZ2JwTVVLTnF3MERfNC1tbzFmcVlFQ2UtTmRMbDUzR1R6d1pOVDlxcE9mYlFjOTRtT0FCOXcwSzVyb0c0alNVLXdzWmF6NUFsT0ZWWDJ2NENOTDczSXJwemFjeFFZd0Zsdw?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A Wisconsin infant died from measles passed on during pregnancy, USA Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-41ebe5e1657c4fbe",
+      "title": "Pennsylvania measles outbreak reaches 1,771 cases across 46 counties with 64 new infections - FOX 29 Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2VKUkdsTmZUdEdmNkNPdkFYZV84Ukl3VDRZWWpMY1lwbzVGT19TcDFwQklSNWxCZ2s5SFl4V0tQSHlFVmJUaWJRTGtJYURIa1U3MmlJMEtaNUY1U1FERlZHcEpkandycThmR3VwbmF4RlJMZ1ltYVFIY2JkeWFzM2RGLWVDUnp2N01wXzduQ0hWODBLWjd1THNqVlpWTG5Za1FmS3BUcFdGbEZBU0VKOWxR?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "A Pennsylvania measles outbreak has reached 1,771 cases across 46 counties, including 64 new infections, FOX 29 Philadelphia reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-48c2963e1b298b06",
       "title": "Amid historic measles outbreak, top state lawmaker pushes to tighten Pennsylvania’s vaccine laws - Pittsburgh Post-Gazette",
@@ -915,6 +982,16 @@
       "date": "2026-12-02",
       "source": "Google News — US measles cases",
       "summary": "Wisconsin reports a fourth measles death after an infant dies from an infection acquired in the womb, and US cases exceed 6,500. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b2679d0690d9cd81",
+      "title": "Infant dies in Wisconsin’s first fatal case of congenital measles - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjBad3pOWS1QRktNZTRIa0pUdmhLRTh4bjVNb3hUZkNYdG9KY1NPUUVJb3BTUUFZb21UUmcyWlZFaFFEUnRuSGtRbXVHaXVQQy0zYmxTcFBaQkxsM293TlBWS2dZZUIzTnlsUmNXeXp6SHJGLVlpRzllSnpWaHppWGE2cTlWTHZBZDZ5Qi05QWdCcl9tOGhoNWpYRkMzb1NwdGVlWk13?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "An infant died in Wisconsin's first fatal case of congenital measles, CTV News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -939,6 +1016,26 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-bec30e6b5047b45a",
+      "title": "CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality - Hawaii Tribune-Herald",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONUkwVU01Y2lfcjVQVTRudTMxRmRhamZGMHpJbWd4T1dHS3J0Y25Oek9DTm9TZFA1RHpMTE1jZlNfaW1LOVJ4TWlVMGhZTFl0cGlUQkxMVmZxb0JKQU9Eai1saFFCQjNYcEdCNVM2Y1FJenZISEJYeHo1ZkdENW5JWUJLbVpLUm1CbU5hUEdCZzdaRS10TDF1Q3dFb3YtX0dnck1zMXJfRk1kbmVCQU5LMjR5UXBxYk8yeFpRX3M4UVJtRm8zQWtFUzJXY1h4Rkp4cGVzVHNTQWlvbFVySjBn?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC reported 12 measles-related deaths in 2026, and Wisconsin recorded its fourth fatality.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-bf748b213bd0935d",
+      "title": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality - WNWN-FM",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWEc4T3ZDUFVKMWt4RFJpS3ZQMmxGN0tpV1liSzdKTzI4aVRvU2RZcFJ6bTRPUkVpTnp6akFKeTlSdExjREJ6WHItTXM2UzJxRDdBUzYyc0hhalVzMlJQRnNMZkxBUFQ5NE9nVHRYbUlvcUFtM24xc3dLMUhJTld0VDM1cjFtN1RMZDdN?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The US CDC reported 12 measles-related deaths in 2026, with Wisconsin recording a fourth fatality.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-c803d9090f62474a",
       "title": "Expert warns measles can spread like wildfire as Texas school reports just 43% vaccination rate - Yahoo",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2tzVlF6LVJocTdKa1haRUlYdFl5VmkzWnBXVnFqdlJoRWhVWnljMU1Ya1FXemFQM0R1YWZYQktFcmJCZnpSLXR6Y2dNQmNMTm5Ja29fNjdlQzR2cExTSW1uZlZ4aHg0dFZvTU9BYTd6VUs5X2RVUTBBbXVTNHRORkZVcWppWVJQa241WU1yZFJ2MnEt?oc=5",
@@ -949,12 +1046,42 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-d1c83d79ee478b11",
+      "title": "Measles cases continue to climb across Pennsylvania. Here are the latest numbers - NBC10 Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONVBURGJ2SHBEU3JHRk9VOTV2dzZjQU9rNXRVcFBubDhVaXZZV3didFp4TWxqb3Zhc1pSR3hmVFIxRVVLeHJra0JlSmNiUzYzdlhNamcySGQzOTBtR2RkM1liRlpVelJiRkhfT0JhOElhMFFmYlhnR2oxR0VLMl8wV1lSeFd1Vy04dkVZbndJWlpxeVV3MXdONE4xeEhVN3FpM20yN2RtOE1NVkpIdnlWbUEza21qQzMwc0w3Nnkwb3FQd3VKcEFlQ1QwWdIB0wFBVV95cUxNUGNXc05UcVJyUW5FaWFwb3o2Qk1JUjN6ZmlPWjhVZXFmN040YzVhM2JUVWMteWx5MFFqWkF0QjhTZGpHdm1ZaWJnQVlLT0Q3TlRyaWt2RDdpMEgzX3FpY284b0pONlRDMnV1Wi1hTVp2WTdJRDBaSHdCVDVUYTdwamRDYkR0dzNmaFBJZzlTUHd6NEQ3b3E5dmdKU2xIT2x2ZDMzSGhBak5mOFhIeEtyeXJhS0EzYmJfZElITGotZjhneU1tUHNuNjJ1eUhJRXJLSkxj?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Measles cases continue to climb across Pennsylvania, with the latest numbers reported. NBC10 Philadelphia reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-d752ab79333b2e83",
       "title": "Wisconsin says infant died from congenital measles amid outbreak - upi",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNF9SWnBGRW9RME13dnBLSmdOWVlXMGUzQ2sxMjVBTENkQktDdEJISVVFeGgzbU1SWFRqV1JicDZyQzZtcjB6UkVZYzhNc1lldHZFZzdCZDkzQ0lseUZySFc3STlfcktocWV4SnB6STMtd19KamoybHVjWEI3Z2NPdlhUWVpvQnFHS0VKQW9MMlhSYlhKU3Yw0gGcAUFVX3lxTE1JQWtYYmxZTVZfQ3ltU2ltUnlEN254YkxIMVM4Slp2b1F3eDVNUnEwb2VnMkFScGk4Y21vNkhfUnB0RlYydUNHbEl4dnh2MHlPMUl0MjJDdC1BSHI4dURONGlkVUY0QUhWc1ZPS2lRUmhBeXg3XzJENHJLVU9PckhCZEFramZaWmRMSkwwYjdSa2RkNWFQZXVGdGJtMA?oc=5",
       "date": "2026-12-02",
       "source": "Google News — measles outbreak United States",
       "summary": "A Wisconsin infant died from congenital measles amid an outbreak, upi reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e1c7c49c8bdbbdd3",
+      "title": "Fourth Measles-Related Death Reported in Wisconsin Outbreak - DrydenWire.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV3p3TXRaa0JJOF8tQXpiT0l1TlhYNi1yb0FsN0FWOUs5cW9Feks5Ui1KV1c2bGVSTzBmeDVPVUdSTG1rN0xtM0piMVVMNUUxTll6T3VyQnpmVE9yamFmVi1XT0Rwdkd2bldYcEVXZWxQTVh4Qm5xenF2dGNVN1Q1aUNBdk80UVBERHR3a2lxdThZdw?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A fourth death linked to the Wisconsin measles outbreak was reported. DrydenWire.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-fe8e0d3f154fe699",
+      "title": "Pennsylvania reports 1,771 measles cases as outbreak spreads - Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlpud01xM2VSSE4zNEdtalY2Yks3TEJzcEpSWnNrZEJLNkZVY3pxSC1kc0pYUDFNS2dPa20xaVplRjhNS3E3cWVnSnQ1NW9Yb0FhYWstM0h2UnljTUpkbU9ocHNXYmRaMU5ITmZWbjZtamk1UHRxUnNPeWZCRnZLaUFLbVQtZ05qSlZybUtpdGlGMFlEeUE?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — US measles cases",
+      "summary": "Pennsylvania reported 1,771 measles cases as the outbreak spreads. Apa.az reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -985,116 +1112,6 @@
       "date": "2026-12-01",
       "source": "Google News — measles outbreak United States",
       "summary": "The CDC reported that measles caused twelve deaths in the United States during 2026.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2c294a63856df368",
-      "title": "CDC Reports 12 Measles-Related Deaths in 2026 - Newsmax",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzRKTDJnamJCNTFiS1l4alk4YkRhY09ab3VPWWVRZkFkcnRGeW1sQTZtaUNHaDQzUDh2Z19CYXpIOTRUSnZVZmhaTXNFckg5bFZ1SGI3S3I1MFFhRUQzWkk1S3ktU0RuanBacnU1QU1XUU0tUjJUbF9wQlFiOHRERWpiOEFHZlRNSTVqUjl3RTI1aVBYS3BmTGpwTFZaOFg5ZHNITTBqekQ3WXZQRlJaRjdSRjl3c3ZaeWtYSQ?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC reported 12 measles-related deaths in 2026.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-480589af1ae09728",
-      "title": "Wisconsin Reports First US Newborn Death From Congenital Measles - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11VGFKN2Z4dTZxVkJXM2xaVEUwWGpmbzd2OGZNZUNWSW5JYTY1OVpuVVI3TEV3Tm5QSTFsNDNZcWlwTTZWTkdLM3kwbzZzQk9lS2JMMU1nSVZCWldIcHFVdlhMOW9ETnBxc241NExtUk5aNU0?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Wisconsin reports the first U.S. newborn death from congenital measles, cwibc.co.id reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-74e594f84ebd7a9a",
-      "title": "US CDC reports 12 measles-related deaths in 2026 - Mezha.net",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NN21OVVR2RTJzRkZlY0RMdzFkamhHaEdPSEhpZDRybG8yU2xibFktRWVKZzZNMndiNU5aTXNhcVFvQ2N1WW5BNjcydWI0SVdPOEl5Z2NORF93cUl0b3VyMjkwTjY0aTJiM0RVZ1Ftd2JvSVFaUVZpM3VBcGYzdw?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — US measles cases",
-      "summary": "The US CDC reported 12 measles-related deaths in 2026. Mezha.net reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9903ba9192bff42a",
-      "title": "U.S. measles outbreak prompts bipartisan call for more wastewater testing - The Sumter Item",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXRIWVNBblhUb01sXzFYWm5oYkd1V2QyMG9NYTcwa1pMcXJkYkpkeUZKTEYxa3h6VktRamZEVHlrczJ0ZTMtOW9FdXJNdGFyUWZXV3NxNXNudVZQNW1hbW8xOVgxOW54R0FRSDB0Z3hxV0JiVUpNVVFQdXNMWl9udk93aThQY2hER3VoVnkteThHellLNFZlSlJIVUdDVEtOUVhLRkMzMUQ0SlJaUWc?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — US measles cases",
-      "summary": "A bipartisan call for more wastewater testing was prompted by a U.S. measles outbreak. The Sumter Item reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a38901b72ee6f22a",
-      "title": "Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdS1Nd3Z3ZW44dW4xMUthQ2NXaFI5LUhTNFgzZURlYlo5ZmNrb0RqOTNqTlBKbGx1VFd3dEgzSjIyWFJfeFdNZHZ0aDFzaVowN3Jkc1lPYUZCVXBkWGpaN0R5azNNVjN0MnlRLVVpNzVzRlRrTzZHRmtKMUR6THV6SlZKem01eTl6YnlfNndZdGpFaXpOempCcGdvdlZQUkxYM3FUVmlkdDRlbVpxUmc?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A newborn died of congenital measles for the first time in the U.S. as cases surged in Wisconsin, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b084b9470942f00a",
-      "title": "Wisconsin announces 4th death from measles this year - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWo1YzJuTFVzQXR2UEg2b0Q4TW9UUUkzZk5Fd0dBSzNJWHpac1ItN25VZ1AxVzlRYXAwTXN1ZXM2TlJTR1U5S2M0cm5RMk5OMk9OcDljeXMzZ3NwYlhMdGFfel9NNVppWnVXTktkRDhSYk9OSFVYVjdOSkJjQ08wdjNnamhHZUczSnZ3MncwTWwwNTY1ZGZr?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Wisconsin announced a fourth death from measles this year, CBS News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-1050064d2a604af6",
-      "title": "US measles activity rises before holiday season, tops 6,000 cases",
-      "url": "https://www.cidrap.umn.edu/measles/us-measles-activity-rises-holiday-season-tops-6000-cases",
-      "date": "2026-11-30",
-      "source": "CIDRAP — measles",
-      "summary": "A cumulative total of over 6,000 measles cases has been reported in the United States, with Wisconsin emerging as a major center of virus activity.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-04de7b0c40a2074f",
-      "title": "Measles is finding vaccination ‘cracks’ in US, former CDC head warns - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQellNZV9oZ05QY3gxdmc2Y1h3Q3JfRTZEMGtRR3dxNm5iYWhVNHFDRll1eU53a21HR1FBRzFPbDhGeUw0eEx0a19WbS1oTlNjaWNCUWcyQk5DOG10eWVwMWQxVGlEWlNyWDRjOGtUY2RvNWZacEhNYlVYcEhyMVk2dkc2c2JRVVVPcHNJMGp2NHE?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — US measles cases",
-      "summary": "Former CDC head warns measles is finding vaccination cracks in the US. The Independent reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-0b2dbd06ebf63e03",
-      "title": "US Measles Cases Pass 6,000 in 2026, Which States Are Reporting the Most Infections? - NCHStats",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zOWRjOFRUNU5xZkR1VUVTUXg1MnZhV25WN0JUelNDbDdHcmt5cTEyVG5GbEJkb2h4ZjNjaWJRRGZxU2xrcWZvUDJJamptSEE?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — US measles cases",
-      "summary": "US measles cases surpassed 6,000 in 2026, with some states reporting the most infections, NCHStats reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-106c90b1f7fb41a3",
-      "title": "State sees 400 measles cases this year as outbreaks in northeast Ohio continue to spread - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNDlIR1hIZFRtZUFYcDd6QW1DZHFOek5INmE5VXpPeERIXzk2RllGN1BJZTc1THdzMXZ0dmgxOTRMX3FBWmx1TFpOUzdrXzN1QUpTTnJ5RGt5NUI2a3JiOEtsYlM2T29PTWVWbGtjWEJwbzBTVDlHRUo0TFl3SDlHV1puYmd0SW1HaUYzM2tFSU1WOE5fbGlMMjNTcE9WeVRwR3pTMUYxV1lGejZidWdUVnZCMnc5UzB2TjhkVzJwYnpReEFIS1U2cE5ncnlPZS0ySDNuSnEzRnFqY0stODRKVGNVaW9kZnpISUU0NVl0aDFDeGp0MWRvWFRVTUZwcnQ0VUkybWhsZw?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — US measles cases",
-      "summary": "Ohio measles cases reach 400 as outbreaks in the northeast part of the state continue spreading, Dayton Daily News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-17b2e43a6607ae64",
-      "title": "Pennsylvania reports 1,707 measles cases as outbreak spreads - The Mighty 790 KFGO",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSk8xb3RhOFMzXy1JUmhFRWNTSDFnZFM0bDlNenRReEVidFEtbW5TaG9NOUcyY2N4aUdqdHA5enJjN1pOUm9OdmU5eWRtZEtxeTRYSW9CekJRQWZZUkFHM0dYam5DYnVPb29lajFNZzJoamxuNWZ1bzRSQlhVdHVER0h4dUl2QmhKZXJWdDFPbkFyQQ?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — US measles cases",
-      "summary": "Pennsylvania reported over 1,700 measles cases as the outbreak spreads. The Mighty 790 KFGO reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
