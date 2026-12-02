@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-01T21:49:03.798Z",
+  "lastExtracted": "2026-12-02T10:21:12.751Z",
   "candidates": [
     {
       "id": "news-16c28fe4eaba9c22",
@@ -308,20 +308,6 @@
       "sourceName": "Google News — Ebola death toll",
       "date": "2026-11-04",
       "extractedAt": "2026-11-07T08:39:17.114Z"
-    },
-    {
-      "id": "news-92da2b95c931ae9f",
-      "country": "Nigeria",
-      "iso": "NG",
-      "flag": "🇳🇬",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "Ebola spreads to Nigeria after killing over 5,000 people in DR Congo as officials race to stop the virus.",
-      "sourceTitle": "Ebola spreads to Nigeria after killing over 5,000 people in DR Congo as officials race to stop the virus - Pulse Nigeria",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaTVYQlVrakE3alhnWHFBWWk1MWNBSGRlZ0gyUGtCdVoyTU11cFNsNWRZN01TNG9GdzJJZFROdmtLZHhWa0xJelVKYXU2SjJod3A3ODFwV1pEOXZ6bVE2cXpHRC1TY3A4LTg1YUwtb0RpT0FuM2hnZG5zbE9rekdxRHo2RGhxZi1uOW5zajZCOA?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-02",
-      "extractedAt": "2026-11-03T08:49:33.336Z"
     }
   ],
   "checkedIds": [
@@ -1031,6 +1017,31 @@
     "who-038a70ae99b79732",
     "who-7beb6df6d9970a7e",
     "who-37fec92c6ab4fd0d",
-    "who-77e4e6799ed1d537"
+    "who-77e4e6799ed1d537",
+    "news-398fc2b814a45abc",
+    "news-0f73583bf5b578b1",
+    "news-c8ed4e9d82154880",
+    "news-82aa06fe748eb268",
+    "news-49a452e96502d69b",
+    "news-9e070a4e6d09c256",
+    "news-4462ec103b62080b",
+    "news-62b97fc42c17e94a",
+    "news-944a64252db56e82",
+    "news-4512b21ec174ad1d",
+    "news-f12e8b6154e10d84",
+    "news-43d7b7eeb03f2c3f",
+    "news-376919990a98d6a9",
+    "news-c537916a49c51202",
+    "news-865a073d688b3ceb",
+    "news-01754cedec1dc440",
+    "news-5ba2644e83acbe99",
+    "news-9926b6d3d79423d4",
+    "news-8854e64236b9b5dd",
+    "news-7de2f120950762d8",
+    "news-49a9a3aa2f773668",
+    "news-bcd13d6019711a6f",
+    "who-292ddfa2f09d433d",
+    "who-f46577efcca2f714",
+    "who-9650cfaf5a6f8b8f"
   ]
 }

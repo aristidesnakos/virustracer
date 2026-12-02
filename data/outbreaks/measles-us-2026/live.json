@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-01T21:49:07.792Z",
+  "lastFetched": "2026-12-02T10:21:16.384Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -879,9 +879,95 @@
     "news-2c294a63856df368",
     "news-eeffa67026dcb9bf",
     "news-b084b9470942f00a",
-    "news-0a6fa57807b15344"
+    "news-0a6fa57807b15344",
+    "news-8d4c995c88518003",
+    "news-4dad2fb9f68c1efc",
+    "news-b826a8a9857bc846",
+    "news-35f2cca2e9bb92f1",
+    "news-48c2963e1b298b06",
+    "cidrap-294884bf478dafc4",
+    "news-ba1ac5a68af98456",
+    "news-5a330d94baeb53ea",
+    "news-60cfd107fd2f0123",
+    "news-dfedd976d05542f1",
+    "news-d752ab79333b2e83",
+    "news-c803d9090f62474a",
+    "news-bb189887fccd170b",
+    "news-a38901b72ee6f22a",
+    "news-480589af1ae09728",
+    "news-136bbe95806e3955"
   ],
   "recentItems": [
+    {
+      "id": "news-48c2963e1b298b06",
+      "title": "Amid historic measles outbreak, top state lawmaker pushes to tighten Pennsylvania’s vaccine laws - Pittsburgh Post-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnJ5T1dmLTlIODZ2cTNPWF8zZDdpdFNzdHFHM3lIWWZPOVdJUDJnRm5xOVVyNTJ2T2FyVFJSOEJvR08zOUZta1JWOVI4alhGQ2o4cFl1NHRWTDkwUmFXSHotMm1PZ2VBZE1WVl9XM3A0cHBDdWFHRktpZW50blIxSWtHUDkyN0xXLWR2djlybkFQeDlPZXdoYnZUV3dLdTNWcmpVTEhnWnhtOW8?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "A top state lawmaker is pushing to tighten Pennsylvania's vaccine laws during a historic measles outbreak.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5a330d94baeb53ea",
+      "title": "Wisconsin Reports Fourth Measles Death After Infant Dies From Infection Acquired In The Womb; US Cases Cross 6,500 - Health and Me",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObzhyM09STjJONXJOcVk2ajlBQTBSRXNWbHpSZUtCTkx6M29RZHlpWEU4enQ5YWNSMVM1cUcxTFduLThBRWNQbV9LY0tYc3diUnZVOVhvbHpjMHMzRndreDNoQjFBOGlpejg3czYyenIwZlVlRjEyTzc5YmZNWmtmTmlOV3JUS2NhaGRfbUFfamZiQWQtLW93MTVVUE9iSUhlRWVRVmxudkgwaWxDVE1rOXFQNmdJZG9XWmJrRHJPMmhHVjZEVlZoaWlfVU5JWEo5V25aT2dVbVdvUHJaRlV2VU43M0tTdlFBSGVDTS1XdjlUX2FiOE5XZUtBV3gzaGM?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — US measles cases",
+      "summary": "Wisconsin reports a fourth measles death after an infant dies from an infection acquired in the womb, and US cases exceed 6,500. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-ba1ac5a68af98456",
+      "title": "12 Deaths, Over 6,000 Measles Cases Reported in U.S. This Year - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XbDlzUHh5STV1WlN5aFNMVDVIR1EwM0J6Q0twcDVmQV9WMkdJSUctTWVrXy10X1ZxaDlvRXRHQk00WmFteHZDTmZ1SHRhSVE2TEJEUGpGcHF6SVh5LUcwSWtBRkRzcVVlNHJFUnl3?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — US measles cases",
+      "summary": "The U.S. reported 12 deaths and over 6,000 measles cases this year, news.sbs.co.kr reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-bb189887fccd170b",
+      "title": "US Records 12 Measles Deaths In 2026 As Wisconsin Reports Fourth Fatality - Sahara Reporters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2hLYkQ5RmxLQmhBaTRCTXdiVzM3NkhHRERQUDQxMjdRM3U5LWxIaUJGY2FIcUp3NUtKYU9xUFljdFh5U1I0YWhoVUxOVzhOYmFrSnhwTDVmRTZMMkFjNFBSWGg5TUY5dFhwamg3SXJDRS1kSTlRLWFmdzVwZkNKU2luTHVrSGhaVnRjRVJGaVV4VURsM3YwbFdQM3hFSU0ycFlDZmdyRUhIdw?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Wisconsin reported its fourth measles fatality in 2026 as the United States recorded 12 measles deaths.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c803d9090f62474a",
+      "title": "Expert warns measles can spread like wildfire as Texas school reports just 43% vaccination rate - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2tzVlF6LVJocTdKa1haRUlYdFl5VmkzWnBXVnFqdlJoRWhVWnljMU1Ya1FXemFQM0R1YWZYQktFcmJCZnpSLXR6Y2dNQmNMTm5Ja29fNjdlQzR2cExTSW1uZlZ4aHg0dFZvTU9BYTd6VUs5X2RVUTBBbXVTNHRORkZVcWppWVJQa241WU1yZFJ2MnEt?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "An expert warned measles can spread rapidly after a Texas school reported only 43% vaccination rate, Yahoo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-d752ab79333b2e83",
+      "title": "Wisconsin says infant died from congenital measles amid outbreak - upi",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNF9SWnBGRW9RME13dnBLSmdOWVlXMGUzQ2sxMjVBTENkQktDdEJISVVFeGgzbU1SWFRqV1JicDZyQzZtcjB6UkVZYzhNc1lldHZFZzdCZDkzQ0lseUZySFc3STlfcktocWV4SnB6STMtd19KamoybHVjWEI3Z2NPdlhUWVpvQnFHS0VKQW9MMlhSYlhKU3Yw0gGcAUFVX3lxTE1JQWtYYmxZTVZfQ3ltU2ltUnlEN254YkxIMVM4Slp2b1F3eDVNUnEwb2VnMkFScGk4Y21vNkhfUnB0RlYydUNHbEl4dnh2MHlPMUl0MjJDdC1BSHI4dURONGlkVUY0QUhWc1ZPS2lRUmhBeXg3XzJENHJLVU9PckhCZEFramZaWmRMSkwwYjdSa2RkNWFQZXVGdGJtMA?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A Wisconsin infant died from congenital measles amid an outbreak, upi reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "cidrap-294884bf478dafc4",
+      "title": "Wisconsin baby dies from congenital measles as CDC now tallies 12 US deaths",
+      "url": "https://www.cidrap.umn.edu/measles/wisconsin-baby-dies-congenital-measles-cdc-now-tallies-12-us-deaths",
+      "date": "2026-12-01",
+      "source": "CIDRAP — measles",
+      "summary": "15 measles deaths have occurred in the US this year, including a Wisconsin baby who died from congenital measles, though the CDC’s tally is 12 deaths.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-0037627fa775c355",
       "title": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality - www.1049thewolf.com",
@@ -913,6 +999,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-480589af1ae09728",
+      "title": "Wisconsin Reports First US Newborn Death From Congenital Measles - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11VGFKN2Z4dTZxVkJXM2xaVEUwWGpmbzd2OGZNZUNWSW5JYTY1OVpuVVI3TEV3Tm5QSTFsNDNZcWlwTTZWTkdLM3kwbzZzQk9lS2JMMU1nSVZCWldIcHFVdlhMOW9ETnBxc241NExtUk5aNU0?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Wisconsin reports the first U.S. newborn death from congenital measles, cwibc.co.id reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-74e594f84ebd7a9a",
       "title": "US CDC reports 12 measles-related deaths in 2026 - Mezha.net",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NN21OVVR2RTJzRkZlY0RMdzFkamhHaEdPSEhpZDRybG8yU2xibFktRWVKZzZNMndiNU5aTXNhcVFvQ2N1WW5BNjcydWI0SVdPOEl5Z2NORF93cUl0b3VyMjkwTjY0aTJiM0RVZ1Ftd2JvSVFaUVZpM3VBcGYzdw?oc=5",
@@ -929,6 +1025,16 @@
       "date": "2026-12-01",
       "source": "Google News — US measles cases",
       "summary": "A bipartisan call for more wastewater testing was prompted by a U.S. measles outbreak. The Sumter Item reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-a38901b72ee6f22a",
+      "title": "Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdS1Nd3Z3ZW44dW4xMUthQ2NXaFI5LUhTNFgzZURlYlo5ZmNrb0RqOTNqTlBKbGx1VFd3dEgzSjIyWFJfeFdNZHZ0aDFzaVowN3Jkc1lPYUZCVXBkWGpaN0R5azNNVjN0MnlRLVVpNzVzRlRrTzZHRmtKMUR6THV6SlZKem01eTl6YnlfNndZdGpFaXpOempCcGdvdlZQUkxYM3FUVmlkdDRlbVpxUmc?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A newborn died of congenital measles for the first time in the U.S. as cases surged in Wisconsin, NBC News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -989,96 +1095,6 @@
       "date": "2026-11-30",
       "source": "Google News — US measles cases",
       "summary": "Pennsylvania reported over 1,700 measles cases as the outbreak spreads. The Mighty 790 KFGO reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-39f4b37bca603ef9",
-      "title": "Utah's measles outbreak cools amid national surge - Axios",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV3BTMm91dkg1d3p1RVNsQVlMTnZKRzZ6TDdVaFZ5dnhjdDBMSGF5WUdMMUZHQkdjY3N3UGFEUFVTcG1uNHNLV2VmUWNFOTZFcnlxVzZ1LUs1MGdzX3RIOWttLW1FZHhWbU9XaWh2U2QtZ09YRHQ0LXVhcjlRaERlRU1KcFFKYUM2cDRHTnVVbmdkZjh1NTh6WG1seC1ueFdzd1Fycw?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — US measles cases",
-      "summary": "Utah's measles outbreak has declined while national cases are increasing, Axios reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-44107ba59a6a9d34",
-      "title": "Pennsylvania’s Measles Outbreak Reaches 1,707 Cases, 9 Deaths as U.S. Loses Elimination Status - Forth.News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MNDJNOS1Gdk8weVhhQjliUFR4YmVRU1RlS1JlVzgyY3puZlVtYlVhWE9SVi1FWXZBcmtZY3QweUpTekVZRkllQ1d5RW9zbDNEem5Nc053UHBKcjRCX3BmYTVn?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania's measles outbreak reached 1,707 cases and 9 deaths as the U.S. lost elimination status. Forth.News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-83e8bdd65afde165",
-      "title": "Florida measles guide: Symptoms, vaccine facts as cases climb - Palm Beach Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmV1RWJxS3RCUmNrbFlzTk9GWURpRmNWQmZpY2lzYW9iZmlXMV85VDhUWlBLeFFHWERkd3dDSDdKZkNXcHRDYjRwdkFkck9aSE9UZXEwTXFNQy1vRDlDbklFMXFHVktGRVlTaTY5eGlfdXNsT2hjQWNDX1lhV1ZKa0FzMEFYd01DY3RvSjgwYXdPUlRvdDlUYjJPRzlwOC1SX2R2OUcxV0xZUkZUOGRZYTg0NDJnV0c3?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — US measles cases",
-      "summary": "Measles cases climb in Florida, prompting a guide on symptoms and vaccine facts. Palm Beach Daily News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b6f157c4bddeecc5",
-      "title": "As measles returns, Virginia needs to step up to protect children - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcDdYMnJwSFkyNGpFSlpYajkzZEZqZ1g4dXhZbzZWRFZfWC1ReU4yTlJqdFEtbHVWejY0YUZ0LVlUc3ZUNU9RbDdOOEFDRE04TzQxYWJJMmpzZ0RfTlVlLVJkUVRRZW4wS3hGUmdTOXY4WVc0VzBtcm5DZUFRbFJ6Z2wxRFdlYTdHQnVKRzBFeWdaODhqREtMaEJoMGZNUmRyR0JyTDU5NEI?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Measles has returned, and Virginia must do more to protect children, The Washington Post reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-bf93a95a33b19a02",
-      "title": "As measles surge in the U.S., global numbers continue to drop - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQV9IbmJUdEhGSnBZZllhTTA0aUJ0NWFHZmVQTkdleGplbkF6OVJvbTFxWEVmMDlId2VWb1JOQTA3Q2k1cGVicHNGYTFwZDFhTHRQbnVJMUtPY3BDTWtmS1RIN0pMcFlrNUQ0MlFXc2RLRWVKUTBJZ2hRQW1zRUs1QVNnaUFTY21nQTY2c0g0Y2tYZlYzTVJ3dG9SRWM0RmhoTjY1VGhn?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Measles cases are rising in the U.S. while global numbers are falling, Scientific American reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-eabd5e7447ccac62",
-      "title": "US measles cases pass 6,000 as three more deaths bring this year’s toll to 14 - World Socialist Web Site",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WUGIzYXQ3cFc5cjhULTFZT2kzZFBwdktHeGZ4a0F6NUVMWEQ2dUZWOFBoaG0tU1IyT093WTNEeWFSWXdLdFpWejVmcjFOckF4UlRDUDR3VUthYVg0YjZ0WGN1V3JOc19J?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — US measles cases",
-      "summary": "US measles cases surpass 6,000, with three additional deaths raising this year's toll to 14. World Socialist Web Site reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f54a0bbdcd92388f",
-      "title": "Florida measles guide: Symptoms, vaccine facts as cases climb - Sarasota Herald-Tribune",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDlWN3JjMDNCRlZia2E1bWZaNHFjY2hDUWJRb25rNW9UVFh4YUVOM2IwN0Q1eHQwMlZsZmhrWTJ5MGgtRnVDLWlHSmdwczJFa1lxR1hTa2lPS1FyZkNpQlVqYS1WVzdGeUxSUGtSdTNmcXJHcUo4SzZNbktsZmhpRHV0TGFVU0FGZzZUWE0zR05BT2gyUzJCdVB3ajdEYUN5VkhIMkJRa0xfaUItUlU4SEFR?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — US measles cases",
-      "summary": "A Florida guide summarizes measles symptoms and vaccine facts as case numbers increase.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-3cd02bc9aeb8500f",
-      "title": "U.S. Loses Measles Elimination Status Amid Record Outbreaks and Falling Vaccination Rates - SSBCrack",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHlveGZTNFlTN0RveENEWGxiaGJOR1lyV2ZtYW5WS1lQTEo1Ymlka20wNnZlNUdkVlNXaVZWSDVRdWROcHptYXNQUDZka2dFdFNSN05Yb0ZvSzNHbU9KWV9LMFY1ZlM3NVV1T2g4NW9CUEVPQ01zU2ZxLW95X1FuWTk2NERydHQ3bTBHRk9OUzlidW5IaGFzc1FxREVMcTVKX2tIdTBsUk1mR2JaYzJYQ1V3SDZNdw?oc=5",
-      "date": "2026-11-29",
-      "source": "Google News — measles outbreak United States",
-      "summary": "The U.S. lost its measles elimination status due to record outbreaks and falling vaccination rates. SSBCrack reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-15a794d4a039548a",
-      "title": "US Measles Cases Surpass 6,000 as Scientists Identify an Overlooked Risk Factor - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcS1DTHdqbERhZ0VfTlctbFBoZWNVXzNrTlNQM1ZMUXU5NkdMZmFpcFg5N0o2Vm5jemlhVlZYM1pac0wxUnZEV1ppb0YwdzlJR2dEa2plZXZUenBkcVg2WGx0Tk81QjhScGRXbEtCaXlhMTNEU0JIWmpzNGtZN1dXT2FKT2lOVFk?oc=5",
-      "date": "2026-11-28",
-      "source": "Google News — measles outbreak United States",
-      "summary": "US measles cases exceed 6,000 as scientists identify an overlooked risk factor. Yahoo reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
