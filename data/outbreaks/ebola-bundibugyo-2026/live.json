@@ -1,22 +1,6 @@
 {
-  "lastFetched": "2026-12-02T21:48:57.477Z",
+  "lastFetched": "2026-12-03T10:31:50.925Z",
   "processedIds": [
-    "news-6b9417d2da5491b3",
-    "who-cd4eb4ac587ab444",
-    "who-86656f6079b2fd4e",
-    "who-092f242a083c42fe",
-    "who-10e0ddbbdb1769ea",
-    "who-6566d77a05305994",
-    "who-9e395ad397081d9a",
-    "who-e4b1160e1b0bd52b",
-    "news-20c7029149b74628",
-    "news-07c846168a686105",
-    "news-5cbc36948770eeb1",
-    "news-dc410c07755f60b7",
-    "news-411411e79fb6f0b3",
-    "news-4f928c75cba31420",
-    "news-4e59746372396472",
-    "news-8e6dbfe4bf498dc0",
     "news-b9319f3cd47c9d4f",
     "news-34a94befc40ede1c",
     "news-97313e0c4338fac9",
@@ -1000,7 +984,23 @@
     "news-c8d9f4bb3ad9a722",
     "news-fcc8ea9e1c86ea1a",
     "news-6eaa53e191ff5d09",
-    "who-8854e64236b9b5dd"
+    "who-8854e64236b9b5dd",
+    "news-7ab56057ff52eb27",
+    "news-932c1c000a0734d8",
+    "news-4357d0260dbbe07f",
+    "news-9af36c4bb4207a3e",
+    "news-6cb4722a1c2cd463",
+    "news-6b76711adb73f590",
+    "news-c12077dd19d169c6",
+    "news-0719a0f583feff9f",
+    "news-19aad3cc790c183b",
+    "news-cab2403021b033aa",
+    "news-98b1fe819bff130a",
+    "news-1a1dc53c2b34cdd8",
+    "news-d0dc2bb507ff1133",
+    "news-99056ff40c99cb96",
+    "news-f84d000adcbf4245",
+    "who-04bfd76cdc00b213"
   ],
   "recentItems": [
     {
@@ -1054,13 +1054,24 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-4357d0260dbbe07f",
+      "title": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2JuWnpHdjY0OFBEYmZzMUNIXzQycWZOWlJScDNhMGY1WVVlQWtlY05vVzNwSWxOUWE3czQyUmhPMXNVUDVsQWNia1pFYWJ2LVc4c0tWQnRaV0pyLTFKYnJfWGd0Sy1LaFllaEhWbm0wZFkxMDg1NkpNNVpEMFJtRmFzWXRSUW9GcnA2Tk5mSQ?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Ebola death toll",
+      "summary": "Aid cuts and neglected infrastructure worsened the Congo Ebola outbreak, Oxfam says. AOL.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-4a99158cec441a9a",
       "title": "Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for the Bundibugyo Ebola Response (South Africa) - fundsforNGOs - Grants and Resources for Sustainability",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSFQ3WUVCaGd1Tm1WbF9yaThIWWVMUG9mNEY1c05jVVFHQk5Fb1NVV0h1WG5aYUh1M0F6Y2drZnJYYnRsWkNYVnBfZ3RRMXIyV3E2NWtiX0xlQUpVRDlkT21RU25oU3lCeXdNNU4xSFFoOFJxZ0M5YVlfMjFWVUNyTk9xLUpEejVvMERGVDItdHBDYTZPcnhsSzVNcW52ZEwxelhrRkIwSUU5SVVpT0h6eHZvZWR0SXpuUWdEQmxnQnZKQjdvczJNT2NpMmNwWEhOR2lodTBTeGxtOHdwdTZ1VXZnVDN5c1VlVmUzVU5zNF95YUgzRVAyU0tR0gH_AUFVX3lxTE04OU9EakJXanNHSHlGY1NrVlVHQ2pMMXFWZXFWNTdVMjFla3pqay0tRW5tTEQzWTZYQ2x4QlV1azRYMy1qQW03UUtzVUp1RWpPMlJrRk1DWk52YmNGb2xXWTBlUzk5b0NxbWR5a0ZXUHk2Z0hHT0xaRHFsaGVjVG0xbkpxcXhCSmR1ZG5hZ0U2NkJOOHdWa1hKM1FRR3R0b2hiZnl1cFloR2l1M1lpVy1taVJLZHpPS29Jb2tTWTZNLUNEdjZlSlJYeHcwWG1QMGVtYWFjdDdWeUZoQU1UV2JpZlVqUzZrWmdPVHh0eWMzNHpzSVVmUjZDaE8yX3I4UQ?oc=5",
       "date": "2026-12-02",
       "source": "Google News — Bundibugyo outbreak",
-      "summary": "Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for the Bundibugyo Ebola Response (South Africa) fundsforNGOs - Grants and Resources for Sustainability",
-      "summaryFallback": true
+      "summary": "Building readiness for filovirus outbreaks addresses critical research gaps for the Bundibugyo Ebola response. Grants and Resources for Sustainability reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
     },
     {
       "id": "news-5ba2644e83acbe99",
@@ -1093,12 +1104,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-932c1c000a0734d8",
+      "title": "Congo's Ebola Death Toll Tops 6,000 as Attacks Hinder Response and U.S. Travel Restrictions Face Dec. 10 Deadline - Medical Daily",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdEpaeWJ3TGlJTW1adkdaRHZYem1OMzAwY2t6RjVOLTVlMlA4LXl6elIxUU5BZzRCZUc2WllUUHkxMW5JS2Q1MllqNE5jRGh1NFljWEoxb3RMT0d0bVppSTNrb2lxOE5PY0ttZk5yMTh0SWl3VW9yNjZaNG1lXzZiZHM1OXIwYmdFTWc?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Ebola death toll",
+      "summary": "Congo's Ebola death toll exceeds 6,000 as attacks impede the response, and U.S. travel restrictions face a December 10 deadline, Medical Daily reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-9926b6d3d79423d4",
       "title": "Bundibugyo Ebola Vaccine Trial Begins in Congo Outbreak Zone - Urban Acres",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuQThaR0FqTEVGa3h6VzZDS3UzUDRKek9idS1leFMxdng5ZDJKcHpuby0tNG1NX3AwcHJXXzF3S2p3NUJyN3FkWWo3eEMzWnRselRsbFdTUzhTRzFjTWhfcmt0cXhkX2htaUZDUTJmSFhMYWpNTTRQR1Z3?oc=5",
       "date": "2026-12-02",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "A vaccine trial for the Bundibugyo Ebola strain began in the Congo outbreak zone. Urban Acres reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c12077dd19d169c6",
+      "title": "Ebola: A New Model of the Outbreak to Better Control the Spread of the Virus - ANRS Maladies infectieuses émergentes",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Lb2RJZUJtRlMtRWxSVWFING4ycXA2bU9vWnJrSjVMUVBsUFcyQzlKQ2h1ZzBpQkxidTNkUzBiTndPVkREZ0wxdnlnWlZhTFVheVZfSmlCMWdPUEdhYWtuLVlDZw?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A new model of the Ebola outbreak aims to better control the spread of the virus. ANRS Maladies infectieuses émergentes reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1119,6 +1150,26 @@
       "date": "2026-12-02",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "An Ebola vaccine trial has begun in DR Congo, PM News Nigeria reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-04bfd76cdc00b213",
+      "title": "New Vaccine Being Tested in Congo Aims to Halt Ebola's Spread - MedPage Today",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kSEFjUXdPc2Fma0lhOXFwS3FEQXZnRkt3RzBKdzdJM2l2S1dnNGd6S3JpUm1vNmptQWhsM0hkTHVUaG1Vd1RTcC0tb2VGYXR2MmN0cTRUVlkzaFlfU3FNRHpZZHVOM0NjaF9F?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — WHO DON",
+      "summary": "A new vaccine is being tested in Congo in an effort to halt the spread of Ebola, MedPage Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-0719a0f583feff9f",
+      "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people - PBS",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU1JnOHY2b3ZIb2tfeEVCNXZfRzhJbmZTWVVWNVFmYlgxQmRLLW9nc0ZUeDVGY1VJNVFKYUpOSmVKQmdZT0lDUFgzMmljeHN4aFNuTTF2MFlYeklEY180NHJ0RFdZa2Uza3JvbVZ4b202bWVab185b3p4NWNLVEpVRGIxemIyRTNpQWhQY3Vya29lOFFQOVUxVE02UFk4MWJQczBNbjViaUxmTGhZeUFONWcyMmJZazlfMS1fbUVRbXMwbDl4enFmbk5Rdy1xX2hrajNmZ09GSDJzbHZkZWhoUlN30gHiAUFVX3lxTE5TUmc4djZvdkhva194RUI1dl9HOEluZlNZVVY1UWZiWDFCZEstb2dzRlR4NUZjVUk1UUphSk5KZUpCZ1lPSUNQWDMyaWN4c3hoU25NMXYwWVh6SURjXzQ0cnREV1lrZTNrcm9tVnhvbTZtZVpvXzlveng1Y0tUSlVEYjF6YjJFM2lBaFBjdXJrb2U4UVA5VTFUTTZQWTgxYlBzME1uNWJpTGZMaFl5QU41ZzIyYllrOV8xLV9tRVFtczBsOXh6cWZuTlF3LXFfaGtqM2ZnT0ZIMnNsdmRlaGhSU3c?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A new vaccine tested in Congo aims to stop Ebola's spread, which has killed over 6,000, PBS reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1149,56 +1200,6 @@
       "date": "2026-12-01",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "The first vaccine for a rare Ebola virus began human testing in Congo after an outbreak killed over 6,000. The Times of India reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-43a849346c7f36f6",
-      "title": "First vaccine designed to protect against a rare virus that causes Ebola begins testing in Congo - Africa - World - Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obTNXR3lxUzVQS0ZLTVM5TVphWDlHOFBpdDFmSG93WlhieUJid2szX2p1bzZaQ2tyQ2gxY3dILXNqZGlvcGg3QmpPVzBwMGQ0UkI1aTROLWU?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The first vaccine for a rare virus causing Ebola began testing in Congo, as reported in Africa. Ahram Online reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-43a9e1aad055327f",
-      "title": "First vaccine targeting Bundibugyo Ebola virus enters efficacy trial in DR Congo - Capital FM Africa",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDRPMW53YlFqSFYycTV0VmphVHFJdEhhMU9qVk0zVWJCZHVSV2NHaEI1OG9CRGIzU2ZDTnB5MXU5YlZVYThHaTROd096Z1o2X05Gcm9xRWFxcU95M1kyQ3hoYnhnVkk2ZG1pTlpGYjNTLURQbW9SREpYWHVVUXltT1VyTHNNdHRZQ3VldGFmanBrd0M3MGlVQjlfQlpad2tDU1duMWFlcmt3UQ?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A vaccine for the Bundibugyo Ebola virus has begun an efficacy trial in DR Congo. Capital FM Africa reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-49a452e96502d69b",
-      "title": "Ebola Death Toll In DR Congo Crosses 6,000 - RTTNews",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHJNNUpTd2F1WGtFX1V2N24zamtha1k3UTRkQmVVXzNQV2JkRXZCRWFFem9lazQ5d3YyblE1VWdDdF9UQU51bEtKNHAwTkttcTZ0Q01MVE11Mzk0ZTBsam1MSW5KeW1nUnVTMjRpb3hMRXBDU0xOS3Z5d3BTTHlmX2kzUUJCTWJFZkE?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Ebola death toll in the Democratic Republic of Congo has surpassed 6,000. RTTNews reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-49a9a3aa2f773668",
-      "title": "First vaccine designed to protect against rare virus that causes Ebola begins testing in Congo - CityNews Toronto",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONjZxRFFoWkI2T3lESU5yb1Rnbm5XTGR0UmpwaVluZm1ELVhWNGNZNlBEaEJEY296UFA1OWhsVTZXb095MTlGQWQzeVNfZFFKRjRkYm5qVWZJTFJUUlhNbnJHUnl5WDV2MUtldjhVWmNBMU9la3o0dXJ4UGhRZXdZSUdPN3ZYRmhMMVktbVJjcEw1UUxtZUtwMy1uQzFrY2RZT1N3Wk1VVWVBLUdJbVJvbTNOMlFreTJkMjk4Ny1SRXB1RHhaQ3BVZ0pxSk5KSms?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The first vaccine targeting the rare virus causing Ebola began testing in Congo. CityNews Toronto reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4ee31ecb285b3ea1",
-      "title": "Vaccine designed specifically for Bundibugyo ebolavirus enters efficacy testing in the DRC - Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWlTQ1V3UkZTbXdFU2N0ejh4ejdyYnFrQ05ZN25PRGh1SXhGYS1EZ09kaklhVlhHY0l6clZ6TFgxc0tSZU1vcXphR2xaMDl2NHI4UTFpWU1XV1Jyb3Fnc2pGYTh0Vkd1UDZxUzhwSk9WRjZySlRESkR4MWF1MEo4aTc2eGxwRWF6SmQ4ZzFWWUQ2U0NrWHBTY1NmZw?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A vaccine for the Bundibugyo ebolavirus has entered efficacy testing in the DRC, Medical Xpress reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
