@@ -1,16 +1,6 @@
 {
-  "lastFetched": "2026-12-03T10:31:50.925Z",
+  "lastFetched": "2026-12-03T21:43:57.501Z",
   "processedIds": [
-    "news-b9319f3cd47c9d4f",
-    "news-34a94befc40ede1c",
-    "news-97313e0c4338fac9",
-    "news-947d47e1e5a27b72",
-    "news-f57258345c0da8c2",
-    "news-ac5a240d19d7779a",
-    "news-1c2072ff2c2c2454",
-    "news-f7c75dc88806eb22",
-    "news-1e1d4f038be2cce2",
-    "news-6d346ce561959666",
     "who-8cff939c244438da",
     "news-278268da3f0775cb",
     "news-11a703f8544b1d23",
@@ -1000,9 +990,49 @@
     "news-d0dc2bb507ff1133",
     "news-99056ff40c99cb96",
     "news-f84d000adcbf4245",
-    "who-04bfd76cdc00b213"
+    "who-04bfd76cdc00b213",
+    "news-dbe546ce297cee0b",
+    "who-18cd5cb99240a516",
+    "news-56559726f3323415",
+    "news-7b174e87e1dcb1bb",
+    "news-3dbd51f85bc15a3a",
+    "news-8dbd32be76509aa5",
+    "news-18cd5cb99240a516",
+    "news-1a972b6de56fb4af",
+    "news-4280893a0c7b5f53",
+    "news-16fd2b0ab4250d21"
   ],
   "recentItems": [
+    {
+      "id": "news-18cd5cb99240a516",
+      "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemF3NHAwN2xGWjlFWVd5Z0t0clNUaXh5b0lVU2hBRTJXdUZ4RnJCNTZKRS01eFlvZUNSU3pnT3c0SHlUeDNHS0duZEdiSVlkLV8xcEJQa3Y2Njc3U0VCdUVoLUNoWkRzZFp3T2IzcS1EWk5fSFI1REdLTkl5ajBVcVBmOE41SUtYUG5HamRGMWZkSVNjTGg2bnpWQ0dQcVpFZm8ySVZXb9IBrAFBVV95cUxPTzVWUmNFZUtPSHA2bFU4YWVsTnQ4ZzducjMwazdINENfc1VCVTlvY2JXejZwSzM4bm82eHhDYzFaUDAyNHlaRFA5WDZ0OFRSdVljOXlpd25DQlE2UVRTVlhkMlk5VmVMMm9uUEVZV3BiRUFOUi1DdmJDcEpkY2VUYzIzSmVPMFJQVzVYcmkzTHExT1Q1VXNfcHpodlpPcGdXd043Vi10QVFXYjJh?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A new Ebola vaccine is being tested in the DRC, though its effectiveness is uncertain, Al Jazeera reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1a972b6de56fb4af",
+      "title": "As outbreak rages on, first vaccine against Bundibugyo enters phase II/III in DRC - BioWorld News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUl0QXUtQkpXN1ZnRUxBMjNHbHpsNDkwWVFoNVpPT1BlNXRtTjl1UXJ5QXhGOXA3bk9LTXFSWEFOcG15VTQzVmhfVnVyd1otbnYzeTBLR1ViRENnZ2pGX2dSRGs1M0MyajctaUNzYnVtcFRubmtCUWdGVks2SkJFU3FXRF9wcktCSzlYejMtenBoSEo0eU5uc080NHFkQmJrTWZJbEg2dmdQTWdmTUZtekVWZ1ZkYkFRWTl6Ymt3?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "The first vaccine against the Bundibugyo outbreak enters phase II/III trials in DRC as it continues. BioWorld News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-56559726f3323415",
+      "title": "Ebola death toll reaches 6,162 in DR Congo, cases exceed 12,000 - برق الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTF4dzVxa1RfMkJsa3ZIV1RlSmU2bV9LZXh4MmQ3UTVEbGVFS0IwLXBBMV81aHE2LTQyS04tTFB4VWpySVdSQWF3MmZfM21vd3hmdUJfMWlRajVQLTB3TlozU0k4V21SNlI2cklEdlBiVjJadE5jUUx0cTBqT1ZZZmdCWlNuNzlHQUE0Wi1OU0FIODRQaVdqRExWR0JVUzQ?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola death toll in DR Congo reached 6,162, with cases exceeding 12,000, برق الإمارات reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "cidrap-ff47120ae6024dd9",
       "title": "Oxfam report shows neglect and missing aid gave Ebola outbreak a head start",
@@ -1170,36 +1200,6 @@
       "date": "2026-12-01",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "A new vaccine tested in Congo aims to stop Ebola's spread, which has killed over 6,000, PBS reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-11133c2408d4e6df",
-      "title": "First Bundibugyo Ebola vaccine enters efficacy testing in DRC - People Daily",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODBPbXZGVU5ILWhSaFVYcnFadXV6ajItRlRPTVpqMFNWLTRHejZRX1VXcDV0SjByT3dnQ3k0UkRfUnJLZER3ZF9NX1Mta1UtcDY3QVJYS0hjSU43SU1zYWVZUm1fcUx6R2JhOVhKUEk0OWdKZ3c3ek9URm85OURPSmtMOTF6UVhPSEZyY0EzWk9iUHRYeU5uVEZ3?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A first vaccine for the Bundibugyo Ebola strain has entered efficacy testing in DRC, People Daily reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-13872437683bbc47",
-      "title": "Ebola Vaccine Trial Begins To Fight DR Congo’s Worst Outbreak - Arise News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUJ1TTBibkEwUDVyVldkQU5jb1ZkNmRySDN5aFdvOVpCYzlPbDBHaFZKX0VYamhLMkRna0JaZ01PQnk5OTVBcDlJXzA3UHEwVVRoaE9qRVFxM0V5Z2R4cEt0al8zVGthYjFwZGhDalZNeTZrT0pLcHF6T3NEN0JtcmdBNGdCOVduTlE?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola vaccine trial has begun to address the outbreak in DR Congo. Arise News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2089b7d0c1338151",
-      "title": "First vaccine targeting rare Ebola virus begins human testing in Congo after outbreak kills over 6,000 - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWElxaGZoZ3FsOGYtUExOZ1VzT0JkWkJKckFGUzY1YmFaY3A4U01xUXF3bUhoLUpDOEtDM3NlekxZdHlWT1pLQ25weVRBLUlJQ0dOUUtma2pUMWRkS3FraVZydV8zUnI4RS1sUkkyRzAzMm9pdjZ2c1p3THRuaGlrMHJkNHFscF8xYnlPd2t1RmthWEZJclRaa1VpQ0JUSmVmYjJ1aUFSSGdQR0xZbzlhZmVNVV9pMVRuR0gtMktWUUdEamlLb3RmdzJBb3N6Qy1CdzFwc25RenBKU3ZZTzZ4V3pzdVJmOWlncmNDcm03S1AydmpGaDNGaU1jMUdhWEFj0gGGAkFVX3lxTFBId2RQblJpZTZRU1JxSWZ6cXRTc21PUkJfbmhyM2V6cVZMMlR3dGJqdDNMU3ZHVURSMnpqRUJHRFlWWU1wc1VOUW9YSGpEWVhnb2tDRS1UM0dONklYWUFsb0tNN2RiZ1Z3aUJJcGNBbXkxZHI5VFc4QXdhY1REbGU2VFZlX1d4OTdWUVEzb3NhSGhwdktBUFlpRm9IMWVXbnpYV1R4WldYd3I0eDRlN2pIRS16MUx0aUtBRkdqSWNna210WlJIRV9nUmhnQ2wyTmZmWVBSSXR6OWJXclVqR2pOTjRsRmNHaDVHaG1qMWcxc0dsTjFwMDN2blhZQjBOZVYtYlE1Y2c?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The first vaccine for a rare Ebola virus began human testing in Congo after an outbreak killed over 6,000. The Times of India reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
