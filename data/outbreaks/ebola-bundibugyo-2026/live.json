@@ -1,11 +1,6 @@
 {
-  "lastFetched": "2026-12-04T08:57:16.082Z",
+  "lastFetched": "2026-12-04T20:41:07.117Z",
   "processedIds": [
-    "news-f0928c4a679debdc",
-    "news-42918bff10e9d944",
-    "news-83bc7b652cb5a835",
-    "news-0153ab883883a59c",
-    "news-9b910dd1aab5854d",
     "news-2d2ec5e2eeed7e9d",
     "news-8cff939c244438da",
     "news-95dcdd46cc4a5c8b",
@@ -1000,7 +995,12 @@
     "news-b353fb6020ea4811",
     "news-b9319f3cd47c9d4f",
     "who-e2c3f429bbd0eec7",
-    "who-a07bf51db6d283f0"
+    "who-a07bf51db6d283f0",
+    "who-b707e5a85daba622",
+    "who-780685bde1ab2df4",
+    "news-528b644de3d80eff",
+    "news-b17388cb3682125d",
+    "news-1a8c9f18d75728eb"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,26 @@
       "date": "2026-12-04",
       "source": "Google News — Ebola death toll",
       "summary": "The Ebola death toll in the Democratic Republic of Congo has risen to 6,162 as confirmed cases surpass 12,000. Qazinform reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b17388cb3682125d",
+      "title": "Congo's Ebola Outbreak Surpasses 12,000 Cases As Health Officials Struggle To Contain Spread - Blavity News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ybkh2LWV4V0FlX2xLcWxFYmNNS3FFNzE2UWRmVHF4ZlZzWmVWZ1QyNHMzSUx2SktRMktCTjZ4Ry0yMXBDaEhmdG1kT09Kd253VDdXOVprV0lXdV9WclpVb1F4d3ItdnpGRTNlR05CZERoekc3?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "The Ebola outbreak in the Democratic Republic of Congo has exceeded 12,000 cases as health officials struggle to contain it. Blavity News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-780685bde1ab2df4",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "date": "2026-12-04",
+      "source": "WHO Disease Outbreak News",
+      "summary": "As of 2 December 2026, 12,550 confirmed cases, including 6,209 confirmed deaths (crude case fatality ratio: 49.5%) and 3,512 recoveries, had been reported across 69 health zones in eight provinces, with transmission remaining high and sustained. The WHO Director-General determined on 18 November 2026 that the event continued to constitute a public health emergency of international concern.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1104,6 +1124,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-1a8c9f18d75728eb",
+      "title": "2026 Ebola Outbreak - Center for Disaster Philanthropy",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrSGpVR3o1bk41QVl0V2I1TzVfLXJxR003WVRRb3JqcE8yazJOR2tkTHRjU3dXU2JxaTJOSTYxM1BxT04wVnRKYmpWZHNhaC1jdzBPZHotSXpuRGxGWE1BWm53RkJLc1N1azVVdkZQaVE?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A 2026 Ebola outbreak occurred with incomplete information. Center for Disaster Philanthropy reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-398fc2b814a45abc",
       "title": "DR Congo begins vaccine trial against Ebola strain that has killed thousands - RFI",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3NjMHJSbTFsVFZOQWlfWm1rRGVTWW4xWWJoTmtGcmZRODBkYk5SSVAxREpQLU5rMnpoR19ZclZlS3JNbTR5WFdqNWpsaDlkbTJ0RDFrekJwVGVzNUR6OExwaWp1SDVLWjJiUXAyRVZ1S2gxRXdSaWp5U2JreE5uREMzX3B2aEtkSDkxVUVqaFJsNndHMXZ4OWVLZTZnT0JQcVNBeTJnQm5odGhPSVJiT2otUUY?oc=5",
@@ -1170,36 +1200,6 @@
       "date": "2026-12-02",
       "source": "Google News — Ebola death toll",
       "summary": "Congo's Ebola death toll exceeds 6,000 as attacks impede the response, and U.S. travel restrictions face a December 10 deadline, Medical Daily reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9926b6d3d79423d4",
-      "title": "Bundibugyo Ebola Vaccine Trial Begins in Congo Outbreak Zone - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuQThaR0FqTEVGa3h6VzZDS3UzUDRKek9idS1leFMxdng5ZDJKcHpuby0tNG1NX3AwcHJXXzF3S2p3NUJyN3FkWWo3eEMzWnRselRsbFdTUzhTRzFjTWhfcmt0cXhkX2htaUZDUTJmSFhMYWpNTTRQR1Z3?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A vaccine trial for the Bundibugyo Ebola strain began in the Congo outbreak zone. Urban Acres reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c12077dd19d169c6",
-      "title": "Ebola: A New Model of the Outbreak to Better Control the Spread of the Virus - ANRS Maladies infectieuses émergentes",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Lb2RJZUJtRlMtRWxSVWFING4ycXA2bU9vWnJrSjVMUVBsUFcyQzlKQ2h1ZzBpQkxidTNkUzBiTndPVkREZ0wxdnlnWlZhTFVheVZfSmlCMWdPUEdhYWtuLVlDZw?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A new model of the Ebola outbreak aims to better control the spread of the virus. ANRS Maladies infectieuses émergentes reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c8d9f4bb3ad9a722",
-      "title": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks - Daily Nation",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjVjdERyRGotdE9XTzhIajZkZ0Y5VU1qZWxyeWlLQWtDY1JkdmxRbzdhdnNETl9xNGcxY0FuVFJtMm1sZmhPejdKY0F5SUVKXzhzd0xaMHphM2FiOV9YbVdSUWRzbkkwTnN6U2ZFeEhrenpTYUNFWUVyaG5rZEh5MlptYzl2bERfSVJ2SHA0UVZISlJRTFRESU0yaXJuVHB4ckVFS2VzcUZjRlJrcDhGbGtoa09XWm5LSGRpMTFpbGhRNEY3WEE4cQ?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks, Daily Nation reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

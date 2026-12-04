@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-04T08:57:20.102Z",
+  "lastFetched": "2026-12-04T20:41:09.894Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -602,7 +602,8 @@
     "news-595284156d5d6967",
     "news-a2d34a06f9c5a7e7",
     "news-6d3b6d6477070251",
-    "news-d20825820dd61585"
+    "news-d20825820dd61585",
+    "news-2cff5da200b09b65"
   ],
   "recentItems": [
     {
@@ -746,6 +747,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-2cff5da200b09b65",
+      "title": "Measles Outbreak In Bangladesh Claims Three More Lives, Total Deaths Rise To 1,389 - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RVzhRMnlOaHl3aVhDN19nOVc3ZjZMUXR2ZndtbVNaRngwaFhMT3JJaDVsUVR6dV9TMTlUYlEyVmpNWE9YZkZPNHQ2UGhRaTR3a0dF?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "A measles outbreak in Bangladesh has killed three more people, raising the total death toll to 1,389. شبكة تواصل الإخبارية reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-408d8a06cba379fd",
       "title": "Measles outbreak: Death toll reaches 1,393 as 4 die in 24 hours - Dhaka Tribune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXp2cTN0VDB4S3dQQ252TGR0RmVBSWFZYjRaNlp0TU5MNzhRcERKNmJmSFQ1ejZIR0d2SWRKZ3RZTjhQQ3lEMm1wWnFqT2NJbDlSbXdCUUxBYkttcWFLVF9UZU44M0toWEJoclNXRHJWX0lLR2xVUXFCQ3ZFd1FwLUMxcHZLTzJ5RHU5M2lWYTg1X25GUGhRUWFjVTZUTkdYSkHSAacBQVVfeXFMTjVJX2o1LTBDeXZ6NzVoTXl1UF8wRnFrcFhoTkdvU3N5ZjkxbVdGNFd0ZVVaM045QTZkazBVNTVoZTZiRlFtWlA4ekJLc3pQR01JRkZEWDV2SmFXMUpEaEMzaTktQjVRZmpXUy1hWkg0T1JLMzBiVzZfTm5wQnB2LVp6cmluRFFYeTFEUlE1UDhfTnhWVGNNOExIU0dVTHFhYUVFdlZpM0U?oc=5",
@@ -792,16 +803,6 @@
       "date": "2026-11-29",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "A measles outbreak in Bangladesh killed eight more children, while dengue deaths surpassed the 2025 toll, straining hospitals. Tech Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5af80ee1e42c43b5",
-      "title": "Eight die with measles symptoms in 24 hours across Bangladesh - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUlk5dHN0WFpfaDc2LTg2UjRQTmEwTkh6WTRvODlkUlNSQ2VZaXJUcHItcDNWV2U3UkNiWGxCeE4wemRiZEU4SVlQZmZ1cTdjcnFZSklMRnBjeFNyR2p2NEVUa1ltcTk2d3E1a0hZNHQxTWY3eHQ2dmxkeVVXQ05Tb3BISjEySl9tcmVZXzVTWlVTcm1McGIyS2RacU5ESUduQVJHTnFQYTBjclBPcEtJMDYtQ1haQQ?oc=5",
-      "date": "2026-11-28",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Eight people died with measles symptoms in 24 hours across Bangladesh, New Age BD reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

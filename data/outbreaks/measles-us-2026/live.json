@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-04T08:57:20.565Z",
+  "lastFetched": "2026-12-04T20:41:11.969Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -951,9 +951,136 @@
     "news-91b62cf7baf1ccfd",
     "news-71f3735fd7196c5d",
     "news-4937874d145b27d8",
-    "news-1bc7d5d71e122562"
+    "news-1bc7d5d71e122562",
+    "news-3e648fc011ff7583",
+    "news-7493979aaf22ee67",
+    "news-87df5272004ed489",
+    "news-22019e1a07dbaa2f",
+    "news-1de427395e5b969c",
+    "news-876767aa0f93081f",
+    "news-fc8d89fb7178a6ba",
+    "news-4332825cfb8b5e27",
+    "news-7c611156944cda82",
+    "news-98aecbbe4c2b5b73",
+    "news-0709da78350d8264",
+    "news-7007b36cbc86a5fd",
+    "news-aa5bb11b48ab61eb",
+    "news-2c171f3df59a8917",
+    "news-e80b4ec584c47192",
+    "news-41c4b61d65e05297",
+    "news-59aa8dd6c770a474"
   ],
   "recentItems": [
+    {
+      "id": "news-0709da78350d8264",
+      "title": "One week of new measles cases in Ohio tops total from all of 2025 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnBvNkJKRWJvUmhGRTF3NWdFeklWWERfTm1RWTNZU0tNMGNBTERpVlhpa0k5WWNmWjVhcV84eXZ4cFB6Q1padjBSQ2EzUUYxbkFpSjMxOTFkMDE4ZzlEZUZVVDZLbE1LejBRWS1mM2NERXRxTDVEQnA2OE9TLTVJeFYzX3EydzRl?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — measles outbreak United States",
+      "summary": "In Ohio, the number of new measles cases reported in one week exceeded the total for all of 2025. Yahoo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1de427395e5b969c",
+      "title": "Video Measles cases approaching 7,000 in the US: CDC - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UN1NJRWltZnZHc0piTXRFRlhWWGc0a0hoNlVtcUZPeEhXS1ZlS0E0cktpZXUtcjE0UXY3dFlQMjdyWHpEUnJwVEw5OWI?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC reports measles cases in the US are approaching 7,000, according to ABC News. Breaking News, Latest News and Videos reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-22019e1a07dbaa2f",
+      "title": "CDC Director Says It May Take Years for U.S. to Regain Measles Elimination Status: ‘Quite Unfortunate’ - People.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDhxdjJhWTVsWG1yVFBKRDg0V3g0a1E2VVJUU1ktYnNiOFRoWGJLdWJacWZDQ0x2M1JxcmhUN1cxcndGcHFJUDZ5YVJMbjJzNlJwVjFYLW5SNllDV3NEd3hwTlZRYnBvcWlZR3hja3RUOVRQMWlqVS11aEVxNGx1X01GVDZ3c1E5bUxmcGhtUW0xS2k3cVpaUG5B?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC director said it may take years for the U.S. to regain measles elimination status, calling it unfortunate. People.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-2c171f3df59a8917",
+      "title": "New York measles death toll hits 2 as outbreak explodes - Rolling Out",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YSHJ0YUdmeWpXdWlRRkNPaElGcjg2WFNFQ2ZtU1Z5OXRNZ0FocmhoR2NaTTQ3NTFpT0lGVnBrbkRjbUlocE9hSHo4bTNZeW83MTNJTnpNZE9SQndDWTlHTG5oYU9ULU13LWhpR0Jkb1JneE5yRVlyVw?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A measles outbreak in New York has killed two people as cases surge, Rolling Out reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-4332825cfb8b5e27",
+      "title": "Can America Become Measles-Free Again? US CDC Outlines 5-Point Roadmap - Health and Me",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV3JDNWpTelkzcDFqZ3JHOVM5dXBJQTRzbW5RUmp4eDdsOXNFY1ZsMTdBZzBWMFhPVHFLMlRsTzJxX251TEZDdTJNVk5Qai1mSjI4UWZqalFXSVNyd2E2TmUwc2hKZTJUNzB4QkY2RGFHMWFPX2JBazJnTmJvSURqTldJTFJxNWZHeTBGRHRHS0lHYlB3T2l4VG4zOGM2ajgwYXNtSWZ5SXBfS09Tb3k1djJNT3NCa1pxUWdhUDFGaEtUTmdDUGc?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "summary": "The US CDC outlined a 5-point roadmap to address whether America can become measles-free again. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7007b36cbc86a5fd",
+      "title": "RFK Jr. Is Blaming The United States’ Skyrocketing Measles Cases On… You’ll Never Guess Who - BuzzFeed",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbU9xV21CZ0J6Y1BHMGNidk5xTFE0dk1wbkxBVDlfRXBMQ1FIQ3BXdGFob1paU0Mxb0NJV3lyN3JPXzhCUjN0M3dpaXBOR190RFhIekVGYjdhaTBPdG5fVDloeE1OUTFXNm0waFlvejZGTWpRUWQ3VW9xcjVTY2ozU1YtSjR2Mzdo?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — measles outbreak United States",
+      "summary": "RFK Jr. is blaming the United States’ skyrocketing measles cases on an unspecified target. BuzzFeed reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-876767aa0f93081f",
+      "title": "Measles cases closing in on 7,000 nationwide, CDC says - Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13UGV5anNFeXhjMU05ck42OVVtdXJWcHlzUjM0T2FjMS1kcVRTbGVmeGlJV0FHTzJKQkYwSnljZGl1b056dnF5OC1JT3VSRXFuNlEzVXlqNFczdXNLdm9z0gFcQVVfeXFMTk9JaktBTmp3RF9tcUtlQlQwVFBGMjBKQm5yNlNJemhHeTZxV0k1V3g4MjZZQ3hrTWg4bWVjUkF2RG9yazhsS251SWU5MlNSVjZBaUd1NlVhWU1TN3c?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "summary": "Measles cases are approaching 7,000 nationwide, the CDC says. Modern Ghana reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-87df5272004ed489",
+      "title": "US faces yearslong effort to regain measles elimination status, CDC says - Scripps News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0liRlRaYmliUWRrd2hhQmJETENRU2Ztc2lNb2VZSUppWS1mY0xSMGhTbWxub3ROYmdrSUxtb0NaQVJXWUVCRWJBV0FUX1JUSTZia0FDa19wR0J3RDlVMG1SVWdDZU82Sm0yWUlPOXIyQlA1YWlDVjY2TnNMMUw4dU1heEl5Unk4ck83aVlsVDNFRVNLakRZS0l2OWZhMjZYdTdhTTlkWl90QQ?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC says the US faces a yearslong effort to regain measles elimination status. Scripps News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-98aecbbe4c2b5b73",
+      "title": "A Second Child in New York Dies After Contracting Measles - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KZm94WEJJX2hhWGJtOWhnUjgwa0xHLUhCYzdSSFVmR0ZTM0lveE54N2RxakpGX013TEZ1ZjR1b21rb1dBUVF1aWQwUjN1SzJWanVaRk4zN3RzN3VWczk4d2NWT21IRk16OFpSU3c3NXA4VHM?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A second child in New York has died after contracting measles, The New York Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-aa5bb11b48ab61eb",
+      "title": "New York State Reports Second Measles-Related Death - U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZfam1FUTE5ZlVJdVlFVHRsMTktZnFoam1MNUxvclROd1BFbU9NQVI5UGxyOGVYSUFHXzlXYzlITlVlWU1nTU0zODExVFk2ZDNrRktza0d1T0R2Q28xempoMjhjWWc2bThtQ29XMERjaTlXeTQyTUJNMXRWN2xCVlZ3N3BvRV9iaTVUTFRESDNnaXJuYzVwT0RfUndIOHVpakJIUw?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — measles outbreak United States",
+      "summary": "New York State reported a second measles-related death, U.S. News & World Report reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-fc8d89fb7178a6ba",
+      "title": "CDC director has plan for United States to reclaim measles elimination status - Baltimore Sun",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFFHY3Q4Sk95clZudjE0bjJQQnlLZ3NCREM5cXBaNG5tQnJmbkFwOVlkRVFfTTdyQWVRRUtRQi12dzlTbVN0RGNVVHpFVTBsZnJIaUhMOUVqSGZqSkctajlUUTE1d0NNN1FOLTcxU2lRREVKazdUTERLcUROWF9IZ05CM0gzekJHV3dTcUI0ZFM4MlAta19qV2pxTkhiSGc2ejRDd0MyVmJhMy1xUXhDLXdXQmhfSkczSlE?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC director has a plan for the United States to reclaim measles elimination status, Baltimore Sun reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "cidrap-18f7163b1630ce29",
       "title": "Quick takes: Definition of measles death, plan to re-earn US measles elimination, CARB-X award for diarrhea drug",
@@ -1035,122 +1162,12 @@
       "summaryVersion": 2
     },
     {
-      "id": "news-80000e2dddccdb6e",
-      "title": "CDC Reports 6,039 Measles Cases as U.S. Loses Elimination Status - findarticles.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHc4azFUaUFaVXM1Z2p2bWVaWktqZ0Jwb0pNLTNCYW83SHVONXFTTTc2cFhLMTFSTS1OOURJX0ZMTGhReFpVdmRxa0IyWU9sd19LczBTX0JBeG41N3VadzNJWVRaTjBFUXRSeEp4UjIyUGQyWnBUcFgtaVpmcHVDR2oyVmNtYkU?oc=5",
+      "id": "news-7493979aaf22ee67",
+      "title": "CDC Measles Death Count Jumps From Six to 12 Since Late November, Still Three Short of State Tallies - inkl",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZXRBRjJ3dV83UUFudi05eTVEaVE5eTBjenRWX2lEZUNwbGc0cUJVN0hEUjBhUzI0OC02Z3JkSlNKcjJiZ3lBMWxJNFBNZjNiTGtRNDNIMXcyRWhSOFZ1dzl5bkhaR1NJd01nYnlGckdOTENmLVdyUGNvcEVqa1gxNFRGRTZHbm1rUXAyVE1sRmY0dmdqUTh4YWdVX05zckJOX2poWHRxaU1CUmttRlh5NUpINDRIdUdQbjFybjd5TGtlWFk?oc=5",
       "date": "2026-12-03",
       "source": "Google News — US measles cases",
-      "summary": "The CDC reported measles cases and the U.S. lost its elimination status, findarticles.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8acc6c90808122ec",
-      "title": "RFK Jr. was asked about the measles outbreak in the United States and he didn't just dance around accountability, he ran away at full speed - The Poke",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVjVDTndsR3p6alllUXI4RngzYXV2VmpBLVdhX2JGUWowOGpya25VWHlJT1RKR1czbVNMNy05bWZBVU9kMk1xZWR3VHItbGxUN3U2TFpCbURZYXBUYTA0TmlaaGdtN0M2X1hKZUFSLUZNNlBZUGZScmQtTUNuamgyTDJ3NzFXS2hJd0ZKMy1XY3hzLUo3TVhlMHo3eXE2RHZyM0lzclRYMF9ES0xNck1yMXh4V0Q3VVc4R0d1OUoweEppOHNUbzVGd2Rvd1pKbXhaTG5LYnFfNjU3eC1nLUs3emdUa2pfRXhxXzFvMGtvVXNHUjhNY1pkZ3hHVnFaY25ZbEE?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — measles outbreak United States",
-      "summary": "RFK Jr. was asked about the US measles outbreak and avoided accountability, running away. The Poke reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8ff0b1e5490138b9",
-      "title": "CDC director outlines plan to restore US measles elimination status: 8 notes - Becker's Hospital Review",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQckctdVdNMnBjbXEzd2NXT201XzZNcHg5aVU4WmJ3ZzlCSmVkQzVtRjRqcnQxSXk3RUZSb0Z6QUhDMXF4SnQ5cTRXeWxqWUs2X0ZOQTFPMmtvTll2elJyQ1ZwU2VzNEZWMVJnVWV4RzBqVERWNEx4ZUdWTGYyVnd4RHFkRnl5YThLRFVZMWVNSGNQRXVwb0ZSNmNOTDFwc3NSdXFnVmhfREs3cjIwUlp1NkdXT0ZQSHRZODRYcHFyMkR4TnpnR1dPZnQ4WG5fYlFwRkE?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC director outlined a plan to restore US measles elimination status, Becker's Hospital Review reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9956a669a331a03d",
-      "title": "Measles cases surge in Wisconsin as CDC steps in - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0RCODlaSVA3cFp6VkxyS1ZIT1I5aFl1cWI3cWZmdkRJZ3RPM2ZhVFpQUDl1SHRrUEpPWDJvck40bE5mTTNnV0xWZk5pN1Nfb2FITEJxS2tvNGd3N2JTcHZUX3ItM1lvQy1KRkp0a3VrNHRUcDhRdTJoMXdXUVBlTDdUSlM3RWxvS1VWOE56czM?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — US measles cases",
-      "summary": "Measles cases surged in Wisconsin as the CDC stepped in, Yahoo reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-ca466957d1bf04be",
-      "title": "Pennsylvania Measles Cases Reach 1,771 Across 46 Counties as Vaccine Demand Stays High - Northeast Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVdnY1JGTkhzazFTYXRMM0xTeHhWM0pVNmY0ekRLbUFNcU5oenhLel82N2ltTzY3Z0QtRTJnUG1Db3NxT0FXdHJhTWZhSTJRekhydllDNEljVjc5N3R4ZEpwb0lGMlBhakhxcDFQWkV3ZlZDaFpNR0pVQjQ5cHlaNElRQUlTaFJKYkRBUA?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles cases totaled 1,771 across 46 counties while vaccine demand remained high, Northeast Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-cfcd546a4ac97b93",
-      "title": "Pennsylvania Measles Outbreak Reaches 1,771 Cases and Nine Deaths, State Health Department Reports - CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlhfUmpxdk1CSzlpOFVudk81UmVPUlpzOV9XRm9zWHg2Z1VFZHo0OFFHdFFtd2FURmdnWU9CbnktTVNINXlPRVV0aWFRRkRlN2ppZDVEQUhYdHYyeGV3cU42STVIZE11c1Z1S1FmeHlfMXJyN0Fiejg5aDVIeTNTWktQVGYwMUJoSVFVSHFn?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles outbreak cases and deaths were reported by the state health department. CASRAI reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-dcaf4022f8fffb68",
-      "title": "CDC director says U.S. may need years to regain measles elimination - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFdTTlRjU2pMWlFDeDRPMmRQbFhOT3laZmlNN3lZcDlTc2xkaE9nT1ExT0cyWVRzekVtb3d2OWlrczc2bEZmUVdsVGsyU0xoVDk5QVBSQnlpMV9VdUZuVjV6U3NxM0Q1dWNIajlPMWFwS2FoaGVtZHpFLUdZS2tvbFhjeThvS254cnNQQURFTTE4RXZ3NFBjRmZ0TDNSRF8zNUNuUFFkejdKSHlsUmRKcTBR?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC director stated the U.S. may need years to regain measles elimination, The Washington Post reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-fb2d9a63f31850fb",
-      "title": "Measles cases surge in Wisconsin as CDC steps in | Blake Borths - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSExZYWxnVTQtekZxWFlBdmdKazNQUjZwTzBDcDRJTWxKYnZnSV9tcTVUdUFoTGN3UGY5S3JmZHlfczNFX0dqWlMwekNfYTVKXzFvREp3dGFSQUtDLWRNTmdDVXFEYlpobzROcmFVbjZxSVo2M0xMakNGQ2pMR0VtR01uSW1ka2NNN21teEpIZUtvVmd6V1lXREdDeHZMSUdhZEFRTnZwQ2hrczJpeldxcDZrNjBnbEtkMFBzX3pfOA?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — US measles cases",
-      "summary": "Measles cases surge in Wisconsin as the CDC steps in, Blake Borths reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-005ac922e6f9ce50",
-      "title": "Pennsylvania state representatives plan to introduce legislation to combat measles outbreak - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2pFLVQ3eEN0UXE2T3NMLWF4VER2TzlOZzFMVlFJdldDTERqcWtNR1hhUC1XbjNLMWFXVk92VFVLWW5EeEpFM01LSlRyMC1ZT1k5STk5dDZreWZVdWZ1LWVUSE5ZSGxNUEw4Y29kRXdZYlNOQWxrQV9LSlprZmo0VGxOR1QzQ1doM3hzRDdoOVBIaFRoc2VLSWoyR0FmLUluejd6XzFMQUMxSWdzRWpkS2VHTW8wQTNob1l0VTlLc3VGWXpDak5hb0FHaGwzZw?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania state representatives plan to introduce legislation to combat a measles outbreak, CBS News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-00a07fb10c41b3d9",
-      "title": "CDC director says agency will release plan to regain U.S. measles elimination status - STAT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTFXT0ZHNzRHU1l0X1huc3lCUWdlMnVQc0FYWWlqQ1J1bzQ0RzU1eUY1dWYySk05TXRTQ3NzMUhRQmstYVVWX3RkM1JTclI0aUdyMnpua3BRQ3dCYi1QcDN3QzY2Y0g2UmFJc1hoUVpJS0lDQl9fSW43ZTRYSGxuaEVaRWF6RllKX1FzNg?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC director said the agency will release a plan to regain U.S. measles elimination status, STAT reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-07925021c477e649",
-      "title": "U.S. Loses Measles Elimination Status - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNDNuS01SdmRKYTU3VjBRZWllYVkzSkZPd0pMOVNZaDZPVTlOQlc3MXBaVGw5LVBLYnd5cnZpUUdXSlI3VTlRMTFlNDl1d2dQaUc4NzlMZUU5OXVLWjN6dl95ZFhRdllOM0ZTX1ZzeTJZTmRpYllhMDBVY0pBU2p1YnpPTQ?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — US measles cases",
-      "summary": "The United States lost its measles elimination status, Wisevoter reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-08bfebd0705d700e",
-      "title": "Wisconsin reports first infant death from measles contracted in womb - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNllSNnNJM0IwdEMwVHl3Tk9rWDNiSlM3WFZVMVBqdWp3ZGFlZUo5MHVnQWFaa0gyWHdQMl9qLWNlYWNyNUZoZjhfMWxGandxTEw3eVNuYlgta01MaUtKVjBiazFaRjV6LWk2Vm13clRYZGRLYmRWM2M4eXdmUDV1dUhlblIwUzZZZnJ6TEZRRXNoempOdk95X1lmR2xTSkYtazM0MWNmV1REZzFsX1VB?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Wisconsin reported an infant's first death from measles that was contracted in the womb, The Washington Post reported.",
+      "summary": "The CDC's reported measles death count increased from six to 12, remaining three below state totals inkl reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
