@@ -1,19 +1,6 @@
 {
-  "lastFetched": "2026-12-03T21:43:57.501Z",
+  "lastFetched": "2026-12-04T08:57:16.082Z",
   "processedIds": [
-    "who-8cff939c244438da",
-    "news-278268da3f0775cb",
-    "news-11a703f8544b1d23",
-    "news-fa44ccc9badd8149",
-    "news-0fcfb1d38104bc3c",
-    "news-5c9998405792dd1a",
-    "news-ee25691218fcdf9b",
-    "news-4e2aa71ab0d488dc",
-    "news-32ece14b980dbf5a",
-    "news-cf91f243b0c3967f",
-    "news-4b6c0be484fb2421",
-    "news-9e292d64721a3c3f",
-    "news-1ddbf6ef441c8767",
     "news-f0928c4a679debdc",
     "news-42918bff10e9d944",
     "news-83bc7b652cb5a835",
@@ -1000,9 +987,32 @@
     "news-18cd5cb99240a516",
     "news-1a972b6de56fb4af",
     "news-4280893a0c7b5f53",
-    "news-16fd2b0ab4250d21"
+    "news-16fd2b0ab4250d21",
+    "news-19d7cde0ca1ac422",
+    "news-257b0b53165d0906",
+    "news-a4b92164a65b3c33",
+    "news-6c22600836281a50",
+    "news-77720cc2e0cda2bc",
+    "news-dd4484f1b55ad063",
+    "news-6566d77a05305994",
+    "news-2096f39b3725929f",
+    "news-333ff1e8b5326c55",
+    "news-b353fb6020ea4811",
+    "news-b9319f3cd47c9d4f",
+    "who-e2c3f429bbd0eec7",
+    "who-a07bf51db6d283f0"
   ],
   "recentItems": [
+    {
+      "id": "news-a4b92164a65b3c33",
+      "title": "Ebola death toll in DR Congo rises to 6,162 as confirmed cases exceed 12,000 - Qazinform",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTy0ybWVpRF8yLWFabG1Vejd2c2hXMEF6TEoxa1ZTOUlTN3JHUGJaQnpJT0VXbkduOTZFZmgzYzcwRi1ueUhPWGJpSW5pUjlBa1RYSS1RVV9XRXRpSk9zdmxjWDcxSzR3ZDJRNDJ0Q01US0h1MUxIblBDMWlYRGMwbmYxNVZRakFMOUdiSkhhMjhmZjAxbzJUQ1RuZkl0NHVqckJqbnN6Y3h6ZGdH0gGsAUFVX3lxTE1WME9zTEFnNnk3TktHUWNaS19NcTY0VHVPRXd6NFgtQ2V2QUJpNjA3UDhGTW1wRHdheFpRcndZRmJyVnVfTmxoSVZWMDJCWnVFSVZGQ1BEaVhHNGdqcHMxdkE1WUtKSmlzbnZ4WTM3MHh0a0x2LWdfQjRQNm1oa1VsRmY3MXBiVm1QdFpzdGlrbXlvb0dyUExIZnlOVFVtb2xTckQxVXdMVlFlQlg?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola death toll in the Democratic Republic of Congo has risen to 6,162 as confirmed cases surpass 12,000. Qazinform reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-18cd5cb99240a516",
       "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet? - Al Jazeera",
@@ -1030,6 +1040,26 @@
       "date": "2026-12-03",
       "source": "Google News — Ebola death toll",
       "summary": "The Ebola death toll in DR Congo reached 6,162, with cases exceeding 12,000, برق الإمارات reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b353fb6020ea4811",
+      "title": "Ebola outbreak update as of December 1 - Outbreak News Today",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "An update on the Ebola outbreak was provided as of December 1. Outbreak News Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-e2c3f429bbd0eec7",
+      "title": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — WHO DON",
+      "summary": "A vaccine effort brings hope to DR Congo as Ebola infection numbers hit records, DW.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1170,36 +1200,6 @@
       "date": "2026-12-02",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks, Daily Nation reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-fcc8ea9e1c86ea1a",
-      "title": "Ebola vaccine trial begins in DR Congo - PM News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZBLVBTdHAtV1RQOE9yTmJnX09hME43SVRvX3B4V1d0ZExvMElvYjFoRGc2WXBXdXduTjJXX3J5QnFzYUxjbDQybnZrdWdMRmxFQktVTGhOQ0d0a0xNVVZsUnlVbEVpNUtlVW5Sbks4cmdyRmY0ak9BZldDT29qLVdR?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "An Ebola vaccine trial has begun in DR Congo, PM News Nigeria reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-04bfd76cdc00b213",
-      "title": "New Vaccine Being Tested in Congo Aims to Halt Ebola's Spread - MedPage Today",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kSEFjUXdPc2Fma0lhOXFwS3FEQXZnRkt3RzBKdzdJM2l2S1dnNGd6S3JpUm1vNmptQWhsM0hkTHVUaG1Vd1RTcC0tb2VGYXR2MmN0cTRUVlkzaFlfU3FNRHpZZHVOM0NjaF9F?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — WHO DON",
-      "summary": "A new vaccine is being tested in Congo in an effort to halt the spread of Ebola, MedPage Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-0719a0f583feff9f",
-      "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people - PBS",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU1JnOHY2b3ZIb2tfeEVCNXZfRzhJbmZTWVVWNVFmYlgxQmRLLW9nc0ZUeDVGY1VJNVFKYUpOSmVKQmdZT0lDUFgzMmljeHN4aFNuTTF2MFlYeklEY180NHJ0RFdZa2Uza3JvbVZ4b202bWVab185b3p4NWNLVEpVRGIxemIyRTNpQWhQY3Vya29lOFFQOVUxVE02UFk4MWJQczBNbjViaUxmTGhZeUFONWcyMmJZazlfMS1fbUVRbXMwbDl4enFmbk5Rdy1xX2hrajNmZ09GSDJzbHZkZWhoUlN30gHiAUFVX3lxTE5TUmc4djZvdkhva194RUI1dl9HOEluZlNZVVY1UWZiWDFCZEstb2dzRlR4NUZjVUk1UUphSk5KZUpCZ1lPSUNQWDMyaWN4c3hoU25NMXYwWVh6SURjXzQ0cnREV1lrZTNrcm9tVnhvbTZtZVpvXzlveng1Y0tUSlVEYjF6YjJFM2lBaFBjdXJrb2U4UVA5VTFUTTZQWTgxYlBzME1uNWJpTGZMaFl5QU41ZzIyYllrOV8xLV9tRVFtczBsOXh6cWZuTlF3LXFfaGtqM2ZnT0ZIMnNsdmRlaGhSU3c?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A new vaccine tested in Congo aims to stop Ebola's spread, which has killed over 6,000, PBS reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

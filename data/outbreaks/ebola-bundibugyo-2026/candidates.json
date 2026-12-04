@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-03T21:44:01.056Z",
+  "lastExtracted": "2026-12-04T08:57:18.017Z",
   "candidates": [
     {
       "id": "news-16c28fe4eaba9c22",
@@ -266,48 +266,6 @@
       "sourceName": "Google News — WHO DON",
       "date": "2026-11-05",
       "extractedAt": "2026-11-07T20:24:32.833Z"
-    },
-    {
-      "id": "news-0fcfb1d38104bc3c",
-      "country": "United Kingdom",
-      "iso": "GB",
-      "flag": "🇬🇧",
-      "casesMentioned": 1,
-      "deathsMentioned": null,
-      "context": "An expert described the British Ebola case linked to the 2026 Bundibugyo outbreak in DR Congo and Uganda as concerning.",
-      "sourceTitle": "British Ebola case 'concerning, but not entirely unexpected', expert says - Sky News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVQxX0pwMHFxVzZwMDR4eC1FdF9Jc3lRSF80Tks2RVg4NDBhdHYzVFZCQzVaeWpLUDFSb3dPQ0ZxYTZXQXh3NUg3amNoLWxONGZkSU43QnVuZWdMT1hxWDhyeFZkemlEY0pSNEIxb3hkR0FOMVoyRjR2QUZHSWVOYUVTTFBPb3hxVkdyZHJZZ2VPUktuTjgyeHNCRkw?oc=5",
-      "sourceName": "Google News — Ebola death toll",
-      "date": "2026-11-04",
-      "extractedAt": "2026-11-07T08:39:24.433Z"
-    },
-    {
-      "id": "news-261caf7237b8a4bb",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": 5,
-      "deathsMentioned": null,
-      "context": "Kenya discharges five Ebola patients as response continues.",
-      "sourceTitle": "Kenya Discharges Five Ebola Patients as Response Continues - Voice of Nigeria",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNemZ3WGtBWXpJb1hMc0NuLVZZb215QjJQNmlsem1sN0RGU0dJaHNzNFJtbnFJdk9FZ0l1cTZjOW12QTgwM0hNS1EtdzhpOGRwYVJfeDVJajJyOU44NkIwTnlCVkpQNEpTNjhmQmlqVkFLSExoY2puY2Vuc1VURDYzbG5oLWI?oc=5",
-      "sourceName": "Google News — Ebola death toll",
-      "date": "2026-11-04",
-      "extractedAt": "2026-11-07T08:39:17.102Z"
-    },
-    {
-      "id": "news-6edfa467465e5370",
-      "country": "United Kingdom",
-      "iso": "GB",
-      "flag": "🇬🇧",
-      "casesMentioned": 1,
-      "deathsMentioned": null,
-      "context": "A British man infected with Ebola is to be flown back to the UK.",
-      "sourceTitle": "British man infected with Ebola to be flown back to the UK - The Irish News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0dpUDBfeE80ejJqejhNZGRBNWI1d3JvZFpQNUhTS0hMM2JoZUpiQzAzZm90aVljSXBxbDZGU1pHUGI2RkRLbkpTemhfN3VnZk8yN1ZwTzNRQjgzZ1JoU1MySTh3UnBuZWVfSUdiNDVPR2NEZUQ3LUJ1RTVZQkVuQ1hYbnVnMDZvNEZhOUZKWGtCeXRxTUw4b3ljZDdCRThMUnBacjNKeldpZ0JoNFpJSVVWWHVFWG5KQ2hkNQ?oc=5",
-      "sourceName": "Google News — Ebola death toll",
-      "date": "2026-11-04",
-      "extractedAt": "2026-11-07T08:39:17.114Z"
     }
   ],
   "checkedIds": [
@@ -1079,6 +1037,16 @@
     "news-18cd5cb99240a516",
     "news-1a972b6de56fb4af",
     "news-4280893a0c7b5f53",
-    "news-16fd2b0ab4250d21"
+    "news-16fd2b0ab4250d21",
+    "news-a4b92164a65b3c33",
+    "news-6c22600836281a50",
+    "news-dd4484f1b55ad063",
+    "news-6566d77a05305994",
+    "news-2096f39b3725929f",
+    "news-333ff1e8b5326c55",
+    "news-b353fb6020ea4811",
+    "news-b9319f3cd47c9d4f",
+    "who-e2c3f429bbd0eec7",
+    "who-a07bf51db6d283f0"
   ]
 }

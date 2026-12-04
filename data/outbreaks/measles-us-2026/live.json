@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-03T21:44:05.029Z",
+  "lastFetched": "2026-12-04T08:57:20.565Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -936,7 +936,22 @@
     "news-69ca1d1b08521148",
     "news-7b94bb2546ffa273",
     "news-3a66131656547dcc",
-    "news-27e44527d39cdc7c"
+    "news-27e44527d39cdc7c",
+    "news-29bf79dc9dc18aa0",
+    "news-ee149ed3bf562316",
+    "news-a26f65d82cf823d7",
+    "news-14931658c5e249e7",
+    "news-9e662197bc62c123",
+    "news-89aa1c4a75121e2d",
+    "news-1ca33a1441a17467",
+    "news-5ebfe7b31729ef4d",
+    "news-6e88b49c1fda3fff",
+    "news-8acc6c90808122ec",
+    "news-18318d92418f6979",
+    "news-91b62cf7baf1ccfd",
+    "news-71f3735fd7196c5d",
+    "news-4937874d145b27d8",
+    "news-1bc7d5d71e122562"
   ],
   "recentItems": [
     {
@@ -946,6 +961,16 @@
       "date": "2026-12-03",
       "source": "CIDRAP — measles",
       "summary": "The article states a broader definition of measles death is being implemented to correct differences in counting methods between federal and state officials.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-14931658c5e249e7",
+      "title": "Pennsylvania Measles Cases Rise to 1,771, With Nine Deaths Reported This Year - SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU5sbmpWbXBONnlKVzZMREVzcGlyck1jMzFIWk40MHd4ZG1sWFZuM2lrdElSNHhnSTdHVy1IcXNRVXQ3ZU1FWTJheWw5QVdXZUpjaWZLWmhVeGptTzdOa0pCVTF1ZVQzOUtCZjlaWXZ3Q1h3YmNwczNzUUNqOUszWHhvek9ydXhkNE54TzBLbU1HNzk2SEtSWno5OW01VnFHVE5iMQ?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Measles cases in Pennsylvania rose to 1,771, with nine deaths reported this year. SSBCrack reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1000,12 +1025,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-6e88b49c1fda3fff",
+      "title": "Upstate SC has first measles case since outbreak - South Carolina Daily Gazette",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUZtc2tGQ1VQZlQ5cHdqUERfX0daY1gyN1EzSWZlV3FPVENPWTBUUy1HZERDRTJBTkxnVzZqMkxOQlQwSHBzblEtdnVMT216VFlUalhOdGp4TVdFdHlaY29NWlBycjhFaVphX2t3R08zVHJKM1pwZXJfU2toQWJlU1BmWU5jNzdVNjREX0hRVGJlLWl4WDA3N2JqVQ?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The Upstate region of South Carolina has reported its first measles case since the start of the outbreak, South Carolina Daily Gazette reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-80000e2dddccdb6e",
       "title": "CDC Reports 6,039 Measles Cases as U.S. Loses Elimination Status - findarticles.com",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHc4azFUaUFaVXM1Z2p2bWVaWktqZ0Jwb0pNLTNCYW83SHVONXFTTTc2cFhLMTFSTS1OOURJX0ZMTGhReFpVdmRxa0IyWU9sd19LczBTX0JBeG41N3VadzNJWVRaTjBFUXRSeEp4UjIyUGQyWnBUcFgtaVpmcHVDR2oyVmNtYkU?oc=5",
       "date": "2026-12-03",
       "source": "Google News — US measles cases",
       "summary": "The CDC reported measles cases and the U.S. lost its elimination status, findarticles.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-8acc6c90808122ec",
+      "title": "RFK Jr. was asked about the measles outbreak in the United States and he didn't just dance around accountability, he ran away at full speed - The Poke",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVjVDTndsR3p6alllUXI4RngzYXV2VmpBLVdhX2JGUWowOGpya25VWHlJT1RKR1czbVNMNy05bWZBVU9kMk1xZWR3VHItbGxUN3U2TFpCbURZYXBUYTA0TmlaaGdtN0M2X1hKZUFSLUZNNlBZUGZScmQtTUNuamgyTDJ3NzFXS2hJd0ZKMy1XY3hzLUo3TVhlMHo3eXE2RHZyM0lzclRYMF9ES0xNck1yMXh4V0Q3VVc4R0d1OUoweEppOHNUbzVGd2Rvd1pKbXhaTG5LYnFfNjU3eC1nLUs3emdUa2pfRXhxXzFvMGtvVXNHUjhNY1pkZ3hHVnFaY25ZbEE?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — measles outbreak United States",
+      "summary": "RFK Jr. was asked about the US measles outbreak and avoided accountability, running away. The Poke reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1106,36 +1151,6 @@
       "date": "2026-12-02",
       "source": "Google News — measles outbreak United States",
       "summary": "Wisconsin reported an infant's first death from measles that was contracted in the womb, The Washington Post reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-0b877719eab623bc",
-      "title": "Baby dies of measles, marking fourth deadly case in Wisconsin this year - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZk5uREtFNTNKSjU1cUtqamhsbjlPLXlxaVFTRVdBemxvc1J0Mm5kX2RndlhFZ0FTdThXa0tmRnZ4N1JaR1FsMmZRQ2VPeERIOFNCWEEwelE4NWVwc0kwMkdNWnFuUU95QmRBQndBa0ZnRXc0eGpaTVB2Sk80QndtSk9n?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A baby died of measles, marking the fourth deadly case in Wisconsin this year, The Guardian reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-15d0fea61e4b1559",
-      "title": "1 person may have spread measles at Ohio schools, other sites in 3 counties - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd3g3TGhJRnhhanVjbGl3MDFhRDh0a2JNVm40Z1BHS2F1UVcybFdTNlUxaEVNdXlQMTJWVnVZOWcyMlFuaFcwY0x0MXk5UGRjV1FiNmZZYlJPWEJmSDFla2tfYTJWdG1nRzIydW42OFM3enFiYzFCM2lkTTlJX2QxTjhsZGxwbllWUWxPM3J0bUVHTXJXS2toOW5ET2ptYTVKU2VoSVk4RVBRaENtLUx5R29fTy16cVZPWVF5a2tkUGZsQmloNGdLTXRjeVlxTzg4dDlj?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A person may have spread measles at schools and other sites in three Ohio counties, The Columbus Dispatch reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1e325bc7129a2771",
-      "title": "Wisconsin infant dies from measles passed on during pregnancy - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0FpVk13Y2VqOTBsOUdEX3JzY0gxQzhqWW8wNnNBNDJWQmhMWmhRRi1GZlhlcWFhZFBWOWRiZ2JwTVVLTnF3MERfNC1tbzFmcVlFQ2UtTmRMbDUzR1R6d1pOVDlxcE9mYlFjOTRtT0FCOXcwSzVyb0c0alNVLXdzWmF6NUFsT0ZWWDJ2NENOTDczSXJwemFjeFFZd0Zsdw?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A Wisconsin infant died from measles passed on during pregnancy, USA Today reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

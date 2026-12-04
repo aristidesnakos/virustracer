@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-03T21:43:52.265Z",
+  "lastChecked": "2026-12-04T08:57:08.798Z",
   "snapshots": [
     {
       "date": "2026-06-02",
@@ -1908,6 +1908,19 @@
       "revisionTimestamp": "2026-12-03T17:28:03Z",
       "rawPath": "data/raw/infobox/1389428984.txt",
       "rawSha256": "647ec93fb2947422b7b81212dd11fa4f8b9cbd861e82abef75cc826b422aa0c2"
+    },
+    {
+      "date": "2026-12-04",
+      "confirmed": 12457,
+      "suspected": null,
+      "deaths": 6126,
+      "recovered": 3478,
+      "source": "Wikipedia infobox (cites INSP DRC / WHO)",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1389472975",
+      "revid": 1389472975,
+      "revisionTimestamp": "2026-12-03T22:36:26Z",
+      "rawPath": "data/raw/infobox/1389472975.txt",
+      "rawSha256": "a729993ff4020cce4a297e6434ed5b876e63868197ea604ad3f0f83c30878420"
     }
   ],
   "superseded": [
