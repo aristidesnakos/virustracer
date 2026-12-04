@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-03T21:44:14.194Z",
+  "lastRun": "2026-12-04T08:57:35.759Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3229,8 +3229,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 4,
-      "lastAttempt": "2026-12-03T21:44:14.194Z",
+      "attempts": 5,
+      "lastAttempt": "2026-12-04T08:57:35.759Z",
       "title": "Wikipedia toll snapshot 2026-12-02: 12285 confirmed, 6029 deaths",
       "publishedAt": "2026-12-01T21:49:20Z",
       "source": "Wikipedia",
@@ -3242,10 +3242,23 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 1,
-      "lastAttempt": "2026-12-03T21:44:14.194Z",
+      "attempts": 2,
+      "lastAttempt": "2026-12-04T08:57:35.759Z",
       "title": "Wikipedia toll snapshot 2026-12-03: 12397 confirmed, 6086 deaths",
       "publishedAt": "2026-12-03T17:28:03Z",
+      "source": "Wikipedia",
+      "kind": "toll",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://en.wikipedia.org/w/index.php?oldid=1389472975": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-04T08:57:35.759Z",
+      "title": "Wikipedia toll snapshot 2026-12-04: 12457 confirmed, 6126 deaths",
+      "publishedAt": "2026-12-03T22:36:26Z",
       "source": "Wikipedia",
       "kind": "toll",
       "outbreak": "ebola-bundibugyo-2026",
@@ -3580,8 +3593,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 1,
-      "lastAttempt": "2026-12-03T21:44:14.194Z",
+      "attempts": 2,
+      "lastAttempt": "2026-12-04T08:57:35.759Z",
       "title": "EODY weekly West Nile virus report snapshot 2026-12-03: 465 confirmed, 60 deaths",
       "publishedAt": "2026-12-03",
       "source": "EODY weekly West Nile virus report",
@@ -8568,6 +8581,19 @@
       "outbreak": "west-nile-greece-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records - DW.com",
+      "publishedAt": "2026-12-03",
+      "source": "Google News — WHO DON",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE90WUU2emxZYlN6ZlFhc0xaZXloVmpyS2FxaDRwQzItWmpjSFZwMExCQ09jUUVUQlc0QkYzd3RCOFRlZndyMG81aXZneC1XRE5WNHI0ei1VQkhkeFBVZGE2bTVmcWlKZ0dGLXUwZEtheDZ6Sm5r?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -9959,6 +9985,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVjVDTndsR3p6alllUXI4RngzYXV2VmpBLVdhX2JGUWowOGpya25VWHlJT1RKR1czbVNMNy05bWZBVU9kMk1xZWR3VHItbGxUN3U2TFpCbURZYXBUYTA0TmlaaGdtN0M2X1hKZUFSLUZNNlBZUGZScmQtTUNuamgyTDJ3NzFXS2hJd0ZKMy1XY3hzLUo3TVhlMHo3eXE2RHZyM0lzclRYMF9ES0xNck1yMXh4V0Q3VVc4R0d1OUoweEppOHNUbzVGd2Rvd1pKbXhaTG5LYnFfNjU3eC1nLUs3emdUa2pfRXhxXzFvMGtvVXNHUjhNY1pkZ3hHVnFaY25ZbEE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "RFK Jr. was asked about the measles outbreak in the United States and he didn't just dance around accountability, he ran away at full speed - The Poke",
+      "publishedAt": "2026-12-03",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRUt3dklNYURBOV8wNmR4T0k4a212MWlveE9uMUxtRFlEdzlaZ3RaUlNSVkF5ODNtaTUxbVY2SUFibHlwU3pqS2hBTGpRZjRqc1k2YmFDOEx6dm9HRFVfT1FGMEN1VTBoLUQ3YlY4eV9HZ2I0UkhCRWw0aHNsU1RjdnJLZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -10126,6 +10165,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola outbreak update as of December 1 - Outbreak News Today",
+      "publishedAt": "2026-12-03",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMi1lSW1KVGQ1eTA5WWZFZUdMZVBWdTIzTTlmM2pJVFpQUWJka1BzcHBvMkpBZjh0ai1sQS0ycEJqYUpRLVFyQWx5VWROb2NXR19ZaTJfU2ItTWljOVM4eDE5Xzdub3JDTWtfZGtJc2JRTllac3lCTU1TYzNuRGduSUJ4Zw?oc=5": {
@@ -14431,6 +14483,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUZtc2tGQ1VQZlQ5cHdqUERfX0daY1gyN1EzSWZlV3FPVENPWTBUUy1HZERDRTJBTkxnVzZqMkxOQlQwSHBzblEtdnVMT216VFlUalhOdGp4TVdFdHlaY29NWlBycjhFaVphX2t3R08zVHJKM1pwZXJfU2toQWJlU1BmWU5jNzdVNjREX0hRVGJlLWl4WDA3N2JqVQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Upstate SC has first measles case since outbreak - South Carolina Daily Gazette",
+      "publishedAt": "2026-12-03",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWlTQ1V3UkZTbXdFU2N0ejh4ejdyYnFrQ05ZN25PRGh1SXhGYS1EZ09kaklhVlhHY0l6clZ6TFgxc0tSZU1vcXphR2xaMDl2NHI4UTFpWU1XV1Jyb3Fnc2pGYTh0Vkd1UDZxUzhwSk9WRjZySlRESkR4MWF1MEo4aTc2eGxwRWF6SmQ4ZzFWWUQ2U0NrWHBTY1NmZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -16888,6 +16953,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU5sbmpWbXBONnlKVzZMREVzcGlyck1jMzFIWk40MHd4ZG1sWFZuM2lrdElSNHhnSTdHVy1IcXNRVXQ3ZU1FWTJheWw5QVdXZUpjaWZLWmhVeGptTzdOa0pCVTF1ZVQzOUtCZjlaWXZ3Q1h3YmNwczNzUUNqOUszWHhvek9ydXhkNE54TzBLbU1HNzk2SEtSWno5OW01VnFHVE5iMQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania Measles Cases Rise to 1,771, With Nine Deaths Reported This Year - SSBCrack",
+      "publishedAt": "2026-12-03",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXltUUpnZG1ZMFcwSUZNMnB5WE1UZ1VaRkpWRFYwTVo4ZU1tTjAxZEhXWmFzc3ZlLXQ1d2l4RWxwQngzYndIa3FHSnFRWUp2b0ZkRXU4eS1Hc2wxTmFMOG9RakNnemJKZEt6RDh0SFF3NWhMaUR0dXBJLVRGdF9xdVdnSzl2NUtwZTlzWnZaN2pkQUl5c184X3d3TXhVbEdwWGo4eg?oc=5": {
       "archivedUrl": "https://web.archive.org/web/20261117084907/https://bioengineer.org/herbal-formulation-protects-dopaminergic-neurons-in-animal-models-of-parkinsons-disease/autoload/?exclude=[570875,570871,570867,570863,570859]&lang=en_US",
       "archivedAt": "2026-11-17T08:49:07Z",
@@ -17529,8 +17607,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 1,
-      "lastAttempt": "2026-12-03T21:44:14.194Z",
+      "attempts": 2,
+      "lastAttempt": "2026-12-04T08:57:35.759Z",
       "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet? - Al Jazeera",
       "publishedAt": "2026-12-03",
       "source": "Google News — Bundibugyo outbreak",
@@ -18314,6 +18392,19 @@
       "title": "Delayed international support has hampered efforts to contain and treat Ebola in the DRC - The Star, Kenya",
       "publishedAt": "2026-11-06",
       "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTy0ybWVpRF8yLWFabG1Vejd2c2hXMEF6TEoxa1ZTOUlTN3JHUGJaQnpJT0VXbkduOTZFZmgzYzcwRi1ueUhPWGJpSW5pUjlBa1RYSS1RVV9XRXRpSk9zdmxjWDcxSzR3ZDJRNDJ0Q01US0h1MUxIblBDMWlYRGMwbmYxNVZRakFMOUdiSkhhMjhmZjAxbzJUQ1RuZkl0NHVqckJqbnN6Y3h6ZGdH0gGsAUFVX3lxTE1WME9zTEFnNnk3TktHUWNaS19NcTY0VHVPRXd6NFgtQ2V2QUJpNjA3UDhGTW1wRHdheFpRcndZRmJyVnVfTmxoSVZWMDJCWnVFSVZGQ1BEaVhHNGdqcHMxdkE1WUtKSmlzbnZ4WTM3MHh0a0x2LWdfQjRQNm1oa1VsRmY3MXBiVm1QdFpzdGlrbXlvb0dyUExIZnlOVFVtb2xTckQxVXdMVlFlQlg?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-04T08:57:35.759Z",
+      "title": "Ebola death toll in DR Congo rises to 6,162 as confirmed cases exceed 12,000 - Qazinform",
+      "publishedAt": "2026-12-04",
+      "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
@@ -23085,11 +23176,11 @@
       "resolvedUrl": null
     },
     "https://www.cidrap.umn.edu/measles/quick-takes-definition-measles-death-plan-re-earn-us-measles-elimination-carb-x-award": {
-      "archivedUrl": null,
-      "archivedAt": null,
-      "status": "failed",
-      "attempts": 1,
-      "lastAttempt": "2026-12-03T21:44:14.194Z",
+      "archivedUrl": "https://web.archive.org/web/20261203214459/https://www.cidrap.umn.edu/measles/quick-takes-definition-measles-death-plan-re-earn-us-measles-elimination-carb-x-award",
+      "archivedAt": "2026-12-03T21:44:59Z",
+      "status": "archived",
+      "attempts": 2,
+      "lastAttempt": "2026-12-04T08:57:35.759Z",
       "title": "Quick takes: Definition of measles death, plan to re-earn US measles elimination, CARB-X award for diarrhea drug",
       "publishedAt": "2026-12-03",
       "source": "CIDRAP — measles",
