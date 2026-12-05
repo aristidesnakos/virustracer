@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-04T20:41:21.605Z",
+  "lastRun": "2026-12-05T08:42:48.773Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3593,8 +3593,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 3,
-      "lastAttempt": "2026-12-04T20:41:21.605Z",
+      "attempts": 4,
+      "lastAttempt": "2026-12-05T08:42:48.773Z",
       "title": "EODY weekly West Nile virus report snapshot 2026-12-03: 465 confirmed, 60 deaths",
       "publishedAt": "2026-12-03",
       "source": "EODY weekly West Nile virus report",
@@ -7307,6 +7307,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbGo3cFJsRm0yWXhqMFU5UHlEWFdtdHBfUnNxaThEZmp5V1JjOGppelFFZHFJU0dNLTVaZnFoMm1ubTR5SWZHb0F1RDdmOWRKazN5aUVsaksyQ0RMUXc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-05T08:42:48.773Z",
+      "title": "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting - Centers for Disease Control and Prevention | CDC (.gov)",
+      "publishedAt": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYVll6TUtCYXVTNUh3QzRPTEI0cWRBMGJodDdmZkZRRGpYdzNNN0RYVjVzX1BrVGUteUxIdFdLNFYxTFl1OF9tX0JUVjNGLXJyU3Vaa3k3X1BzcjV2bXfSAWNBVV95cUxQVnlMSjc4NGhPRWJYbWhnV2MyTk42QkxZdTdNN0ZEeExnWnlQU2FfcEU0SDVwblNLdkFmclZFTWIyMzRpU2FpWlNTb3FkWkVlY0RBV1Y5d3VqN3lqV0xQN0h0dUE?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8828,6 +8841,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sU2dtRlVfUF9SSTgtdlNKZFhIeE0zT1dfV2tVQU1Md2tWVzI5dHRNZU91SFAtMWtjTy1Wczk3U04yZ0Qwa2ZnWlpoSDc0X1Nfc0lCNnZ6SlhaN081R0xzbzVMV1FIaFdPdHdZWHdaVDBQYlBWUnc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC unveils five-point plan for measles elimination status - LiveNOW from FOX",
+      "publishedAt": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWSzVyZHgxOG16NGU3a2o1NUpOMVhsVnV0LXh3aWJFZ3ZQN0dwVW03aGRWMjFEYW05OHFMLXczRmlEc2MwMlRSUWJ2UENrYm81bTFqV1JPSS1uRWVURW5zc0dKYWNhWjJxTk91czNsOUFmRzZubnc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -10048,6 +10074,19 @@
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUZ6aWQ1WmJOTUllODlDR2pHM3FPSXI4SGtXSnpLdW54SHVRM1p3WWxSOXJFcWEtTlcxOEh2ZktuVW8tWGZNNnJINWJJUmJjNDhONWVZOTMycmQzbk5Fdm9TOXlCUS1ESTZKRXFpWFlfLWNadU10OUJNa0lnVmpnVTl3?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "St. Croix County reports its first two measles cases of 2026 as Wisconsin outbreak reaches 1,141 cases - Medical Daily",
+      "publishedAt": "2026-12-05",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZBLVBTdHAtV1RQOE9yTmJnX09hME43SVRvX3B4V1d0ZExvMElvYjFoRGc2WXBXdXduTjJXX3J5QnFzYUxjbDQybnZrdWdMRmxFQktVTGhOQ0d0a0xNVVZsUnlVbEVpNUtlVW5Sbks4cmdyRmY0ak9BZldDT29qLVdR?oc=5": {
@@ -11634,6 +11673,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjRsR3Y0TlNwZ1oxZXp1Mi1tdjI0N3FrQlJpcnktNTNENHNnOFVDLWkwUkpoYUpZQTRfUVk0azlFTi02S3J2VEYwLWZOOElQbVB1X095aGt4T3ZoeFZGdW1oX1M1VnZBNlQwX09JbGxGM0NJZi0yS3Z1eEQ1WVZmZ1g0Z3F1empfUlZF0gGQAUFVX3lxTE14dDJaZmVNUHRnMUpwUHR1T2JyZWItNFVFZm81RjRDSGhXUmtBdTZDd2hpRjAzeklLNUx5VDRDek0zWkZSenVpUG5yODVZUmdVd1lEcjJMenhaaTY2WE40NWM3bkNET0czd1RjYnhqSmR3TWxDSk01OTcwdTIySV8xRnFfQ2FlbXdFeXhwTGhoSA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-05T08:42:48.773Z",
+      "title": "Second unvaccinated child dies amid New York measles outbreak - upi",
+      "publishedAt": "2026-12-05",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVk1mWGpqTXI1OFVURlJiUGltQl9jb0VoQUcwcTdxbnB6eGxpbHp2emRzWEZPaHNDYkUtaml3Y29sNzhEdXllcm1wRzdyeXdEaUxzeklyc2I2ZnlwYXdkVzdWSUEyU1FtY1VrQmtCbUM2Y0tfU1Rkb01UV3ZVVngyUHNkc2toOTZuemJB?oc=5": {
@@ -15159,6 +15211,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVd3aWN2SDJUMVR1TFRveDJ3YkNiMUJiZW5qaW1ZOFVZdUJMbF96YXFwVEtGcU1EOFdScF8yaG9EZUtJSzh6S3RzVWUtd1hENkV5cW1HcDRPVEU5anFFTko0OFA5QzgxRmR6bXdYSHlJdVFEdTNsYklGVnBiWEVBa1B2NGhaWnl1eDFmOURCZXRwTTl5UGQ2OHZVRTlyUQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC issues first measles health alert in more than a year - NBC News",
+      "publishedAt": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFZrQ3J0T2VobEM5M3VSQ1A0OGhYMkxTYmgzc18zejlVdk1GMndmemVlalBpaEpFcXg2ODJhcDN0NXBLUzN6WWN3LWgzbGo0bE9qc0J1ak4ydlAtdkUtTUJQOVU1bW0zT2lEcld2YVFVTDR1NHoxLXlKbl9LQktJN3dpNEVGeTVEVDBIalJXbUdGb0pGeko3WklVSEVWZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15846,6 +15911,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnRXeUQyckdjQzRNeU84Z21yVWFGU2JpZ2x0RHotVjU3WTBld01XMHJoemR3a0k1TFA5ZzREY2J5R3NoOW1XQlVQV2NXNjJNVUhycTFHZmZrcXBiU2Z1NnU3d3htNFZWbUxNU2pucGJYbkRsX3FzQlFfRkE0Z0d6RkxOVXpvMF9EMDN5RG9RTHdMMFdBdTRaT3N2c19CMkNT?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Second child dies of congenital measles in the U.S. - NBC News",
+      "publishedAt": "2026-12-04",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbk85blU1RlZScEJUUTNZdnNfNUNLY0RGdlJYak9PRjZhZXluYk5RU1NPdEhnS3NMUWJTNHhMOFlIWWYyVVhNOWlycG5kR2RrNDdrUXdkTzNFMmxyQnBfQXRxam41eVA1WXZZMkxRRHo3ejBYczVMdG1Ib3dHZWwtQndtdl9IUG9ndS1TMmxqOWFVNm1icG10RVliaWI1WHhz?oc=5": {
@@ -20658,6 +20736,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEV4QmNaWmI4d2hLMHpUYVhTbk12UEtjbjRqSHZFTVIxcWFXb1BtUlFwdjU5ZklUTk1MR3lBeDV1dVdELTNRVXc1MTczdE51c3RBblQzR0pjb2xTYkplNXpkMFVTQ1lnWFNlNFhFUDJMZVFhNXphOGFmYWoxWDVvc2lwUFg1aThzZ2llSDVGMGZBeFgycGR1WC03azlCOGhXWkRhWkZfUTFaVms4Q2FlZlF0QXB3RlU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Cases of measles in pregnancy rise as CDC remains silent on the growing threat - NBC News",
+      "publishedAt": "2026-12-04",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWjJwV210TzhGY1JacTl6cENTalluZXdVSUR5NEc4cEFhMWdGX1ZZeW1Cc0x3d0UxQ2FVR3NvcG5PZzgtX2d2YlNRaWRoTVMtbmJ4UFJzRUVONEs4TW42dkYtaVAxUjR5NDVYQVhZR0Rfek5SeGN1bEM4WjZHMkJGNG15Nlo5WG1uNi1kWjNOdXRnN1hGejJqbGVaZGJQZmdFNzlnNGtGOUh6QVFsd0prVEdlaUFkRzg?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -21046,6 +21137,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkpDUTE2Uk5WLWRvNVpYTUphSTVkX0RJa1I1b0JrZ3JqZVcxV3pnN3ZoeEcySnMyV0NsVXUwV3g5V3hPdXpTSUhqUjJPMW5XOWJ6cEVHdF92dmxvMFFJSTc4VVpTUkI3RUdhZEV1cERGWXlWZ3J3TFAwQjJMVzd3SWRnc1NKQVVvOERVb295YVJ6dXk3QjFzd3VDamlJZ294VTlNTkhhR0pBa3BiSDN0QzJQQ09ka2FHTzdR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles outbreak in Pennsylvania continues as cases approach 7,000 nationwide - EIN News",
+      "publishedAt": "2026-12-05",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWdhNk9RUkU3a3hmVjBjbFRJOC1FTWJGWTZxcTlVSERpOHRxS0FOY2d0YXduTmI2NVBZUWZQN2piUXU4NEhIQk0xQ0dyR2tkT2V1UkIyZmpRUWlLdk5pQlphMEVFZG5qLXk4U3FMcGZ6eHlDaEtkNVJ4VzhUbXRlS1kzREtuNGxoaGhURGJnX0xacWdJck9UQWQydzNwRWJsbjVSU19JNnlHdEN0N3JaNU04Vmx0LTIybWg40gG3AUFVX3lxTE5EWDE2ZThFd0tMV2VjcTg5VHV3dldydzVPXzdDQ3FOYWlPbHVabUR6b3ZUMVpaQjVybWIzbFc0TGU5NDVDaGFRN3Njd2hsWHMwWk41VFlkUWU4aWVZR3FyTlkwY0pZMjB5VVZ3RGZHR0lxLUdyOXI3QTBNOVBqVGtKcFBIMUllU0JORGlsRDFfWFNydnVrUGhGVVlsUWtiVEVJRFNDcEV4YzFqVVNaWGdEQm80RjN1NA?oc=5": {
@@ -21516,6 +21620,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVFCaGxxRnN3dmZKYWRGcUYyTVRIUzVEQkF5UjkzTEdjd1FnZjlSbmpqTkhpVXptWmI3em42RWhwYTFjSk1Mc0YtUDhGbVNDYjBqbVE5eEhsUm82eDVpSGN0ZU9KdFhaUGpWV2NPY1p5UmJCb2JZZ2kzOTc1eE1aNWZoRThPdkJYZFJidG54cnVLM2hxNllIdDFLZHVUbmJ3YURKd2JEYmhoT211TFd4UnlhRkZmbV94SGNmYjdR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-05T08:42:48.773Z",
+      "title": "US Measles Cases Surge in Early 2026, Exceeding 2025 Totals - Ratopati",
+      "publishedAt": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPczNic0t1b2h6Q19HMWM2ckNkeEgtTnZwMjRaM2FvNXpIenl1TU1yeU85SmhfOW1RbjVhZmhxQmZTQXpRNGlBOGhsY25iaThjODBVbTRlZERMLUxCNzBKZFFldk1ocHpPZThxQ3NCYXV4TlNHa0paQVVfOWduU1plWngxQ0tuNEc4My1LNjVOaFYwRkx6Zi1JYnpQYW9QNS1rbXVnZnE2bTl0MV9TT21nSzBhUHU4UTB3NlowUTVR?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -21694,6 +21811,19 @@
       "title": "Anti-vaccine Sentiment Grows Among Amish Community in Pennsylvania as Measles Outbreaks Resurge - SSBCrack",
       "publishedAt": "2026-11-10",
       "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTVuOHhQRGxPMEIwS0gtQ09lUC1Vd2QtU2FaejJmcDZxWFp3N3ZlSlFBLXU1Q0FpM0MxUDRZV25rQ01jUWpYX19oTlgtTjN5NWphOTU1bWhyVEpOUXJEQk9MaUk4YVhmV2dOZjBQVE00X3dEcWFZc05fRGxrZXVKOWR5NkJmZk1fMEp1bnU5X3VER2FuQnlwMjB2OXZsTWxmRHpSTU04SENfTTR1Q3NCZXhnWjI2OUFMbFpPb2hzUQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Second New York Child Dies Of Measles As 2026 Outbreaks Continue - Forbes",
+      "publishedAt": "2026-12-04",
+      "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
