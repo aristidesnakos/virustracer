@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-05T08:42:40.904Z",
+  "lastFetched": "2026-12-05T20:39:58.381Z",
   "processedIds": [
     "news-f0329f3660c7ceac",
     "news-35d1ef0b2ff89563",
@@ -982,9 +982,61 @@
     "news-61059cede4a4c874",
     "news-85b4b9a81b103b59",
     "news-e3330c0b6aed8bfd",
-    "news-ff8068147c67fff8"
+    "news-ff8068147c67fff8",
+    "news-f03231e6cd8db711",
+    "news-04b3aeab044485db",
+    "news-b9cba63d4a07e1f9",
+    "news-c9a580e87d3c93f9",
+    "news-82a1f76be24b80ff",
+    "news-291d031455d1eeb5",
+    "news-66b4831475b43afb",
+    "news-78069dfe2fbb0d7b",
+    "news-daf6e5b6f0edffc2",
+    "news-e4de9673d40278d0",
+    "news-5606f334ab50f984",
+    "news-bc6818caeccfc78b"
   ],
   "recentItems": [
+    {
+      "id": "news-04b3aeab044485db",
+      "title": "CDC issues long-awaited measles alert as outbreaks widen - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmFDVF8yU3Uyakh0OTZzbTBBdVFmbjdDYjl2Y180YVNIWnJTTVFuVVdQbE1DVnFhWkpXQTZMT1gwQ2Jya2JqV3FBN0Z4bVdEYjFBZGQwbjVhanVUS0dIdDR2U1ZWeVJvdy1RS3NpNU1sRUJiSkNIT3duZmpKQmhlTnhOejBwLXBSVUljV3hQRHEyX2ZZdkVJWEhleXlvVmtOck5wdzhR?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC issued a long-awaited measles alert as outbreaks widened. The Washington Post reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-291d031455d1eeb5",
+      "title": "CDC HAN #00534: 0053: Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting - Avian Flu Diary",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVRGbzdxMW1hRzBYZDlQRHdDM1RDc1pvM01Hdk9CLVVCWHlLbU5zbDgzaDBabnBZemtITDlDTFNMTDRPdDA1Mno3UWh5UDZiLWhzS19EOThybHREbTRyVGE5elhZSEx5NXRPZVJlcWk0OXlfTGdWdHZwblowTS1CVVpvQjU?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC issued guidance on preventing, identifying, and reporting ongoing measles transmission in the United States. Avian Flu Diary reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-66b4831475b43afb",
+      "title": "CDC Issues Measles Alert as Cases Rise Across the US - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1faXJGTHVLT2hVWTVPSGpZdjIzaXRrTGRwMDBrTDdCbV9kT3RSLVc2Vk1DQllkTUpydms3eDRBQ2NuN3o0OV9sdklhcFdlQkVYMmpfYzNXekh3U3N0dmtBRXF3?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC issued a measles alert as cases rose across the US, cwibc.co.id reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-78069dfe2fbb0d7b",
+      "title": "US CDC issues warning as measles cases near 7,000 — The Hill - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamFfYk5aYV9INk9qREUtdkY5dVlDTFZoNzg1Nl9HTFNtLUFhRUNkRnZ4cVhwV0h5dUw3Z3dlSkxqRWV5Z3BDemN1NDlfLXhWZU9IQW52cDV5SEdWWGdwRFUwR3RqTFV2YUhMTjhtTHU1LXNSSUJjV3lhdUtFdTRkV0tIU3d1dVQ5ZmZCRTJLQjdzLWlMcHVwbXFrUEQxSmVkY0ZNc1lGR3pHSTZVdk1RUTZXTVUxOHB3M25RLWJFV19qUzA?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "summary": "The US CDC issued a warning as measles cases approached 7,000. UA.NEWS reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-793f07b297a54d1a",
       "title": "Second unvaccinated child dies amid New York measles outbreak - upi",
@@ -992,6 +1044,16 @@
       "date": "2026-12-05",
       "source": "Google News — measles outbreak United States",
       "summary": "A second unvaccinated child died during the New York measles outbreak, upi reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-82a1f76be24b80ff",
+      "title": "Number of measles cases has increased in the United States: the CDC issued a warning for the first time in a year - Українські Національні Новини (УНН)",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS09HblJtekFNUENTTWtNY244T0NDNmoxdTM0SDhydEpic0o4cDVXUG9HTlhpSHJSblJTUjFHbjFKWjBlWjRiRS1vNXBJYVc0dUtzUXBZckRlaUd6YVJCWnhkcmY1LVBTXy1rT0Viem95bFZhWjVfYTBGY28zV0ZCNi1QaERMMHVtbUFwTzF2ODc1NzNVT1ZySjdLODhpbHRPZ3B3bzBVdTJ3dTMya21qNWdGSVNMLVE2c3d4ZU40VmdQbnE0MTJWRExrS0lMeENWWjV4bTdR0gHUAUFVX3lxTE9jcVg4SnZ5VzdteUFEZjR6UkJjNzhONUtGS2pYZUpvRnBVVlN5OTlOc3QtcWF0d2xLQm9aaDBQX1JGa204WnY2XzBPemVVSGJPcEJ1VEZmbE4tNFNWbjdwcXdqWWJqTEJ6THBVUHpnMzFNR1V3Y3hrT2FqNzVDOThFWnZreUR6SnNDZ2UxRlB1Skl3UmVJalIxUF9YTng4V0kxYVBEM1B1WUJvNGpOcGRwNU15QlZZU19wZmFkcXpDUmRldWFtenRFWEg3YlBucWhpMXFt?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC issued a warning for the first time in a year after measles cases increased in the United States. Українські Національні Новини (УНН) reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1006,6 +1068,26 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-b9cba63d4a07e1f9",
+      "title": "CDC releases measles alert as cases climb - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWk9HUHJ0b3ljOXQ3cVhicGNwbkF5T3lDSWhIV3E1cXRvRmdDeWFsRElGR0Z2aFIxNUdCMXNaNGxCNDRmcFc4YVBOdmlYTl9zQnVfZ1QzLUp0bFR5bTRVYlZHazljVklVWmFocWhnVEpXQS1yUl9BM0VxcjZWMk5jVENqYnJFZW9yS2fSAY8BQVVfeXFMTTNYb0MtdndJc0dPR0J3RmFFbzA1a3hmdENQb1NEcmF6S3FHQlp4WjZkZmRSSTNTN2FMNWFSMm9kY1AyOVRFbDNIYnZTeG9jVks2UEpxRFctMkV3UVBBcGE2emtvMDZjdzFGaV9PSmpEOWVpMjNJeml4RTZ2OUtRMldiQ0pZbGVkVjYtbmI0WFk?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC released a measles alert as cases increased. The Hill reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-bc6818caeccfc78b",
+      "title": "New York Reports Second Measles-Related Death in 2026 - Voice of Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzNSbXJwU1h5UDYxckRDbmw3V2xyRk9mbnZseHozRUEwUVhWUThlZHBmSjlHWWJyRjNlSVk4T0hVaWNCOS1fSHRXSWprVWdhWHFKTnhmMVp6cGNYOElXNjZMY2RjaUczQVpMSEtIVU5nWXRXZlVSOHpKaklJcE5BSXJkZw?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — measles outbreak United States",
+      "summary": "New York reported a second measles-related death in 2026. Voice of Healthcare reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-d4a32eb26aef3c68",
       "title": "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbGo3cFJsRm0yWXhqMFU5UHlEWFdtdHBfUnNxaThEZmp5V1JjOGppelFFZHFJU0dNLTVaZnFoMm1ubTR5SWZHb0F1RDdmOWRKazN5aUVsaksyQ0RMUXc?oc=5",
@@ -1016,12 +1098,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-daf6e5b6f0edffc2",
+      "title": "Do adults need another measles shot? What the CDC's new measles alert says - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbEVWZFdocmMzbENLa0Rkb0dBMUUxS2ZJRnFLb3Z6UnowcGJaanViTVpqY2oxOEdhNm9KQkVsLVEyNHJqZkROZnk2bkdsN3BRSHlnNWpnQ2pxbmxYR1lZelNzblZpbkRGMzhSM05oMzVXeVNEejRYNlZsdnJabjA5T2xlbHdrSzRnUTdvTmF5SGt0MC02ZEJzQWhpU25ZTHJXVVJsSzlYVQ?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC's new measles alert addresses whether adults need another measles shot, Nacionale reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-dba54bc2911e5e59",
       "title": "Measles outbreak in Pennsylvania continues as cases approach 7,000 nationwide - EIN News",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkpDUTE2Uk5WLWRvNVpYTUphSTVkX0RJa1I1b0JrZ3JqZVcxV3pnN3ZoeEcySnMyV0NsVXUwV3g5V3hPdXpTSUhqUjJPMW5XOWJ6cEVHdF92dmxvMFFJSTc4VVpTUkI3RUdhZEV1cERGWXlWZ3J3TFAwQjJMVzd3SWRnc1NKQVVvOERVb295YVJ6dXk3QjFzd3VDamlJZ294VTlNTkhhR0pBa3BiSDN0QzJQQ09ka2FHTzdR?oc=5",
       "date": "2026-12-05",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "A measles outbreak in Pennsylvania continues as cases across the United States approach 7,000. EIN News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e4de9673d40278d0",
+      "title": "U.S. reports nearly 7,000 measles cases in 2026 - myRepublica",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVQ2SnNHUVp3SzFWaG1PanAyZHJKZXZMOU5NbmJhSHo5N284X3FpTUQ4bHVuengzRWUxVXE4dkdISVJYN2FESzhTRXZXQWtXOG1hc1BESldBLTh0YW5jUlAtRFlkbFI5VWo0a0pfTkxNVmNsUTc5ZGwwN1kwNEJiVXdGWUxUeVloNGpOanIweEk0cWJobVlNQUFCX3ZOTkRD?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — US measles cases",
+      "summary": "The United States reported nearly 7,000 measles cases in 2026, myRepublica reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1086,102 +1188,12 @@
       "summaryVersion": 2
     },
     {
-      "id": "news-61059cede4a4c874",
-      "title": "Second child dies of congenital measles in the U.S. - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnRXeUQyckdjQzRNeU84Z21yVWFGU2JpZ2x0RHotVjU3WTBld01XMHJoemR3a0k1TFA5ZzREY2J5R3NoOW1XQlVQV2NXNjJNVUhycTFHZmZrcXBiU2Z1NnU3d3htNFZWbUxNU2pucGJYbkRsX3FzQlFfRkE0Z0d6RkxOVXpvMF9EMDN5RG9RTHdMMFdBdTRaT3N2c19CMkNT?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A second child in the U.S. has died from congenital measles, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7007b36cbc86a5fd",
-      "title": "RFK Jr. Is Blaming The United States’ Skyrocketing Measles Cases On… You’ll Never Guess Who - BuzzFeed",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbU9xV21CZ0J6Y1BHMGNidk5xTFE0dk1wbkxBVDlfRXBMQ1FIQ3BXdGFob1paU0Mxb0NJV3lyN3JPXzhCUjN0M3dpaXBOR190RFhIekVGYjdhaTBPdG5fVDloeE1OUTFXNm0waFlvejZGTWpRUWQ3VW9xcjVTY2ozU1YtSjR2Mzdo?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — measles outbreak United States",
-      "summary": "RFK Jr. is blaming the United States’ skyrocketing measles cases on an unspecified target. BuzzFeed reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-85b4b9a81b103b59",
-      "title": "Second New York Child Dies Of Measles As 2026 Outbreaks Continue - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTVuOHhQRGxPMEIwS0gtQ09lUC1Vd2QtU2FaejJmcDZxWFp3N3ZlSlFBLXU1Q0FpM0MxUDRZV25rQ01jUWpYX19oTlgtTjN5NWphOTU1bWhyVEpOUXJEQk9MaUk4YVhmV2dOZjBQVE00X3dEcWFZc05fRGxrZXVKOWR5NkJmZk1fMEp1bnU5X3VER2FuQnlwMjB2OXZsTWxmRHpSTU04SENfTTR1Q3NCZXhnWjI2OUFMbFpPb2hzUQ?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A second child in New York died of measles as outbreaks continue in 2026, Forbes reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-876767aa0f93081f",
-      "title": "Measles cases closing in on 7,000 nationwide, CDC says - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13UGV5anNFeXhjMU05ck42OVVtdXJWcHlzUjM0T2FjMS1kcVRTbGVmeGlJV0FHTzJKQkYwSnljZGl1b056dnF5OC1JT3VSRXFuNlEzVXlqNFczdXNLdm9z0gFcQVVfeXFMTk9JaktBTmp3RF9tcUtlQlQwVFBGMjBKQm5yNlNJemhHeTZxV0k1V3g4MjZZQ3hrTWg4bWVjUkF2RG9yazhsS251SWU5MlNSVjZBaUd1NlVhWU1TN3c?oc=5",
+      "id": "news-5606f334ab50f984",
+      "title": "U.S. measles cases near 7,000 as New York reports a second death - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemQwSVpzV28yZ0hfcjFpdkNHVDNkNXExNWcxQ1M5elBqUzdvci13UTJzNWVWeW9BQVhkUW44bFQ3M0Q4V1doa0tsemdUR0JCV1ZyUVdydThBbGNjcXFGS0V1RUxTMm5aX2NsTS11SV9COWN3bmMxU1JBU1dMc29wUElBQ0xFbnh1MnNrY29DSXZaQ1QxekNZTTl3VHVpZDlXeU5xSnpCR2xCQQ?oc=5",
       "date": "2026-12-04",
       "source": "Google News — US measles cases",
-      "summary": "Measles cases are approaching 7,000 nationwide, the CDC says. Modern Ghana reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-87df5272004ed489",
-      "title": "US faces yearslong effort to regain measles elimination status, CDC says - Scripps News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0liRlRaYmliUWRrd2hhQmJETENRU2Ztc2lNb2VZSUppWS1mY0xSMGhTbWxub3ROYmdrSUxtb0NaQVJXWUVCRWJBV0FUX1JUSTZia0FDa19wR0J3RDlVMG1SVWdDZU82Sm0yWUlPOXIyQlA1YWlDVjY2TnNMMUw4dU1heEl5Unk4ck83aVlsVDNFRVNLakRZS0l2OWZhMjZYdTdhTTlkWl90QQ?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC says the US faces a yearslong effort to regain measles elimination status. Scripps News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-921db3deecf15953",
-      "title": "CDC unveils five-point plan for measles elimination status - LiveNOW from FOX",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sU2dtRlVfUF9SSTgtdlNKZFhIeE0zT1dfV2tVQU1Md2tWVzI5dHRNZU91SFAtMWtjTy1Wczk3U04yZ0Qwa2ZnWlpoSDc0X1Nfc0lCNnZ6SlhaN081R0xzbzVMV1FIaFdPdHdZWHdaVDBQYlBWUnc?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC unveiled a five-point plan for measles elimination status. LiveNOW from FOX reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9888a0188c1fc350",
-      "title": "CDC issues first measles health alert in more than a year - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVd3aWN2SDJUMVR1TFRveDJ3YkNiMUJiZW5qaW1ZOFVZdUJMbF96YXFwVEtGcU1EOFdScF8yaG9EZUtJSzh6S3RzVWUtd1hENkV5cW1HcDRPVEU5anFFTko0OFA5QzgxRmR6bXdYSHlJdVFEdTNsYklGVnBiWEVBa1B2NGhaWnl1eDFmOURCZXRwTTl5UGQ2OHZVRTlyUQ?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC issued its first measles health alert in over a year, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-98aecbbe4c2b5b73",
-      "title": "A Second Child in New York Dies After Contracting Measles - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KZm94WEJJX2hhWGJtOWhnUjgwa0xHLUhCYzdSSFVmR0ZTM0lveE54N2RxakpGX013TEZ1ZjR1b21rb1dBUVF1aWQwUjN1SzJWanVaRk4zN3RzN3VWczk4d2NWT21IRk16OFpSU3c3NXA4VHM?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A second child in New York has died after contracting measles, The New York Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a0469a1daa74fa82",
-      "title": "Cases of measles in pregnancy rise as CDC remains silent on the growing threat - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEV4QmNaWmI4d2hLMHpUYVhTbk12UEtjbjRqSHZFTVIxcWFXb1BtUlFwdjU5ZklUTk1MR3lBeDV1dVdELTNRVXc1MTczdE51c3RBblQzR0pjb2xTYkplNXpkMFVTQ1lnWFNlNFhFUDJMZVFhNXphOGFmYWoxWDVvc2lwUFg1aThzZ2llSDVGMGZBeFgycGR1WC03azlCOGhXWkRhWkZfUTFaVms4Q2FlZlF0QXB3RlU?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — US measles cases",
-      "summary": "Cases of measles in pregnancy rise as CDC remains silent on the growing threat, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-aa5bb11b48ab61eb",
-      "title": "New York State Reports Second Measles-Related Death - U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZfam1FUTE5ZlVJdVlFVHRsMTktZnFoam1MNUxvclROd1BFbU9NQVI5UGxyOGVYSUFHXzlXYzlITlVlWU1nTU0zODExVFk2ZDNrRktza0d1T0R2Q28xempoMjhjWWc2bThtQ29XMERjaTlXeTQyTUJNMXRWN2xCVlZ3N3BvRV9iaTVUTFRESDNnaXJuYzVwT0RfUndIOHVpakJIUw?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News — measles outbreak United States",
-      "summary": "New York State reported a second measles-related death, U.S. News & World Report reported.",
+      "summary": "U.S. measles cases approach 7,000 as a second death is reported in New York. The Washington Post reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

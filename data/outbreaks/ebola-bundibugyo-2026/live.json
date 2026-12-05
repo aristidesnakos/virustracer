@@ -1,13 +1,6 @@
 {
-  "lastFetched": "2026-12-05T08:42:36.441Z",
+  "lastFetched": "2026-12-05T20:39:40.316Z",
   "processedIds": [
-    "news-96786897d8905fc2",
-    "news-6978eaefa77a14fb",
-    "news-aae8a6042a3dc9e9",
-    "news-19de2b6b691d406a",
-    "news-3a02f5e78de2b72d",
-    "news-1e0a70fd88a3ba47",
-    "news-fb10a7861bad6658",
     "news-addc29fe4a521e8e",
     "news-6edfa467465e5370",
     "news-261caf7237b8a4bb",
@@ -1000,9 +993,36 @@
     "news-1a8c9f18d75728eb",
     "news-0f79cda8195bd5ab",
     "news-9b910dd1aab5854d",
-    "who-8cff939c244438da"
+    "who-8cff939c244438da",
+    "news-4c58ac0a117b400e",
+    "news-de2a18d63a8d8ac2",
+    "news-c71ba84e86b281a1",
+    "news-36a2e2762e4deb2e",
+    "news-faa23792a86a07a1",
+    "news-8cff939c244438da",
+    "news-58ba511ba2b9d6e2"
   ],
   "recentItems": [
+    {
+      "id": "news-4c58ac0a117b400e",
+      "title": "Africa CDC: Ebola outbreak tops 12,500 cases as response sees mixed progress - chinadailyhk",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iNGVDbG5pTnNSU1ZRaHNGQlpGTVpaNVdaVWM2MzV0am5qNzEzcXlhbEk2TV84MXhPMlZfeTl2TlZuMk5YRUdoQk1zejQ2eEE0N1h5YThKYjI?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — Ebola death toll",
+      "summary": "Africa CDC stated that the Ebola outbreak has exceeded 12,500 cases, with mixed progress in the response. chinadailyhk reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c71ba84e86b281a1",
+      "title": "Ebola outbreak tops 12,500 cases as Africa CDC warns of continuing spread - Free Press Kashmir",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGJpRXZkMlowOUpNRnQ2LWN4VjFZQ3Y4dmM2anROV1FTQ0xWRlV1dzZyLTkzZHBaeGcxUE1tZ0R1SFhqZ2xXYnllb2FwRzNiNXZPVHczNEpUaG5NQjZVZTFpbjI3cFhJT3VrT1JCTWwyaC1LUlFhRmZKTjBtMjFEcFZibGR2cmQ2RDR1Ym9wNkM2SUtVRTBZMmlwU2FDdUFwdkY1aHpsVWlLSHhSTldJelJFbDXSAboBQVVfeXFMTzY1aVp3MEJEaWtoeVg0UUtXc2xqQzVOQ3A3eG9fdE4zWFg2eUdjS0ZQRGxMOWRTbW52bHJMUUVaeTNnOE95SmNVNmQxbTVfS3UwYURIdGp4SFZiM0gyMGlnV053SFRsRnFRbkY0WGx4OFBGc21naTBISVkyb21TSzRzRjYxWC1lOENhZ3BvT2t5bUxUTXo4OGJVTzhYTjU5bERjbzFzcVlkTnhSQTdWcF8xbTBuZG83LW93?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "The Ebola outbreak has surpassed 12,500 cases, and the Africa CDC warns of ongoing spread. Free Press Kashmir reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-a4b92164a65b3c33",
       "title": "Ebola death toll in DR Congo rises to 6,162 as confirmed cases exceed 12,000 - Qazinform",
@@ -1180,26 +1200,6 @@
       "date": "2026-12-02",
       "source": "Google News — Ebola death toll",
       "summary": "The Ebola death toll in Congo exceeds 6,000 as health workers endure attacks. TMJ4 News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-865a073d688b3ceb",
-      "title": "Ebola: DRC begins trial of experimental vaccine against deadly Bundibugyo strain - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjB6OXlwVDU4Qjd3elkzM1psTlJ5QzQ3V3BUaFNrcWJLTE41d3l5OWVtclVjWXM2NkY5NDRIYUR1Zl83eDVCQi1JWFdQVnVBUGZjUExCanBpV0FONnFNS19HWHNQZTJTYWM3bXE1S2YyUG93TXFGeU45bnU5SlRoRy10Vm9SUFdUVmlEclFaMUtxQlotQVRCc0xldXhLczZ6SGVRQ1hmQUdkYXhkRTJVMUhURURReTR5TFVBMG43TFlCRzhrdjVpajd2ZnY5N1Z2QUJZclF1MEY?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The DRC started a trial of an experimental vaccine for the deadly Bundibugyo Ebola strain. Premium Times Nigeria reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-932c1c000a0734d8",
-      "title": "Congo's Ebola Death Toll Tops 6,000 as Attacks Hinder Response and U.S. Travel Restrictions Face Dec. 10 Deadline - Medical Daily",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdEpaeWJ3TGlJTW1adkdaRHZYem1OMzAwY2t6RjVOLTVlMlA4LXl6elIxUU5BZzRCZUc2WllUUHkxMW5JS2Q1MllqNE5jRGh1NFljWEoxb3RMT0d0bVppSTNrb2lxOE5PY0ttZk5yMTh0SWl3VW9yNjZaNG1lXzZiZHM1OXIwYmdFTWc?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Ebola death toll",
-      "summary": "Congo's Ebola death toll exceeds 6,000 as attacks impede the response, and U.S. travel restrictions face a December 10 deadline, Medical Daily reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
