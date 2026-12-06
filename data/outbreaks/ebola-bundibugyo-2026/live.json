@@ -1,18 +1,6 @@
 {
-  "lastFetched": "2026-12-06T08:42:09.579Z",
+  "lastFetched": "2026-12-06T20:38:47.241Z",
   "processedIds": [
-    "news-addc29fe4a521e8e",
-    "news-6edfa467465e5370",
-    "news-261caf7237b8a4bb",
-    "news-4f438ef16f01cecb",
-    "news-5a809fe1dd4af128",
-    "news-80cd60f145e42af6",
-    "news-963d63f61b67027b",
-    "news-70773080e50d1c4d",
-    "news-058b857b20b273bf",
-    "news-8e6322859e723233",
-    "who-45d93a3beed87e80",
-    "who-0153ab883883a59c",
     "who-dc410c07755f60b7",
     "news-df094e6777951ba9",
     "news-5ae54f47ed0cba50",
@@ -1000,9 +988,101 @@
     "news-36a2e2762e4deb2e",
     "news-faa23792a86a07a1",
     "news-8cff939c244438da",
-    "news-58ba511ba2b9d6e2"
+    "news-58ba511ba2b9d6e2",
+    "news-b707e5a85daba622",
+    "who-e4327498d5971d00",
+    "news-5d098d58235ae711",
+    "news-7529cb1ae103a3ca",
+    "news-5f26bf2978111396",
+    "news-51845190d012806b",
+    "news-03510f224f77120e",
+    "news-3a02f5e78de2b72d",
+    "news-61e84ce175ad73f6",
+    "news-99531ba497a91e59",
+    "who-5f2fc24c5697f0c6",
+    "who-f25c08839890d184"
   ],
   "recentItems": [
+    {
+      "id": "news-03510f224f77120e",
+      "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak - AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3hyR0NubkVhMkZ2dDdxRWV5TnBCN250RWMxZVlnMHZRcW5wTWtkZjhoalhOdHdVcWdrZjlsT1NUTHdNMnRadk5Xa29HaEQwekI1X2NHTzhhVG85b2p3SVkzTzdqX0lKS1BmOTJvcXk0MzA1SnBpdlQ5VDUtZGFOdnQ0VUJ2X0dHbnkwbw?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — Ebola death toll",
+      "summary": "Escalating violence in the DR Congo threatens efforts to contain the Ebola outbreak, AOL.co.uk reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-51845190d012806b",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRk5xMVBxNG1PTW9qdTR3Q3NycVg0eTVCOXU1Y2k1YXEwaENuS2ZNUzhEYzJxQ1FmTkNreGhnMnIyZmp4cWdTekxPbnRxcWw2VVdJbGRTcVd3MVdqdjRwWVMzYmRwcDVncE04ZjB5ZThJRGZVaWdBMHp4WVV5bzhVWk5aRQ?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — Ebola death toll",
+      "summary": "Violence in DR Congo is worsening the Ebola outbreak, the WHO chief warned. AOL.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5d098d58235ae711",
+      "title": "WHO reports deaths of 2 workers transporting Ebola supplies in DR Congo - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmtMcy1EdmdPb1R0ZFNrVTlmQm4zY1d0emREelY1ak4waUFvX1d4ZUx0OUxnU1A2WDVOWjlxZ3NSZV94cUVMY3k0Sklra0xxalVqSlRnVlY2cXI3R0NwcDA0VEVIMjZoSGUwNmlfb0VjM0habEdJVFlnRjNTN2tFdVM0NzkxS2liRkNSR3RfSGNCeE9BVjlSTlBmV3psR09JMy1DMUJaUDJaWHM?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — Ebola death toll",
+      "summary": "WHO reported the deaths of two workers transporting Ebola supplies in DR Congo. Anadolu Ajansı reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5f26bf2978111396",
+      "title": "Armed Attack Kills Two Ebola Response Workers In DR Congo - The Whistler Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS3c0SHZUTHg4bkJLNUxHOWhGSW1wbGRKcnhmR0FkUkVFVzFHcnRRRUpadV9udkNDZG04cFRFcm00WDFlLWc2RXh1TGFaX1hfOEtJaTk5VDYzZnM2bmtENjZSWlNGVEhSWkxFdVhoZFFmeURmQjFPU3NuWXc2TmNoZHJCdlZYbUdC?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — Ebola death toll",
+      "summary": "Armed attackers killed two Ebola response workers in DR Congo. The Whistler Newspaper reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-61e84ce175ad73f6",
+      "title": "Ebola Vaccine Designed for the Bundibugyo Strain Begins Efficacy Testing in Congo as Confirmed Deaths Pass 6,100 - Medical Daily",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWlycUN1VU5NbElyVkhvZ3NsVXIxRXNsTVBGNnluNkw4UW5qeU1pWGRSQjhySmFWOEIzRU5EOGpVcWs5TmxpLVh1Sk5UNkFQRjQ4YUo5dEtDU1ZRR2dSbFNSNEJrWjJ2aTVvOHI0eEpyemJYdHdFc08tQ05FbjU4ZXhkYlBUZDdN?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Efficacy testing begins in Congo for an Ebola vaccine designed for the Bundibugyo strain as confirmed deaths surpass 6,100, Medical Daily reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7529cb1ae103a3ca",
+      "title": "Congo Ebola outbreak: WHO warns 6,000 deaths may rise - DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82M0xTRmJfUGpnVmtuMkl3ckRYb3ZaY0psMzBBblQxUzd0M1RGN3lMaGk4bHV3MDgyX0hIZDJSNi1wcVNpdmF6VnZxSlJHSERQd0o2d3J0OU5pcXptbWlmTTgzSmtwazVlSFpEZXVNcmtxZkVOZFVB?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — Ebola death toll",
+      "summary": "The WHO warned that the 6,000 deaths from the Congo Ebola outbreak may rise. DNE Africa reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-99531ba497a91e59",
+      "title": "Ebola Outbreak in DR Congo Claims More Than 6,200 Lives as China, US Step Up Response - DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3pWWmZtT2M4WEN3bE1iOE5fWE9DUlNXbnhxM0dQMTQ4VVlibVJTcHoyaVh2aXV6X0c0Q2drWTdRRWxYYnBYTjRSMXZMWGx2YUpnRXp4NEliYWQ0ZVRjR0RHcEIzam84eGpaR3g5TlBZeG81TGJoMGFkSm5raV9tUEVsb1l5SjgxQmhWVTdwampucC12VWszYzE1X1k2LWhOQURmWFo1LUFVU1dHaDMwck8zQXJuR2tuOHc?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "The Ebola outbreak in DR Congo has killed over 6,200 people as China and the US increase their response. DNE Africa reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-5f2fc24c5697f0c6",
+      "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQUU1QU11Z252ZE9TOUNYMU5LX3FYX2R5WV94UFd4VU1VY2VDRTRBdExXUDJpZDhkVWpodlEyOVRjem5DRDE5VTFnVGRyUWgySXkzV205MXp6M19UZmZpRC16aWkwMzZDXzZoX0FmYmZxUjc4NV9pcE5xV3lQTGpwcGEzVjBRQlVDNTJpdkkwWUwwZw?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — WHO DON",
+      "summary": "WHO chief says armed attack in Congo killed Ebola relief supply workers. NBC News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-4c58ac0a117b400e",
       "title": "Africa CDC: Ebola outbreak tops 12,500 cases as response sees mixed progress - chinadailyhk",
@@ -1120,86 +1200,6 @@
       "date": "2026-12-02",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "An Ebola vaccine trial has begun in Congo, with testing in Bundibugyo potentially changing the response. Around Prague reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-0f73583bf5b578b1",
-      "title": "DRC Begins Trial Of Experimental Ebola Vaccine As Outbreak Deaths Exceed 6,000 - - TVC News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFZpQWVWZ1N1Zk11WC1DNkpMWE9ubHB5LUdiNVAzbnpJNGJPWFhzRUw5NktYNHc4ajFJZy1lbTkyTmN2blNLZ0Y5dTZpeGhYVUFjMkZwVTlvS25Mai03c3dtRlozX3RyY1NjQ0tsQzF2X0NDQ2c5Q0JjZV9TZDF3eFpkMnFTV3J0cU1qYzRRQUNGSDlIZFJSNThwMTNtWGZmTlpj?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Ebola death toll",
-      "summary": "The DRC began a trial of an experimental Ebola vaccine as outbreak deaths exceeded 6,000. TVC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-174df0fc16412a46",
-      "title": "DR Congo Begins Trial of First Vaccine Targeting Bundibugyo Ebola - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDhBMUZrdWN6cHdmUTY3S2xBUWJjbC15anVIMzBGQWpRM2o3UWJWYi1scks3RHFmbFYwbDMyYUJ2V25xay1zX2J2Z2FLRDF2R2wzT1FRY0dGUE1LZHVSQkV2MC1sbFJtTTBoZWZndWs3ZUsxWFBNaENlVkxGbmhsRER3WQ?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "DR Congo has begun a trial of the first vaccine targeting Bundibugyo Ebola, Latin Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1a8c9f18d75728eb",
-      "title": "2026 Ebola Outbreak - Center for Disaster Philanthropy",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrSGpVR3o1bk41QVl0V2I1TzVfLXJxR003WVRRb3JqcE8yazJOR2tkTHRjU3dXU2JxaTJOSTYxM1BxT04wVnRKYmpWZHNhaC1jdzBPZHotSXpuRGxGWE1BWm53RkJLc1N1azVVdkZQaVE?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A 2026 Ebola outbreak occurred with incomplete information. Center for Disaster Philanthropy reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-398fc2b814a45abc",
-      "title": "DR Congo begins vaccine trial against Ebola strain that has killed thousands - RFI",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3NjMHJSbTFsVFZOQWlfWm1rRGVTWW4xWWJoTmtGcmZRODBkYk5SSVAxREpQLU5rMnpoR19ZclZlS3JNbTR5WFdqNWpsaDlkbTJ0RDFrekJwVGVzNUR6OExwaWp1SDVLWjJiUXAyRVZ1S2gxRXdSaWp5U2JreE5uREMzX3B2aEtkSDkxVUVqaFJsNndHMXZ4OWVLZTZnT0JQcVNBeTJnQm5odGhPSVJiT2otUUY?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Ebola death toll",
-      "summary": "DR Congo has begun a vaccine trial for an Ebola strain that killed thousands, RFI reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4357d0260dbbe07f",
-      "title": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says - AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2JuWnpHdjY0OFBEYmZzMUNIXzQycWZOWlJScDNhMGY1WVVlQWtlY05vVzNwSWxOUWE3czQyUmhPMXNVUDVsQWNia1pFYWJ2LVc4c0tWQnRaV0pyLTFKYnJfWGd0Sy1LaFllaEhWbm0wZFkxMDg1NkpNNVpEMFJtRmFzWXRSUW9GcnA2Tk5mSQ?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Ebola death toll",
-      "summary": "Aid cuts and neglected infrastructure worsened the Congo Ebola outbreak, Oxfam says. AOL.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4a99158cec441a9a",
-      "title": "Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for the Bundibugyo Ebola Response (South Africa) - fundsforNGOs - Grants and Resources for Sustainability",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSFQ3WUVCaGd1Tm1WbF9yaThIWWVMUG9mNEY1c05jVVFHQk5Fb1NVV0h1WG5aYUh1M0F6Y2drZnJYYnRsWkNYVnBfZ3RRMXIyV3E2NWtiX0xlQUpVRDlkT21RU25oU3lCeXdNNU4xSFFoOFJxZ0M5YVlfMjFWVUNyTk9xLUpEejVvMERGVDItdHBDYTZPcnhsSzVNcW52ZEwxelhrRkIwSUU5SVVpT0h6eHZvZWR0SXpuUWdEQmxnQnZKQjdvczJNT2NpMmNwWEhOR2lodTBTeGxtOHdwdTZ1VXZnVDN5c1VlVmUzVU5zNF95YUgzRVAyU0tR0gH_AUFVX3lxTE04OU9EakJXanNHSHlGY1NrVlVHQ2pMMXFWZXFWNTdVMjFla3pqay0tRW5tTEQzWTZYQ2x4QlV1azRYMy1qQW03UUtzVUp1RWpPMlJrRk1DWk52YmNGb2xXWTBlUzk5b0NxbWR5a0ZXUHk2Z0hHT0xaRHFsaGVjVG0xbkpxcXhCSmR1ZG5hZ0U2NkJOOHdWa1hKM1FRR3R0b2hiZnl1cFloR2l1M1lpVy1taVJLZHpPS29Jb2tTWTZNLUNEdjZlSlJYeHcwWG1QMGVtYWFjdDdWeUZoQU1UV2JpZlVqUzZrWmdPVHh0eWMzNHpzSVVmUjZDaE8yX3I4UQ?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Building readiness for filovirus outbreaks addresses critical research gaps for the Bundibugyo Ebola response. Grants and Resources for Sustainability reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5ba2644e83acbe99",
-      "title": "Ebola vaccine breakthrough? Oxford, Serum Institute begin human trials amid Congo outbreak - News9live",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWNLbnhBSnNGQUZZeHRMT2ZHa2RaZjh2LUJtdE5sTHRLeHNBeUVMZFdkQzdGZEVXMnlRUWUxVkQ5dGUwYmVabzI5QTBmSG1LeWkycmJLOUYxeXEyMlNqUm9oczVfQWlWbndPSFFyNEphY1RoMElHeVpqeWVFRV9ISzlzSWxma0xaWVNuX3Vpb1ZXaDlyaGFGVVMzLTRtZFZX0gGmAUFVX3lxTE5tTks3VThYNHdVdUE4S1VGY0RJcndyTU9sRC1tUnlOYU5YTXMtSUJFVC1sQlk0OHJYR1BWbzlkS056MUZBV1lTZjI2Q01YWmFBUGUtS181SHM5S1RlcnhPRW9hek1oejM1d3hLdmExNVVkMlJEU21jeU1QcW5mRktvZnNvSnpSLXZuSWpjME5ZQkZYRjNSOXVicWVNVU05eFZoX2hRT2c?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Oxford and the Serum Institute began human trials of an Ebola vaccine amid the Congo outbreak. News9live reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6831603fe73efbd6",
-      "title": "Ebola death toll in Congo exceeds 6,000 as health workers endure attacks - TMJ4 News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTlc4dXRZSnBzUkh1UGpMWE1ZR1V2V3RJdEN2eUFyRFhUYnAtekt2cEhFYzd5YVNsWWo2YlJ0UVpzdC1uMDBJNmJJRG9UbWtoeUZXQklfampPV0RIZk1qUjF6Wmk3VlRiV0dfVmpJUzNYZW10RC02aTRpZVgwcHMxZkhsUkNtcENBVFd5c2lpZEN4OGx1cEhnRVRKWmRyemZqVUVpRk51NDR2dw?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Ebola death toll in Congo exceeds 6,000 as health workers endure attacks. TMJ4 News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
