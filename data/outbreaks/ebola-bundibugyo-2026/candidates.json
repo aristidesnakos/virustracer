@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-05T20:39:44.848Z",
+  "lastExtracted": "2026-12-06T08:42:09.580Z",
   "candidates": [
     {
       "id": "news-16c28fe4eaba9c22",
@@ -182,34 +182,6 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-11-07",
       "extractedAt": "2026-11-11T08:45:47.048Z"
-    },
-    {
-      "id": "news-11a703f8544b1d23",
-      "country": "United Kingdom",
-      "iso": "GB",
-      "flag": "🇬🇧",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "British health care worker with Ebola evacuated from DR Congo to UK",
-      "sourceTitle": "British health care worker with Ebola evacuated from DR Congo to UK: World Health Organization - Anadolu Ajansı",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHUwWkJfSXlqVUs0WDF2WkoxaFNqSmRUYXpfUkhpQ0hUSjRfcURiY0dYWjB5QXRycUpoRnBfUkhqMm9aVWlEV0U4S0lhSnE2NGRuUC1mY1BvWG5hTW9BanJiQTY2OUx0cjhwOFBKRi1oV2dxLVdyMzliWnctWTVqcjdwNnhnUFd6cGktd1BQMmwxTGFsNTFQYko4clpnZ3UwTm1IYkk0OUJKZUpuWmJxdFl4Ql9XMHRFN3RkdUt2VjAzRnJUV0NwSy1UcU9JZw?oc=5",
-      "sourceName": "Google News — Ebola death toll",
-      "date": "2026-11-06",
-      "extractedAt": "2026-11-06T20:35:59.641Z"
-    },
-    {
-      "id": "news-80cd60f145e42af6",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": 6,
-      "deathsMentioned": null,
-      "context": "The Kenyan Ministry of Health reported the recovery of the sixth Ebola patient and indicated when the country will be declared Ebola-free.",
-      "sourceTitle": "Ministry Reveals When Kenya Will Be Declared Ebola-Free as 6th Patient Recovers - Kenyans.co.ke",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEJJTExscEtBRmpBa1FFelhESjE5TTItWW9hOWgyUUhqZDYxbkU0SUZJTDVQdk95dmthaHFXRWdhdlk4N09iaXlTa3JjRVNTQkxpbm9memJ5Uzg3YVVHM2V3STZGc2N6eW5IMFktcTN3U2xrbDY2bFBWNkZjNGZvak95cWdFT256QXh1ZGtkN1BkRWdsbThCWDBhb1RfazVlT1BmQVFYMnpWd0o0bm56RmtGMXA5Zk8yR3M1bGd3?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-06",
-      "extractedAt": "2026-11-08T20:25:32.127Z"
     }
   ],
   "checkedIds": [
