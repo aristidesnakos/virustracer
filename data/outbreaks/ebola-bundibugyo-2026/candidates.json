@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-07T09:19:12.287Z",
+  "lastExtracted": "2026-12-07T20:48:10.857Z",
   "candidates": [
     {
       "id": "who-6f06b2366034d4ca",
@@ -14,6 +14,20 @@
       "sourceName": "Google News — WHO DON",
       "date": "2026-12-07",
       "extractedAt": "2026-12-07T09:19:10.978Z"
+    },
+    {
+      "id": "who-c4fd93c7dfbbd767",
+      "country": "Nigeria",
+      "iso": "NG",
+      "flag": "🇳🇬",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Government declares Nigeria Ebola-free after 42 days without infection",
+      "sourceTitle": "Government declares Nigeria Ebola-free after 42 days without infection - Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2tjUlNXb3V6SEUwc3BmcHlob1RqSlB2dWRSWFk0aTlLSE5kWjlkWUJERDg4UElWdk1renczekZqMmthRTFsNTBSMThqUWNVNzRybEtRcGhBcnVqcWg2b0FSZVFJMEdCc2xjYWVma0MteG51a2Z3NlpwcWZwSW1rSTZVTzdrOU5Yd0NuVWdOcEtmSXJZWmNDa2FLUkFiaXVkeERqdzlITmpSekp3VGNXWdIBtgFBVV95cUxPclk1WnlDcktPNGZzMUdSdzg3NFh2WVFGN0N6OGhaUGZxeV9yOXU4Q2gxeXJWVG1HVDRJOTM4WldRUjFSLXdUcVZ6dzRUdER0MUtEQUpEeUtXbTdEOEk1bERRYVd0Rll1QzA4Rlp6ZXVTNUM0dGJxZHk3em1Xaml0VzdHNWxrWnBOQjNfMkVYUG5rNHFfemJDNXMxS0xzVzRBYVpiTzFOOHVrclhtUmw3WmJFQUFWUQ?oc=5",
+      "sourceName": "Google News — WHO DON",
+      "date": "2026-12-07",
+      "extractedAt": "2026-12-07T20:48:10.277Z"
     },
     {
       "id": "who-5240f1b35108f3d4",
@@ -992,6 +1006,23 @@
     "who-d20aa3d399cf5dff",
     "who-7a411c48791be23a",
     "who-5240f1b35108f3d4",
-    "who-45d93a3beed87e80"
+    "who-45d93a3beed87e80",
+    "news-f7d3623877d9d1fe",
+    "news-f0df35f42d7564bf",
+    "news-afc1c5c409cc42c7",
+    "news-f8d32dae813309cc",
+    "news-59e2e44e12076f50",
+    "news-af29ec19c0c67735",
+    "news-3ac309de54730f9c",
+    "news-e25a38242d435c70",
+    "news-34a94befc40ede1c",
+    "news-58e7456bd1dfcc13",
+    "news-0f08b838171d5efa",
+    "news-73d4e942a709f348",
+    "news-2098bd4dbe8cdca1",
+    "who-4ac8634b0590b42c",
+    "who-c538515fabd24bb7",
+    "who-c4fd93c7dfbbd767",
+    "who-b3c761a7e0550eaa"
   ]
 }

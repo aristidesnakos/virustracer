@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-07T09:19:18.013Z",
+  "lastFetched": "2026-12-07T20:48:16.797Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -257,9 +257,24 @@
     "news-bff64f3c3039b0d7",
     "news-7cf3bbc51426d3aa",
     "news-a0b5bda3a2d5b441",
-    "news-f6a4f096779d0ec1"
+    "news-f6a4f096779d0ec1",
+    "cidrap-e7572abdc4bf92d0",
+    "news-72e72a964fc3ac4c",
+    "news-2db8cea29e80b40b",
+    "news-3de476a9a171122e",
+    "news-2de50d9286997584"
   ],
   "recentItems": [
+    {
+      "id": "cidrap-e7572abdc4bf92d0",
+      "title": "New resistance emerging in US Candida auris infections",
+      "url": "https://www.cidrap.umn.edu/fungal-infection/new-resistance-emerging-us-candida-auris-infections",
+      "date": "2026-12-07",
+      "source": "CIDRAP",
+      "summary": "In a 2026 study, 40% of US patients with echinocandin-resistant Candida auris infections had no prior echinocandin use.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-7a252ef572485b21",
       "title": "Four more Candida auris carriers identified at Wong Tai Sin Hospital; patients in stable condition and isolated. - 巴士的報",
@@ -447,16 +462,6 @@
       "date": "2026-08-13",
       "source": "Google News — Candida auris nursing home",
       "summary": "Candida auris, a deadly fungal infection, is increasing, raising questions about who is at risk. Blavity News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-24daef19c27c15f6",
-      "title": "Drug-Resistant Fungus Cases Skyrocket: What Maryland Residents Need To Know - The BayNet",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmtSekRQS0dTUXFpSDQtbE1aMG1jWDV5OExvalNwSDlWekk5VnltYWhXVFlQWmswOFAxWXBoQUJOZjJqTmRDWkNRclZPUkd1VDdPc19USGxCcmJHSXRmRjZkNS1BU0xqTEc3TGx0T1ZXdm1BZzMxMlpCeUxKdkMyWmZZbHJXRHd0Y0lMdXRjbTB5RGNIUXUyTE1YSFRoZw?oc=5",
-      "date": "2026-08-12",
-      "source": "Google News — Candida auris nursing home",
-      "summary": "Drug-resistant fungus cases have skyrocketed, and Maryland residents need to know about it. The BayNet reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

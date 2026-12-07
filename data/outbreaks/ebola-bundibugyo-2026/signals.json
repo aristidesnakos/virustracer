@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T09:19:11.953Z",
+  "lastUpdated": "2026-12-07T20:48:10.299Z",
   "signals": [
     {
       "iso": "KE",
@@ -55,18 +55,19 @@
       "country": "Nigeria",
       "flag": "🇳🇬",
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-12-07",
       "firstSourceTitle": "Nigeria confirms imported case of Ebola Bundibugyo virus disease - WHO | Regional Office for Africa",
       "firstSourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ21qUUE3U3YxWFY4dno5NHhxbFk0ZW8xVGl5dE9yVjNha2g2WEtrdWJ0RnlnNWJnYThzcEJ3YVJkX1hoa0VPZjdzekhIRDVMUDBCVHRXb2VwSllPOVhDMmRGcnp2Y3B2NE1ObkpPWl9tUVJvSFBIbjRvM0lfWkVLUkpuZ1VhS2FKMEExN0ZERndQUm5ZeHRpZHJoZlh4Ui1GaWZ6aERvcUc?oc=5",
       "firstSourceName": "Google News — Bundibugyo outbreak",
-      "mentions": 4,
+      "mentions": 5,
       "maxCasesMentioned": 1,
       "maxDeathsMentioned": null,
       "seenIds": [
         "news-5223244101f4db69",
         "news-f8c856bb3811e5d2",
         "news-92da2b95c931ae9f",
-        "news-2bb33271947c4463"
+        "news-2bb33271947c4463",
+        "who-c4fd93c7dfbbd767"
       ]
     },
     {

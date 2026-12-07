@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-07T09:19:14.369Z",
+  "lastFetched": "2026-12-07T20:48:11.436Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -612,9 +612,33 @@
     "news-18e91c7592219a22",
     "news-c70f94d615028c2c",
     "news-e8c320a38c0d6896",
-    "news-882fea5ba93a911a"
+    "news-882fea5ba93a911a",
+    "news-001e93776d4be289",
+    "news-9cb865278ddb4641",
+    "news-697a6a3f6bc90f9d",
+    "news-1b17d3eb32990126"
   ],
   "recentItems": [
+    {
+      "id": "news-001e93776d4be289",
+      "title": "Bangladesh reports three more deaths with measles symptoms - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHY0Ny0xRTBfQ0xmQy14dU56NkhMVUx5WTk2OGNBUk80RVhoU0lqdUpiZjVodDdLdXF2NkhqbnF4Q2V3bFBtc0RwLWFzVG1RZENRMTVKbDAzQnZfUWlfaW5keVVtSEpud19OTkhFSXhmWm9JRFV1N3RpV0hCQ2ptWWRVUDdJNUtTd29rejNQZ2dhdXpjaDZRNWxNekU1M28?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh reports three more deaths with measles symptoms. The Financial Express reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9cb865278ddb4641",
+      "title": "Dhaka tops measles toll despite mass vaccination - https://dailyasianage.com/",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTFBU3lzWGxuNmc1ODI4VGpQUmxBNm1LWm8yTDRYUUNzNnNlQUxxeE55Ukh6dHdHbG5pWkhDZlpzYUJzR0tSTDR2RkRGTWRHTC1OYk1PYWdkem1tQ1hEa3RfYlM5djRacUxlZW4td2UwNktJRTBFeU9GZFB0bWdZNHV0N1pTZmlOYWM5YWg5cw?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Dhaka has the highest measles death toll despite a mass vaccination campaign. https://dailyasianage.com/ reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-2c6182f444bf98cf",
       "title": "Bangladesh Reports Eight More Measles-Related Deaths - https://www.businesstimes-bd.com/",
@@ -792,26 +816,6 @@
       "date": "2026-12-01",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "The measles death toll in Bangladesh is approaching 1,400, United News of Bangladesh reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-dc36590895881a3c",
-      "title": "Measles death toll in Bangladesh nears 1,400 - en.bd-pratidin.com",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NR2ZvTUlXN0ZLN2tRRWoyTnFia1lQZGplQkpzOWhpRE15djhLV1ZXOFF5Z3NfWWFkak9tTkFhSHUtOEhwbG9mY0lwTzF1UTBNM2QzYWpmNzlKX0FoRzlMVlh3?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Measles death toll in Bangladesh is approaching 1,400.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-22e6d6e990bc3baf",
-      "title": "Death toll rises to 1,389 due to measles outbreak in Bangladesh - Inshorts",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1VITG1DemhBbVZGb3J4V08xREptbGRVTDhIVzF5R2VBSnhKQ24tbF9PUTBJdzVKeU1Rc1NyLXc5ZDVlMmdKSUxEdXUtdl96Sl9lSjg1YlhqX2JiVlNrQ2MtaEhRMWx5aTRZRWRhNWtsT3p1azZFOXhFamo3SXljT2JHX09PQXlxOGlHMjBYOFpyWjRHbmlJa21ybVFiWmdTMlRnc0kwem5YUQ?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "The death toll from a measles outbreak in Bangladesh has risen to 1,389. Inshorts reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
