@@ -1,11 +1,6 @@
 {
-  "lastFetched": "2026-12-06T20:38:55.017Z",
+  "lastFetched": "2026-12-07T09:19:14.917Z",
   "processedIds": [
-    "news-0c39863e9d88ce0d",
-    "news-df4e4d08466e2230",
-    "news-869fc9eccf7e17e2",
-    "news-e6081e8af82fc1d1",
-    "news-72bcb844a73537f9",
     "news-bf342d0238af3e98",
     "news-43bd4354466885a5",
     "news-e5dbd07721c17bf1",
@@ -1000,9 +995,34 @@
     "news-f4a41d0be126ea09",
     "news-e3c9ea7d3dc0ed42",
     "news-a560f5da9039683f",
-    "news-42b383b132ea6708"
+    "news-42b383b132ea6708",
+    "news-196d46fe134453a3",
+    "news-51ea9f3823ab38b1",
+    "news-7e8e372041441e64",
+    "news-9edc8fbd8a89b106",
+    "news-8ab3be1e97c37a6e"
   ],
   "recentItems": [
+    {
+      "id": "news-51ea9f3823ab38b1",
+      "title": "U.S. Measles Cases Hit 6,943 in 2026, the Highest Total Since 1991, as CDC Urges Vaccination Before Winter Travel - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjk1dDU5M0pUNGgxOHV1bkdGY3NiWnZLLXFWM2k0NjYwanNaa01SSXlwdEpvbjZYcTFCcU1GMk5TLWdwc0RjZFBhTkh6VHBhazdEdkNtbTBuaGNVeS1XRHZpbTc1TmhiRHRFYWt0YVdJSmtscW82SGpDU1lEbGRPVXNLRERZWjI5Vnc?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News — US measles cases",
+      "summary": "U.S. measles cases in 2026 reached the highest total since 1991 as the CDC urged vaccination before winter travel, Latin Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7e8e372041441e64",
+      "title": "CDC issues alert on surging measles cases in the U.S. - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNndvU3FmVW05bDlaUzRqclB3ZFk1RXFEZXE2STUwUTdTZHJUNmt1V3NHb3NsVGIzNDRveV9NMWVhWEYySGNYT1M2VDlZb1kyN1B4M0psVU8yWlJieWt2NmJwNHdpZnFQbDBXeWhUZG03cm84UHF2VzFLYVNCNWpzR2lpbjV3WC1HOXVKWjlyOEVSaEc1WGVWdUVVWklXMzczVTZLNw?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC issued an alert about surging measles cases in the U.S., NBC News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-833f9663ad38f34a",
       "title": "CDC Issues First Measles Health Alert In Over A Year, Says Childhood Vaccination Decline Predates Trump Administration - Health and Me",
@@ -1010,6 +1030,16 @@
       "date": "2026-12-06",
       "source": "Google News — US measles cases",
       "summary": "The CDC issued its first measles health alert in over a year, stating the childhood vaccination decline predates the Trump administration. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-8ab3be1e97c37a6e",
+      "title": "Measles outbreak claims another child’s life in New York - Honolulu Star-Advertiser",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbVBTWlpEdnI2Unc1b0Ezb2twM1Vka0tFbzNJRjFyYllXNDJXcTZOc3ROSXZNWWpGYTBsV1NVUnNxSTh1VTIwbGpPSk0yZ0d2N1Nic2tYNGdPbkdxSEc0VXRMUURQWjVfS3RKWmpCMXlDa0RIemRwM09FNXA4aTFKd1QtbUllLWxISG1YWVk1dlR6dXdDMEdtNjQ4cTJ5NUJZZVZCRTJ4UE1Ja2pqZTFPUnlR?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A measles outbreak in New York has caused another child's death.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1104,6 +1134,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-9edc8fbd8a89b106",
+      "title": "Pennsylvania surpasses 900 measles cases with 13 new confirmed infections: Officials - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzlvdkY1WS12MEJoZUx3MVA2ZXlVbmRGWVd3MUp6dVNUV0l6MTAyTmNDRVhIR0FfUzFLa0ZFS0RFRTZEWjVXTGV6LUFzVnJDeGxaNmlUUklLS1V4Ym5lNFR5MXlQSEc4d2M4amxZRkJBREdINDdxR3h2aHRyS3k4dkZHUDVyWlNUVWJGaWxRRUpiMmhLMlVyUjQ3QnFRdDI3WkR1U3FR0gGrAUFVX3lxTE9rZEtzTTdpOVkwMjRMYzI0V1VydHFJWHg3Z3dXT1BCSWVBYnpUaVJCa2FieEZ0SDNfR3lFYXp2eTgtRFNLY1U5WllNQVlfdkQ5S1pGUUlFUWl4RXg5MzFXeFRDOWdnOHdDSkVyYnBnQzA5NGZnZEY1NlhSVTVTNjdCa2JFMDBJOTNRZUxMRjNFYTkyWDNDUU04TzN4UE4xdmdKV3Y0LU5sTHR0cw?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania officials announced measles cases surpassed 900 after 13 new confirmed infections. Breaking News, Latest News and Videos reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-a225be9a1b4a05d1",
       "title": "US Measles Cases Surge in Early 2026, Exceeding 2025 Totals - Ratopati",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVFCaGxxRnN3dmZKYWRGcUYyTVRIUzVEQkF5UjkzTEdjd1FnZjlSbmpqTkhpVXptWmI3em42RWhwYTFjSk1Mc0YtUDhGbVNDYjBqbVE5eEhsUm82eDVpSGN0ZU9KdFhaUGpWV2NPY1p5UmJCb2JZZ2kzOTc1eE1aNWZoRThPdkJYZFJidG54cnVLM2hxNllIdDFLZHVUbmJ3YURKd2JEYmhoT211TFd4UnlhRkZmbV94SGNmYjdR?oc=5",
@@ -1160,46 +1200,6 @@
       "date": "2026-12-05",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "A measles outbreak in Pennsylvania continues as cases across the United States approach 7,000. EIN News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e4de9673d40278d0",
-      "title": "U.S. reports nearly 7,000 measles cases in 2026 - myRepublica",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVQ2SnNHUVp3SzFWaG1PanAyZHJKZXZMOU5NbmJhSHo5N284X3FpTUQ4bHVuengzRWUxVXE4dkdISVJYN2FESzhTRXZXQWtXOG1hc1BESldBLTh0YW5jUlAtRFlkbFI5VWo0a0pfTkxNVmNsUTc5ZGwwN1kwNEJiVXdGWUxUeVloNGpOanIweEk0cWJobVlNQUFCX3ZOTkRD?oc=5",
-      "date": "2026-12-05",
-      "source": "Google News — US measles cases",
-      "summary": "The United States reported nearly 7,000 measles cases in 2026, myRepublica reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e8a6476d9cb775d8",
-      "title": "CDC Health Alert Network (HAN) Health Advisory: Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting - Forth.News",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLanA5QXB4dDYzcndZMjRNXy01QnE3ZHZhWmtkdmZ1dWQtblRoZWxqNXN3NU9YQi1YU3hVbnpxelByMDBkMUFMZkNZMjhRTUtWSzliRDJUd2NiNTJZTXl0MlBnckk?oc=5",
-      "date": "2026-12-05",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC issued a health advisory about ongoing measles transmission in the United States with guidance on prevention, identification, and reporting. Forth.News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f4a41d0be126ea09",
-      "title": "Missouri, U.S. measles cases reach highest levels in years - ABC17NEWS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVRVN3VmMTBCR1pZN0NndFdfenZfRmlwNW9tWTZXaWtOSzBPYnZZaS1hMXRwNmhuR1ZhQlBma1BTaEVrdjFJUmZqanpUeVBIdlAyWjlWT0VGdG1VZkduTkc0Rlk2WHRfUzlTYzJUbmhOY3YzX2Z0QUNfT1U3cmRfUlRzZGphZlpYam9xVGx2ZnE0TV9zMzlKVXJQWQ?oc=5",
-      "date": "2026-12-05",
-      "source": "Google News — US measles cases",
-      "summary": "Missouri and U.S. measles cases have reached their highest levels in years, ABC17NEWS reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f7aa82d28c75a117",
-      "title": "St. Croix County reports its first two measles cases of 2026 as Wisconsin outbreak reaches 1,141 cases - Medical Daily",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUZ6aWQ1WmJOTUllODlDR2pHM3FPSXI4SGtXSnpLdW54SHVRM1p3WWxSOXJFcWEtTlcxOEh2ZktuVW8tWGZNNnJINWJJUmJjNDhONWVZOTMycmQzbk5Fdm9TOXlCUS1ESTZKRXFpWFlfLWNadU10OUJNa0lnVmpnVTl3?oc=5",
-      "date": "2026-12-05",
-      "source": "Google News — measles outbreak United States",
-      "summary": "St. Croix County reported its first two measles cases of 2026, as Wisconsin's outbreak reached 1,141 cases, Medical Daily reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

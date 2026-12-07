@@ -1,15 +1,6 @@
 {
-  "lastFetched": "2026-12-06T20:38:47.241Z",
+  "lastFetched": "2026-12-07T09:19:09.984Z",
   "processedIds": [
-    "who-dc410c07755f60b7",
-    "news-df094e6777951ba9",
-    "news-5ae54f47ed0cba50",
-    "news-10ae2a4df7a0e68d",
-    "news-45d93a3beed87e80",
-    "news-2ebf6b9ed9c9301f",
-    "news-3f5f107b9b0191f8",
-    "news-a8b7d02d21c6eb7a",
-    "news-dabd4642c23ec66a",
     "who-72495e973455984f",
     "who-97313e0c4338fac9",
     "who-8d97a0a3e5344c76",
@@ -1000,9 +991,28 @@
     "news-61e84ce175ad73f6",
     "news-99531ba497a91e59",
     "who-5f2fc24c5697f0c6",
-    "who-f25c08839890d184"
+    "who-f25c08839890d184",
+    "news-a2a13a081d9613f3",
+    "news-b415fd143df92a2d",
+    "news-e471fb8d634b98e7",
+    "news-8f62571c22e10549",
+    "who-6f06b2366034d4ca",
+    "who-d20aa3d399cf5dff",
+    "who-7a411c48791be23a",
+    "who-5240f1b35108f3d4",
+    "who-45d93a3beed87e80"
   ],
   "recentItems": [
+    {
+      "id": "who-6f06b2366034d4ca",
+      "title": "Suspected Ebola case in Australia sparks concern as patient taken to biocontainment facility - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnYtbW13dmZ3NHZjWUt2TVJlOWRqTENrcDRLbTVUUG9IUV9kejNoeHA3enpRa19OSk5kR3NxREtLak9sV2s0NkNiUzQwMHM5UHNkVGp3aHVJamNDaWo2RFBLaHhMWXdHUnU5a3l4RjJ2bi1vX2Zid2t5MkZyOTBMdXZ6di1mUzF6OWdHNjI3M1FSb2VJVy11Y1ltRVhtZ2tTQlBFcl9B?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News — WHO DON",
+      "summary": "A suspected Ebola case in Australia prompted concern after a patient was taken to a biocontainment facility. The Independent reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-03510f224f77120e",
       "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak - AOL.co.uk",
@@ -1074,12 +1084,42 @@
       "summaryVersion": 2
     },
     {
+      "id": "who-5240f1b35108f3d4",
+      "title": "Traveller returning from DRC tested for possible Ebola in Australia - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlV4TW9BTm0xTFkxTjhkUTJpajJDTC1PQzhES01lUlBTUjBWckNId2QwS1hzSXFJaV9sYTNsVFI4WVRYcDk2UTNUM3Uzdi1sY0F4aXJMZzBYNGdSVjVLWFhJS1FyQ2hIU0VjUzJycnVzYm9sOU5LWTZEdmFIVkhLQkZ6c3FBY1VFWWRPeDB0RkdiaF8tQlFJZWVHR2hnd2x3VHVpbFZ2cVUtT1NX0gGyAUFVX3lxTE11Z085VFlVX2NWa1NTWFh3Q0JWaFYwN0U2QVE5dHRJVGFobHFveFNEVHdjaUs1bEF6N2dqRTR2a21wY1dGM3Q2M1JESEJSVWVVbTJnSXppV3pYVzZhWVFVMFVMc2FHeTFrblR4ZkxrbWdUbFA4UDdmODUwN0FjZjFhekpjak5TSU5ndk4zNFdaNWFiSUt4aVE4WnZ3SExUeEdabk9kLWFIRnZZT2lXN0lJOVE?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — WHO DON",
+      "summary": "A traveller returning from DRC was tested for possible Ebola in Australia, Al Jazeera reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "who-5f2fc24c5697f0c6",
       "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says - NBC News",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQUU1QU11Z252ZE9TOUNYMU5LX3FYX2R5WV94UFd4VU1VY2VDRTRBdExXUDJpZDhkVWpodlEyOVRjem5DRDE5VTFnVGRyUWgySXkzV205MXp6M19UZmZpRC16aWkwMzZDXzZoX0FmYmZxUjc4NV9pcE5xV3lQTGpwcGEzVjBRQlVDNTJpdkkwWUwwZw?oc=5",
       "date": "2026-12-06",
       "source": "Google News — WHO DON",
       "summary": "WHO chief says armed attack in Congo killed Ebola relief supply workers. NBC News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-7a411c48791be23a",
+      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1J0THRLUlhyTGc4WGdYOGo4RjlZeTVQdzdpYmU1dUl0X0F2YzZxN1VCREZiSW5NSVdvZWV0SWc3V0dhakdHYXpaVzh6N2dfem5LaFZhVXJlekJYTDBqYnFEUUE3TF9mSWFBbzlkTUgwZUVyUEtwM0pkc0RxU1RkUDZMM211YzljN3lKLUJ1a0ZsdGtxaWFUdURXbkFMZ1F4SHVaZnhmVTZkeTBTOFVKdNIBtgFBVV95cUxOWkhsczcwOWluU0VILV9EOGNmQmNWNFNWR1h1dWtyMzNOQ1lCWDNQWGY2bTJuaHUzRGFaSkJBVFhFeEV1eTdBa2N3Rm95dzBoZGFSYUYtaUNLQmFfX2laVFdlcndvcmFJZGFhemhtS19Ic2k5b1VZb2UzYTBGWjdyWVhjbXkwTUxsX1Q4d2xRWVpJTEZWUDBsTEkwd2Vmck8xSlZ6LVA1ZUVEU09PcGZrWEZhbG1LQQ?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — WHO DON",
+      "summary": "Violence in the DRC is making it nearly impossible for the WHO to contain Ebola, Al Jazeera reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-d20aa3d399cf5dff",
+      "title": "WHO: DR Congo violence threatening efforts to contain Ebola oubtreak - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDVNSUZ0Nzl5dXVUUEVPMUFiRGxLNFc0aFkyV2ZjaHptNHhUenFUWjhHOE9DQ2IzT3R3Q3dINTJ5dmR5Q3NGVUZ4QjRKazNiRzNtX2pGbktBU0RqMDVXSEZoLUZhSXVyTWZ0SVBBMWZLNXhSTTFyeGJmbE5tUFYzVDVKMkZ1QklKWmxKNHdiYzBRbWluS2hYYVlfeGpJSFhQNlA2dndhYUxTQXMyZU5hdmxFWUlzcE9Hbk1N?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News — WHO DON",
+      "summary": "WHO warns violence in DR Congo is threatening efforts to contain the Ebola outbreak. Euronews.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1160,46 +1200,6 @@
       "date": "2026-12-03",
       "source": "Google News — Ebola death toll",
       "summary": "The Ebola death toll in DR Congo reached 6,162, with cases exceeding 12,000, برق الإمارات reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b353fb6020ea4811",
-      "title": "Ebola outbreak update as of December 1 - Outbreak News Today",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "An update on the Ebola outbreak was provided as of December 1. Outbreak News Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-e2c3f429bbd0eec7",
-      "title": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — WHO DON",
-      "summary": "A vaccine effort brings hope to DR Congo as Ebola infection numbers hit records, DW.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-ff47120ae6024dd9",
-      "title": "Oxfam report shows neglect and missing aid gave Ebola outbreak a head start",
-      "url": "https://www.cidrap.umn.edu/ebola/oxfam-report-shows-neglect-and-missing-aid-gave-ebola-outbreak-head-start",
-      "date": "2026-12-02",
-      "source": "CIDRAP",
-      "summary": "Oxfam reports that slashed foreign aid to the Democratic Republic of Congo gave the 2026 Bundibugyo Ebola outbreak a head start.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-01754cedec1dc440",
-      "title": "Ebola Vaccine Trial Begins in Congo: What Bundibugyo Testing Could Change - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcnlRb3RjS3U5Q0lLZWN0OXVYN3VLR1pJemprZ2NFbWczcWdlanBmb1RvUjZJWnZWcWFjTGhoUlZJTFBLZHN1SWxPa3BBWjFGLTUzb29jNU1aOWJsaEdmckFVOWtaUnhDeUluV3B6UVYwOWFveVJpYThXYmxVWFBoNk5ld2Z4WDU1cXpBUmRUeklaeVRKX1pMYURkOXFPY05VV2pOWm9XTmFrUXRDVWlUbjBB?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "An Ebola vaccine trial has begun in Congo, with testing in Bundibugyo potentially changing the response. Around Prague reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

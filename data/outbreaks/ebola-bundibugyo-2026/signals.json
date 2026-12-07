@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T21:49:03.109Z",
+  "lastUpdated": "2026-12-07T09:19:11.953Z",
   "signals": [
     {
       "iso": "KE",
@@ -112,6 +112,23 @@
         "news-963d63f61b67027b",
         "who-72495e973455984f",
         "cidrap-b223e73b7f1d5584"
+      ]
+    },
+    {
+      "iso": "AU",
+      "country": "Australia",
+      "flag": "🇦🇺",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "firstSourceTitle": "Traveller returning from DRC tested for possible Ebola in Australia - Al Jazeera",
+      "firstSourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlV4TW9BTm0xTFkxTjhkUTJpajJDTC1PQzhES01lUlBTUjBWckNId2QwS1hzSXFJaV9sYTNsVFI4WVRYcDk2UTNUM3Uzdi1sY0F4aXJMZzBYNGdSVjVLWFhJS1FyQ2hIU0VjUzJycnVzYm9sOU5LWTZEdmFIVkhLQkZ6c3FBY1VFWWRPeDB0RkdiaF8tQlFJZWVHR2hnd2x3VHVpbFZ2cVUtT1NX0gGyAUFVX3lxTE11Z085VFlVX2NWa1NTWFh3Q0JWaFYwN0U2QVE5dHRJVGFobHFveFNEVHdjaUs1bEF6N2dqRTR2a21wY1dGM3Q2M1JESEJSVWVVbTJnSXppV3pYVzZhWVFVMFVMc2FHeTFrblR4ZkxrbWdUbFA4UDdmODUwN0FjZjFhekpjak5TSU5ndk4zNFdaNWFiSUt4aVE4WnZ3SExUeEdabk9kLWFIRnZZT2lXN0lJOVE?oc=5",
+      "firstSourceName": "Google News — WHO DON",
+      "mentions": 2,
+      "maxCasesMentioned": 1,
+      "maxDeathsMentioned": 0,
+      "seenIds": [
+        "who-6f06b2366034d4ca",
+        "who-5240f1b35108f3d4"
       ]
     }
   ]

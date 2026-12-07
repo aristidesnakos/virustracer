@@ -1,6 +1,34 @@
 {
-  "lastExtracted": "2026-12-06T20:38:51.131Z",
+  "lastExtracted": "2026-12-07T09:19:12.287Z",
   "candidates": [
+    {
+      "id": "who-6f06b2366034d4ca",
+      "country": "Australia",
+      "iso": "AU",
+      "flag": "🇦🇺",
+      "casesMentioned": 1,
+      "deathsMentioned": 0,
+      "context": "Suspected Ebola case in Australia sparks concern as patient taken to biocontainment facility.",
+      "sourceTitle": "Suspected Ebola case in Australia sparks concern as patient taken to biocontainment facility - The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnYtbW13dmZ3NHZjWUt2TVJlOWRqTENrcDRLbTVUUG9IUV9kejNoeHA3enpRa19OSk5kR3NxREtLak9sV2s0NkNiUzQwMHM5UHNkVGp3aHVJamNDaWo2RFBLaHhMWXdHUnU5a3l4RjJ2bi1vX2Zid2t5MkZyOTBMdXZ6di1mUzF6OWdHNjI3M1FSb2VJVy11Y1ltRVhtZ2tTQlBFcl9B?oc=5",
+      "sourceName": "Google News — WHO DON",
+      "date": "2026-12-07",
+      "extractedAt": "2026-12-07T09:19:10.978Z"
+    },
+    {
+      "id": "who-5240f1b35108f3d4",
+      "country": "Australia",
+      "iso": "AU",
+      "flag": "🇦🇺",
+      "casesMentioned": 1,
+      "deathsMentioned": null,
+      "context": "A traveller returning from DRC is being tested for possible Ebola in Australia.",
+      "sourceTitle": "Traveller returning from DRC tested for possible Ebola in Australia - Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlV4TW9BTm0xTFkxTjhkUTJpajJDTC1PQzhES01lUlBTUjBWckNId2QwS1hzSXFJaV9sYTNsVFI4WVRYcDk2UTNUM3Uzdi1sY0F4aXJMZzBYNGdSVjVLWFhJS1FyQ2hIU0VjUzJycnVzYm9sOU5LWTZEdmFIVkhLQkZ6c3FBY1VFWWRPeDB0RkdiaF8tQlFJZWVHR2hnd2x3VHVpbFZ2cVUtT1NX0gGyAUFVX3lxTE11Z085VFlVX2NWa1NTWFh3Q0JWaFYwN0U2QVE5dHRJVGFobHFveFNEVHdjaUs1bEF6N2dqRTR2a21wY1dGM3Q2M1JESEJSVWVVbTJnSXppV3pYVzZhWVFVMFVMc2FHeTFrblR4ZkxrbWdUbFA4UDdmODUwN0FjZjFhekpjak5TSU5ndk4zNFdaNWFiSUt4aVE4WnZ3SExUeEdabk9kLWFIRnZZT2lXN0lJOVE?oc=5",
+      "sourceName": "Google News — WHO DON",
+      "date": "2026-12-06",
+      "extractedAt": "2026-12-07T09:19:11.952Z"
+    },
     {
       "id": "news-16c28fe4eaba9c22",
       "country": "Uganda",
@@ -154,34 +182,6 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-11-10",
       "extractedAt": "2026-11-19T08:52:26.111Z"
-    },
-    {
-      "id": "news-a76e529a623da896",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "Data as of 7 November 2026, weekly external situation report includes Kenya.",
-      "sourceTitle": "BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Kenya | Nigeria - Weekly External Situation Report 25, Data as of 7 November 2026 - WHO | Regional Office for Africa",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd2xIOWJ5ZU5DRlVJT0loemFsX0tDYkpqUWVIeF84YlVvMjA1RE1kZTduQVFNOEU4THdDR0VWQUZUMG5vU0d3b0N0UnJERlJSM2VOSTFiZE1OVWdCLXJWZzhMcEpsR1ZMWkIwVnRMcEpDLUNPZ2NPcENVMl9uWVpCTVB6ZDNLb09PRWlaWWdubTNrd3RqTWhoVlNEcnROZUJ4ZEF3OXU2V2xIT1VrR3pLYk95bHZtYmV2V3F2Nmg0ZWUzbi1HNk91anJtczZpYTBsR0ZXclZOSEN1OXFpc1BIUVU5ZG5qSTA?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-07",
-      "extractedAt": "2026-11-11T08:45:46.671Z"
-    },
-    {
-      "id": "news-a9d9402117bb9e8d",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": 9,
-      "deathsMentioned": null,
-      "context": "Kenya has recorded 18 consecutive days without a new Ebola case, with six of the nine confirmed patients having recovered.",
-      "sourceTitle": "𝐊𝐞𝐧𝐲𝐚 𝐫𝐞𝐜𝐨𝐫𝐝𝐬 𝟏𝟖 𝐝𝐚𝐲𝐬 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐄𝐛𝐨𝐥𝐚 𝐜𝐚𝐬𝐞 Kenya has recorded 18 consecutive days without a new Ebola case, with six of the nine confirmed patients having recovered, even as the country moves closer to containing the outbreak. The Ministr - Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AVBVV95cUxPTXhKSkZ5cGF6TVo3LU9Wd2pFXzd5aDVUaU1CQUJua29KRlN2bWFhdzhMUkN0T1J4QmY3cTdWTUlBeHJXU2UxWXRIdEwtd2drTmdkMFhsZXZsM2xVNkZ3UUREZkgyeWl2MUlFVWZiYjZVeWJYLUktWnU5bHMzZlUzVFY1a25tX3pIdm5ONHVia0hINkFKQVdsdkEwOWpDRzdFbGloUFRnX2NhSjU5aWRiaWFxQ093dzJ2LUZFRmJyQ3F6bXAtU044eS0tcldxX2E4aXBKbFhHQTAyZlhmWThRQjVLYmthVjMwMVdVaVpKSVZXRGpYQWo2eE55V3pPZzlkM1VvYkQycTFrYXBIVFVxYmpRdGNWc2RaSjZTbUQxRzlsdjY2emZyeF9GM2ZSY0VRYlh3YWNZamx6REhyTFpWcnpDOTN5M2JGQ096Y0FxTGNoNldtOE1CZHZsOXR4QnVVb3BGMEtyRzFqR3lwaWplN01TbjN0azdqVFAwQnB2YTQ4eEdRTWdlcXltSmluZkRUWFdZdTYtSnBvNU1tLWJiNUx3VzFtclB4dWlLRnotZHFmUU1Uc2J3enZZcWloTURXZ3ZKV2FnVDJ2LUVYUkZlc1R3R0tBakowa203RUJvQ3kwZFo2a19MNkZNWmNVaVFMcl9HX1FzQW1adEhENlR0ZzBaS3pFMGwxUDhFd055bEliYkYxMEFRdnU2WklweTJqZlJ4amU2aWp4Q1VVR2pVcTloQWVDajM1YXhKeG9SalFwQldmV0V6WGpJZy1tNUN6dkU3WTNMUkc2Z0lwanlVYnRqMER6ck9feGZ0WVp6bnJ3b3Z6SWg2WnRuSXBscUFtSVVJazkwbW9NTWRfZjN2MGlyZVRuUzZfZGhtSHhCMHBXWVo3RXo5alllUl8xanljQU9jV0xwYjgzeThUdEw3YldxZDdBVTgwaThyamZYeHg?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-07",
-      "extractedAt": "2026-11-11T08:45:47.048Z"
     }
   ],
   "checkedIds": [
@@ -985,6 +985,13 @@
     "news-61e84ce175ad73f6",
     "news-99531ba497a91e59",
     "who-5f2fc24c5697f0c6",
-    "who-f25c08839890d184"
+    "who-f25c08839890d184",
+    "news-e471fb8d634b98e7",
+    "news-8f62571c22e10549",
+    "who-6f06b2366034d4ca",
+    "who-d20aa3d399cf5dff",
+    "who-7a411c48791be23a",
+    "who-5240f1b35108f3d4",
+    "who-45d93a3beed87e80"
   ]
 }
