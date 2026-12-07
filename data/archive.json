@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-06T20:39:03.469Z",
+  "lastRun": "2026-12-07T09:19:20.979Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3268,8 +3268,8 @@
       "archivedUrl": null,
       "archivedAt": null,
       "status": "failed",
-      "attempts": 2,
-      "lastAttempt": "2026-12-06T20:39:03.469Z",
+      "attempts": 3,
+      "lastAttempt": "2026-12-07T09:19:20.979Z",
       "title": "Wikipedia toll snapshot 2026-12-05: 12648 confirmed, 6262 deaths",
       "publishedAt": "2026-12-05T14:09:39Z",
       "source": "Wikipedia",
@@ -11649,6 +11649,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjk1dDU5M0pUNGgxOHV1bkdGY3NiWnZLLXFWM2k0NjYwanNaa01SSXlwdEpvbjZYcTFCcU1GMk5TLWdwc0RjZFBhTkh6VHBhazdEdkNtbTBuaGNVeS1XRHZpbTc1TmhiRHRFYWt0YVdJSmtscW82SGpDU1lEbGRPVXNLRERZWjI5Vnc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-07T09:19:20.979Z",
+      "title": "U.S. Measles Cases Hit 6,943 in 2026, the Highest Total Since 1991, as CDC Urges Vaccination Before Winter Travel - Latin Times",
+      "publishedAt": "2026-12-07",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2JXSDZTdUdOLXppbHNpSDY1S3RjUEJtdjE4YVp3Szd5aGF3Szk1STJ0N1hBX2pyb1ZnaXVuRHRVVlJUMzdNc1ZmYW42YVVnUXlmaUNTSWNybHVuaTFsMzczcjJQR3pOMUZUTGE3REtwV2ZyZTF5TFBrc1I0NzVScXN2NVlVNGFlUXc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -17005,6 +17018,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNndvU3FmVW05bDlaUzRqclB3ZFk1RXFEZXE2STUwUTdTZHJUNmt1V3NHb3NsVGIzNDRveV9NMWVhWEYySGNYT1M2VDlZb1kyN1B4M0psVU8yWlJieWt2NmJwNHdpZnFQbDBXeWhUZG03cm84UHF2VzFLYVNCNWpzR2lpbjV3WC1HOXVKWjlyOEVSaEc1WGVWdUVVWklXMzczVTZLNw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-07T09:19:20.979Z",
+      "title": "CDC issues alert on surging measles cases in the U.S. - NBC News",
+      "publishedAt": "2026-12-07",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanllMTVBSlI5Xy1fRjdESFJHalluSkc0MFc1VFo1c3JGLUg4WkxSTWo0QUE1dTQxTDZIRVVpZVR3Y1dhV3FNZ1lMR3JwMVoweDBkcGxEWTJmajNVcThZd195WTNCcmxTNWFobUNKSzdDTXZsZmI4dE5hYmZLRTZNeUNiZ1JmY1Z3N2NfRTNDR3p1VlFGWnlHSlY3LTVuM1BEMUdKa9IBqgFBVV95cUxNZlNYaXRscTRoZmRfaFZPLVpUVGEtbW9yZF95Vl9ZTHpCNGF1TmNxWE1fLVNMdVRaTHRyUmU1X0ZFSHpPRGpoTzViZHVtb0JoWGtNOVFwb2J4VmtHbFBJX1dMcGFvOUVRS2hjeHkxa2tXSUN3VW5HTDRTc2FyOUkyTU82dmM3cXBSM0lUbkk2Ml8yQUlSNGp2YnEybkNsOS16NW9RNnJDTnRhQQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -17744,6 +17770,19 @@
       "source": "Google News — Bangladesh measles outbreak",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnYtbW13dmZ3NHZjWUt2TVJlOWRqTENrcDRLbTVUUG9IUV9kejNoeHA3enpRa19OSk5kR3NxREtLak9sV2s0NkNiUzQwMHM5UHNkVGp3aHVJamNDaWo2RFBLaHhMWXdHUnU5a3l4RjJ2bi1vX2Zid2t5MkZyOTBMdXZ6di1mUzF6OWdHNjI3M1FSb2VJVy11Y1ltRVhtZ2tTQlBFcl9B?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-07T09:19:20.979Z",
+      "title": "Suspected Ebola case in Australia sparks concern as patient taken to biocontainment facility - The Independent",
+      "publishedAt": "2026-12-07",
+      "source": "Google News — WHO DON",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUE12Ykt4UklQZzRrV1JnOUVSV2FhWHpTOG5raTVVdDh4S0dmMUdJb2U2WHZ3QUxrQnBIbksxUmN6T3cxQzRzbjAyQi1meVowSVRXa29qRE54U1lhU2hXcEVsaVVYdTJjSVpXLTlna1ZRNnRkeTdoU0tfbDczVDE3MEZrRzdmc1dxWVMwZnJhZDVRaGl0Rm1wakRDTnFRS1c3UmN1NUtB?oc=5": {
@@ -19176,6 +19215,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlV4TW9BTm0xTFkxTjhkUTJpajJDTC1PQzhES01lUlBTUjBWckNId2QwS1hzSXFJaV9sYTNsVFI4WVRYcDk2UTNUM3Uzdi1sY0F4aXJMZzBYNGdSVjVLWFhJS1FyQ2hIU0VjUzJycnVzYm9sOU5LWTZEdmFIVkhLQkZ6c3FBY1VFWWRPeDB0RkdiaF8tQlFJZWVHR2hnd2x3VHVpbFZ2cVUtT1NX0gGyAUFVX3lxTE11Z085VFlVX2NWa1NTWFh3Q0JWaFYwN0U2QVE5dHRJVGFobHFveFNEVHdjaUs1bEF6N2dqRTR2a21wY1dGM3Q2M1JESEJSVWVVbTJnSXppV3pYVzZhWVFVMFVMc2FHeTFrblR4ZkxrbWdUbFA4UDdmODUwN0FjZjFhekpjak5TSU5ndk4zNFdaNWFiSUt4aVE4WnZ3SExUeEdabk9kLWFIRnZZT2lXN0lJOVE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Traveller returning from DRC tested for possible Ebola in Australia - Al Jazeera",
+      "publishedAt": "2026-12-06",
+      "source": "Google News — WHO DON",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZlhSa3FjODJOWEJRWG5tUEdQTGppb204U3RNb0tRMFAtd1YtQ1d5Tk54ZWtwTDgzVDdmc1Z4aHo1SnpZVjlFczR3OENEV3VwR3V5N2NiTEQ5bzROdk1ZdnhHc2ozZEdvdVJwdzNISDNuU0d0UkxGNkJZekpZX0NXWV9jRV9vRXR3U3FOeXlReGRIQUUwU3BDVnhkQkdHMTFIeXhDdmZSTEdlWEpf?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -19930,6 +19982,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1J0THRLUlhyTGc4WGdYOGo4RjlZeTVQdzdpYmU1dUl0X0F2YzZxN1VCREZiSW5NSVdvZWV0SWc3V0dhakdHYXpaVzh6N2dfem5LaFZhVXJlekJYTDBqYnFEUUE3TF9mSWFBbzlkTUgwZUVyUEtwM0pkc0RxU1RkUDZMM211YzljN3lKLUJ1a0ZsdGtxaWFUdURXbkFMZ1F4SHVaZnhmVTZkeTBTOFVKdNIBtgFBVV95cUxOWkhsczcwOWluU0VILV9EOGNmQmNWNFNWR1h1dWtyMzNOQ1lCWDNQWGY2bTJuaHUzRGFaSkJBVFhFeEV1eTdBa2N3Rm95dzBoZGFSYUYtaUNLQmFfX2laVFdlcndvcmFJZGFhemhtS19Ic2k5b1VZb2UzYTBGWjdyWVhjbXkwTUxsX1Q4d2xRWVpJTEZWUDBsTEkwd2Vmck8xSlZ6LVA1ZUVEU09PcGZrWEZhbG1LQQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola - Al Jazeera",
+      "publishedAt": "2026-12-06",
+      "source": "Google News — WHO DON",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTNUdFlFOFpmcERYdUpJUW9TeUZjU0VuM29ZM1Yxc2htaWV0N1o3RUYwSkp1SU5NOGwxVGM1amFOSW16TmpqaXV5ZV9vcmJlY19jX24tSUpicUNwMUkwU0RSUXNkN21OTjAtZWFKdGxLemhVcTVFM0ZYaDE0MHFGNDl5UXU5UldIZ0ZLSTdyajNZSnpZM0hFeDI3d19uX2c5MWVnU21HWEFmY0NHSHJlQdIBtgFBVV95cUxPRklkR0pyNzlaWmdjWlQ0WHRZZHRTSU5ZVHhZN0hvUzhXMktRbVhYRGJVc092bm9yV28wSGFsR2dxT2Y2am0yQ0xpZTdJZXFNSk1HbW04YnRYQ3M1TWhGV0FuUzZuM0x4Z3pyanpLMVVMdHVaanZOYTNtS2ZYc0pYZ0s3eGVqWWdwcDFLNDJWT21sd01kRDgtX05CaGdFQm1LZG9laHJVUUxudmNpa2xzY1Z1aE1iUQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -20032,6 +20097,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbVBTWlpEdnI2Unc1b0Ezb2twM1Vka0tFbzNJRjFyYllXNDJXcTZOc3ROSXZNWWpGYTBsV1NVUnNxSTh1VTIwbGpPSk0yZ0d2N1Nic2tYNGdPbkdxSEc0VXRMUURQWjVfS3RKWmpCMXlDa0RIemRwM09FNXA4aTFKd1QtbUllLWxISG1YWVk1dlR6dXdDMEdtNjQ4cTJ5NUJZZVZCRTJ4UE1Ja2pqZTFPUnlR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles outbreak claims another child’s life in New York - Honolulu Star-Advertiser",
+      "publishedAt": "2026-12-06",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeTRJdVVXSFBKLVlMV1ZUa3M2cG9wWFR3cFR5VW1PRXVLSzBqaXUxM1IxeGZJX0FpdHBZZlJMX2tra3pPREQwM1lrREZXazRFaTBQSU0xRnNHaEwyd1BQb2ZMU3VtM09JYk4zNDdZUWM4UGNTdHV6MGpNREdveFV2NExhZ2xTcHZxWi1VM0NTYkhxc3E3RkFqRVF2VG5hVjdCSVBFb2owT3FWamYtMXhOdTJB?oc=5": {
@@ -21592,6 +21670,19 @@
       "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDVNSUZ0Nzl5dXVUUEVPMUFiRGxLNFc0aFkyV2ZjaHptNHhUenFUWjhHOE9DQ2IzT3R3Q3dINTJ5dmR5Q3NGVUZ4QjRKazNiRzNtX2pGbktBU0RqMDVXSEZoLUZhSXVyTWZ0SVBBMWZLNXhSTTFyeGJmbE5tUFYzVDVKMkZ1QklKWmxKNHdiYzBRbWluS2hYYVlfeGpJSFhQNlA2dndhYUxTQXMyZU5hdmxFWUlzcE9Hbk1N?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO: DR Congo violence threatening efforts to contain Ebola oubtreak - Euronews.com",
+      "publishedAt": "2026-12-06",
+      "source": "Google News — WHO DON",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0tkekdwaEN2MEdHbW9FdUxmX1IwajYtejFZcDlsTUZRTDluOWdxM2o5Y3UwY09Rdk9jYlZhMzA4b3FINHpYajVnT3cxbEhHTExGR0FxZ0ZKb2FBSC04ZzA1ZkJpMjVEdndoN1EwVlRrZVRjUE5RdUx6RFBySXZVMjdPUGRVazRUY18wUUhMSFpHLXQ4bFBFYVl6bnA3OVV3cHZPZ05kRTJBZzg5bkM2TGRaUXNDVWVnRTJz?oc=5": {
