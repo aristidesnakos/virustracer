@@ -1,6 +1,20 @@
 {
-  "lastExtracted": "2026-12-07T20:48:10.857Z",
+  "lastExtracted": "2026-12-08T08:54:10.734Z",
   "candidates": [
+    {
+      "id": "news-165c85cf8c9c27ba",
+      "country": "Nigeria",
+      "iso": "NG",
+      "flag": "🇳🇬",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Nigeria declares Bundibugyo Ebola outbreak over after 42 days without a new case.",
+      "sourceTitle": "Nigeria declares Bundibugyo Ebola outbreak over after 42 days without a new case - CASRAI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU05EaDI0R2dFRWpldEZ3TXFucGRqYWxUMWRaRkxjMVczcXVwcmNUNXUxckdORzBrU0ZMR3Q4bFBsUzBBS1MyajRnWDlhbVN0ZTl2SXJTYThrRjJNNVB3aHN1ZmZvdnF1dzBia2R6YlE1NjhBMTNNTk8tMkpiTnJqajM2RWpSOHFIVHc3eg?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-12-08",
+      "extractedAt": "2026-12-08T08:54:09.298Z"
+    },
     {
       "id": "who-6f06b2366034d4ca",
       "country": "Australia",
@@ -1023,6 +1037,18 @@
     "who-4ac8634b0590b42c",
     "who-c538515fabd24bb7",
     "who-c4fd93c7dfbbd767",
-    "who-b3c761a7e0550eaa"
+    "who-b3c761a7e0550eaa",
+    "cidrap-c3095af681040ea9",
+    "news-469626b5a217b835",
+    "news-79a7508145e7bec2",
+    "news-8de8b0a7fe7a342e",
+    "news-165c85cf8c9c27ba",
+    "news-c3a70495667be772",
+    "news-06d1a5ae93727b32",
+    "news-37e1b289fc350965",
+    "news-115e96945895adca",
+    "who-41139ac86228410b",
+    "who-58e7456bd1dfcc13",
+    "who-57902002f24085c1"
   ]
 }
