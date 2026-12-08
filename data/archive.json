@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-08T08:54:24.065Z",
+  "lastRun": "2026-12-08T20:43:37.039Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -4239,6 +4239,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWXYySVR1TklsdEF2azF4OThfLVppVHljc05zc0JialBQa0drNDVETkJoODBxYk9qY21ZUno0NUdaZTBBd0c5OEZKdS1aYnpCNTlJNTVBUWl1NUhyUGp4b0Y0RjZzZUJpNjlJUHR0SlQ5aXBKNVFrbzV3eHlBZEJDOV9NdUZwcFoyMlllT2kxblJuRVJmeFpVYl9pVk8taEl6OUpNenVEMXJNeFdkSDVuZjZLNmVKVV82ZTB4MFB3VGpkR2tMZGZtQURCZ2xDZEZwbUw5dnJ3?oc=5": {
+      "archivedUrl": "https://web.archive.org/web/20261208204507/https://www.cp24.com/news/world/2026/12/08/congo-schools-conduct-ebola-checks-and-awareness-programs-to-keep-children-safe-during-outbreak/",
+      "archivedAt": "2026-12-08T20:45:07Z",
+      "status": "archived",
+      "attempts": 1,
+      "lastAttempt": "2026-12-08T20:43:37.039Z",
+      "title": "Congo schools conduct Ebola checks and awareness programs to keep children safe during outbreak - CP24",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEM0QnhjTk5NaGhMbDJ5UVpiY3BYLWtzZTJnNFJra3lwaVEyNk1rWXI3QmgxejE1MHNQWFZGWnA1RDBsb0F6aVNrMFpKNG1NR0RTdXhuQXVMekNQM0kzT0dYMk9jM2dBclNLaURSS3lPTVhSaW9hLWF4cGIyQlBsaVh6X2NlRHdJWm9iQXpTYzFKdGV4aEh4WlNBWFp0V3BDZ2tPbkNfb0JsUll2S2UyZ1JMX0tpR0tqRkZ3UjVNd205OGxOWXF0dUV2MVhrNURhSkhMYWVR?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -6041,6 +6054,19 @@
       "lastAttempt": null,
       "title": "Bangladesh logs 9 more deaths with measles symptoms - bdnews24.com",
       "publishedAt": "2026-11-24",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44SjZwOE9FRU1tOHB0WHRRS2ZiT0tPeGc0S1FHeFVGODctamhHM2JWUU1IWDN2N3ZLOGRtdEZOMWQtX0RFaUhhQW5Tb3U2cjA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh records seven more deaths with measles symptoms - bdnews24.com",
+      "publishedAt": "2026-12-08",
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
@@ -8750,6 +8776,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5FNXZrSDlDVDJFS2hyQWw5WkhTSDIxcG5oWlJ4U1BlM0EzNGtJNjJHSk9VUnNoaDJJQ0EyNUY1bEhTRl9DVWQwa1gzLWJJdDAtNTNTX2JDelRmNTU1NXVfUE14bWZTNWZKQ1ZnUWk5WjgyQdIBd0FVX3lxTFBoOG93OXJhOXVKSXZaUkRyVk5VeTR5SUhfdXVpV1c5aWEtYnVLMTAyVTVfdW9ycDZvYm9vT3BTM2NFNTNaS0djZnJhaXNFUlY5ZTFJRzZEQTRDNDVkeXo4STAwMEFXZkttYy1QcExEeldZZDFwMWpr?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Infants in Wisconsin, Indiana die from congenital measles as CDC issues national health alert - FOX6 News Milwaukee",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5STldsTVRqYmQ4Uy1sczRES0lqdjhoNG5vQk1xQnYybDBjMzBDbWRVZEJscm1lWHhsQ253MUx5VENfLXFFUzF6ZXZ0akRzRFBTOFZvR1Zua1lSdS1xY0xDeHNETVpvSDBNY19RQWFmWmQ5QQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8906,6 +8945,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VeGRYdE51amNLMnJqQ2VkRTRFTkR2cTJJVFJMVDMyVU9acXJtQzN5aUxheXdocTZ3aWRSWDJSQ0JCRkw0Mm1uS3I3NWpVd0RxSUFMTm9QLW1TUDlOdjdtMFdQZDAwRzFpWGpYMzgxSHNCQlo5?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’ - The Guardian",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE44UnN5YUU5Nk8wR0hWTXN1SE14aDRCME5aMlp1WkFSWkF4S19xMm9TWHlJYkxMdnVRVFRWNEFDZ0d1bkFEVW5ybmIwYm5DNUpHSG40ak9xQ2JZRzJ6aEYzRXRfQVJxSlBvUHd1VmkxZXE5aTNo?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -9047,6 +9099,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yalRUbUNVZzFVN0dHZE84Z0RJejVtLUxIMFF2d3lKVHNEN0tyZ1VrRm9wVjRtOGNJTzZwRFgzMTBRNUoxUHJ3QjZCVVFmWDNHdXFSMkc4UnVhRTF4WVlSWXBpSC1lTktfcEJmX25LUTRHamRsMVHSAXtBVV95cUxQZnQ3NGZ0VXBWWVVhRFRMTTU5ZjhDNWFrUG0tLXBrSTRXTjN2c2s1ZnQzVnBrUGY2ZDNncnR1YURtbE5NbVV3UFVzQ3pZN3FMLVgwU3c1WS1ybjg2RHlFT2hVY2RXZV9RRUtiNU5FQkJ5bDVtci0xNHF3eUU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Infants in Indiana and Wisconsin die from congenital measles as CDC issues national health alert - LiveNOW from FOX",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE82NFlEbmJmQWNicUw3UG4xbGpxb2hGU1E4cV94eGZuS0lFM1ZzQno4ZTAtMXFTVWxlU1FSdzZVU1BOMVAwaGxQTHlmOF8yeEE2ekt5OWY5U0tCYWFrS0V6UmV4T202NHJQbTByeHItR1pwODE4Ymc?oc=5": {
@@ -10540,6 +10605,19 @@
       "title": "Bangladesh battles massive outbreaks of dengue and measles - Outbreak News Today",
       "publishedAt": "2026-10-18",
       "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSVZXNUNteUJXWVJRT2ZfcG1vQzZWUVlBTnBJTDJWOFgtajFHOVVCYkJTXzFpbDU2MlBnbS02VTlUak95NUpCeU0yd2FRSU9kNDJwdWV3RWpJS2tjLWtVS281QU5WdFZMQzhMYjFFZktXUndRY2RGVVczNGdSMDR2TDJGMA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles: Death toll crosses 1400 - United News of Bangladesh",
+      "publishedAt": "2026-12-02",
+      "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
@@ -13820,6 +13898,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFXb0pQdWVpVUhrMlZfOXIyNldUbklUM1EzOExEa1JwUEF4c3ptQUtHNi1SNktnN3RSOWxyWXp6OEl3bWpwbXNvVUF2ZmxFbjNUa1V2LUJ2Rm9zMndESk5kVmJYNW1IbjQ1TWRVMVQwS3VlM2lycEI2eldvNWY4VXNIYzVaa1k1RDVFak1zNEQtNW8?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "RFK Jr. Praises CDC Measles Response as Hospitals Tighten Rules: Map - Newsweek",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYTZTUWJYdGhjMV9QMndzYi1kRURCUXZPRWZnN3hfeTZQY2NzOVNhcXltb0lucVR1UThmVEg0aHVRVmM5Y2ptdFE5NGJ3aHVYUHFNbTdxV1JRcmh3bkVGS0d3elVGWUZ3S1lZUGY1TWRTT1RuR19KWlBRdFdUNWdoUEJoWG1Mb3pwMTIzQUo2ZUM2SWc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -14353,6 +14444,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbG92WEZVZ2luQVpucFd0OUQtTWR6WkFMYzhXTFhKaW1PVnpsbE5Kb3hiamhPUzVrUHFzdlprQ29Ed3lvMmFWZWJtVmtDUHlKSmJKZ3J6NnFUcVlRZ2VpZTNUMFZWc1c5NExDR2ppVGFpT3FlR3JDaXV3dkJSbHZka1Fucm9CUzJuZEgzVm5RY0JBaVhTZlE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "7 more children die with measles symptoms in Bangladesh - The Report",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMFZ0NVJiV0pWUzY5ZnhybU1YVU9KSVZQajJadlpsTDdEaDFkUUNseGljM1hSMzNIcW4ya3VjT0R6b2lyRVhpcXpMb0dubk52THdNNV9IODN4ZTlnV0RGSVBQZ3dnSUNlc1FKVjFzWWR1eVB0a1dwVWpYSzRyYXdXWjBXZUVycExSUXNEOTBHMlVfb2Uyanc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -14676,6 +14780,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmtYUERGQ2ZzNGVWdzVBR0RidU1TeHBXdmVxNzRyT3Q1dHhYMmxUaElPM251NnVDRkVFczdxVnlNX045OWtWMk9qUElIQXA1MGtzckRlQV9GaWQxeHpwVC1MM2ZVbnVFRU4yX3F1aW1CQ2w4SHc4Q1FMbllpSmlRcVN5NFJoTVdycnlBNXdiSnNnaGpKMFVuQw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "UNICEF seeks Ebola vaccine supplies as outbreak in Congo worsens - WHTC",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdDVlMHdKRVBuVDIyWUpMbmVEUWV0ekkxWC1xcEtyYU5YQmNSeEJ5OEZPY3lkMWRKTlVXXzRfYlA5MlpQQ1BCNHN2QnYyeUFZdWRRSXNEU09qdE9PZUUycDJXNnRaT3JMdFZSdGtFX3hwOG1wem1EVUZ3VU5mLXdvN2xjNWFLb2t6WmVRX21vclFQdUw1cy1MZQ?oc=5": {
@@ -17889,6 +18006,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0pEN3E5d3pkMC02NGZIalM4cEd5SFRVdldsSGVwRkl0RjFtbnd4dnYwUldmaUdhazdPZldfSkhLQ0oxb0RraERHbThlWEFtSTNlanhBNlQ2Nlh6Rm5XbG11S0RsSjh6S09TcmNseF80T2xQZkRvTFpMTDNTNkdVVnFxRV9ESGFqNUtIV3pKQjV1aGJlTFlMSzJqVEdIcEFRMzFjd3Bn?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola Outbreak Nears 12,700 Cases as DRC Confirmed Deaths Reach 6289 - Contagion Live",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1FaMHF2d3dQN005RkVWU3dGMWhONGc4ZEllcXhTQklPYnRUdzBPU3V4eUFiVVpEVnlUYU41ZnVvcWF2UzR2NUFMZ2ZYS3dSeEtKQ2JpZjRkWTRHaTV0ZkhEWjZ0b0tpUVd5ZVoyaTNPelptcHRnVE12VWtBWmprT1F2Ni1nMHN6NUtOQ1NwNHJzT09xTjR0RV9waWxnRFNmcS1WZ0ZR0gGrAUFVX3lxTE1fOVhLcDBFclQ0RGQ3X1NDR29jZ0xOQ05ZZzdfRnprT2ZtMVVfS2dhZS1ta0NsRXAyTEZUWllmaGVYN0FlWXFDY1hlelJfS2EyMG81Tlk1NW5mWktKNXpUU2dYZW5IZ1pnVzcxejZZSGpabGtyYVh3Y2pmblI1QWZFdUdDNXJqR0Z4Y2w2cklQWVZ0Q210SlpPdWtOMVdUTkhFVlFQcDlENmFzRQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -19267,6 +19397,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFZaWmRuaVJrV01iN2Z0NjR2d3VTUUo2MHRBSE4zTnU0M3h2RjRYNkxBc0w1TnZyMDRJUm9say1sZWFyd2puX1ZiQUdFOGJDcHI4S2ppeXVhR3hCX29sNnNscU1DU3FXNXY1UXlrUklWaVpxLWR4LWUycS11WEhpbWhzTjd4Qjk3ekVDMVFhdGZ2d29HV0syTW5Oczd5NDJ2a2FzZE5DMnBrOUk?oc=5": {
+      "archivedUrl": "https://web.archive.org/web/20261208204538/https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate",
+      "archivedAt": "2026-12-08T20:45:38Z",
+      "status": "archived",
+      "attempts": 1,
+      "lastAttempt": "2026-12-08T20:43:37.039Z",
+      "title": "Bundibugyo ebolavirus vaccine trial in DRC expands to include Moderna’s investigational candidate - CEPI",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmluTWIzOVlKMkJuV05FaTNjUEJweUdGcnpMdTJjUzN4eDdyZjd3WmVUU3NuSHRsYVVaMGRWSElMMXlKVzd4M2FrSGdUY0JWSnlEV19kQnBULWQydEVrc202N3FoZ21NdHhlSDdaMUhzd3pBRlZHRjZjZ3k4eTVEQWFPb1Nza2pSY25wZGlWa0RXQjRSY0NoZDJGV1NSOFcyS3pUU0ZseVNuZHc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -20242,6 +20385,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOC1KMU1wZmFMcFM2V0pleGRibGRJQWc3VHJIYzRsS0g2WnlBY2ZFdjc5OFFvQ1kzcEFZSnFMQmZ1NzdaU2d5UkxGSEFyNHlNWHRoWjhyYmY5aHdLN0QzUHM1WjZIWjdPR0owMVl1NTR6WHJIYV9faVJINGtiLU1kMTNwOTdOeW5zX2NGOW5KNnBiNEtHR2JFWldrcnFyRUNpYWJ5VjdOY2xJaWszanNIZQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "States urge CDC to raise measles death toll, adopt new definition - The Washington Post",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGtnZGotSTRKVjVSdnJJMk9uX0JoR1VCeFhwLUpYTG5fZVZrUGxKVENjNnNsUTBibVgtQXVYQ29SODduNW9WVHlFWExsa2oxQUNNTG01bTZKWE9yLVFXSnZEaXMweFd5eUdKVXMwTWFoUFpnMXI1cFNTd0o4RHhDNUxRLXlsdWVIdi1PcGtYZ1hiYzFrV3k1aFlNQlZmNENRcFNTdURQYVZCRC10blR2NQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -20253,6 +20409,19 @@
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk80bW4yWUYyZnk2QUVTbXZBUl90eV9QaW9CeWs4UU82VmRjaTFuQkwzcjItdXlpZlFPdFI2R3MzS3pXV2Z4YWNMZ29VcjVVQkhCMEVBVW85M2FIWUlDUFdZM1dEX3hnR0RteGtuQTM2RWwyRFJfVGxWMlpuNE9tN2sxSGZsTTVQa0g1Z2dKQ2ZpemYxdUJmcEtxbmgxSVdKQTlXWGJsT1lfLWw5SW5oYQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Nigeria ends Ebola outbreak after stopping further transmission - WHO | Regional Office for Africa",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkNjc1VDSC03X0c0MzZyUm9XQjZZN09QZi1oT2ZOSHZ2U3J4VVFmcVFxUllhN0IzbVBiZnFuQy1haUlMcnd2R3hQMTJOcHBKeWh2bTBPYTZpY2pkTWlzU3hmc0tNdk5wMS04azZtVzFQZjh6bEx6bU1tYTBibkZ1OTM5SFJ1VGVFUjUxR250T3lVX3puWmc0MmpRZi1mTVhOeDhQWGs5SGZYbndaTnRvcNIBtgFBVV95cUxNWFJiSi1ybDlmb2RZQzVEMjRSNHJMZnpFd2JIVnpBdkxhcHZKejhXd1hhVU01TE9JVTBMR2tibkhIbUZZTGJLX0dJVE14a2FYMW1WSVB3U0pUWmZzNjNYYkJHdVBkc2FmNFJpb0Y5TUEtVEtWMWRCR1ZzaGZvZkRTRk8yN2VaQnBxZ0tKM0pFVWxvLWZHMFczQnJOcVNua0VEdUlSOWhtYWZyTC1JRmlQNnJxTTVpUQ?oc=5": {
@@ -20721,6 +20890,19 @@
       "source": "Google News — Bangladesh measles outbreak",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSllveEZuWW5UOUlfUkQ2R2VrcGtETFM1MHJQQUZlUTEzR2pIUmFRVHF2YmRKTXp0RFNUbFhmTFpydmxFM05TcWRLWHRYZjZvaTVXTFliSldBeW1ZZFFKSk1mSGVMZWRqdjZoVXQxeEYwa2JaQnBoQmFka1o4eVpxN2c5N1lPRWxLc3RhdkJyYlVpUmVudEppU3NseDh5cUxGOFNyUUVmY1Nsd3A5V2dFMjFobw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Commentary assesses 2026 Bundibugyo virus outbreak amid lack of licensed countermeasures - Bioengineer.org",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWRiUE9ib2RBTFJFTXhmcDkwOGFOSFd5RjJnMVpiUVpkZkRBdDFoYldyYmI4cXBobHBxMGVTRFh3M0g0eHY2V1lVMXY0SDB6b2l0OGFBdThyVjJpb1dfQUs0aE13UElHbDhCSWxockpySVJLWkkyckt6NUNwZTlhRFd6Q3JGeVF0eE1uelpsQ01jczF5T0RNbWo1N3gwLXVucjBTd2x5ZUNXQzJTc3NLN2FRQQ?oc=5": {
@@ -22049,6 +22231,19 @@
       "outbreak": "candida-auris-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZlJPVVZGbjFmckVaektXYS1SUUdUZGtZTHdZTnd4RkJrdHdZTWlwWmdQX19ON0FzZFV1OWEtSW1VUTNBaTVRVERDOWRVTHgyTkwxa2t1aXpLMV9aTTdJUHNFNmFLTmY2SVoyb3Q3S3BJSlRkMEdOcGJWZVNIdHJ2TXRJbEkybHQ5ak80Rlptb3dTZ1gyZlBMWGd1bFVxR0k1QUhhSC1iYU1aYlJMVllqNmtOWlUzR3NaS0NR?oc=5": {
+      "archivedUrl": "https://web.archive.org/web/20261208204635/https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola",
+      "archivedAt": "2026-12-08T20:46:35Z",
+      "status": "archived",
+      "attempts": 1,
+      "lastAttempt": "2026-12-08T20:43:37.039Z",
+      "title": "UNICEF issues emergency tender to secure Bundibugyo virus vaccines amid deadly Ebola outbreak - Unicef",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZnZsUFdfSUQ5SHF0OXdDeTNUOHROX3Z5cmMyQVM5YW54V0xLX2thQWlKcTdqX2JQRV9FSDg4dEFhTElUMXkwMjU0OXdTNzJVSGlrbExLalM0QlR6Skp1YVUtY0VaRmUwYWZOWUtPZkdhTHB6ZWNLQ0o5X2ltdVRNQzdsLTNmT09BU2RELVlaNFAyX280R1diLUJpZWducU1pVlN5SDdoZlVMbzc3SHZYbWV6OXJHNm5YSWVR?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22647,6 +22842,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0VacGg3Z2ZSYjVyS0p3VENEMUpwcGdmSVNSbDdrQkVlcHpLelpSYWhfbEs1UmhKNzdYQUg3b0dWN3E4NUo2WVFrUVVKZ1NzUUxBRVRfLUhqVDVxZ0dsZExidGtaMWZMamdpQ0IwUTNWMU9OWEloWEhZMlZBRDgycndKNXhOX0thZXRxRGR0bzBxVlYtTVVTZEJZOEw5Y0p3a0QwTXFGOFNpS3NQTjc5QVFjOXBmVFplSHFLdHl5dw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "failed",
+      "attempts": 1,
+      "lastAttempt": "2026-12-08T20:43:37.039Z",
+      "title": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC - Reuters",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdEIwR00ybnBGVUtqLVFNREhrRnU4eF8xQVZIMlYxUzFLT3FpcmtRVGRYa09pa2M3QlBieUZyZXZnZFZIQ1FqX2hBa3BPaEJRWDk5c3Ruejdxd1BtWEdDNmx4ZVctYnBMYmR6ZTAyR0xkUm1xUDcxVUZQWlVjaHpCOFJNdXc1cVh3WlZNSXJybU96TDRCMHNlNmFVa01ickpOVlBPOUhJY3J3enllWVYtQlB5a3NJcS1yRGhtMGFDYw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22816,6 +23024,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVU9temtkRHhadHNkMXotREJKOFFQUTNIeGt6RHZxVGJaR0JPSjJPaXNiLVlFUDlKd19lVGtuUnUzTnFSQlhVUm1jMW1iMlpRYmZ4X2k3ZGtnWjVUYk9qcmU2VTZvMnphTkcxRDZTLUJ3cmVwUDR5cUFfRHBvY3JIZmlRSzZQM2lfQ203TUxNQTBaVkJRdk84cHNNcUlsd1dWUWxRazE3cXd3TVVCQ2pKVHl3OW40dnkxNjN4b0psQnNpZw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Fourth measles exposure event in Ohio reported at hospital near Dayton - Cincinnati Enquirer",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1lGV245ekRYaXZfalRGSTgtbDJ5bkFESG9pakVKYzk5YUtMdWV1RU4wY3hRS0IxVFlxWmFaazJkZzUzcE1mdkFRTkhTRDUzNDhuZGw1U3ZGR2dCdEhQd092ZGZpaGxXWUVaTnJHeDI4VHNIcFJxeUdpbk83aC03cGVWVjROSkJSd04wTFM0MjNKanhDUHVra2pnb3FwRFpRODRKenZzeGJWYjhSZW15dEdySFh6alVZQ1FXQlRGMS1SZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22879,6 +23100,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNG1CM1J0LTlzNmo0NEJ6MHphUEpCeVVaR2FESWxjZzFmR0EyWU5tdHE0QkFiMnV3RFpJaURERXBLTVd5WWlIWkxfRmlzR3RlTFUzTG9lM0s2NXFuMTdONnY3VHhPRGRsMy1hTDY4WmU1ODNnekdlLTRrclRHT3BVRFcwTlpfTm5kQjlMTG9SeGg2LUxqak1YSk8zOVNCUTJBY2xZQUhNTnA1bHJzcUpOS0pQZTZOUGdjbWtNb0dSdDBXUQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus - The Conversation",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVE10SFpiQXk5ZXhfdnlOMS1GZlpGejM3aldHTUkyNndlRjdQT01yUFg5aW9tZGFhZElwcWNJeVFqYmZnSjNkZnNUWUpPNmVUNmFXeFZJV0ROUTR1NUlpUUdoLW9NNjNiNDMtMmdGLWZrWGtZak9ucjJOTkQ4dDlNdmN0dDhxSGpySk1wTHRwQ29VWlk5OGlYbTNhVFdmWGZGWDFUUnZqZUljaDhEVzBJMnR6VWM4TDdzRzBWWU5HV2Vrdw?oc=5": {
@@ -23687,6 +23921,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRmZVRTVyVEtIVTFZVU0wSXREcnNlQjVZUFNyTWNfUUxiOFVmUkhad25vcTFJbVJtT0k4Z1cxSy1VcGgyMWdyQzIwV3lBb01MZXFtVlZCeGNhNGw4Q082NkZmUnkzV0tudk5TYTdURzJsZTNsS25CSEFXZlNPQnpCYkdWcEFQS3lhb21EZFA1UnBjUHgzc3lWYVFaSkFVazBhVHVlUk94ckpzY3ZBZUJqSlpCdlJTNzNkOXFRZFRaQnpuS09tNEFobThzTQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting - Reuters",
+      "publishedAt": "2026-12-08",
+      "source": "Google News — WHO DON",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkRlLUpCemMzcUhFVjFQM3VGTHdZQzNKaFJkTmN2U0p0aVhadDY3aUl3OXpSMTJ1NnA0em5yaDZlRzA4RjJkYjh2RXI1aEhOeWZFWkFZZXo0YmotbXVkRFZHdzBxTmNSNUhTVThLTGNKSGd0STU5TjBWeXhGUklfeUJrWkN4VnQ2anplVlU1LVJ5Y1M1X0xPZDhOaGtOSDYwRHI3SWh1cWoyUnIwSlh1b1A0VXRwcTI4UTFJTmRlMjMtWk1fN0ZtWldiMnk?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -24075,11 +24322,11 @@
       "resolvedUrl": null
     },
     "https://outbreakfiles.com/data": {
-      "archivedUrl": "https://web.archive.org/web/20261201102649/https://outbreakfiles.com/data",
-      "archivedAt": "2026-12-01T10:26:49Z",
+      "archivedUrl": "https://web.archive.org/web/20261208204340/https://outbreakfiles.com/data",
+      "archivedAt": "2026-12-08T20:43:40Z",
       "status": "archived",
       "attempts": 0,
-      "lastAttempt": "2026-12-01T10:26:46.197Z",
+      "lastAttempt": "2026-12-08T20:43:37.039Z",
       "title": "outbreakfiles.com/data",
       "publishedAt": null,
       "source": "Own site",
@@ -24371,6 +24618,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://www.cidrap.umn.edu/ebola/quick-takes-ebola-vaccine-trial-expands-more-salmonella-linked-oysters-2-h9n2-avian-flu-cases": {
+      "archivedUrl": "https://web.archive.org/web/20261208204408/https://www.cidrap.umn.edu/ebola/quick-takes-ebola-vaccine-trial-expands-more-salmonella-linked-oysters-2-h9n2-avian-flu-cases",
+      "archivedAt": "2026-12-08T20:44:08Z",
+      "status": "archived",
+      "attempts": 1,
+      "lastAttempt": "2026-12-08T20:43:37.039Z",
+      "title": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China",
+      "publishedAt": "2026-12-08",
+      "source": "CIDRAP",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://www.cidrap.umn.edu/ebola/uganda-south-sudan-intensify-efforts-keep-ebola-out-amid-burgeoning-dr-congo-outbreak": {
       "archivedUrl": "https://web.archive.org/web/20261120204106/https://www.cidrap.umn.edu/ebola/uganda-south-sudan-intensify-efforts-keep-ebola-out-amid-burgeoning-dr-congo-outbreak",
       "archivedAt": "2026-11-20T20:41:06Z",
@@ -24449,6 +24709,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://www.cidrap.umn.edu/measles/cidrap-op-ed-baby-girl-died-measles-why-won-t-cdc-say-whether-it-counted-her": {
+      "archivedUrl": "https://web.archive.org/web/20261208204437/https://www.cidrap.umn.edu/measles/cidrap-op-ed-baby-girl-died-measles-why-won-t-cdc-say-whether-it-counted-her",
+      "archivedAt": "2026-12-08T20:44:37Z",
+      "status": "archived",
+      "attempts": 1,
+      "lastAttempt": "2026-12-08T20:43:37.039Z",
+      "title": "CIDRAP Op-Ed: A baby girl died of measles. Why won’t the CDC say whether it counted her?",
+      "publishedAt": "2026-12-08",
+      "source": "CIDRAP — measles",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://www.cidrap.umn.edu/measles/pennsylvania-logs-another-measles-death-survey-finds-few-americans-fully-understand-disease": {
       "archivedUrl": "https://web.archive.org/web/20261118215151/https://www.cidrap.umn.edu/measles/pennsylvania-logs-another-measles-death-survey-finds-few-americans-fully-understand-disease",
       "archivedAt": "2026-11-18T21:51:51Z",
@@ -24457,6 +24730,19 @@
       "lastAttempt": "2026-11-19T08:52:41.639Z",
       "title": "Pennsylvania logs another measles death as survey finds few Americans fully understand the disease’s risks",
       "publishedAt": "2026-11-18",
+      "source": "CIDRAP — measles",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://www.cidrap.umn.edu/measles/prominent-public-health-association-tells-cdc-count-all-measles-related-deaths-reported": {
+      "archivedUrl": "https://web.archive.org/web/20261208194402/https://www.cidrap.umn.edu/measles/prominent-public-health-association-tells-cdc-count-all-measles-related-deaths-reported",
+      "archivedAt": "2026-12-08T19:44:02Z",
+      "status": "archived",
+      "attempts": 1,
+      "lastAttempt": "2026-12-08T20:43:37.039Z",
+      "title": "Prominent public health association tells CDC to count all measles-related deaths reported by states",
+      "publishedAt": "2026-12-08",
       "source": "CIDRAP — measles",
       "kind": "news",
       "outbreak": "measles-us-2026",
