@@ -1,21 +1,6 @@
 {
-  "lastFetched": "2026-12-08T08:54:13.181Z",
+  "lastFetched": "2026-12-08T20:43:29.625Z",
   "processedIds": [
-    "news-f7c743e0895a0cd9",
-    "news-ca341f7c4a4fce3f",
-    "news-3921468604eab9c6",
-    "news-29a89897db4e53c6",
-    "news-fc0c341dd919ba68",
-    "news-006b08d32d39a994",
-    "news-58631241839e3f6c",
-    "news-745647b5f0644459",
-    "news-425fc67bbbc2ede4",
-    "news-0eadac38b7c1956d",
-    "news-672ae774e8a55203",
-    "news-e349e73762fb1d2c",
-    "news-853dc8e675e9cbea",
-    "news-1b15b6c1c3a5f09d",
-    "news-483208be2917e80f",
     "news-cd45f6f3075af0f6",
     "news-428612e8d6909ad8",
     "news-7a68fd925ed0305f",
@@ -1000,9 +985,44 @@
     "news-821ff4a4f20b45cb",
     "news-bfd2756aba453123",
     "news-c9ff04bbb13d89ea",
-    "news-21d16d68e857ca16"
+    "news-21d16d68e857ca16",
+    "news-fb2b4a6b2a1eeb62",
+    "news-9ed3f5e01f4e67b5",
+    "cidrap-e3e86dd2c90f79f9",
+    "cidrap-ebc4eeeb0a9b69a8",
+    "news-d92c4c328775c6cd",
+    "news-abe280d9987c7f10",
+    "news-b7575106c81fe564",
+    "news-aa053149977c6230",
+    "news-e7846c289838d342",
+    "news-a3993f4b092159e3",
+    "news-d11043db7d617d13",
+    "news-8f97ec55b158e206",
+    "news-c07934598bc3fec7",
+    "news-7e201c278a966cd7",
+    "news-4123530db98bcaa4"
   ],
   "recentItems": [
+    {
+      "id": "cidrap-e3e86dd2c90f79f9",
+      "title": "CIDRAP Op-Ed: A baby girl died of measles. Why won’t the CDC say whether it counted her?",
+      "url": "https://www.cidrap.umn.edu/measles/cidrap-op-ed-baby-girl-died-measles-why-won-t-cdc-say-whether-it-counted-her",
+      "date": "2026-12-08",
+      "source": "CIDRAP — measles",
+      "summary": "One U.S. measles death in 2026 has been confirmed by a state health department but the CDC has not confirmed the death; the total number of confirmed U.S. measles cases in 2026 is 601.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "cidrap-ebc4eeeb0a9b69a8",
+      "title": "Prominent public health association tells CDC to count all measles-related deaths reported by states",
+      "url": "https://www.cidrap.umn.edu/measles/prominent-public-health-association-tells-cdc-count-all-measles-related-deaths-reported",
+      "date": "2026-12-08",
+      "source": "CIDRAP — measles",
+      "summary": "The prominent public health association told the CDC to count all measles-related deaths reported by states.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-0d4fe79e64f93020",
       "title": "With measles at 35-year high, CDC emphasizes vaccination and awareness - Northeastern Global News",
@@ -1010,6 +1030,16 @@
       "date": "2026-12-08",
       "source": "Google News — US measles cases",
       "summary": "The CDC emphasizes vaccination and awareness as measles cases reach a 35-year high. Northeastern Global News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-4123530db98bcaa4",
+      "title": "Fourth measles exposure event in Ohio reported at hospital near Dayton - Cincinnati Enquirer",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVU9temtkRHhadHNkMXotREJKOFFQUTNIeGt6RHZxVGJaR0JPSjJPaXNiLVlFUDlKd19lVGtuUnUzTnFSQlhVUm1jMW1iMlpRYmZ4X2k3ZGtnWjVUYk9qcmU2VTZvMnphTkcxRDZTLUJ3cmVwUDR5cUFfRHBvY3JIZmlRSzZQM2lfQ203TUxNQTBaVkJRdk84cHNNcUlsd1dWUWxRazE3cXd3TVVCQ2pKVHl3OW40dnkxNjN4b0psQnNpZw?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A fourth measles exposure event was reported at a hospital near Dayton in Ohio, Cincinnati Enquirer reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1024,12 +1054,52 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-7e201c278a966cd7",
+      "title": "Infants in Wisconsin, Indiana die from congenital measles as CDC issues national health alert - FOX6 News Milwaukee",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FNXZrSDlDVDJFS2hyQWw5WkhTSDIxcG5oWlJ4U1BlM0EzNGtJNjJHSk9VUnNoaDJJQ0EyNUY1bEhTRl9DVWQwa1gzLWJJdDAtNTNTX2JDelRmNTU1NXVfUE14bWZTNWZKQ1ZnUWk5WjgyQdIBd0FVX3lxTFBoOG93OXJhOXVKSXZaUkRyVk5VeTR5SUhfdXVpV1c5aWEtYnVLMTAyVTVfdW9ycDZvYm9vT3BTM2NFNTNaS0djZnJhaXNFUlY5ZTFJRzZEQTRDNDVkeXo4STAwMEFXZkttYy1QcExEeldZZDFwMWpr?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Infants in Wisconsin and Indiana died from congenital measles as the CDC issued a national health alert. FOX6 News Milwaukee reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-821ff4a4f20b45cb",
       "title": "Pennsylvania Department of Health Provides Statewide Update on Measles Outbreak as Cases Reach 1,820 in 46 Counties - Beaver County Radio",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYmVsZ2tIX25XMUxycnhZMmx4ckdtV292NWxVYmJROG5OSGVfOXV5b1MyNnBZQVJQbHNuVWVUMFkxanU0S2ZENlI3OUt3aHY1Q1RWSGlxak44enp5Nlh0NXlfOFpHem9lUnk1aEVJMnhkR2g1OERSSEdxcTl1YnJFVjFvRUM4WGxqbE5mbFh5VngteHhvMTMxOEJzQmMweVFtTVJIM0lpRjRrelI1cFdyaE1zUTF1dDdoVW5BUVA3czhtUkVXOElwMUhxdGJoTGhVWFFiUHE4QXkzZUtQVjlmWEhtVDM?oc=5",
       "date": "2026-12-08",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "The Pennsylvania Department of Health provided a statewide update on the measles outbreak as cases reached 1,820 in 46 counties. Beaver County Radio reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9ed3f5e01f4e67b5",
+      "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’ - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VeGRYdE51amNLMnJqQ2VkRTRFTkR2cTJJVFJMVDMyVU9acXJtQzN5aUxheXdocTZ3aWRSWDJSQ0JCRkw0Mm1uS3I3NWpVd0RxSUFMTm9QLW1TUDlOdjdtMFdQZDAwRzFpWGpYMzgxSHNCQlo5?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC is urged to use state tallies for measles deaths, as progress is going in the wrong direction. The Guardian reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-abe280d9987c7f10",
+      "title": "Infants in Indiana and Wisconsin die from congenital measles as CDC issues national health alert - LiveNOW from FOX",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yalRUbUNVZzFVN0dHZE84Z0RJejVtLUxIMFF2d3lKVHNEN0tyZ1VrRm9wVjRtOGNJTzZwRFgzMTBRNUoxUHJ3QjZCVVFmWDNHdXFSMkc4UnVhRTF4WVlSWXBpSC1lTktfcEJmX25LUTRHamRsMVHSAXtBVV95cUxQZnQ3NGZ0VXBWWVVhRFRMTTU5ZjhDNWFrUG0tLXBrSTRXTjN2c2s1ZnQzVnBrUGY2ZDNncnR1YURtbE5NbVV3UFVzQ3pZN3FMLVgwU3c1WS1ybjg2RHlFT2hVY2RXZV9RRUtiNU5FQkJ5bDVtci0xNHF3eUU?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — US measles cases",
+      "summary": "Infants in Indiana and Wisconsin died from congenital measles as the CDC issued a national health alert. LiveNOW from FOX reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b7575106c81fe564",
+      "title": "States urge CDC to raise measles death toll, adopt new definition - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOC1KMU1wZmFMcFM2V0pleGRibGRJQWc3VHJIYzRsS0g2WnlBY2ZFdjc5OFFvQ1kzcEFZSnFMQmZ1NzdaU2d5UkxGSEFyNHlNWHRoWjhyYmY5aHdLN0QzUHM1WjZIWjdPR0owMVl1NTR6WHJIYV9faVJINGtiLU1kMTNwOTdOeW5zX2NGOW5KNnBiNEtHR2JFWldrcnFyRUNpYWJ5VjdOY2xJaWszanNIZQ?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — US measles cases",
+      "summary": "Several states are urging the CDC to revise its reported measles death count and adopt a new case definition. The Washington Post reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1050,6 +1120,16 @@
       "date": "2026-12-08",
       "source": "Google News — measles outbreak United States",
       "summary": "New York City extended its state of emergency over a measles outbreak after another child died. ForumDaily New York reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-d92c4c328775c6cd",
+      "title": "RFK Jr. Praises CDC Measles Response as Hospitals Tighten Rules: Map - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFXb0pQdWVpVUhrMlZfOXIyNldUbklUM1EzOExEa1JwUEF4c3ptQUtHNi1SNktnN3RSOWxyWXp6OEl3bWpwbXNvVUF2ZmxFbjNUa1V2LUJ2Rm9zMndESk5kVmJYNW1IbjQ1TWRVMVQwS3VlM2lycEI2eldvNWY4VXNIYzVaa1k1RDVFak1zNEQtNW8?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — US measles cases",
+      "summary": "Respuesta de RFK Jr. elogia la respuesta de los CDC al sarampión mientras los hospitales endurecen las reglas. Newsweek reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1120,86 +1200,6 @@
       "date": "2026-12-07",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "Pennsylvania reported 1,820 measles cases as the outbreak spreads, Reuters reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9f970251d77338f9",
-      "title": "CDC issues health advisory after two more U.S. measles deaths reported - American Hospital Association",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmE5U08zWXVfZEs2TnlGeHNsODA4RDZKVXJXNlNITzBCWDZEbTJHN2t3a3QzWXFOak5jWk9ZeFk2MmE2NHYzZ0czeGRnVloyOXpyTTRjYnJmTDF5dWZjdEVxcHBoa2FxT28wOXVXdU1ZbTVPbTZXUG4yOFRrNXdUSkl3U2d2ZEpwcTdfcWJuNmVlV2lJUHloT1NQeG1JMVUzdFFDTjNLWm02bTdkbXF5bFM3UQ?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC issued a health advisory after two more U.S. measles deaths were reported, American Hospital Association reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a95e2c2c09f08237",
-      "title": "CDC Issues Health Alert As Measles Cases Rise Across U.S: What To Know In NJ - Patch",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbXFzQ2EzX1JYOEV0RmNUYm1KSXYzM1JfZ0U5Q3JrNjZhQ1hGSzR2NjlXVWVSTHU0Y1o5OFdlVTV6VUlaUVdpWmhhZnpLclc1Q2dYSHhCOHNtUDU3YTZPMEJrV3pvcHJZTTFwNjdJaFBnMUk4Ni1Pc3NnQTRMZTJub2U3bVBDTS01R1pkY1NMV2FESnZUY2l0a1NyQVJhUVVDcEVicFpVeTjSAcYBQVVfeXFMT25zWHRERFQxSkJoaEJoQlRET2s3c2k5MURrLW1uYS1jTjMtNUp2VkhUbWlUUkRtd0tBTDYxN0JiOVhYVWlMV29QV3ZjelRVc3h5RUF6d1lUTGhfVklFYndwZjJjTlU0cXJHWW1BYm56Sm0tejhVdW5HNnhZbzNUemJOclR5Y3hfS0hIT3BjTEFIcHN4b0QybGg5aGpjc2hCZlZZMU96TVowYWxabXFUWnNKVkhEbGhJczZ2dkVVekRReUFzYkNR?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC issued a health alert as measles cases rose across the U.S. Patch reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b001f7c20835495c",
-      "title": "New York reports second measles-linked child death in current outbreak - The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnFNYTZwRjc2T2J4NGpiajJJd1Iyb1AzZlJkLVQ0X3Q1dG9mMWFOdENOU1ZEN3hMbm5EVmNEemhjS1o4Rm53SG10REd5QnB6Y1E2dFdWc29WRTZISGU2b2Z2S3J6ZmNNbkpmUS1KVHFNV29VNTZiVm9uQ0h5MS1NRk9PUDd3cFJuWmdubW1qR1lVUmNLamJBemxpaDlBa1B0UlBwZ0pWLTZYWjZyelRUMVJ1c2RDeDhlb0dJ?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — measles outbreak United States",
-      "summary": "New York reported a second child death linked to measles in the current outbreak. The Straits Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b1db6f49b7700b69",
-      "title": "U.S. measles cases approach 7,000 in 2026 as Indiana reaches 350 cases and reports first death - WBIW",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmlKbkI2MklQMUNhaWtjbms0NWpiUWs2elMxOW10NVVNWFVaeDNLNFRzazNQTmZKYklVandBV3JNSklYMUtId0lFOHhTSVNXSVNTVU9UT1VkX21XNWU2NmJOZ09VcnNMZ3RUajR4LW13X290QnhHZXQwMS0zR2VxYWE3X3BZdjFEQlRzVDRwQzAySFByOFc5N05GZ1ZJZVduRTZpUjl2amUtMmljQTB0ZXVoeUV4WTF1eHRrXzZJbXc1dVU?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — measles outbreak United States",
-      "summary": "U.S. measles cases neared 7,000 in 2026 as Indiana reached 350 cases and reported its first death, WBIW reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-bca885dac982aab3",
-      "title": "CDC issues new measles alert as U.S. cases near 7,000 this year - MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZWJZbDZaRjJ4Rnd2VTd5TmJsVVhndFRtc203LWNpTy1KeGN1M3Z5dFFGTkliQnVyVGRYTVVkRkRJU2VoMFNDT0dyR3BfZzI1dDVhNEFDX0NicEF3b0RMU2c0c0tRVFZVMlA1WEVXdmlpNnJLLVljd1AyaVBIRFRfZU5pam5VUmlzSGZNS2hrRFBweUhaR0kyUkwwM2Yyc3lhQkJ4cVVqTWU1U0pWM2VSTlNwMA?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — US measles cases",
-      "summary": "CDC issued a new measles alert as U.S. cases neared 7,000 this year, MS NOW reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d58469b76617b654",
-      "title": "After delay, CDC issues national measles alert as holiday travel nears - Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbVJrMFVaS1p5M3hKRU9ENEtUV0tXYjQ1VUI0enJ5ZTE1dzFzaG56YjFoWkYtWlNEazEwMS12RjdlNGZhWjZ6R01nZGFZYkMtdnlmTUpQQVIzb1ZNMDBKS1A0Vzc3WHN2T0hwMmM2My04VnY1MXMxWktLb0xqeE5qeFVMUQ?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC issued a national measles alert after a delay, just before holiday travel. Medical Xpress reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-dd7aa283fd83072f",
-      "title": "Ohio reports 456 measles cases so far this year — an 891% increase compared to last year - Ohio Capital Journal",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0JDQkhUWnlhRzZmTTVaNkY2ZURjZFRSOHpLMzJzQ2I4b0p4M1h5NnJ5Y05kYlF4YzlmMVBrNDQwZHA2NU1hdThkRXkwYVNsaUdaWHJOQ3lNWGNzX1Q0dHlENUFsQTRFc1VzenZoN081MzZhUWxFTm8zSFo5S0RYTkFveDlwTkFaRlBGLVQ0ZVFUTFJ6ald5RldxdlY4b3FwYWVqa1c2YXFoQ2VBMGxiVkp6SEJvWXMyMEFIX0YxenZWMTFUQlFr?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — US measles cases",
-      "summary": "Ohio reported 456 measles cases so far this year, an 891% increase compared to last year, Ohio Capital Journal reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-833f9663ad38f34a",
-      "title": "CDC Issues First Measles Health Alert In Over A Year, Says Childhood Vaccination Decline Predates Trump Administration - Health and Me",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQd2ZWTTJUZG5OWjl3cDJFd0kyX2xVVWZoTVUwVmE1RGp3Qkk3YTVVaEZVbzN0b1B0dTVZVzgtbDlSLUFyTmktTk1pNU9jdGtucERrN21uaEFwLVR3ZlE4Sko2bS1pNVZGajRHTW9YY3V2bGRDNjFrV0tiWDExakRxU09ldEYxaTJXdExPRWx6RWY4dzF5bWotLWpFMXA4blJyV1ZsaFRVd3pnOXkxeTZNSXREUm9GcXE1NDVNRENTWVJHaFl2enBJNXA2bFN1cElfZFdaaWZNSzRRdUljSXJTaWdJN3gzVFd0S3ZMNDg3dG9jQzZEbzh5bHc1eVozREZ1LU93ZmZn?oc=5",
-      "date": "2026-12-06",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC issued its first measles health alert in over a year, stating the childhood vaccination decline predates the Trump administration. Health and Me reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
