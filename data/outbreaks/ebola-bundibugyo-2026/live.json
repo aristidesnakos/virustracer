@@ -1,15 +1,6 @@
 {
-  "lastFetched": "2026-12-08T20:43:20.174Z",
+  "lastFetched": "2026-12-09T09:45:10.461Z",
   "processedIds": [
-    "news-a76e529a623da896",
-    "news-a9d9402117bb9e8d",
-    "news-6959f8118e643930",
-    "who-e234de25dcb9196d",
-    "news-86b20303ac6aaaa0",
-    "news-b1c979f419b178a5",
-    "news-78a997080f2d809c",
-    "news-649a4a1d0c383458",
-    "news-b7cc5a7caa4e8366",
     "news-995c0f67fe558312",
     "news-321ffdb86139aee4",
     "who-9099d41435141451",
@@ -1000,9 +991,58 @@
     "news-f084217285bb673a",
     "news-35dbeaf51ccf93fe",
     "who-d03fc08fbe818b30",
-    "who-bcf7b1a2e8805d37"
+    "who-bcf7b1a2e8805d37",
+    "news-0f344f0158b14e68",
+    "news-9681a30e1ab37323",
+    "news-38b03a317653fda4",
+    "news-2450c403f6298c24",
+    "news-52346c192ac9a618",
+    "news-a1668fe58be37a90",
+    "news-54d3ec13345f8c52",
+    "news-41c9fd87f890d3cc",
+    "who-35dbeaf51ccf93fe"
   ],
   "recentItems": [
+    {
+      "id": "news-38b03a317653fda4",
+      "title": "The Ebola outbreak in Congo continues to take lives! More than 6,200 people have died. - Haberler.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGRTU08wcEtOQ21VcXh2V184WXJtM1gzWFlkRHc1X0V5ZFNhQm9vM1lNaThIYkcxSnFRQ3N2Q3doTE5LdmlRV1pOVUlTR0N0LWJSWWJaRG5QNzRIZ2FxaW1FYUpLd3BwaE9zVHRQVGFlLWJzOEl1UGNxbTZpWHRzdEowMmM?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola outbreak in Congo has killed over 6,200 people. Haberler.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-41c9fd87f890d3cc",
+      "title": "Australia's Suspected Ebola Case Tests Negative, but Malaria Is Confirmed - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUC1HTlN2aDZIbkp4MV81c01oS2xOMWNRMG9fdkFhUjBJQnF1VzNQZXN5ODR3Z2RlajlvR3hQTEhDblYyZWgyUDl3WGljUmh3YkVYYVJCZHJYY3FfMFhJbC1RVHNCSVkzZmJSeHZ5aUF2MUhtYW44S213Qm90czIxUW9R?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A suspected Ebola case in Australia tested negative, but malaria was confirmed. Latin Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-54d3ec13345f8c52",
+      "title": "Weaknesses In Ebola Response ‘Unacceptable’ After 200+ Days - Health Policy Watch",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWHZEUzA0NVRreFc4TS1wQm1reU04eFdJbGZnV3VMV0VIblFja3l3TWdfRXprS0lYMjF2TF8zMWpBOTVvVmoxLW5NYzZFb2ZMMXZOeGtTTm5YUHV5eS1kUXpETGhBVTNwRzRtMnFmRkVVeHZvOUpJUmlpendfYVN5VTNWdU9hd01aZ2I5ZGVDb2pzNTdN?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Weaknesses in the Ebola response after 200+ days were called unacceptable. Health Policy Watch reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9681a30e1ab37323",
+      "title": "Statement from WHO on Ebola! Death toll exceeds 6,200 - Haberler.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFpkNjhGdmxzRjFQWEFJdXVuY1RFaTdtZXg3eEV4TTJKWHE3Wm05WHc2ZWlPQmM4T0xqUUxGSHcxb0VrNlRSalB4Q2hrb285Mi1OUDN1d3p0X1l2QVdWQ21DQVBoVnhFZi1oQnEwNWhYYkZ6dXRFY2lNT18zZzVVdWVZenJrMEU?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Ebola death toll",
+      "summary": "The WHO issued a statement on Ebola after the death toll exceeded 6,200. Haberler.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "cidrap-e80f826f188c6ec6",
       "title": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China",
@@ -1034,12 +1074,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-2450c403f6298c24",
+      "title": "Ebola deaths top 6,000 in DRC as millions struggle against acute hunger - Care.org",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5icG1ST1RiSHNvQlhMUmh1dm1DWUdYcy1PYk91S1V3ZWlxWmUyb2pabkF1eGhTWVk2NFBXM0xodThndGJENVpnaC0ySzdYdi1DU1FuemFIM1dlY0c3VWN1WDB2R3NUVlRidl9LM3I5Rmh4eUZRSS1OdXZxbkJVTG8?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola deaths have surpassed 6,000 in DRC while millions face acute hunger, Care.org reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-39862e0e209e0e3c",
       "title": "Bundibugyo ebolavirus vaccine trial in DRC expands to include Moderna’s investigational candidate - CEPI",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFZaWmRuaVJrV01iN2Z0NjR2d3VTUUo2MHRBSE4zTnU0M3h2RjRYNkxBc0w1TnZyMDRJUm9say1sZWFyd2puX1ZiQUdFOGJDcHI4S2ppeXVhR3hCX29sNnNscU1DU3FXNXY1UXlrUklWaVpxLWR4LWUycS11WEhpbWhzTjd4Qjk3ekVDMVFhdGZ2d29HV0syTW5Oczd5NDJ2a2FzZE5DMnBrOUk?oc=5",
       "date": "2026-12-08",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "A trial of a Bundibugyo ebolavirus vaccine in the DRC expanded to include Moderna's investigational candidate, CEPI reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-52346c192ac9a618",
+      "title": "Congo records highest weekly Ebola death toll since September as violence threatens response - Mezha.net",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXFOU0xUcTJsd3VuQTY0Q3pTTnR5Uy1SZ0pLZnY0LXRmTEtlSHVIRThTQ1YzMzhvSTAwWi1VdWoxY2g1WWx0dFl6Zi1DeFM0T0o0Wks1Y1BZaE5FWnloTHBnd2haTmlhMkUyczZVWk1IQmpMazBpNmZVYThBUlhHeWI0NDN5T3M?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — Ebola death toll",
+      "summary": "Congo recorded its highest weekly Ebola death toll since September, with violence threatening the response. Mezha.net reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1140,66 +1200,6 @@
       "date": "2026-12-07",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "The Nigerian government declared the country Ebola-free after 42 days with no new infections. The Morning Call reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-59e2e44e12076f50",
-      "title": "Mobility in and around the health zones affected by the 2026 Bundibugyo Ebola outbreak in the Democratic Republic of the Congo — Cohort time shares per origin and destination health zone, based on privacy-secure - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPS3FDWEQ0bTJjSldMZnB2S2FkVHN3bm91c1ZLUGRVUnNLTGcyVWlsa0ZWVm9PNG1UVGpVQ0o1a0NQanQzRUxmWnRsVlQ0d2R6azBib2Q5V3AyamJtQ2V5UkVFcWNrR29qYVJkWTVnc3R1MVRtbnhrcWx1TTNPS1BjWlp4SE12UnhrTGJqSE5EM01iTHctbFBaVXVnWmxZeTdfQ3pfR1pYRG1Ndm5vN1NoVDNMMm42SDhMcUlicGdwc0xUMTl6TmlSb21iUUJaa25nZllJR1pxbHpLeUh4VE03OVliU05EeVhrc3ZYMDVYYWtEcTdpMkNJejd0ZzVHZ3RoQWxWQ0FDTjZsYy1vMHRheTgycHRKTlE4d1o2bk1rNzhtR2piWUt5RUpVc3p0M2MySGctQTlwaWFtV083OHFRaU01Mk9NNDk3U19zUA?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Mobility in and around health zones affected by the 2026 Bundibugyo Ebola outbreak in the Democratic Republic of the Congo was analyzed by cohort time shares. ReliefWeb reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-af29ec19c0c67735",
-      "title": "Nigeria Ebola: WHO confirms country is free of Bundibugyo virus - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNFF4OVl1SGtiNWNlUDRJLURYX3lBWUpla2Rrb1c5RUpWZEZaM2t2S2Q2NE9rR3UwUmd1NERidGdwaGdqNnhFd0ZIdzFkN2hqbUJqUDFtMlF5Wlk?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The World Health Organization confirmed Nigeria is free of the Bundibugyo virus. BBC reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c3a70495667be772",
-      "title": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 29, Data as of 29 November 2026 - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbGtIWjNOZnJ4YjdDcDBWcVN0OTdTN2dDRzgwUTZINkJqUU1UZTFBNWV0dkdQdF9McTFqOVc4TkF6Y04xVVdoZjJQZEV6RlRoMXlDZlI3UVNMLXJwenoyY2hLQ18zckl5RVVZQXM1eWZnclBZNXFQM19UYjEtUlBxWWNhRGFqLWVSR1dLQlJwSS1EVTBBbmdsSlgwOEk3blJ2UjNVZWVMcER0cng4OWROcUlESlVIUFk0UjZyNVFiSlMtdXltNWl5UHJqMERteEZPU1RoUXN1ZGtfVnJYQ0JnR3JJSzVGbGpuVEhydXo1R0tzdS1YZ0M2VDRxOGNqV2QwQXQwSzZSWDZzWUxhRXJMZTJSTHptdHFZMGdRMA?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "An Ebola Bundibugyo virus disease outbreak weekly external situation report was published. ReliefWeb reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f7d3623877d9d1fe",
-      "title": "Ebola Deaths Reach Three-Month High as Violence Threatens Congo Response - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHN1UmhCZzJ2Z1VUbW1LTWFQQk1HR19CMllreHZWWTR6emFXbVBqU2w1OE5qVFBSUzNmcTc3NTVLcTZ3QmpLWXNxYkt4MFE4WkN1UnlWVTNYM2xkQjg1cm5lSC1XamNMc3lkVVRmcmRIb1FDNTJoVC1kWFhENjludHlzX0p5SW11NHF3aUYybFVBT1FIZVpPTENmMlpmYktoaFZxMnJBSEJYVGh6bWh5bU5saHlMZk41TkNCYnNXbw?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola deaths reached a three-month high as violence threatens the response in Congo. Bloomberg.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-41139ac86228410b",
-      "title": "DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDZ3V2g3S3VyLVpaendLRkc5ZHU1Tk9PR04zSjN3Wkw2MjBZTTd6NWNtSF9rVHJBRnJPeHpzTXY5eXFHRjdhVXpMTnpJOW9KUWRrWGRHNG5XQjNzMTdJOVZ2MGh3UURVNU80aVFzTDFfQzRuZ3BIOGVSaUJKNl9CejVJY3VLTUZwOEs2WHNiZ1NjMDFQNmRnWkxFdTZyN1pyMV9R0gGoAUFVX3lxTFBTNkotRTEycE9Ta3BMeGoxdHFKZUE4T3lRRU1tNDNORU5nSHE1Sk84LWQzWGVkaTRhamI4anE2RWs1VkxRV3h0WWNxNUJoazBpaXF6emtCa1J6NkV6MXNoVm01RVJfbV96ZjVnQkFfTTd2RTVScUswRWtGdmNFejdwbmhpQlk2SDcyT3NUQUNJbnhxaUZ3WTRFNDl3SURaQ0RZYnJJcHFOdA?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — WHO DON",
-      "summary": "The World Health Organization chief warned that the Ebola outbreak in the Democratic Republic of the Congo is at risk of becoming \"nearly impossible\" to contain due to deadly fighting and violence derailing the response.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-4ac8634b0590b42c",
-      "title": "Nigeria is declared free of Ebola virus, WHO confirms - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1ZmMkFXa1FhTllEQWpiQkRGYmZGZVk1RG9PTDN3SDBGaG95THFjQ05NaW1QQ0E3dHIxWW85dnA5MUdDRE9KRnVBX3RxdjZnTWdaLVQ3Tnh6X3BYTTFIeGpwdVlaczRQVUNsRmF3Sk9xWVVrbW1hRHNoVzhaX2NtUFlWRDVHbllLbDBXaGdn0gGOAUFVX3lxTE5jcGxHMUhkMms5UEtoa2ZjaFloT0tpS1pNcnNTenJ2LVBlSmhRV2dObC00VXMwTjFDV1ZoV0dkSkJ0NGw3c25kdDRUV19WMUo5TEs3V0NkNmU4cDA5NU80WWlKZzl5RWNhX3c5M2VLNXNYbW1VMTd4anNFWGpQYXJwN0xYdUF0cElIZldVaHc?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — WHO DON",
-      "summary": "The WHO confirmed Nigeria is declared free of the Ebola virus. DW.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

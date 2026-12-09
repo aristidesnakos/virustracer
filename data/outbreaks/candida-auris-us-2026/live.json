@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-08T20:43:35.223Z",
+  "lastFetched": "2026-12-09T09:45:18.472Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -263,9 +263,21 @@
     "news-2db8cea29e80b40b",
     "news-3de476a9a171122e",
     "news-2de50d9286997584",
-    "news-3d5f275eb8b75d91"
+    "news-3d5f275eb8b75d91",
+    "news-5218a0f719f2bd91",
+    "news-41a44171c46a6834"
   ],
   "recentItems": [
+    {
+      "id": "news-5218a0f719f2bd91",
+      "title": "CDC Scientists Identify Highly Resistant Strains of Deadly Fungus - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSU1QR0lyaDZEVENBZmV4RTM5azZXVEYzZDRjVFlfNmU0a2wxSlQ2azNzZE4tYmMwa0pISndRT0pQSG9Nc19OcW55WkQ4QTlqdkhyX2xOVGxZYWowcno1Ukc5VVYxUldsdTA2blVwY0hZcWttS3BZdi1uZjNoekQ4WjJ2UHNqQmNBb1VKTFRVLXFiaXR2UFZWbHlOdmdBdF95OTZPVUI2cmY?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News — Candida auris cases",
+      "summary": "CDC scientists identified highly resistant strains of a deadly fungus. Gizmodo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "cidrap-e7572abdc4bf92d0",
       "title": "New resistance emerging in US Candida auris infections",
@@ -453,16 +465,6 @@
       "date": "2026-08-13",
       "source": "Google News — Candida auris cases",
       "summary": "The CDC says drug-resistant fungus cases are rising in Georgia. FOX 5 Atlanta reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-fad61fbd89fba065",
-      "title": "The Deadly Fungal Infection Candida Auris Is On The Rise – Are You At Risk? - Blavity News",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBienZSNGk1dGpGa1JRUTRLQVlnbks1NUdNZ3hlNXNLMmV6dnZQb29uNy1INGU5bkIwbUdtQkJSbTlmcHItc0FOSGlBb01tUlc1NFJadVg3ZXRYUUZTVUE?oc=5",
-      "date": "2026-08-13",
-      "source": "Google News — Candida auris nursing home",
-      "summary": "Candida auris, a deadly fungal infection, is increasing, raising questions about who is at risk. Blavity News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
