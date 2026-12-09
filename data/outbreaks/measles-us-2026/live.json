@@ -1,17 +1,6 @@
 {
-  "lastFetched": "2026-12-09T09:45:13.512Z",
+  "lastFetched": "2026-12-09T20:58:18.339Z",
   "processedIds": [
-    "news-11f86d65bd562a7d",
-    "news-fe710679b3213177",
-    "news-96d5a6bf393e3782",
-    "news-e9d648c98c6b8cb3",
-    "news-a0f3703b252d89f6",
-    "news-64e2f01a35213287",
-    "news-b2b7f0d46a0c8ccf",
-    "news-1d1dd971f11f46b0",
-    "news-765683dc85b5d04b",
-    "news-85877d1e523762f5",
-    "news-49ee97422f4f863a",
     "news-8da5c2e19fcccc0b",
     "news-155e59001e3b0650",
     "news-06a4eb605a89b408",
@@ -1000,9 +989,50 @@
     "news-0eadac38b7c1956d",
     "news-483208be2917e80f",
     "news-631d35981605d464",
-    "news-2cd02e7065cae9cc"
+    "news-2cd02e7065cae9cc",
+    "news-0c307702dd91f08a",
+    "news-bdcf69fff5ba8d1b",
+    "news-f7c743e0895a0cd9",
+    "news-f6c28212d8c87b9b",
+    "news-105623a4956bbaac",
+    "news-7a68fd925ed0305f",
+    "news-94c3f79bfdca5aff",
+    "news-32e5c1a6406f8466",
+    "news-93f0886b94995b46",
+    "news-1b15149ec8a6c7ef",
+    "news-7ff9115ff96cbc7d"
   ],
   "recentItems": [
+    {
+      "id": "news-105623a4956bbaac",
+      "title": "Lower State MMR Coverage Correlated With Higher 2025 U.S. Measles Incidence - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVlfTHpENGU4NXREZjNXa2YzZXZBYnV3dlcyT3p4dmR0T3lJbV92cEtyVWlQZjZmaTBIS2pUajZIQlBVdGhLWFFad2hTekE5R2lyLTg1TnJ1Y0NYZ0M3SUJGaG1tVjZnVkIzTFRLZlRuYXNodktzVk5aTnRRZGJtZ3dFWWVsN1R0NzZzVV9OMmRPTVViSmVUQnM1aXpFTE42?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — US measles cases",
+      "summary": "Lower state MMR vaccination coverage was correlated with higher measles incidence in the U.S. in 2025. Bioengineer.org reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1b15149ec8a6c7ef",
+      "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mOU9OeFRoSkZHcXJlelU4a1ZJc0VxZDVsX2dfSjExZUI5MC1VTTE0Y1BlRDVHbW1MV1l4ZzRKZWM0b3RUdkpMWkVMcHVVMXdSRjBYSzh5Q1EwLTNoeGRPVHhYaHhEUFpWWDFyejBMM1VuS2NSa0Jwcg?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The American Academy of Pediatrics recommends early measles vaccination for more babies, as measles spreads in the United States.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-32e5c1a6406f8466",
+      "title": "Pennsylvania measles cases climb to 1,864 as nationwide outbreak surges - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQThNT3JoclFLaUhleHBRRWtBSjdlVG5GRG4tRFVkWXRwSXQtVWlQUldGSmY1bVRqR2Y0MG5FejhXRWtQX2tVdndmX3dCZFV0NzBJQS1ZY3VEZXctQ2tCc2RXYmU1dG11VXBaenB0WkpZTG84OTd6VDRpQ2FyakxTQkl5aDVMVGdHeHU1ZDljVEdGWDYtWlN3OHBrR1hXaWNCdDIwanBETXRiM3FHUk1odVZ6cUVyUkY5?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Measles cases in Pennsylvania have reached 1,864 as a nationwide outbreak intensifies, Reuters reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-5ee3b5c015cb8e95",
       "title": "CDC sounds alarm as measles cases surge nationwide - kvrr.com",
@@ -1010,6 +1040,26 @@
       "date": "2026-12-09",
       "source": "Google News — US measles cases",
       "summary": "The CDC issued a warning as measles cases increased across the country, kvrr.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7ff9115ff96cbc7d",
+      "title": "Ohio may let unvaccinated kids stay in school during measles outbreaks - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakpHUEsxbjRMS3ZkczA0ZUo1Uk00M3c0V2ItR25vOVgyTnJYUjQwOUQ0cjJlWF8tZ18wMzdoRDlQd1BzTzRtdGVHZFFiVmZ0bVgxU0ZjOU5jeHZfMWhfb2dHay1vSDkxWTlBNEJTZ2pCbkFHTWplQWNuRU93M3E0TXpRX3pOcVB3X0JSay1nUzdMenp4YzVLYzlXZzM1c1E1T09OZ0dCeFZKVm9NZlhuV19YUVdHcWstTEdoS1FqNHlIRUxKV3V0RA?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Ohio may let unvaccinated children remain in school during measles outbreaks, The Columbus Dispatch reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-93f0886b94995b46",
+      "title": "Pennsylvania measles cases climb to 1,864 as nationwide outbreak surges By Reuters - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzIyQ0RUVy1iZjZTOGlOZEM4VU8yTmVpOHlLY1BRQmRlWnU2SDRxb0xINDNab05SLWM1TFBWOWtnZWRFOWtiZElHV2tEb285WlpxODZNR3JmZ0oyRTdabE54YXdDbFpJTXRUbXVBelpoREtNVFhMXy0yM1ZZWjdsZlpuU3ByNFJhUDNDbHdacFZTTF9SWFFWLUJjazlxMmpPamNCcDJzMFNqd3RoWlc1RF9MRkYzOE1Udmg3MFU0OA?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Measles cases in Pennsylvania increased to 1,864 as the nationwide outbreak worsened, Investing.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1150,56 +1200,6 @@
       "date": "2026-12-08",
       "source": "Google News — US measles cases",
       "summary": "The CDC urged healthcare facilities to implement infection control measures for measles.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-bfd2756aba453123",
-      "title": "New York City extends state of emergency over measles outbreak after another child dies - ForumDaily New York",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMUNramVIdmsxSzZTVE9mbWRfWjR3TVYwZDNQZDR1WXBUcXpyeWgxOHVlOFNDM0dfN3laTnpBdVdReXI4X1VPVC1kWTBsUjN1a211eEhLSzljV09sYWdDMElZc0h2cU56UnBLWW9Mblo1Rm41VmgxbHdqTXd6SnNQUzZ4bm80aXg2VzdRWHJHanQwNlRrRTRmcE5GUEpEWGQ1MW9MVC1R?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — measles outbreak United States",
-      "summary": "New York City extended its state of emergency over a measles outbreak after another child died. ForumDaily New York reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d92c4c328775c6cd",
-      "title": "RFK Jr. Praises CDC Measles Response as Hospitals Tighten Rules: Map - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFXb0pQdWVpVUhrMlZfOXIyNldUbklUM1EzOExEa1JwUEF4c3ptQUtHNi1SNktnN3RSOWxyWXp6OEl3bWpwbXNvVUF2ZmxFbjNUa1V2LUJ2Rm9zMndESk5kVmJYNW1IbjQ1TWRVMVQwS3VlM2lycEI2eldvNWY4VXNIYzVaa1k1RDVFak1zNEQtNW8?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — US measles cases",
-      "summary": "Respuesta de RFK Jr. elogia la respuesta de los CDC al sarampión mientras los hospitales endurecen las reglas. Newsweek reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e187ccb720cfa217",
-      "title": "CDC Issues Health Alert As Measles Cases Surge In US - RTTNews",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcHNKWXNwdlZDV0RvWndKYTI0WDZQdkNEcVJNZnM5c3lnOEV2QXRIYXRHcUNHOHNVbENzcWJMeXI4MGhDVkF6VzVjWWR2S1Nia3RjMzY0LVhJeG85MlFZT2NTZEVnZTFEZnhlNTBUdkJPSHBGc3o4NUhVcnAyYkpGNlc0NG1qdHVjWk1wZnZfb1lVUHh4RVZFTQ?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — US measles cases",
-      "summary": "CDC issued a health alert as measles cases surged in the US. RTTNews reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-307424b4ea0da012",
-      "title": "2 more children die of measles as US confronts a staggering 900 new cases",
-      "url": "https://www.cidrap.umn.edu/measles/2-more-children-die-measles-us-confronts-staggering-900-new-cases",
-      "date": "2026-12-07",
-      "source": "CIDRAP — measles",
-      "summary": "The U.S. reports 900 new measles cases, with a child dying in New York (the state's second) and a child dying in Indiana (the second U.S. death from congenital measles this year).",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-09720e12b6f77684",
-      "title": "What counts as a measles death? State officials’ update urges CDC to accept their total - CNN",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oa3pCTHhIT3gxa21ZLVNPcmFWQW4zUXpaenlfVklMVDJpRVVyOVNMMW5lMUdoNGV2elc5XzZudmtPTmtKaE9kVWVxVWdGc3lEaUtfVTVTLWlrdG1SYy1IdWJtRWRFVkN4SmJ2VEFudw?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — US measles cases",
-      "summary": "State officials urged the CDC to accept their total of measles deaths, questioning what counts as such, CNN reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

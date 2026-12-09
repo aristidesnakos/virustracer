@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-09T09:45:18.472Z",
+  "lastFetched": "2026-12-09T20:58:23.972Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -265,9 +265,33 @@
     "news-2de50d9286997584",
     "news-3d5f275eb8b75d91",
     "news-5218a0f719f2bd91",
-    "news-41a44171c46a6834"
+    "news-41a44171c46a6834",
+    "news-b279ab770196a4dc",
+    "news-5c8e96f26e2b87ee",
+    "news-82fd572920ce680c",
+    "news-1ad4f879e364f923"
   ],
   "recentItems": [
+    {
+      "id": "news-5c8e96f26e2b87ee",
+      "title": "Candida Auris: CDC Warns Of Possible Patient-To-Patient Spread Of Drug-Resistant Fungus - Health and Me",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWFR2SFpvVnctdDVuay1NN05BU2pKUHpKUGZoVEJTN2t2eTB4YnoxSFVZbEc1SXFLS3p4UER6ZTlSY05jbHBZYXNjTzFZSV9WZkxSQlJfcVZQOWpjSXdubmtOWWpGcmU0QjlmYlV0cGZ5Y2FVd19QajZCLWxlZUZsVUJ0VS10V0szb1lpX0dObGZwNlR4TENtdzkwT2lRVTRsNFJnYzF6bXZtVVJUbmxmdkUzd0dXYlBOeVJZY2JETExUOHN2SENMTlZHbmhsWVBHT3BtSFlNc2NuWjc2ZTJOeHhaem1UZ1E4?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Candida auris cases",
+      "summary": "The CDC warned of possible patient-to-patient spread of the drug-resistant fungus Candida auris, Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b279ab770196a4dc",
+      "title": "Cases Of Lethal Superbug Candida Auris Rise In The US As CDC Brands The Fungus An \"Urgent\" Drug-Resistant Threat - IFLScience",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZHY0VW9FMFgtSG1rQ0xhdTVTemxSM3BxMC04SjRLdjNzeXlkbnVnRHFJcXdPMWNGU2twRl85Q3BMdVNxbGdJM0EwdHpDSUV5TWFoWktHcWpUSUUyNEFVamt6RTlNLXR5eXZJNkVKdmVoOWM3SWtlMUs3UzJLUzhrMFY5X0FiU0l1c3hCVjFOMzcyU1lCZnB4SWM3aTZWNnJualUzLW9ISHNXQW1SaWNNZkRtUTRJUlpEcHJQaGdBSmFlMXJqWEJUaFBiOUN1WWpEOHpwN2FyMFV4UHc?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Candida auris cases",
+      "summary": "Cases of the lethal superbug Candida auris are rising in the US, and the CDC calls it an urgent drug-resistant threat, IFLScience reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-5218a0f719f2bd91",
       "title": "CDC Scientists Identify Highly Resistant Strains of Deadly Fungus - Gizmodo",
@@ -445,26 +469,6 @@
       "date": "2026-08-20",
       "source": "Google News — C. auris outbreak",
       "summary": "Intensive screening and infection control can contain C. auris, UW Medicine stated.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4a8587e3ddf5888f",
-      "title": "How one San Antonio hospital is dealing with a hard-to-kill fungus - San Antonio Report",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzJ1SWNyaTJPZ1ZUMjgybG43aFpfa09WOVJhOXJuSXFDc3g4Ui1GZDNSWUtReVBiblFWQmR3a3FOM3BKWXk4UnRrR1FheE1qZDdFOTVwbk1WMlFwbEM0ZjQ4VFZoMmpPWmw4bHN3eGhWZVNKQ3J1XzRWc2F2X1Raak5BejMwV3lrN2xsYXRjMW91RFBwa0o2TTdxYjVRYWpya3Jweg?oc=5",
-      "date": "2026-08-14",
-      "source": "Google News — Candida auris nursing home",
-      "summary": "A San Antonio hospital is dealing with a hard-to-kill fungus. San Antonio Report reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1181c7dff2ba1e16",
-      "title": "Drug-resistant fungus cases rise in Georgia, CDC says - FOX 5 Atlanta",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaC14NEdNaHVLaDdPWHpHanVDdGlweV9KY0tRZjAtbE1TVk1BVUNFSm95Tk5ndU5ZMDFjcjdaYUN4RHRILTlFUXZqVVRMUW1rZDZsODJMOFo1RnMxQnAzTVB1VHpWcElXRHdkZ0h5VG15OVdYdGh1U2VPY3BsNGRJMzczQmk0REUybFE?oc=5",
-      "date": "2026-08-13",
-      "source": "Google News — Candida auris cases",
-      "summary": "The CDC says drug-resistant fungus cases are rising in Georgia. FOX 5 Atlanta reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

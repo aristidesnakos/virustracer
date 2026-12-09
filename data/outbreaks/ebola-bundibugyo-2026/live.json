@@ -1,20 +1,6 @@
 {
-  "lastFetched": "2026-12-09T09:45:10.461Z",
+  "lastFetched": "2026-12-09T20:58:12.559Z",
   "processedIds": [
-    "news-995c0f67fe558312",
-    "news-321ffdb86139aee4",
-    "who-9099d41435141451",
-    "who-78c069ac4f1edfce",
-    "who-82849a61ed76045e",
-    "who-de4ebd7c29d5f783",
-    "cidrap-edfd83013e48bf96",
-    "news-8d4bbcf005aa8c09",
-    "news-30a37a27976cbd0e",
-    "news-b14a17b727c9a33b",
-    "news-45e943236d9615ef",
-    "news-8286928bbcb00194",
-    "news-9e7c49f07d07fba1",
-    "news-0730bccb316dcaf8",
     "news-667ec1d7935d8ab4",
     "news-0a91e0ef6842e5ce",
     "news-3a90ae4474d940c8",
@@ -1000,7 +986,21 @@
     "news-a1668fe58be37a90",
     "news-54d3ec13345f8c52",
     "news-41c9fd87f890d3cc",
-    "who-35dbeaf51ccf93fe"
+    "who-35dbeaf51ccf93fe",
+    "news-826f6d0eaa4d617e",
+    "news-fc736af7871434bd",
+    "news-be6b3370b14ab25b",
+    "who-63e4769355f58b63",
+    "who-efc439c2ed2fcdac",
+    "news-4ac8634b0590b42c",
+    "news-9b89d16cc3865782",
+    "news-f4ce165647f72b01",
+    "news-93973d4cbd96bc7e",
+    "news-e4327498d5971d00",
+    "who-9975a585811c8e89",
+    "who-3146e87ff6027d40",
+    "who-70b5e57c3cc18eb9",
+    "who-4d2b495639332f3d"
   ],
   "recentItems": [
     {
@@ -1034,12 +1034,62 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-93973d4cbd96bc7e",
+      "title": "Ebola vaccine trial bolsters Democratic Republic of the Congo outbreak response - WHO | Regional Office for Africa",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDdDeEZ2dlRIUTNUakQwUHJ5TmU0cnE2RHo0Z0ZfeFpHRDdWSnZnQWF5d0djLVdFUW5sSUZTUDBBMEV3eTE5R0lYemxlVlByV0t4UU45SXNYVU9XSV93NEs4RWJvazhyS3lULVJFNzEtR2pWaEFkYnN4dVlBTkF1RUw2Yl9yR0dfaEJNazRYX1JRWjV5RzJLNVdoUVpXT0Q1dFVnZ1FGTVBSdXNUR015Tk5MSnVWMFdaZUNRRk9SZ2xrYXB4RGlCckN3X0hubzBXcHMtVU96Ti0?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A WHO Ebola vaccine trial bolstered Democratic Republic of the Congo outbreak response. Regional Office for Africa reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-9681a30e1ab37323",
       "title": "Statement from WHO on Ebola! Death toll exceeds 6,200 - Haberler.com",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFpkNjhGdmxzRjFQWEFJdXVuY1RFaTdtZXg3eEV4TTJKWHE3Wm05WHc2ZWlPQmM4T0xqUUxGSHcxb0VrNlRSalB4Q2hrb285Mi1OUDN1d3p0X1l2QVdWQ21DQVBoVnhFZi1oQnEwNWhYYkZ6dXRFY2lNT18zZzVVdWVZenJrMEU?oc=5",
       "date": "2026-12-09",
       "source": "Google News — Ebola death toll",
       "summary": "The WHO issued a statement on Ebola after the death toll exceeded 6,200. Haberler.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f4ce165647f72b01",
+      "title": "Moderna Joins Bundibugyo Ebola Vaccine Trial in DRC - Contagion Live",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSHlPU0pJc2pNZ0Y5YWIyUnNVVDNVbFN0d3NpNExjV1ZjMkRPemZ6ZDdramcxUEZ3dUNFVlEwODUzV0NrMlMzWTk2ZEd4R1BvLXdlUTFYNnJNSTdkSTdTRW5CcFluaE5NRFM2T05UTUZQRy14NGt0ZVVUQ1RPcjZVbk5hcXVURVdVNkhoSVBwQQ?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Moderna joined a Bundibugyo Ebola vaccine trial in the DRC. Contagion Live reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-3146e87ff6027d40",
+      "title": "The Phase IIB Stage of the Clinical Trial Evaluating NV-387 Oral Gummies As a Treatment of Ebola Bundibugyo Has Started, Says NanoViricides - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTlY0ZUVNUjNSSjZoTE90aUpXRWlVQVZiVTBXVFJKMlptVTJQV3ZoYzc0b2VPaE5SVU5nLTZ3LVplak10c2Y4cXgxUC13VWh0VW1iNlFRRV9tLUJKWk9NU3RmMnZGNTJ6R3RGV1BGUFpaQ2M0UTRsVXg2WHltcWMyUFJCVGs0R3dWd2tmd3NOX01pTm1oSjF3ckx6MWNUcEpTTFBHSFFCYzFuSkdNU3dJTHNNSnY0M2p3ZlFwejhPcnVSeFFrNno1QzFET0l4Y0JhX0pZSlFRaERuWnp3ODVWMHdPakd4YzlVdXNSNEFfd1VZWDJXcVdUNU0ycnAwdEJ4b250XzFOQzZZcXNSUjBnNEF6a3J0TWpLR2c?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — WHO DON",
+      "summary": "NanoViricides says the Phase IIB clinical trial evaluating NV-387 oral gummies for Ebola Bundibugyo treatment has started, USA Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-70b5e57c3cc18eb9",
+      "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo - News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2J0WFJSVWZneWZzUUNOaFJqSkJYcS11YzhQUFhSelZma2poXzI5Q2lqeVZiSjl1NERQMmRKYzh5c3pfaUQzbnNyOGhXVlYxVjdITkx0Q0tWV2ZFX1FqQnJiX0VKQnI1YWFyVkFnYzBqcmFDMXlYS0d4d2JhYWR6OHNhU2xaTlVQYzFNZmlhV09IbGkxLU1PdUF5cUhsZy15c0ZZZU5ZZDloRjRkemMxbzVzREFVWHljdG9nVDNPQ0YyUQ?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — WHO DON",
+      "summary": "The UN health chief urged the UN to demand a truce to tackle the Ebola epidemic in Congo. News4JAX reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-9975a585811c8e89",
+      "title": "Congo's Ebola Epidemic Has Stalled At About 460 Cases A Week - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVm93YVNzYWNMQU4yX2RnSkE5elJFMVJFRjVwSWpPNURGM0x3TFE1ZF9ONFNyRWJXNmJaRXVDQzhxd3VMeF9tdnpNdmdtOXpySExWdENyWG95YTAtZ3Q5U3hzTmNwc1pNNUNkOFlpVUVEVzJHVkhnOEFSbFFPd2FzVkdBUVZiWG9QNGNLX0p6VTBPOENfMEdUSjVVWE1GM19JNVJrS3lPRHBxU2RMcHVJ?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — WHO DON",
+      "summary": "The Ebola epidemic in Congo has stalled at about 460 cases per week, Forbes reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1150,56 +1200,6 @@
       "date": "2026-12-08",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Ebola outbreak nears 12,700 cases as DRC confirmed deaths reach 6,289. Contagion Live reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d43bcafad24fe54e",
-      "title": "Commentary assesses 2026 Bundibugyo virus outbreak amid lack of licensed countermeasures - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSllveEZuWW5UOUlfUkQ2R2VrcGtETFM1MHJQQUZlUTEzR2pIUmFRVHF2YmRKTXp0RFNUbFhmTFpydmxFM05TcWRLWHRYZjZvaTVXTFliSldBeW1ZZFFKSk1mSGVMZWRqdjZoVXQxeEYwa2JaQnBoQmFka1o4eVpxN2c5N1lPRWxLc3RhdkJyYlVpUmVudEppU3NseDh5cUxGOFNyUUVmY1Nsd3A5V2dFMjFobw?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A commentary assesses the Bundibugyo virus outbreak amid a lack of licensed countermeasures. Bioengineer.org reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-efc439c2ed2fcdac",
-      "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus - The Conversation",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNG1CM1J0LTlzNmo0NEJ6MHphUEpCeVVaR2FESWxjZzFmR0EyWU5tdHE0QkFiMnV3RFpJaURERXBLTVd5WWlIWkxfRmlzR3RlTFUzTG9lM0s2NXFuMTdONnY3VHhPRGRsMy1hTDY4WmU1ODNnekdlLTRrclRHT3BVRFcwTlpfTm5kQjlMTG9SeGg2LUxqak1YSk8zOVNCUTJBY2xZQUhNTnA1bHJzcUpOS0pQZTZOUGdjbWtNb0dSdDBXUQ?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The largest known outbreak of a rare Bundibugyo Ebola virus is ongoing, alongside the search for a vaccine. The Conversation reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-d03fc08fbe818b30",
-      "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRmZVRTVyVEtIVTFZVU0wSXREcnNlQjVZUFNyTWNfUUxiOFVmUkhad25vcTFJbVJtT0k4Z1cxSy1VcGgyMWdyQzIwV3lBb01MZXFtVlZCeGNhNGw4Q082NkZmUnkzV0tudk5TYTdURzJsZTNsS25CSEFXZlNPQnpCYkdWcEFQS3lhb21EZFA1UnBjUHgzc3lWYVFaSkFVazBhVHVlUk94ckpzY3ZBZUJqSlpCdlJTNzNkOXFRZFRaQnpuS09tNEFobThzTQ?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — WHO DON",
-      "summary": "The World Health Organization (WHO) warns of an Ebola flare-up in parts of eastern Congo, stating that violence in the Democratic Republic of the Congo (DRC) is making it “nearly impossible” to contain the outbreak, which is set to worsen amid ongoing clashes.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-c3095af681040ea9",
-      "title": "Ebola deaths hit highest weekly toll in months",
-      "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months",
-      "date": "2026-12-07",
-      "source": "CIDRAP",
-      "summary": "Two delivery truck drivers were attacked and killed over the weekend while transporting supplies.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-3ac309de54730f9c",
-      "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections - The Morning Call",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41Y1JqLXUzT3JlcDlkaWZybDhiMWRyaURHUk9vRmdPNkl1QWNPYTFhMTRXODJWLVpLQ0IyTmh2QW9TQjRPTEhPOVE1WURBRnFFcXZZdW9HaGdzVUFSMTRCb2Fn?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The Nigerian government declared the country Ebola-free after 42 days with no new infections. The Morning Call reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
