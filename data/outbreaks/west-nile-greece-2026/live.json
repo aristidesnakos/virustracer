@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-10T09:53:36.129Z",
+  "lastFetched": "2026-12-10T20:59:49.395Z",
   "processedIds": [
     "news-c4223b357637948f",
     "news-accd175b841b3a3b",
@@ -133,9 +133,20 @@
     "news-a94b959b282d2565",
     "news-72b3abfe0daa2a70",
     "news-47b58d500ff50c8a",
-    "news-fd565c164fca5fae"
+    "news-fd565c164fca5fae",
+    "news-a48a38275101210e"
   ],
   "recentItems": [
+    {
+      "id": "news-a48a38275101210e",
+      "title": "Assessing the dispersal of the major West Nile virus vector Culex pipiens to inform control strategies: a mark-release-recapture study in Greece and Spain, 2026 - Eurosurveillance",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGJaRkZZUnM5N09xUGVRd1JBUHdQU25oNzJkQmQ3ak5JcjdQQVU3SEJVTk91aU84VGl3YjhtYkNGdDVRZHVnQ3RlSW5NTGI1SWhSdlFCYTNvZnhRMTRVTjdZd0NMdTVwNXRuUFVmbDh0ejd3QTZCMVQtNmlFZ2RRQVl2b21QTjg?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — West Nile virus Greece",
+      "summary": "A mark-release-recapture study assessed Culex pipiens dispersal in Greece and Spain to inform West Nile virus control strategies, Eurosurveillance reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-e8981c01ca18b9f7",
       "title": "Greece West Nile virus update as of November 26 - Outbreak News Today",
@@ -323,16 +334,6 @@
       "date": "2026-09-10",
       "source": "Google News — West Nile virus Greece",
       "summary": "West Nile virus deaths in Greece have reached 30 and total cases 324, GreekReporter.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7ca00be8cded9046",
-      "title": "West Nile Virus Cases Rise to 324 in Greece - Argophilia Travel News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nTU9aQXJkODM2c1hrRHFfMmk1aFNqcDQ4WVFXMkVQMHhRZ2pEb2FybVBBOXFyQnk4cUhmWHc0RE1ya2p1WUN4RHo1dEtBR0VZaFYyNHA0Uk9WOGtXRktCRXNFbEJzYVJ6ODVVUGNEUEsxb1R6MDE0VDF30gF_QVVfeXFMUG1XaGN4TE1DdVo3cEtzTjJrXzRNbmFTWjljMWpaNkMteTZwMjdFS21ia0lJd0EzbVg3TnAzYWlVVEp0dzdxRVV0c2IycHFET2tSX0RDRFFfMm9QLUlLLXFvVmJveXdDa2VsXzlJMzBvQmVCcnU2cHlyZGNGODNBVQ?oc=5",
-      "date": "2026-09-10",
-      "source": "Google News — West Nile Greece deaths",
-      "summary": "West Nile virus cases in Greece have reached 324, Argophilia Travel News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

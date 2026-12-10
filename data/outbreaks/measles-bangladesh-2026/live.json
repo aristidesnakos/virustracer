@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-10T09:53:29.559Z",
+  "lastFetched": "2026-12-10T20:59:43.557Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -637,7 +637,10 @@
     "news-8f92448ea1fcc925",
     "news-b47dcc7d79c93f41",
     "news-d4b5172d353f0999",
-    "news-14acbf5fbf1679d0"
+    "news-14acbf5fbf1679d0",
+    "news-ffe6e90f6da6fb50",
+    "news-2519b8fb28535ee3",
+    "news-e811c282100a3e21"
   ],
   "recentItems": [
     {
@@ -677,6 +680,26 @@
       "date": "2026-12-10",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "The measles death toll in Bangladesh has reached 1,436, Demokratis.co.id reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e811c282100a3e21",
+      "title": "Measles-related deaths reach 1,438 in Bangladesh - The Report",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjlWZ0YtSkdoWnFMNnBfZldTNkNBQ2VWdHVUS0FBQmFkb1hVeDhTTDJWRzRId1RRRTd3eWx3bnNWZkRuV3pvRmQzNlc0X3ZCdUMwRmNXTWNkdDFNdXR1TkFUS3dBV2VNVHVFOXc0ckRPc1BHWVowc0lwcTVBcmtZaWRjY2dVd1JsR3ZfYg?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Measles-related deaths in Bangladesh have reached 1,438. The Report reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-ffe6e90f6da6fb50",
+      "title": "Bangladesh records two more deaths with measles symptoms - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzgzdFhYbHRKVHFJX1EwVVBoRzZYWXlSX3pRQU1GaGx4OWNDSDFMd2ZYc1A1YnNjSjFycFN6TnlmTk5TUTF6dXBPTXM4aWp0U2JXMk9WQjc5SzR6dGhEbEFhT1ZMam5YSVRaU0M2T2h5TFk0WWw4N0tHOGRxTjdOTFlSdnVkSG1ZMTQzNkZtbXZzYkRrQmE2NjN0ZnBTNXc?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "Bangladesh recorded two more deaths with measles symptoms, The Financial Express reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -817,26 +840,6 @@
       "date": "2026-12-03",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "Five more people died with measles symptoms in Bangladesh, bringing the total death toll to 1,407.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-534957f1d6b50de1",
-      "title": "Five more die in a day as measles toll top 1,400 in Bangladesh - bdnews24.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45OFVMQXBzY1FjaENPcTdkb2Vpb1RGNGdVOEQ2ZjlLQ0k1cUdjVGhZZEV1bG9wb0VVQjI5UVBmOGtfUS1OWi1iMTNaNi1MNFU?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Five more deaths were reported in a day as the measles death toll exceeded 1,400 in Bangladesh, bdnews24.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-54889cd6aab9fb60",
-      "title": "Measles: Death toll crosses 1400 - United News of Bangladesh",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSVZXNUNteUJXWVJRT2ZfcG1vQzZWUVlBTnBJTDJWOFgtajFHOVVCYkJTXzFpbDU2MlBnbS02VTlUak95NUpCeU0yd2FRSU9kNDJwdWV3RWpJS2tjLWtVS281QU5WdFZMQzhMYjFFZktXUndRY2RGVVczNGdSMDR2TDJGMA?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "The death toll from the measles outbreak has exceeded 1,400, United News of Bangladesh reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

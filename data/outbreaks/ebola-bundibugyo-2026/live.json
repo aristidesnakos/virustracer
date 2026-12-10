@@ -1,10 +1,6 @@
 {
-  "lastFetched": "2026-12-10T09:53:26.092Z",
+  "lastFetched": "2026-12-10T20:59:42.227Z",
   "processedIds": [
-    "who-dacbb12057012287",
-    "who-586d484cc8b903b6",
-    "who-830c9d355f351648",
-    "news-a03832fb2e60cf09",
     "who-b17f288b3a1f20d3",
     "who-e56cc54e69a07b7a",
     "news-bdf4ca9acd440165",
@@ -1000,9 +996,23 @@
     "news-eabc630564a72da5",
     "news-789557be26a8c92d",
     "who-dc2864926b6b7770",
-    "who-137afde997052215"
+    "who-137afde997052215",
+    "who-fbf4481879766867",
+    "cidrap-361fb53e34b96031",
+    "news-3a90ae4474d940c8",
+    "news-667ec1d7935d8ab4"
   ],
   "recentItems": [
+    {
+      "id": "cidrap-361fb53e34b96031",
+      "title": "WHO calls for truce in DR Congo, says lack of security is biggest challenge to controlling Ebola",
+      "url": "https://www.cidrap.umn.edu/ebola/who-calls-truce-dr-congo-says-lack-security-biggest-challenge-controlling-ebola",
+      "date": "2026-12-10",
+      "source": "CIDRAP",
+      "summary": "The outbreak is nearing 13,000 confirmed cases, and the World Health Organization (WHO) called for a truce in DR Congo, stating that the lack of security is the biggest challenge to controlling Ebola.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-38b03a317653fda4",
       "title": "The Ebola outbreak in Congo continues to take lives! More than 6,200 people have died. - Haberler.com",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-08",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "UNICEF is seeking Ebola vaccine supplies as the outbreak in Congo worsens. WHTC reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c159e179f6872fac",
-      "title": "Ebola Outbreak Nears 12,700 Cases as DRC Confirmed Deaths Reach 6289 - Contagion Live",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0pEN3E5d3pkMC02NGZIalM4cEd5SFRVdldsSGVwRkl0RjFtbnd4dnYwUldmaUdhazdPZldfSkhLQ0oxb0RraERHbThlWEFtSTNlanhBNlQ2Nlh6Rm5XbG11S0RsSjh6S09TcmNseF80T2xQZkRvTFpMTDNTNkdVVnFxRV9ESGFqNUtIV3pKQjV1aGJlTFlMSzJqVEdIcEFRMzFjd3Bn?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Ebola outbreak nears 12,700 cases as DRC confirmed deaths reach 6,289. Contagion Live reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
