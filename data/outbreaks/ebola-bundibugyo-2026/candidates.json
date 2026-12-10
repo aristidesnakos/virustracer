@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-09T20:58:14.860Z",
+  "lastExtracted": "2026-12-10T09:53:29.037Z",
   "candidates": [
     {
       "id": "news-165c85cf8c9c27ba",
@@ -196,20 +196,6 @@
       "sourceName": "Google News — WHO DON",
       "date": "2026-11-11",
       "extractedAt": "2026-11-12T08:49:11.631Z"
-    },
-    {
-      "id": "news-36b298f290c964cd",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "Kenya is listed in the title and content of a weekly external situation report for the 2026 Bundibugyo Ebola outbreak as a country mentioned alongside DR Congo and Nigeria.",
-      "sourceTitle": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 26, Data as of 7 November 2026 - ReliefWeb",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPWnVWXzRQcnVaVWlhb3dzT2FubnpodGpYQjRreEN6aU13dGRDN0hmX0VzczVqVTdmVy1FUGhrb1hoRFRWeEVuSkJBUzBfa3lMcjUwWkI2a19EMExVS2hQS1hjZmFKUnhid2oxY3NxN2xZNG1pWWVqYU02Ync4SDFIUU9vdFRGRURBUnVxZC1tSndJbFFjeGVmWkVCUmRJRDNVdGVXTEswTF9hLV8wZi1SSzBLMENZcFpXTElqNXZoaDMtM2pUdDR0TVZ4RFFPb2hYR0UzU05lblUzVW1vQ2s1amZ4cW02YjRUMEstRHdWQ0FuXzlUTkRzNkFzSUlEYXVrd24tMFVqRWZXV2EtWXVmaXlDQ3RmaFk4SGo4?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-10",
-      "extractedAt": "2026-11-19T08:52:26.111Z"
     }
   ],
   "checkedIds": [
@@ -1081,6 +1067,16 @@
     "who-9975a585811c8e89",
     "who-3146e87ff6027d40",
     "who-70b5e57c3cc18eb9",
-    "who-4d2b495639332f3d"
+    "who-4d2b495639332f3d",
+    "news-1d6dfb2eb6055518",
+    "news-a1ccc0ec18fee47d",
+    "news-0137b2360d01fb07",
+    "news-04d48dd4dcf847a8",
+    "news-75801a5183c21b19",
+    "news-4b77713456d196c2",
+    "news-eabc630564a72da5",
+    "news-789557be26a8c92d",
+    "who-dc2864926b6b7770",
+    "who-137afde997052215"
   ]
 }

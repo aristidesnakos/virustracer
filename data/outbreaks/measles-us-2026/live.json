@@ -1,28 +1,6 @@
 {
-  "lastFetched": "2026-12-09T20:58:18.339Z",
+  "lastFetched": "2026-12-10T09:53:31.238Z",
   "processedIds": [
-    "news-8da5c2e19fcccc0b",
-    "news-155e59001e3b0650",
-    "news-06a4eb605a89b408",
-    "news-7fe5a76cd064b2a3",
-    "news-4dfc22ee5aa09bde",
-    "news-a09282eee988ec9e",
-    "news-2033fa8196208731",
-    "news-158174a45d1c20b3",
-    "news-e664e7c1e11635ba",
-    "news-4c7fcacdc4a2b9c2",
-    "news-e4503f9341a672c6",
-    "news-dd9e577d8468ccab",
-    "news-ae154bbe05f0327e",
-    "news-dd30603bcb47e1fd",
-    "news-3137b9a7da18d5dd",
-    "news-134265ba9a764282",
-    "news-33c843d5079d835a",
-    "news-2e24d1e647a6a642",
-    "news-0bea38cd5ecae99c",
-    "news-51b36677a5408a20",
-    "news-0e73a312ddedd93a",
-    "news-72c7643e4f865b87",
     "news-cc0ad8e086a8c75d",
     "news-9763c4ac0304972d",
     "news-1fc511a068130015",
@@ -1000,9 +978,81 @@
     "news-32e5c1a6406f8466",
     "news-93f0886b94995b46",
     "news-1b15149ec8a6c7ef",
-    "news-7ff9115ff96cbc7d"
+    "news-7ff9115ff96cbc7d",
+    "news-c09bd478fdaeb5cc",
+    "news-59318ad1d19cd6f5",
+    "news-575d1c553e1a3620",
+    "news-323fd24c79491e85",
+    "news-e54f3e3d84173c69",
+    "news-c22856d2d2cdbaf7",
+    "news-9bc165145806ae04",
+    "news-e9d648c98c6b8cb3",
+    "news-96d5a6bf393e3782",
+    "news-1d1dd971f11f46b0",
+    "news-49ee97422f4f863a",
+    "news-6e0a5385c4ab2b23",
+    "news-c78e404b4c4122e7",
+    "news-cd45f6f3075af0f6",
+    "news-95ab5661fbf92598",
+    "news-35aba390e119d775",
+    "news-af3da1c9d5318c75",
+    "news-426eda30107570dc",
+    "news-a49e31bed71fd4ce",
+    "news-c6eaec2ed4e5e28a",
+    "news-c88bc0e3ed2c656c",
+    "news-ddc64be7df56b332"
   ],
   "recentItems": [
+    {
+      "id": "news-323fd24c79491e85",
+      "title": "US Measles Outbreak: Babies Usually Get MMR At One, But Doctors Now Want Some Vaccinated At 6 Months - Health and Me",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdUl4WTRuRWYyMzhhaVhoejRTdU9fWU9OUTlVdlM1Njl6TFMwQnN2MWExOXV3S3VmazM0djlvYVZNS0RQUnkzWVdGSUlkTTFRWGg3Yzk1cFp4TnlWbWNHRnFGbm5QQ1pEclNtWlV3bFV1YVJWRDROLW1BQ2dnY2ZZa0FIdFhLMnVjdHVXaXh3M1RJbzlOcFFDVWYzMzVCQWZ4NTFPS3lDTjFpTmpaYl9TdjVONFNncHZqdHFrUU40Mmc4cTM2VWFjVVRYZnFVU0RTSHhLMTNPSVlMZzBOSzBNWXdiVmpndmVXVVZtRA?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News — US measles cases",
+      "summary": "US doctors now recommend some babies get the measles vaccine at six months instead of the usual one year. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-426eda30107570dc",
+      "title": "Buckingham among Virginia counties dealing with a measles outbreak - Cville Right Now",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX09xVmVKQTQ5MElfSWFSRzZsc2NoUlJpd21vbS1YX3YyLURtWC1CUFpGekRxN3lldHZUd0U2T0hzX3Ruc2xndGFJVjB1VU1ZMThmb0pVRE9OejJiN1dBdFR1bURrMmRMd1VJNmo1cVl5aDFSNjZDUUxhNjVnT1hfWmtZS2U2RTVYTUt0YTRVX3YwMUswNnBZVmJsWUU5VkdTMFROOFRFREs0QQ?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Buckingham County is among Virginia counties facing a measles outbreak, Cville Right Now reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-575d1c553e1a3620",
+      "title": "CDC reports nearly 7,000 measles cases nationwide - WKEF",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWxON2IyN2JkMTlXZWhlOFRWQ29OWnd6ZXR0a3BKcFVaMDEtUHFDMUQ5dlZIYURYdVpVMkh4ODQ1VzVLenk0UmdoYmVpb09BYlIzQW1vNi16a1NDeGlVdzJxa3hPaXZBRWQtY2pyMVdkQ2NiS2FCbm4wa3Z5Yk9pVkJKQXVFaTBUaTZiOQ?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News — US measles cases",
+      "summary": "CDC reports nearly 7,000 measles cases nationwide, WKEF reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-a49e31bed71fd4ce",
+      "title": "AAP Expands Early Measles Vaccine Guidance to Infants Traveling Long Distances in the U.S. - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HTDJoZ1hmRWg3VkpDSlRxREdoZGx5YXA3QnlZeTVhb0IyTnV5Wk40MDdOVlZGYXIyMmlUbWdVNjdBeXR1NzEtd3lmOWN4UUwtN3FqQzU1WXRxd3FmTllBb09GVl80elozR0ZxcFJpNkJuQWJJQ25fNVRONWY?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The AAP has extended its early measles vaccine guidance to infants traveling long distances within the U.S. CASRAI reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-af3da1c9d5318c75",
+      "title": "Babies traveling in U.S. may need early measles shots, doctors say - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMy1JS01JLXU3R0tSS2lzWDhReklJWjcwV1Z0VE9JT3dmY3hsT2FRTmJxbWh6MkdFS1p1SVFGQlRTLVpsaS1rNEwydzExbmtVVDlXVzl0Vjd0RzV4OU9xX1QyM0l0MlBRT3o4Mm5Ob285SWM2eThSWFNmNGNRTDJvYlE5TXBqZHZqUzN0Wld0ZjRETmh4a3Vqak5iUDJUd2ZEVlVfdm5RVG1DTWtBTGZz?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Of the two articles, one states that as measles cases rise in the U.S., a pediatricians’ group recommends early MMR doses for more infants.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-105623a4956bbaac",
       "title": "Lower State MMR Coverage Correlated With Higher 2025 U.S. Measles Incidence - Bioengineer.org",
@@ -1044,6 +1094,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-6e0a5385c4ab2b23",
+      "title": "Left with ‘no choice,’ American Academy of Pediatrics issues updated guidance amid high measles case count in Pa., U.S. - Pittsburgh Post-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOei1PQm9OQm9tWFNtXzNnd1duc0c2MVY5ZFJla2JWekVYRnh4VmhheVlRZW1FV21EZkNfUEJ0UjlPM0VDWTFINVg4SVZ1S0JDOThoOFQyRFpkRF9aT0pjdFRkN2VZQkZtTk1PeDhTMXVINGVyNjF0aDd1TWFEWXp4UE94MGo0ZndxZEZqYQ?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "The American Academy of Pediatrics issued updated guidance amid high measles case counts in Pennsylvania and the United States.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-7ff9115ff96cbc7d",
       "title": "Ohio may let unvaccinated kids stay in school during measles outbreaks - The Columbus Dispatch",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakpHUEsxbjRMS3ZkczA0ZUo1Uk00M3c0V2ItR25vOVgyTnJYUjQwOUQ0cjJlWF8tZ18wMzdoRDlQd1BzTzRtdGVHZFFiVmZ0bVgxU0ZjOU5jeHZfMWhfb2dHay1vSDkxWTlBNEJTZ2pCbkFHTWplQWNuRU93M3E0TXpRX3pOcVB3X0JSay1nUzdMenp4YzVLYzlXZzM1c1E1T09OZ0dCeFZKVm9NZlhuV19YUVdHcWstTEdoS1FqNHlIRUxKV3V0RA?oc=5",
@@ -1060,6 +1120,36 @@
       "date": "2026-12-09",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "Measles cases in Pennsylvania increased to 1,864 as the nationwide outbreak worsened, Investing.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c6eaec2ed4e5e28a",
+      "title": "Measles case count in United States is not inflated by vaccination - AFP Fact Check",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qbExGN09PeVdPRzlMd2JoMXZHVUU1dmlZaU5rdUJxVWVMbGpwOFBETmduS3VDZHc5bDIzUTJXQkVvQ3V0TXNVX0R0dzY1M0pLcmkzLWNQVjE?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The United States measles case count is not inflated by vaccination, AFP Fact Check reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c88bc0e3ed2c656c",
+      "title": "Virginia Department of Health reports measles outbreak in several counties in Central and Southwest Regions - WSLS",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ1hfVnluNFpRa205MTV6VmY4RjkycGVwalZPWFBGYUh3VDllR0lydzA2TWNTY3BweE5yQzUzMlhYTjlpZUtmemVSRGJwTWNYMHpqZ2hnS2xSUjc3STFKSWF0MHgyanBaRHk0SEFRdUdfRmVVTkI3RjdmWlM3ZVJoMUlJVWtZV0M4UkVPZFQ1ZkR3WXlOcFVfaTZCaVdaWWxHUXdraTlremtqRUJmaUpXNDRHdFhESS15b1hxYVlMMF81YjJQWXdlUVJFOXZwTEJ1TldtdUJiM2oxX0ZzaEdVWTdOTUtNQQ?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The Virginia Department of Health reported a measles outbreak in several counties in the Central and Southwest Regions.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e54f3e3d84173c69",
+      "title": "Measles cases reported in 5 Wisconsin counties that border Minnesota - KTTC | Rochester, MN",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQksyVURVSGI4WVdyeGVMZEJHeHVLT0NWWDNEQkpsb0g4ejJsLVJzSmEwS3l3QVdhOVZ4eEllUlBSd2cwbVlDTlRacEhtWFpVSTlUajRmZTZYTTRMRmUybXhKOHJRZ1hCWloyZU96amxYOV9UelM5YUdCdHV5QUFJVUZpZ3N4RHU5MXVwemJ5LXNJNnpIanlTUVZHdVhIclnSAbMBQVVfeXFMTVN4dUpmcEdtSXlSc3dZYmo0c1ZZSEh2LVVRdU90NmNERWMwTmROMnVRNHRIZ0NEeE5YRzNyY3V4SnJ3VmJrd1RybDBOZFJkWHIxcTdxV3BacVVCUm1HbTh4Y0V5aWZjT05qeGtRY0U2WWFhV1VOWmE1YmVsdFhOZlM0R3R3OUVnUXhzQjB6aDJnaF9Mcmo5S1dFeDNocmhuZVd3V3JlV1hoYjI4N0VmNWJWNkk?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News — US measles cases",
+      "summary": "Measles cases were reported in five Wisconsin counties that border Minnesota, Rochester, MN reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1110,96 +1200,6 @@
       "date": "2026-12-08",
       "source": "Google News — measles outbreak United States",
       "summary": "A fourth measles exposure event was reported at a hospital near Dayton in Ohio, Cincinnati Enquirer reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5c8715face84fa19",
-      "title": "Confusion over Pennsylvania’s measles-associated deaths fuels vaccine misinformation. A new national standard may help. - Inquirer.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU3E4blM5anJLTjBfd09NSkRwX3liZTRhOTNzbTA0aGZNUHRDMWl0R0RlY015aDVlcW02UUdVeWpRbnNxX3A4c3FmWWZONzFYMHEtNWxxVFVlZWFxQUZuY1h1Rm9uZmtEZTREX192QVl0d2VINFNybTZBdEpkR2dZUzVMSklZRGhqeXVIc1JrQzZFRHNjVlFIWV9nbzNfRkh6cEFmS0k0V3FDdw?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Confusion over measles deaths in Pennsylvania is fueling vaccine misinformation, and a new national standard may address it. Inquirer.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-631d35981605d464",
-      "title": "New York reports 365 measles cases as outbreak spreads - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnV1bHg3eHRvRmZqcWNPdE1TMlpLYWF4X2kzbUZIMHgxZENtUURXSTVuOWpaOVNPdkxwOEdkZTk5YnU2bXJzeFNTc0J6dFZRdVZhdzBnUWVlVk1zUThOc2RBWktwVTZPQ25UNnlWVjZvZmJwUDEtUkxlVXlmb0lKUl9VbXVibmQwWG84alZ5OHB4OEVXS0UtSkhuTFNuajg2SzZfN2RuZw?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — measles outbreak United States",
-      "summary": "New York reported 365 measles cases as the outbreak spreads, Reuters reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-67856467eae00270",
-      "title": "US State Health Officials Agree On New Definition Of Measles Deaths; CDC Approval Awaited - Health and Me",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbEdYX0ljdkpuWl9BcjlHOVIxM0lTZDY3UkRCWjZVeFJ1T19YeHVCTDNJTG9mR0JSV2phQTdSLWhvaEVkQmQ1SnZrUWtzT2hMYVpPRWdrWHRkaWozZU5LTjdSOUJIX1lfbl8zZGRwclJZTk9IUEFfaG9NbXRrYjVNVV9nTHJZWHRIanJWVnpZVDdsSGt3ZzU2YkIxbkhPN2ZqTU96eUstUlJXMVhxWTMxSlgwaURCWEp2RDB2Tmk5MjNkRHRWSm5rMkZHaHdCU2dRV3FNdGhYUnl6Ti1URU1j?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — US measles cases",
-      "summary": "US state health officials agreed on a new definition of measles deaths, with CDC approval awaited. Health and Me reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7e201c278a966cd7",
-      "title": "Infants in Wisconsin, Indiana die from congenital measles as CDC issues national health alert - FOX6 News Milwaukee",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FNXZrSDlDVDJFS2hyQWw5WkhTSDIxcG5oWlJ4U1BlM0EzNGtJNjJHSk9VUnNoaDJJQ0EyNUY1bEhTRl9DVWQwa1gzLWJJdDAtNTNTX2JDelRmNTU1NXVfUE14bWZTNWZKQ1ZnUWk5WjgyQdIBd0FVX3lxTFBoOG93OXJhOXVKSXZaUkRyVk5VeTR5SUhfdXVpV1c5aWEtYnVLMTAyVTVfdW9ycDZvYm9vT3BTM2NFNTNaS0djZnJhaXNFUlY5ZTFJRzZEQTRDNDVkeXo4STAwMEFXZkttYy1QcExEeldZZDFwMWpr?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Infants in Wisconsin and Indiana died from congenital measles as the CDC issued a national health alert. FOX6 News Milwaukee reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-821ff4a4f20b45cb",
-      "title": "Pennsylvania Department of Health Provides Statewide Update on Measles Outbreak as Cases Reach 1,820 in 46 Counties - Beaver County Radio",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYmVsZ2tIX25XMUxycnhZMmx4ckdtV292NWxVYmJROG5OSGVfOXV5b1MyNnBZQVJQbHNuVWVUMFkxanU0S2ZENlI3OUt3aHY1Q1RWSGlxak44enp5Nlh0NXlfOFpHem9lUnk1aEVJMnhkR2g1OERSSEdxcTl1YnJFVjFvRUM4WGxqbE5mbFh5VngteHhvMTMxOEJzQmMweVFtTVJIM0lpRjRrelI1cFdyaE1zUTF1dDdoVW5BUVA3czhtUkVXOElwMUhxdGJoTGhVWFFiUHE4QXkzZUtQVjlmWEhtVDM?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "The Pennsylvania Department of Health provided a statewide update on the measles outbreak as cases reached 1,820 in 46 counties. Beaver County Radio reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9ed3f5e01f4e67b5",
-      "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’ - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VeGRYdE51amNLMnJqQ2VkRTRFTkR2cTJJVFJMVDMyVU9acXJtQzN5aUxheXdocTZ3aWRSWDJSQ0JCRkw0Mm1uS3I3NWpVd0RxSUFMTm9QLW1TUDlOdjdtMFdQZDAwRzFpWGpYMzgxSHNCQlo5?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC is urged to use state tallies for measles deaths, as progress is going in the wrong direction. The Guardian reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-abe280d9987c7f10",
-      "title": "Infants in Indiana and Wisconsin die from congenital measles as CDC issues national health alert - LiveNOW from FOX",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yalRUbUNVZzFVN0dHZE84Z0RJejVtLUxIMFF2d3lKVHNEN0tyZ1VrRm9wVjRtOGNJTzZwRFgzMTBRNUoxUHJ3QjZCVVFmWDNHdXFSMkc4UnVhRTF4WVlSWXBpSC1lTktfcEJmX25LUTRHamRsMVHSAXtBVV95cUxQZnQ3NGZ0VXBWWVVhRFRMTTU5ZjhDNWFrUG0tLXBrSTRXTjN2c2s1ZnQzVnBrUGY2ZDNncnR1YURtbE5NbVV3UFVzQ3pZN3FMLVgwU3c1WS1ybjg2RHlFT2hVY2RXZV9RRUtiNU5FQkJ5bDVtci0xNHF3eUU?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — US measles cases",
-      "summary": "Infants in Indiana and Wisconsin died from congenital measles as the CDC issued a national health alert. LiveNOW from FOX reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b7575106c81fe564",
-      "title": "States urge CDC to raise measles death toll, adopt new definition - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOC1KMU1wZmFMcFM2V0pleGRibGRJQWc3VHJIYzRsS0g2WnlBY2ZFdjc5OFFvQ1kzcEFZSnFMQmZ1NzdaU2d5UkxGSEFyNHlNWHRoWjhyYmY5aHdLN0QzUHM1WjZIWjdPR0owMVl1NTR6WHJIYV9faVJINGtiLU1kMTNwOTdOeW5zX2NGOW5KNnBiNEtHR2JFWldrcnFyRUNpYWJ5VjdOY2xJaWszanNIZQ?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — US measles cases",
-      "summary": "Several states are urging the CDC to revise its reported measles death count and adopt a new case definition. The Washington Post reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b84c897cfe13741a",
-      "title": "CDC Urges Measles Infection Control in Healthcare Facilities - respiratory-therapy.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZUJ3bHVRNUZDZUpyVVdkYjBWcnFWRnZsYmlTVWtnYTUtd3dRVUhFcXB0b1JXRlR5QzFCZ2NfTE9RZ0hHYVlULThHZHp0cGJFLUVhUEpvS2dPbjNCUkt0Qmg3cnpMX2JnalliTG5zamNSOUYtOUNmRTFwUG9BNlNKbWpFbk1fMGpneFpqLXlTaEswa1NieDlDOF9hc0l4aHpXUWlaZXFNTlB5WUtITTFSanFLMGl6eUx3MXREcjM5LUlrRlJaMXlUYzhDNkthNkFWZDNkSlVYQUFvM0VlU0E?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC urged healthcare facilities to implement infection control measures for measles.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
