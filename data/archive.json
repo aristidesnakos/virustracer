@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-09T20:58:27.620Z",
+  "lastRun": "2026-12-10T09:53:40.410Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -5253,6 +5253,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ1hfVnluNFpRa205MTV6VmY4RjkycGVwalZPWFBGYUh3VDllR0lydzA2TWNTY3BweE5yQzUzMlhYTjlpZUtmemVSRGJwTWNYMHpqZ2hnS2xSUjc3STFKSWF0MHgyanBaRHk0SEFRdUdfRmVVTkI3RjdmWlM3ZVJoMUlJVWtZV0M4UkVPZFQ1ZkR3WXlOcFVfaTZCaVdaWWxHUXdraTlremtqRUJmaUpXNDRHdFhESS15b1hxYVlMMF81YjJQWXdlUVJFOXZwTEJ1TldtdUJiM2oxX0ZzaEdVWTdOTUtNQQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Virginia Department of Health reports measles outbreak in several counties in Central and Southwest Regions - WSLS",
+      "publishedAt": "2026-12-09",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQnd6SzFrNnBsYTJWWE16M2x5cnJrT1pHbW9nVkdndHFSSUxxYzJWNjkwNHgwaHJCN08xWGxQRkFaZ21NOUxFX2tSc1pmbEdfX3BZNGRUUzNIQzVSbzNFRmJvalFqQVhxZ19OcHVhdjVjeldCdmNjTUVfblhlY2FLR0w5TG5YXzlVSmZsMk14T01tNUNIQmlBS0tnejZodGo0MHkyc2xDeWtRR0hidGV3dC16ZW5VMnJ1dTJXX1B5VXVGUFNRb3RrRFU3QXh1MllFbjBvVUc1YnQtOXRwS3I3Mk4tQ1VrQQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -5511,6 +5524,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdUl4WTRuRWYyMzhhaVhoejRTdU9fWU9OUTlVdlM1Njl6TFMwQnN2MWExOXV3S3VmazM0djlvYVZNS0RQUnkzWVdGSUlkTTFRWGg3Yzk1cFp4TnlWbWNHRnFGbm5QQ1pEclNtWlV3bFV1YVJWRDROLW1BQ2dnY2ZZa0FIdFhLMnVjdHVXaXh3M1RJbzlOcFFDVWYzMzVCQWZ4NTFPS3lDTjFpTmpaYl9TdjVONFNncHZqdHFrUU40Mmc4cTM2VWFjVVRYZnFVU0RTSHhLMTNPSVlMZzBOSzBNWXdiVmpndmVXVVZtRA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US Measles Outbreak: Babies Usually Get MMR At One, But Doctors Now Want Some Vaccinated At 6 Months - Health and Me",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV0dPNGpoVG1iejJaWDI3SkJxaHAyamVpOGxRS3A2UmhRSDkyNkRKOHhEcVFhTDdlT1JpOTdHdjNpYkJVcGZkSlBXeG45SmJKb3E2TGNqVHZXY0JpY0c4YWhqeHhmLTdSOHJyU2kwSDc5TjJjYzRzNzF2VUR3OU56UUYzS3JIMjU2UUk5am5Qd0hySGtUVUN1TkNkTkRHTmU1UXg0Y3VpODlSRS1HTW5BMUNXUk9MVDd2VkNJRXdLV3FndTkyMkt0NngwQjhyMHFNdFlFSHFmeWMxbkQ1MUtXZEZnSTZqaWt0YU5uVtIB8gFBVV95cUxPalBmTjZnMXdCeGNXcVBRWXBnQkh0MXRZMG5fZklKeFlNclYwaVBYbE9SeDBFa0F3UEg0clNkZ2lzckZYTmRDUHZ3ZHhMelJvYjcyQzhQc3hGNmNDUXVSUnlxLTA5cGRueHVwM0FreHEwVVd0V3g2dUJtSE5vT05Zc3pjaHhsNHRBaFRzUmlMc3BUS2pvSy1uYWRxOXVNbXo5ZnNNNm5CSzV2OWU1U2owRWdRUDZZOWEtdnRGZUxXRUlEeUxveGs4YVczTjVERkEtcmk4NTVMWTJ6SG4wRHhCdGtHT2l5X3N1eUZ6X1pQa0tYQQ?oc=5": {
@@ -7255,6 +7281,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qbExGN09PeVdPRzlMd2JoMXZHVUU1dmlZaU5rdUJxVWVMbGpwOFBETmduS3VDZHc5bDIzUTJXQkVvQ3V0TXNVX0R0dzY1M0pLcmkzLWNQVjE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles case count in United States is not inflated by vaccination - AFP Fact Check",
+      "publishedAt": "2026-12-09",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oTnBwa2gzdkxMNEJzSXUtT3gxdldVWHBKanY0bVNzbDFTRk5DSGtMUU5ad3YySnZpaHpfT2U0Yjc2NEhGeW5IeWVDZEd6SWF1RkF1OVVkdlc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8230,6 +8269,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sb05iRzFXa0xIYmszM2lieE5vbXZwbno0NEhfUlFQenVaLVdZaUo3eFRaMjRWbEhOM2VxQmxIU0phS29QT1BZSDBxVHlMbzRveFppUkM4NlU0WTJOQmU4ZXkwOW0tWk9Z?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Measles Death Toll Reaches 1,436 - Demokratis.co.id",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fdGlYQVNtNGk4TVJxZkdUeU10ck1KTDBGTTBPUnBWcDVuVWtHckE4LUlCcG9lekZXZzlBNUFUR2FPM2JnbzZqMng3T0Y1TmxMZ2Rpa3FOcUN1ZTloa1gtSFlFX0Y2c3Vq?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8345,6 +8397,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE13am9TNXljeDRlb1VHTTJ2SFU0bnlYRUhXb1dDWWx0dGlOLTFRYVlpb0d3dC1PRmN1dUFsdnczdFBqMzVGQzJtZHdpb2U0WmpQYlhyOGh0MkJuMVoyVlJncTc5RDFRM1FUWHc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Measles Death Toll Reaches 1436 as Cases Rise - cwibc.co.id",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — measles vaccination Bangladesh",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CaGxBdUFfaFBpN0FJZWxuZTU1QTlzVFVTM2llZ1F6WXlpTWpmUlI3X0dhd095YnpuUzNLZHFBQlRxbU5FWHVnRkd1eEtRTm5icl9MLUY3ZjNQejZOaWppNmRfb1NveXFhQWc?oc=5": {
@@ -8488,6 +8553,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hM0VKVnM5SF9KM3ZkaGMxTkpmVEY3aGh6bjNSVDZoRzNoRUdRRjN3NWdiNjRzTWtFVkVBU3h1TDJmMkJCbWowTkxlVHFPWEFGWHE0TUY3bGg1WENITlFWRkNRRFdhdW5rZXNVTQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Measles Death Toll Reaches 1,436 on December 9 - Peradaban.id",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQcW5nYThsbUExcmx6eFdoa2FzX3VrUl9TNHdJbENLbFkyOTk3Nm00MXNYWWlWem5oRmliQjMyWTVRRU1zWVFnYnNycnRHcE5xQWhxZU1pRUFwdDRaZ3ZSOS02YVJKZzQtSnJPSg?oc=5": {
@@ -8995,6 +9073,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE44MERWWlZqRlp0RS0zd2FYZ2Vpc0NBam16SDVGOURRbmUyVHR5bXBsX1RwRnJBTHhXZEZnMDBfd2VHNkl3ajAzRjZjb3AyVmR4RHFGRk8za3RjNWdJel9fdGZ0UjdCdTFnX2lWT2xZNHJUWjND?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Records 1,436 Measles Linked Deaths by December 9 - Limapagi",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE44UnN5YUU5Nk8wR0hWTXN1SE14aDRCME5aMlp1WkFSWkF4S19xMm9TWHlJYkxMdnVRVFRWNEFDZ0d1bkFEVW5ybmIwYm5DNUpHSG40ak9xQ2JZRzJ6aEYzRXRfQVJxSlBvUHd1VmkxZXE5aTNo?oc=5": {
@@ -9853,6 +9944,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HTDJoZ1hmRWg3VkpDSlRxREdoZGx5YXA3QnlZeTVhb0IyTnV5Wk40MDdOVlZGYXIyMmlUbWdVNjdBeXR1NzEtd3lmOWN4UUwtN3FqQzU1WXRxd3FmTllBb09GVl80elozR0ZxcFJpNkJuQWJJQ25fNVRONWY?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "AAP Expands Early Measles Vaccine Guidance to Infants Traveling Long Distances in the U.S. - CASRAI",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE41NjhfZHZ1TUxybGxMbHlyNjltSk5XaHBJbG9obm1ZUGEtc255Q0pyTlBwVXp1YXktTEVvZ1dOQWVpMTZRb0hoekdwaUlKV1V6ZXM4NGlOQ0VNcURKR3pwcVVjUUFXd3o0U2JQclFPR1ljMjBMUFJURlR1ZV8?oc=5": {
@@ -12494,6 +12598,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWxON2IyN2JkMTlXZWhlOFRWQ29OWnd6ZXR0a3BKcFVaMDEtUHFDMUQ5dlZIYURYdVpVMkh4ODQ1VzVLenk0UmdoYmVpb09BYlIzQW1vNi16a1NDeGlVdzJxa3hPaXZBRWQtY2pyMVdkQ2NiS2FCbm4wa3Z5Yk9pVkJKQXVFaTBUaTZiOQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC reports nearly 7,000 measles cases nationwide - WKEF",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFh0WnFfaVBVTmJLR0tkS1QtOTJGRC1RbnpMUXV0bEFKbzRLNnFENzBlQXlnalpxWDFGOFdCVXB3bm9TdXRzY3pBMjBPSzdiVWdpV3Z6MVFpMERuYjNFNGlzOU9PZTlQOU4wZ3N2WFhkSUh1dVpEVWl4dmlubDJRUFJqSUY4cVBLUG5XcQ?oc=5": {
       "archivedUrl": "https://web.archive.org/web/20261122084201/https://wisevoter.com/world/2026/11/22/uganda-commissions-ebola-treatment-centre-drc",
       "archivedAt": "2026-11-22T08:42:01Z",
@@ -12570,6 +12687,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOei1PQm9OQm9tWFNtXzNnd1duc0c2MVY5ZFJla2JWekVYRnh4VmhheVlRZW1FV21EZkNfUEJ0UjlPM0VDWTFINVg4SVZ1S0JDOThoOFQyRFpkRF9aT0pjdFRkN2VZQkZtTk1PeDhTMXVINGVyNjF0aDd1TWFEWXp4UE94MGo0ZndxZEZqYQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Left with ‘no choice,’ American Academy of Pediatrics issues updated guidance amid high measles case count in Pa., U.S. - Pittsburgh Post-Gazette",
+      "publishedAt": "2026-12-09",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTFXT0ZHNzRHU1l0X1huc3lCUWdlMnVQc0FYWWlqQ1J1bzQ0RzU1eUY1dWYySk05TXRTQ3NzMUhRQmstYVVWX3RkM1JTclI0aUdyMnpua3BRQ3dCYi1QcDN3QzY2Y0g2UmFJc1hoUVpJS0lDQl9fSW43ZTRYSGxuaEVaRWF6RllKX1FzNg?oc=5": {
@@ -16420,6 +16550,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQksyVURVSGI4WVdyeGVMZEJHeHVLT0NWWDNEQkpsb0g4ejJsLVJzSmEwS3l3QVdhOVZ4eEllUlBSd2cwbVlDTlRacEhtWFpVSTlUajRmZTZYTTRMRmUybXhKOHJRZ1hCWloyZU96amxYOV9UelM5YUdCdHV5QUFJVUZpZ3N4RHU5MXVwemJ5LXNJNnpIanlTUVZHdVhIclnSAbMBQVVfeXFMTVN4dUpmcEdtSXlSc3dZYmo0c1ZZSEh2LVVRdU90NmNERWMwTmROMnVRNHRIZ0NEeE5YRzNyY3V4SnJ3VmJrd1RybDBOZFJkWHIxcTdxV3BacVVCUm1HbTh4Y0V5aWZjT05qeGtRY0U2WWFhV1VOWmE1YmVsdFhOZlM0R3R3OUVnUXhzQjB6aDJnaF9Mcmo5S1dFeDNocmhuZVd3V3JlV1hoYjI4N0VmNWJWNkk?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles cases reported in 5 Wisconsin counties that border Minnesota - KTTC | Rochester, MN",
+      "publishedAt": "2026-12-09",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0NEQlZVejBJWGN2UUwyc09hYmNqX3NEemhXamFaRDNCUWsxMElOS19nMEd4RWJ2ZnVpaG14SVBINHVoUUFFcVpXeEYxZkx2NkI3eWd6X18tRFNENng5ZXBld3I4SmZZbzVDS0RiTUJEMU1pdHhidmU2ek8zVF9sdEJ4STQ5YmIza0hidkJNVmFiWktoMWJCV3d5ZmxLeDg?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -19306,6 +19449,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX09xVmVKQTQ5MElfSWFSRzZsc2NoUlJpd21vbS1YX3YyLURtWC1CUFpGekRxN3lldHZUd0U2T0hzX3Ruc2xndGFJVjB1VU1ZMThmb0pVRE9OejJiN1dBdFR1bURrMmRMd1VJNmo1cVl5aDFSNjZDUUxhNjVnT1hfWmtZS2U2RTVYTUt0YTRVX3YwMUswNnBZVmJsWUU5VkdTMFROOFRFREs0QQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Buckingham among Virginia counties dealing with a measles outbreak - Cville Right Now",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0t1NWlfUHlMbWRqaVFFYUQtaGhXMEdwcmRBRDZfRlVoWlNudVNwV0tpVFU4M3lVTzl1SE9xM3c0bE9yQ25iMFVpc1JpNVZqR2RCdU5GMW11RW55TVMzdXBxR0ZWSDFZcjl0d0RIb3hkZURicjlFQXY3SDFiTlM2OFZYMnpPQUs4aW8tVTYtU0J6d2l4UmpBRmZSb2Z5dGNtNXRRRlNiVG9FUQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -20344,6 +20500,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMy1JS01JLXU3R0tSS2lzWDhReklJWjcwV1Z0VE9JT3dmY3hsT2FRTmJxbWh6MkdFS1p1SVFGQlRTLVpsaS1rNEwydzExbmtVVDlXVzl0Vjd0RzV4OU9xX1QyM0l0MlBRT3o4Mm5Ob285SWM2eThSWFNmNGNRTDJvYlE5TXBqZHZqUzN0Wld0ZjRETmh4a3Vqak5iUDJUd2ZEVlVfdm5RVG1DTWtBTGZz?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Babies traveling in U.S. may need early measles shots, doctors say - The Washington Post",
+      "publishedAt": "2026-12-10",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNGlzejU0NUsxVmNKbWR0dlFBZDBINk96cFlkaG5pZ0MzdWxRb2VqMF94cFUwSFVwWkh5eHpYVXhIbjc0QVZULVVyVHJoLThQRHkxODZ1UFdRNU1TempoZThCWWwxRWwwR0VJTl96VmFwLVRRQ0NmQ3RGQkEzd21kWC1WMzBQMU42T0M3ZTBqS2lERTl3MEViSnZydjlpQXdUZ3RiU3dkVmpORjVvQlVV?oc=5": {
