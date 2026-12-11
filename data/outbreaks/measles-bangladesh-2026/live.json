@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-11T09:38:35.541Z",
+  "lastFetched": "2026-12-11T20:57:23.279Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -640,9 +640,22 @@
     "news-14acbf5fbf1679d0",
     "news-ffe6e90f6da6fb50",
     "news-2519b8fb28535ee3",
-    "news-e811c282100a3e21"
+    "news-e811c282100a3e21",
+    "news-8e1224f74c1e1ff3",
+    "news-8b04c94ec6edf7fb",
+    "news-53f3966d7f43e584"
   ],
   "recentItems": [
+    {
+      "id": "news-53f3966d7f43e584",
+      "title": "Bangladesh logs 4 more deaths with measles symptoms - bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pOTQ3R2xZU3NRQ3htVXFpVi1md1Q1NS1yUnBITWZObmQ1T3VIVXFMZndVTnJxZUJZZnFRQ0pHYl9xZlRGM1JkLWZ1VnRld0k?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh logged four more deaths with measles symptoms, bdnews24.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-8f92448ea1fcc925",
       "title": "Bangladesh Records 1,436 Measles Linked Deaths by December 9 - Limapagi",
@@ -830,16 +843,6 @@
       "date": "2026-12-03",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Suspected measles deaths in Bangladesh have exceeded 1,300. Banglanews24 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-fcad0bd07e0eb0f4",
-      "title": "5 More Die With Measles Symptoms in Bangladesh as Toll Reaches 1,407 - https://www.businesstimes-bd.com/",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44N1RNV3pKTC1QOGFJRC1seU9yTmktcEs2RTVpTE1ULUtTaHNfbmczSUlTNGdodHotUUdHSXlRcDF2SUktYjM1T0pXbzhiazNfaFhqaEdjRXlGOEE?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "Five more people died with measles symptoms in Bangladesh, bringing the total death toll to 1,407.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

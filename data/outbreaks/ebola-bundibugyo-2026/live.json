@@ -1,22 +1,6 @@
 {
-  "lastFetched": "2026-12-11T09:38:31.881Z",
+  "lastFetched": "2026-12-11T20:57:18.462Z",
   "processedIds": [
-    "news-62e49e1964258bc6",
-    "who-851b9a421af4bffe",
-    "who-7d07429f3056180c",
-    "who-1a0fb5e0d6d45971",
-    "who-33740e4c0e8dc8f2",
-    "who-df9d6514121356c9",
-    "news-bcce506c836f1667",
-    "news-a40cfbca090faa88",
-    "news-d8af001afd902099",
-    "news-d48c17f3cf182f0c",
-    "news-64dd09fff5e36faa",
-    "news-3d7b48d6757190c2",
-    "news-37d785a7f33f9f40",
-    "news-666ad36f0a87ddf5",
-    "news-955859485d01ae97",
-    "news-295f8c27938ac6c5",
     "news-34b68754ce10b4f5",
     "news-a1f6de51009e8c41",
     "news-72aa0633e717c3c0",
@@ -1000,9 +984,45 @@
     "news-c9a2631b2baf893f",
     "news-a03832fb2e60cf09",
     "who-08588f3386af8c62",
-    "who-bcf7e5f13068ff87"
+    "who-bcf7e5f13068ff87",
+    "news-1fced95a610a8dc4",
+    "news-09053cff2cb647bb",
+    "news-9b65ab302e1bd3c1",
+    "news-b2d9c95105767c83",
+    "news-85dd989a9e151373",
+    "who-1d066a0c2ff8fb6f",
+    "news-65318dc0b014b239",
+    "news-1d066a0c2ff8fb6f",
+    "news-5122f697c1d63cee",
+    "news-58ecf01e1279a686",
+    "news-0e12dc6065602eac",
+    "news-10c4a401300055e1",
+    "news-02dd97ba91f57a94",
+    "who-27dfbe5d706c2c86",
+    "who-56ce51bf21c0eb65",
+    "who-016194efe4ffc5b9"
   ],
   "recentItems": [
+    {
+      "id": "news-0e12dc6065602eac",
+      "title": "Ebola cases in DR Congo surpass 13,000 - Sharjah24",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EVmpidFFhRHA1RDRqU3Q3YzVBM3VPZ0w3QThpcmtYRXdZLTUwMl9yaGJWak9xZHQ0anZ6RUpMOEs5OF9sUWlJYUZ4LTJNVmpPYWItRnNxYm85aGdw?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola cases in DR Congo have exceeded 13,000, Sharjah24 reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1d066a0c2ff8fb6f",
+      "title": "DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1ZGWl9zT05zR2NjWUVuYU1qaFBJTTlIY2pDWmlYR0VuNlBXM3dVN092Wmo0QmNNWXdJNGFiVmFvVkRLYk5nS1I5RUlNakw0ZUx5SVBkdzhER3FqaGhtR3BXdkI0b29PQTRZaEh2UF85eUZZUEhza1JCNlRuLWNDQ2l3NXlKMC1xNFdYdkx4ZEhzbkVwSVhJWmJaa9IBmwFBVV95cUxOUU90NXhnekJkQVNWamxSb29WVEI4UHlnVU4tT3hpcjZYM1ZKSTZqOVk0M2ltRTdBdk5jMnJnbWJtN3FxclRIRWZxZDAtSHJNdmtFZE9VVkVOQnBNbzhudUtpRVVmRV9GOHZTS1ZZcmJySHp6YU1Hck5iS0hwNUFkRFVUUmRrUnRPRGV2VXBhTml2aVA5YnQtZG5RQQ?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — Ebola death toll",
+      "summary": "The worst Ebola outbreak in DR Congo has surpassed 13,000 confirmed cases.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-1f33e4da5bb30a2c",
       "title": "DR Congo Ebola Cases Top 13,000 As Fighting Disrupts Containment Efforts - Arise News",
@@ -1024,6 +1044,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-5122f697c1d63cee",
+      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQm02WjdCU0hKeWhZY2JSX25kbEN6NzJ4dk1YTHNnLXJNcDlwZlp6T3hxTGlUMjNIRWpneWRzSTU2UjZfRENhamliT0xzUGpDYWgxbGxJWGNBeVl1RndyOWE4Y3JHTm5zZk5UNkNQemw1dnBZMHlRcUNtdWhMWlNvMGVIcFhXRkJWQjBBNTRhc0ZnY3NxcmhDcWRn0gGfAUFVX3lxTFBzNUxnMG11dzNlWUZ5NkdDQW5lUmtVd0dFTmtsVG1vRU4yWlZINEtwMHFHVDNqcEQ0Ykh3bjZRZzNTQUp2eHNWTmlrazdqU2RxQXFvbGt1SjBYaW5rb1Uxbm44dVhQLVN3VGJPWms2OUtvVm5FVTdpNHhCTE51STVMUEVOVjhlcnR6YmpRa2NoeXU5ZE1ZcV9od0xmZm1jaw?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — Ebola death toll",
+      "summary": "ABC News reported the Ebola outbreak in Congo has surpassed 13,000 confirmed cases. Breaking News, Latest News and Videos reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-52434df16d554b5c",
       "title": "DR Congo's Ebola Death Toll Keeps Rising as Uganda's Response Shows What Preparedness Can Achieve - Development Diaries",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORTFLOUtsRTlxUUxqeWc4Y1N3dGM3bExYb2x4TFJNRGE3NmdzN2tsOFlWOGJnYlVqTHFOSkFzNHR6WVd1cXBQYnUwYkJoaXNhVzA4TGpES3lrbGdnR0s2bmZwM0x6S3M2SldmSERjeU9LbUMyZWktVE5SOUdhckFRdndmMXVFUjNCXzhyZWZoV1diWWtMc3U2UFVGWnczYnlSTVRVX3VHRXZvVlhKMTNvaXNMa215U2QzYWJ6eDlVZXlsNHZ0WXc?oc=5",
@@ -1034,12 +1064,62 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-58ecf01e1279a686",
+      "title": "DR Congo Ebola Outbreak Exceeds 13,000 Cases as Death Toll Rises - allAfrica.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjQkZkUGtPTHJZU050MUpSeFdvMTFBejFvM191WUJVQVVvTGVMbDJlUlZwV2RzemxhSmFDY0JnbXhqa2R1YnY0dzZlUVdQQzhKOVRHbWxZWUZBUU5pNWIyWmdFcnJRc1I3QXFn?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — Ebola death toll",
+      "summary": "The DR Congo Ebola outbreak has exceeded 13,000 cases as the death toll rises, allAfrica.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-65318dc0b014b239",
+      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases - Courthouse News Service",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRWFFcHRmMjRVNFFCNG1yZVlsVmpEd1k3OFVEQ2docUVaYmhzdlhDUVV1Q01jZjZIMUFJakdOVXVybjdGVWxqSXB1Sy01aVlQMEZsSTRGM0dMUFJ6aUpvQUNUb3BIUW1qUUNQU2wtSFExcUgwa1VwSXZqRDVHWnBmZFQtQTNhM1RMZWc?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — Ebola death toll",
+      "summary": "A confirmed Ebola outbreak in Congo has topped 13,000 cases. Courthouse News Service reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-96de04a8788f80a7",
       "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response - ET HealthWorld",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbmVMalE5aWoyMGowMzBYR25YQTVqSzhPS2EzU1djMU1KRURhbDdObUdjS2I1ZFE0NUo4WURIRXJ2R3VhWjFzWFJwd0NWU0txdHVMcGo0RDMtcHV5Y2l1N3d1MDlKRFdxS1lEcjdQemZnM3NpMHZkcVN5RjFVNUpqaFlkVl9vRXF0LXM5ZGFTdEZoRW42WDRHejZEVHhOSGwycWlDMWU0djJUYm9mSVZHb2cwTzNOVUdmaTQ1blpKYjYwUHpIVDJ4NHFTS1lBeTjSAdQBQVVfeXFMTzlqNmY5dm5EdUM0dUZIeUVRYnVaVzlhbWU4WkhIdHRONi1PUzRqbDVUX1FmWkxFcDVLVEFqNWZhTzVIZEhFTVNCa1IzZlk2ZFktZlFLeDVwQTRlSUJiRnFlVFRra194NE1rbUVQU3pSSEhUNGt2VEdCN0hZZ2ZOOUQ4Tzk2QVBiSWlyVkdDMUFZTVc0YzRFTTNFbTNLLTFibmNLclNESGNPM3Jjdm5ZRnlXOUpodEpLNENEUGhZb3JzYUU3dEhKaWI0b0VCZktjdkdFSkI?oc=5",
       "date": "2026-12-11",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Congo's Ebola cases have exceeded 13,000, with insecurity hindering the response, ET HealthWorld reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-016194efe4ffc5b9",
+      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases - ClickOnDetroit | WDIV Local 4",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0w5Y1BWRU9kZ2NQaWdvaXVMZ2p0X1pKcGZNMC1LWkZlWmE4NG12SE5KUVhUU2hlbHpSYWpzdnhVUmFRVzVEVTktcGNCbHZta2xPRC1MLV9ydE5Yck8xUXZBZTB2Y1Yzdm5vLWhsUEJjdWlmM3I3akdIa21fYlUzUDRhM0J0ekRKc2JpM1VhcUdHZno1cmJfMEJIRkU1cFc0d0E?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — WHO DON",
+      "summary": "An Ebola outbreak in Congo has surpassed 13,000 confirmed cases, WDIV Local 4 reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-27dfbe5d706c2c86",
+      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3R1ZGlZR21vZmxtTmlrM2x1YlVxMEg1UklBZjdPZDlxNUJwRXJocDZvQ1haSld6Nm9iYU9HeGNfbVh6Tm1fTFQ1YjFtMXV6NE9TNW5lZEw0cUZzRE5VSnBEZzBNZTZoaDNQQ0RtSF9ZYjZBSWNDbXdJTUdKcjg2VmJueFVVTXliaVczSzF2aEJkZHVsOXVsM3Y1OUp4eFRNaDJpMnF2LXA5bzd2VnfSAbMBQVVfeXFMTzV2R0l3TkwzdVM0N1Z0RDJENWJKZ2x1bXBFRGV3aTNmSG9DSXJaNDJoOUZNLU52VXlWX2VhTFZEVHdERlRpbzZZRjQtMHo0Z1QtVVBFMm9adEl6aGxTMkpUWEVqNGRpNi1QWGZZVEd3N0lkQWdXYl9VSGMwVkNJQWdBSEo2VFFaTVN2N1Back1JcGhTZTZpdDVYTC1Xc24weU9Fa20yVEZtbUpjellXOEswUUk?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — WHO DON",
+      "summary": "Ebola cases in DR Congo surpassed 13,000 while insecurity continues to affect impacted areas, Al Jazeera reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-56ce51bf21c0eb65",
+      "title": "Ebola outbreak in Congo worsens as cases top 13,000 - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3dRTHFGb0dER1MwYVNyQkJNZndnMzNfUHJRRkFJYXBqQjc1LUpMREl5R2cwRzBueml2S21FVTNHak0yenNUa2pJU2NZeVYwOTRDbjJqVEUya3dBZWdTN3hZUDVwMW1EYkVrNUtDUFhiUDNZOUNPV0x2YUZOaEFLWW90TDFQTEdBX3hERE53Yw?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — WHO DON",
+      "summary": "The Ebola outbreak in Congo has worsened, with case numbers exceeding 13,000. Euronews.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1120,86 +1200,6 @@
       "date": "2026-12-09",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Moderna joined a Bundibugyo Ebola vaccine trial in the DRC. Contagion Live reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-3146e87ff6027d40",
-      "title": "The Phase IIB Stage of the Clinical Trial Evaluating NV-387 Oral Gummies As a Treatment of Ebola Bundibugyo Has Started, Says NanoViricides - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTlY0ZUVNUjNSSjZoTE90aUpXRWlVQVZiVTBXVFJKMlptVTJQV3ZoYzc0b2VPaE5SVU5nLTZ3LVplak10c2Y4cXgxUC13VWh0VW1iNlFRRV9tLUJKWk9NU3RmMnZGNTJ6R3RGV1BGUFpaQ2M0UTRsVXg2WHltcWMyUFJCVGs0R3dWd2tmd3NOX01pTm1oSjF3ckx6MWNUcEpTTFBHSFFCYzFuSkdNU3dJTHNNSnY0M2p3ZlFwejhPcnVSeFFrNno1QzFET0l4Y0JhX0pZSlFRaERuWnp3ODVWMHdPakd4YzlVdXNSNEFfd1VZWDJXcVdUNU0ycnAwdEJ4b250XzFOQzZZcXNSUjBnNEF6a3J0TWpLR2c?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — WHO DON",
-      "summary": "NanoViricides says the Phase IIB clinical trial evaluating NV-387 oral gummies for Ebola Bundibugyo treatment has started, USA Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-70b5e57c3cc18eb9",
-      "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo - News4JAX",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2J0WFJSVWZneWZzUUNOaFJqSkJYcS11YzhQUFhSelZma2poXzI5Q2lqeVZiSjl1NERQMmRKYzh5c3pfaUQzbnNyOGhXVlYxVjdITkx0Q0tWV2ZFX1FqQnJiX0VKQnI1YWFyVkFnYzBqcmFDMXlYS0d4d2JhYWR6OHNhU2xaTlVQYzFNZmlhV09IbGkxLU1PdUF5cUhsZy15c0ZZZU5ZZDloRjRkemMxbzVzREFVWHljdG9nVDNPQ0YyUQ?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — WHO DON",
-      "summary": "The UN health chief urged the UN to demand a truce to tackle the Ebola epidemic in Congo. News4JAX reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-9975a585811c8e89",
-      "title": "Congo's Ebola Epidemic Has Stalled At About 460 Cases A Week - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVm93YVNzYWNMQU4yX2RnSkE5elJFMVJFRjVwSWpPNURGM0x3TFE1ZF9ONFNyRWJXNmJaRXVDQzhxd3VMeF9tdnpNdmdtOXpySExWdENyWG95YTAtZ3Q5U3hzTmNwc1pNNUNkOFlpVUVEVzJHVkhnOEFSbFFPd2FzVkdBUVZiWG9QNGNLX0p6VTBPOENfMEdUSjVVWE1GM19JNVJrS3lPRHBxU2RMcHVJ?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — WHO DON",
-      "summary": "The Ebola epidemic in Congo has stalled at about 460 cases per week, Forbes reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-bcf7e5f13068ff87",
-      "title": "WHO Seeks Six-Month Congo Ceasefire to Curb Deadly Ebola Crisis - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGFyTGotd0hCWEl2aFRJbl9aUzlBcjVqVWVOeWgzT2ZldlpqMkdEUXlGT2RvR2QyQjJkeVFmazBPM283TGNnMEdndTk4ejVZSmF4czB6Y3ktQVVBY3FnVFZlR3JCNjJuN1l4QmxVZDdwM1RDRjJpUmI3ZlF3V1hSWndfMjhiV3IzOHdaWnlfOXBmT0FIM0VLZVRkNGprMmsxZ2o1MlpyX3RaNk9mLXhvLWJGRGY?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — WHO DON",
-      "summary": "The WHO requested a six-month ceasefire in Congo to control a deadly Ebola crisis. Bloomberg.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-e80f826f188c6ec6",
-      "title": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China",
-      "url": "https://www.cidrap.umn.edu/ebola/quick-takes-ebola-vaccine-trial-expands-more-salmonella-linked-oysters-2-h9n2-avian-flu-cases",
-      "date": "2026-12-08",
-      "source": "CIDRAP",
-      "summary": "Thirty-seven people in 16 states have been sickened after eating raw oysters.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-165c85cf8c9c27ba",
-      "title": "Nigeria declares Bundibugyo Ebola outbreak over after 42 days without a new case - CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU05EaDI0R2dFRWpldEZ3TXFucGRqYWxUMWRaRkxjMVczcXVwcmNUNXUxckdORzBrU0ZMR3Q4bFBsUzBBS1MyajRnWDlhbVN0ZTl2SXJTYThrRjJNNVB3aHN1ZmZvdnF1dzBia2R6YlE1NjhBMTNNTk8tMkpiTnJqajM2RWpSOHFIVHc3eg?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Nigeria declared the Bundibugyo Ebola outbreak over after 42 days without a new case, CASRAI reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-199942e476cd9853",
-      "title": "Congo schools conduct Ebola checks and awareness programs to keep children safe during outbreak - CP24",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWXYySVR1TklsdEF2azF4OThfLVppVHljc05zc0JialBQa0drNDVETkJoODBxYk9qY21ZUno0NUdaZTBBd0c5OEZKdS1aYnpCNTlJNTVBUWl1NUhyUGp4b0Y0RjZzZUJpNjlJUHR0SlQ5aXBKNVFrbzV3eHlBZEJDOV9NdUZwcFoyMlllT2kxblJuRVJmeFpVYl9pVk8taEl6OUpNenVEMXJNeFdkSDVuZjZLNmVKVV82ZTB4MFB3VGpkR2tMZGZtQURCZ2xDZEZwbUw5dnJ3?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Ebola death toll",
-      "summary": "Congo schools conduct Ebola checks and awareness programs to keep children safe during an outbreak, CP24 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2450c403f6298c24",
-      "title": "Ebola deaths top 6,000 in DRC as millions struggle against acute hunger - Care.org",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5icG1ST1RiSHNvQlhMUmh1dm1DWUdYcy1PYk91S1V3ZWlxWmUyb2pabkF1eGhTWVk2NFBXM0xodThndGJENVpnaC0ySzdYdi1DU1FuemFIM1dlY0c3VWN1WDB2R3NUVlRidl9LM3I5Rmh4eUZRSS1OdXZxbkJVTG8?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola deaths have surpassed 6,000 in DRC while millions face acute hunger, Care.org reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

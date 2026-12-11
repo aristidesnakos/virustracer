@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "year": 2026,
+  "page": {
+    "headline": "As of December 10, 2026, 7,828 confirmed* measles cases were reported in the United States in 2026. Among these, 7,809 measles cases were reported by 47 jurisdictions: Alabama, Alaska, Arizona, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Montana, Nebraska, New Jersey, New Mexico, New York City, New York State, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin, and Wyoming. A total of 19 measles cases were reported among international visitors to the United States. There have been 44 new outbreaks** reported in 2026, and 96% of confirmed cases (7,492 of 7,828) are outbreak-associated (6,107 from outbreaks starting in 2026 and 1,385 from outbreaks that started in 2025).",
+    "updated": "December 11, 2026",
+    "deaths": {
+      "header": [
+        "",
+        "2026",
+        "2025"
+      ],
+      "row": [
+        "Total Deaths",
+        "17*",
+        ""
+      ]
+    }
+  },
+  "hosp": {
+    "lastUpdated": "December 10, 2026",
+    "data": {
+      "total_cases": [
+        "7,828"
+      ],
+      "case_age_under_5": [
+        "1,442 (18%)"
+      ],
+      "case_age_5_to_19": [
+        "3,115 (40%)"
+      ],
+      "case_age_20_up": [
+        "3,230 (41%)"
+      ],
+      "case_age_unknown": [
+        "41 (1%)"
+      ],
+      "case_unvax_unknown": [
+        "97%"
+      ],
+      "case_one_mmr": [
+        "1%"
+      ],
+      "case_two_mmr": [
+        "1%"
+      ],
+      "pct_hospitalized": [
+        "11%"
+      ],
+      "hospitalized_sentence": [
+        "(847 of 7,828 cases)"
+      ],
+      "hospitalized_sentence_esp": [
+        "(847 de 7,828 casos)"
+      ],
+      "hosp_age_under_5": [
+        "18% (262 of 1,442)"
+      ],
+      "hosp_age_under_5_esp": [
+        "18% (262 de 1,442)"
+      ],
+      "hosp_age_5_to_19": [
+        "4% (127 of 3,115)"
+      ],
+      "hosp_age_5_to_19_esp": [
+        "4% (127 de 3,115)"
+      ],
+      "hosp_age_20_up": [
+        "14% (458 of 3,230)"
+      ],
+      "hosp_age_20_up_esp": [
+        "14% (458 de 3,230)"
+      ],
+      "hosp_age_unknown": [
+        "0% (0 of 41)"
+      ],
+      "hosp_age_unknown_esp": [
+        "0% (0 de 41)"
+      ],
+      "total_deaths": [
+        "16"
+      ],
+      "deaths_sentence": [
+        "There have been 16 confirmed deaths from measles in 2026."
+      ],
+      "deaths_sentence_esp": [
+        "Ha habido 16 muertes confirmadas por sarampión en 2026."
+      ]
+    }
+  },
+  "map": {
+    "lastUpdated": "December 10, 2026",
+    "cases": {
+      "Alabama": "2",
+      "Alaska": "1",
+      "Arizona": "110",
+      "Arkansas": "0",
+      "California": "55",
+      "Colorado": "26",
+      "Connecticut": "3",
+      "Delaware": "26",
+      "District of Columbia": "1",
+      "Florida": "150",
+      "Georgia": "29",
+      "Hawaii": "0",
+      "Idaho": "4",
+      "Illinois": "32",
+      "Indiana": "324",
+      "Iowa": "90",
+      "Kansas": "40",
+      "Kentucky": "306",
+      "Louisiana": "1",
+      "Maine": "6",
+      "Maryland": "80",
+      "Massachusetts": "2",
+      "Michigan": "52",
+      "Minnesota": "310",
+      "Mississippi": "0",
+      "Missouri": "44",
+      "Montana": "11",
+      "Nebraska": "1",
+      "Nevada": "0",
+      "New Hampshire": "0",
+      "New Jersey": "2",
+      "New Mexico": "18",
+      "New York": "365",
+      "New York City": "7",
+      "North Carolina": "22",
+      "North Dakota": "38",
+      "Ohio": "318",
+      "Oklahoma": "1",
+      "Oregon": "57",
+      "Pennsylvania": "1891",
+      "Rhode Island": "1",
+      "South Carolina": "671",
+      "South Dakota": "11",
+      "Tennessee": "11",
+      "Texas": "192",
+      "Utah": "536",
+      "Vermont": "16",
+      "Virginia": "232",
+      "Washington": "58",
+      "West Virginia": "6",
+      "Wisconsin": "1647",
+      "Wyoming": "3"
+    }
+  }
+}
