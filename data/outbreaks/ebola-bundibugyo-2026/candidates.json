@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-10T20:59:42.924Z",
+  "lastExtracted": "2026-12-11T09:38:33.705Z",
   "candidates": [
     {
       "id": "news-165c85cf8c9c27ba",
@@ -168,34 +168,6 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-11-15",
       "extractedAt": "2026-11-19T08:52:25.815Z"
-    },
-    {
-      "id": "cidrap-edfd83013e48bf96",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": 9,
-      "deathsMentioned": 2,
-      "context": "Kenya has logged 9 cases, including 2 deaths, since October.",
-      "sourceTitle": "Kenya begins Ebola-free countdown as DR Congo tops 11,000 cases",
-      "sourceUrl": "https://www.cidrap.umn.edu/ebola/kenya-begins-ebola-free-countdown-dr-congo-tops-11000-cases",
-      "sourceName": "CIDRAP",
-      "date": "2026-11-11",
-      "extractedAt": "2026-11-11T21:21:16.523Z"
-    },
-    {
-      "id": "who-7d07429f3056180c",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "Kenya discharges last Ebola patient, awaits disease-free status.",
-      "sourceTitle": "Kenya discharges last Ebola patient, awaits disease-free status - Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNFhxeDJRZ29xZWpJTURtVEJOWFVEYUVNRnEtNUxET1RBc29tRG1BRVN3MWRQSnBINEpsaGdRNVRraUhnWlB5YXI3S1hUSnpOUi02MUhOTFcwQVFqN05HVHpXdHNwLTQtb3dzQnBtNXlBcGpOOXZvMldvek9uRlhqQy1RMNIBiAFBVV95cUxNOGtrbEVCeVdSRlB0TmlZZ1hYWlZLcGFGUmRJc2djWXlrMFpCdnNGNGJCazdrQmRUU2NOaXNSNWI2emwtTEY2QXUwQ3RqZk1iTGhZVER3NnFycFFNd01weVRqN1dnM0JBTndVYk9vbUZoaEtGMTVtQzQyU1BOUDNtX3RPUDgxOHc5?oc=5",
-      "sourceName": "Google News — WHO DON",
-      "date": "2026-11-11",
-      "extractedAt": "2026-11-12T08:49:11.631Z"
     }
   ],
   "checkedIds": [
@@ -1078,6 +1050,15 @@
     "news-789557be26a8c92d",
     "who-dc2864926b6b7770",
     "who-137afde997052215",
-    "cidrap-361fb53e34b96031"
+    "cidrap-361fb53e34b96031",
+    "news-52434df16d554b5c",
+    "news-24f488791191c7d7",
+    "news-998d93ec88b26a38",
+    "news-974f24151fb90fdb",
+    "news-96de04a8788f80a7",
+    "news-1f33e4da5bb30a2c",
+    "news-c9a2631b2baf893f",
+    "who-08588f3386af8c62",
+    "who-bcf7e5f13068ff87"
   ]
 }
