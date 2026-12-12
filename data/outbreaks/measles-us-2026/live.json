@@ -1,21 +1,6 @@
 {
-  "lastFetched": "2026-12-12T09:11:34.176Z",
+  "lastFetched": "2026-12-12T20:52:56.579Z",
   "processedIds": [
-    "news-800578bf5487b422",
-    "news-622bf3ac31613590",
-    "news-47dcf00a1f027da0",
-    "news-c50b4efee9161989",
-    "news-0804e24560cd5154",
-    "news-c9796ff30bbf0b61",
-    "news-7997d4088ea5f52b",
-    "news-6e4d13dd442d31e1",
-    "news-7bb04b6c9099d70e",
-    "news-60e2cfdb502deb35",
-    "news-f5cec51fa0af1c17",
-    "news-a1ee4ca987cefc5c",
-    "news-d7f854d8bfe8ccae",
-    "news-e8db98b842084868",
-    "news-0b9377e86668cbec",
     "news-ddf8f1976617e85f",
     "news-187c4bf3c9242786",
     "news-6b92b2558ff12f2a",
@@ -1000,9 +985,34 @@
     "news-64d7bbee91f9176d",
     "news-a84c5ea06784bf79",
     "news-62d60d98bb5bafcf",
-    "news-eaf39c3fd6000c0d"
+    "news-eaf39c3fd6000c0d",
+    "news-9df9192aeb2725fc",
+    "news-e047ee30be1fe0ed",
+    "news-ddb5aa2e9c098afa",
+    "news-1e77f0ef0c3895e4",
+    "news-bfd4c69b7c19b5b5",
+    "news-2bb18634a1f60460",
+    "news-aa1adc86da02c53f",
+    "news-dcc186f41312da4a",
+    "news-7cb11f663851c21f",
+    "news-4df9c847673005f9",
+    "news-5621105215ed282f",
+    "news-8582a0a0d052dd17",
+    "news-af0f6bcbdc4be928",
+    "news-df07dd56deb13acd",
+    "news-f6cced1b0a77c91c"
   ],
   "recentItems": [
+    {
+      "id": "news-1e77f0ef0c3895e4",
+      "title": "Upcoming CDC COCA Call: Measles Guidance for the Front Line: What Clinicians Need to Know - Avian Flu Diary",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZFdHWE9XMHRQWW1vd1djWnZpNllJQ3BjNlF2V1IxUC1ZUDA1dmtpNGxwNkxHd0c0cDJpZi1IR00xY2o1Y0hOZXVRdkVrYXdZd2ZDM196NUNDbWZGODRRcFNtZ0otV3NrSnZWUGFhRWszVm1Db1BVLTd2UjRadFZxUktkM1dYck9KVGZN?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC announced a COCA call offering measles guidance for frontline clinicians. Avian Flu Diary reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-62d60d98bb5bafcf",
       "title": "Wisconsin's measles outbreak becomes the largest in the U.S. this year after CDC-assisted case-finding adds 722 cases - Medical Daily",
@@ -1020,6 +1030,16 @@
       "date": "2026-12-12",
       "source": "Google News — US measles cases",
       "summary": "The CDC published the latest count of measles deaths for 2026. Around Prague reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-bfd4c69b7c19b5b5",
+      "title": "CDC measles count rises to 17 deaths and 7,828 cases as new national definition takes effect - Medical Daily",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyY1ZlUk4yYnplUU9EMUJacko3UU9DZnZOdFVLb2ZqcU5ybjlZckJLcWtsdmg3ZGoyc0V2ZmRZN19feUdCUER6LTcxZE9PODB6Vlp6WmFCOFhIQVlWczJQNUp2Y2JaMW8wVEc0X1dmX3AxaFJONHF4SGZ3cw?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — US measles cases",
+      "summary": "CDC measles count rises to 17 deaths and 7,828 cases as a new national definition takes effect, Medical Daily reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1080,6 +1100,16 @@
       "date": "2026-12-11",
       "source": "Google News — US measles cases",
       "summary": "U.S. measles cases approach 8,000 in the worst year since 1991, Axios reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-2bb18634a1f60460",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC finally reported all measles deaths after RFK Jr. deleted some from the data, Ars Technica reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1170,36 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — US measles cases",
       "summary": "The CDC director stated the US eliminated measles once and can do it again, USA Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8e502a9d5747b291",
-      "title": "The Return of Measles to the United States: Rebuilding Vaccine Confidence and Modernizing Disease Surveillance - Cureus",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa2dRUDhYU0lEUG5GVW10VVNDblRJZ0VjYkl6aXU3WklGOTRGclJYY0pHYVpRRm9TUUxMZFNjNHNWR0dPd2JzbkV4eGtkQVd6MVp1YXVYeFJ6dHcxRnFmZTFBSTZmVnR0MURycVdZOTd1YlpXSnp2Nlk0eXctU3M0OHdKa2NMeTRZeGFyMU41NTdiQ0tCVWlvVXJjbDRTQUNMRVlGcnpWcFpOMUZiV2doQVNCWmRvYTVfaWVQTGVuZk5tdUJ4VjVJR3MwWjlmZUFBTXJzYXNoTlQ4NVo1QUtnR1Rn?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — measles outbreak United States",
-      "summary": "The return of measles to the United States requires rebuilding vaccine confidence and modernizing disease surveillance, Cureus reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9b56a631040ead4f",
-      "title": "CDC raises measles death toll to 17, resolving contentious debate over data - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaTdDMUFzUEtCN2ltd1dEeXdELURkcjRHLS1YTVFMbXJETkZ2RUtmS1Y0QnpVYUlhWTFpc3FldFhUUUEtVkUyNk5mdk1ObW5NTzBRR2NSVjlnZWZBMm1ZLS1rTk5xQnp4blhnRmQxR3dCamtPbE1fVTN1NnN5b0lvYVNMUUdBN21mRkdKLUZKOXlZczB5NWI3WlpyWDRkUlg3eEFsUlc2T1Awb2p5WEtvTk1feU1VSWpMUHd0TlF3?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC raised the measles death toll to 17, ending a dispute about the data, The Washington Post reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a38912051566d935",
-      "title": "Pediatricians Urge Early Measles Shots for Babies Ahead of Holiday Travel as U.S. Outbreaks Widen - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV200YUxKLUhZUzNVRDdPS2Ixa3NLQ1VERUNkamZFUHdhTzBuUzk0bUFCMU9ESW51eG1McmVyRm1fS2ktVm9tV1F4S3dxczFaSDVud0pUZnpOdXpkOWFSVFhMdC1HZHhpS1FlR0NyaU9aUU1ESF9GSE4wT1hMellLQWtR?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "Pediatricians urge early measles shots for babies before holiday travel as U.S. outbreaks widen, Latin Times reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

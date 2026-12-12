@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-12T09:11:33.624Z",
+  "lastFetched": "2026-12-12T20:52:54.626Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -643,9 +643,22 @@
     "news-e811c282100a3e21",
     "news-8e1224f74c1e1ff3",
     "news-8b04c94ec6edf7fb",
-    "news-53f3966d7f43e584"
+    "news-53f3966d7f43e584",
+    "news-76d21e0259777914",
+    "news-9216463dd59fbd95",
+    "news-5d15fe03bc60b90d"
   ],
   "recentItems": [
+    {
+      "id": "news-9216463dd59fbd95",
+      "title": "Bangladesh Reports Five More Measles Deaths and 877 New Hospitalisations - https://www.businesstimes-bd.com/",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RUl9CTkJ1OFRBcFkxdDVJeVVzWmZjUFJ2LTc5YkVQbnZnQ3Nhcmp0Q25OMDc0QzRKb0JNS21EazhiQ3ZYbV91a1AycExvdnFoZUo1RnZJeXAtSmM?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh reports five more measles deaths and 877 new hospitalisations.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-53f3966d7f43e584",
       "title": "Bangladesh logs 4 more deaths with measles symptoms - bdnews24.com",
@@ -833,16 +846,6 @@
       "date": "2026-12-03",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "5 more children died with measles-like symptoms in Bangladesh. The Report reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a2d34a06f9c5a7e7",
-      "title": "Suspected measles deaths top 1,300 in Bangladesh - Banglanews24",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02eDBmajN4T0swLWRlRVEwTGk2NzZEU1JhQlFIM0thSHczc295clNCQkg5ZEZ1Z21fVTU2VUVtTGVCN1ZJNVVwVGNlTThCelBndlFmQ2VIYmIyWFNGRm1EZi1rRkxoQm9U?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Suspected measles deaths in Bangladesh have exceeded 1,300. Banglanews24 reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
