@@ -1,29 +1,6 @@
 {
-  "lastFetched": "2026-12-11T20:57:24.605Z",
+  "lastFetched": "2026-12-12T09:11:34.176Z",
   "processedIds": [
-    "news-a0637a1115a97209",
-    "news-cee3281a7c46cda6",
-    "news-b9945eeb68ca9a2f",
-    "news-d5704bcc2681c339",
-    "news-da9c66a28a959d03",
-    "news-a3b5adde9f0ef2a4",
-    "news-0b7791535100c5bc",
-    "news-f1986cc4d8807d45",
-    "news-bf8c44f426ed7dbb",
-    "news-04f73c8e60a08f9f",
-    "news-9ab5c2b64f0cef15",
-    "news-1a8a478a18fc85da",
-    "news-af0f6bcbdc4be928",
-    "news-7877b853fb2ed012",
-    "news-8582a0a0d052dd17",
-    "news-987f0eb6eb3a3e6f",
-    "news-f6cced1b0a77c91c",
-    "news-62a191de3b7a0bfc",
-    "news-6008950e7f8be2f3",
-    "news-78af413e596e4676",
-    "news-e982776438a044cb",
-    "news-321451d27ef35fae",
-    "news-c96c2550052bb097",
     "news-800578bf5487b422",
     "news-622bf3ac31613590",
     "news-47dcf00a1f027da0",
@@ -1000,9 +977,72 @@
     "news-cb23248280b798cb",
     "news-8e502a9d5747b291",
     "news-66545aa0c1b1841a",
-    "news-b677bc45b62df0a3"
+    "news-b677bc45b62df0a3",
+    "news-b87418d5bc236a34",
+    "news-28598054e3bb5512",
+    "news-1be26518fecc24fa",
+    "news-b723863c497cf345",
+    "news-00f3a75be3d9b44e",
+    "news-44044cfd18ae5120",
+    "cidrap-48d608db5be24ce4",
+    "news-97dfe2830481b2ea",
+    "news-0e69bc18857c671d",
+    "news-7373b2724384f61b",
+    "news-51ee7a2c87d88962",
+    "news-5bb21e1522c341fb",
+    "news-f2fcb6d89cdae1a9",
+    "news-9953f1fb9880e981",
+    "news-8d6fe7be7a812327",
+    "news-81a209727f351715",
+    "news-dd7c49dd16ec3d8b",
+    "news-51105c45e048f539",
+    "news-2e37d3666b556ce9",
+    "news-64d7bbee91f9176d",
+    "news-a84c5ea06784bf79",
+    "news-62d60d98bb5bafcf",
+    "news-eaf39c3fd6000c0d"
   ],
   "recentItems": [
+    {
+      "id": "news-62d60d98bb5bafcf",
+      "title": "Wisconsin's measles outbreak becomes the largest in the U.S. this year after CDC-assisted case-finding adds 722 cases - Medical Daily",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTkhTd25jYjgzUWVTZkZTRTFuQTRtSWhVRzFya2xpd09fa2ttMDA5b3BJQWh3Y1lZOEtfZm02dkl2clFfNEtUNXZfZzdfSWFYcWQtZzdacmNqNXJqRTlVOVh5NFQ4Mk05TkZfb1Y3YkNDcF9iNU9zYjRvVG43WDl0Tkl3dw?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Wisconsin's measles outbreak became the largest in the U.S. this year after CDC-assisted case-finding added 722 cases, Medical Daily reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-97dfe2830481b2ea",
+      "title": "CDC Measles Deaths 2026: Latest Count and What We Know - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0FlM2d6bTBxOEZSQVpXMUFsbUNzQ0NlZUdXQ0ZRR01CQk9BYVpEVEV2enJIY2Z1MGtrS3RTSXBlXzB6UUVRVk5yY2VVVk5nWVB6TmJXR25Oal9NeTdwMV9ZNFFyMlp4VFIyYjgzU0o5Rm0wRjl4UkpGRXJVU0tYVVM5OXdadlNLdGh2Y0RVQ016OGdSUUcwRg?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC published the latest count of measles deaths for 2026. Around Prague reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "cidrap-48d608db5be24ce4",
+      "title": "CDC updates measles death toll, tacitly acknowledges that Pennsylvania's first measles deaths were not fabricated",
+      "url": "https://www.cidrap.umn.edu/measles/cdc-updates-measles-death-toll-tacitly-acknowledges-pennsylvanias-first-measles-deaths-were",
+      "date": "2026-12-11",
+      "source": "CIDRAP — measles",
+      "summary": "There have been 17 measles-related deaths and nearly 8,000 cases this year, according to the CDC.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-00f3a75be3d9b44e",
+      "title": "How many people have died of measles in the US in 2026? 17, the CDC now says after months of dispute - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObm1vTkJLSmlPRHlhcW00WGRhRldyMXBNY1lud08zeS1xUDRoMDNmU0xiM08zVHJ4SHcyZk1sZFloa3B4bERPeF9RRDk4b3p4Vkprdkl3VmlYUnV6RjA2S2FWaWJsXzlvNUF6Mjh5NENOVm54TGtEa1BkT0FiTTZ0QndfNUJPeXdoZU9iTk1qTzVoZEJDNzhmeTdQVkRCdE1hdnBic09XSDZLdw?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC now says 17 people died of measles in the US in 2026 after months of dispute. Nacionale reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-05e10af1a7c36964",
       "title": "CDC Finally Reports All US Measles Deaths This Year After Lag - Bloomberg.com",
@@ -1010,6 +1050,16 @@
       "date": "2026-12-11",
       "source": "Google News — US measles cases",
       "summary": "The CDC reported all US measles deaths for this year after a delay. Bloomberg.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-0e69bc18857c671d",
+      "title": "CDC: Measles death toll reaches 17 nationwide - upi",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZE1WVUVvaVpmWUhRLXNrb3hVYkFWY3lrQUNOQnpTYjlYdndJZkJ4WVJ6bFYxaHlIQkF4aW95dFkyTndXSDh4ZHgtMDhkU3RVSHdINkRUTzNVUHFXajJrMUFaVGZMa2dtNHhDOWdTVC16VlhhUnFEX2FBaVpScFRTaEhXbkM5ck5DQmE4RUF3RjEyd9IBlwFBVV95cUxPQVM5dl9sSlBLVGZaN0MtYTJ3VENlTEpnbEROcm1uZFVUN1NsR0EzTVJHS3pMcTM1SUdlY2FNOG1wMVZQd242WkV3S09VamVsbFdvcTYtVWFvb0IzVmxwdFk4aVk4Qmc0S0VoaS1VSkc0NWhhcG1NV0RUMm84RGFrXzFVSG1VZUtCREc1Y1NDSXl3eER3QWxn?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC announced the nationwide measles death toll has reached 17, upi reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1054,6 +1104,26 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-51ee7a2c87d88962",
+      "title": "Wisconsin measles cases spike by 722 after CDC investigation - WAOW",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT0d4bWNRSkRhbjNuMS1oM3NJVno1ZW9DT1psamdxcGNhaTlzVnVRQWJlWjJiRTVkUWtwMUFQYXQ1N0FuT2txQVJpUkE0R3E1VE9KeVVDWWlveUVPbmhVdUw1VDBidVoxV2kzYU1NcXB6NkpnMXpTbVlIMFo2cGIyN0ZkT3lTRzRRS29faHV0RFg5VUtfSmxnYU5XSllLWXlENDBBUWVhYWZib2pXd2JZY21pNm1FWHE4ZjUxbkNZc25nRHFod2ZDc2tsbG9aYTdYemc?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — US measles cases",
+      "summary": "Wisconsin measles cases increased by 722 following a CDC investigation, WAOW reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5bb21e1522c341fb",
+      "title": "CDC confirms 17 measles-linked deaths this year in line with state figures - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaE14YWg2OGJtSHpRYldfWTR5akFFc2k3VkE1LWxsWFQyZ1VRSERGUnFUd0pGUG9haWVGN0xUZmpRX2JjNlRLSkNJNUpPTXdGY0Nkd3hiOEtnaXV3MzNHLU9pTWFBMEMyZDZBU1p1TnlMam5qbjNfYVBObnNYQVlEY2Y2dUgzc0dvcWJZ?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC confirmed that measles-linked deaths this year match state figures. Seeking Alpha reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-5d6aec3274cf2979",
       "title": "CDC director vows fixes, deflects blame over nation's measles crisis - USA Today",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWpNZDhXRmpxN09kb2N5VGM2TElvdjJ4RGUwRFNxYXlESHhMY1gtZmtYX1p1YXVPQ2tQem9wZmdZX1JMU3R4T3VRYUpKSzlkRU1QdTJoMWhvanE1a1EtRTBoTHRJbEdjaktWak5UMG9rOTR6WlNlbkhxd0VLbUJSZ3FSNGx1NWk3N0tUSzVHR2lHOFc5cm5oZGNvX1FWTmZkbGlxcEhBZGM1cWpsMjNJWEJ1THp1QQ?oc=5",
@@ -1070,6 +1140,16 @@
       "date": "2026-12-11",
       "source": "Google News — US measles cases",
       "summary": "After months of conflict, the CDC changed the U.S. measles death total, CNN reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7373b2724384f61b",
+      "title": "Why did Wisconsin's measles cases jump by 722? A CDC team found cases that were never reported - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3A1cGVnUzlINTB2TmRhWlRVVFBrTWs4RnBYLVE3WmtKUzB5S3Z2SmdnMXZkVFFJb0VLQzktUi14MERsSE1vX2U1M0lWd3RCeHhLSDgtU3pTb3hlNUhiRGdvaWVHU0R4NFlFdWNiTm0wYk9VYWplUjZqcHJIeUFiYXo5RTZNcTlDMTRNc21GNkVmemNQQzhiMnRaeDVSNlhMS2J2clZ2bnhFSk0?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — US measles cases",
+      "summary": "A CDC team found that unreported cases caused Wisconsin's measles cases to jump by 722. Nacionale reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1120,86 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — US measles cases",
       "summary": "Pediatricians urge early measles shots for babies before holiday travel as U.S. outbreaks widen, Latin Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a7546027b0050d8d",
-      "title": "U.S. measles cases approach 8,000 - American Hospital Association",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUjRDZW9CVEQ3aWZENGFyY3d2UDhDVEJVeDdiODJhVnB1UExpMnZJMXJ4MUswTWlWTGFYYU1JcHBnd0c1S0ZSNFVNeUNmbV9wNFpTV25UUk5JY25YY2IyYW5CMG85SUw0ZW8yeEcwR044S2pzTzlDTGVTNXFDcFhlZg?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "U.S. measles cases are approaching 8,000, American Hospital Association reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b0d36ae38123598f",
-      "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlNUZm9jNzZBU2FhRTJldUdDOU9mTWZSUGw0MVltUnotWUhrakRrblNrU0ZKMEU5Y1NGbENfdnZJY1BxU1B0S014eWhwY3FNLWRTdU1yZkhkT21FdEdrUC1GX3d2Z1hiUlRUU3V6SEduRTN6OENRS2VlbVphNHU5dklNRHRCUVdyc2x6bkdXSS1JNzRHMWg4bWVCaVFzQXdib3dZVloyS1M0d3VZdFdGaVY2RHNmWmVMM2lz?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC acknowledged all 17 measles deaths reported by states after disputing the toll, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b21f19a5650b47c0",
-      "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC reported measles cases have surpassed 7,000 in the US, with infections confirmed in 45 states, according to ABC News.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-cb23248280b798cb",
-      "title": "Ohio measles cases up 1,000% in 2026 - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObVNXa1VlVmJMSTk5MzBydmVFeEhubXNSMWV2S2s0NmhrYUhncEU1WllIai1BMlF4TXU0RkEzV01VRnNsX2QxYktZZm5xRVZPTzhiX1hJNmVfaEtpWkIydmFteUNDUlRWWGQ0djlrMFRGV3BYRTRxLVRMV1JiVXVyRnZQa3lBNm5qcmFvTnV6NTJRM2ZZWWRuVkNYOU1nTUdxNURiN2pvRncteGVXX3NXVy1BUVVJQWlWdVE?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Ohio measles cases increased by 1,000% in 2026, The Columbus Dispatch reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d1ccb5c099d29a0b",
-      "title": "US Measles Outbreak Reports 13 Deaths in 2026 as Cases Rise - Voice of Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44ZGZCdzNHN3lrakZEZXNubVZaZFdFWmVZeXlkU0hvRmFEc0VvX3pxSG9HX1pSMDhGRENSNzMyc0o2Q2UtdXppc0ZOYWwwanA2TEhudkhiaDIyWkRYcmNtdUtUOWgtSWM1bFgyWjFDdzRfZWJLRmwtRw?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "A measles outbreak in the US reported 13 deaths in 2026 as cases rose. Voice of Healthcare reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f1ca57445d6bf881",
-      "title": "CDC Revises US Measles Death Toll to 17 in 2026 - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqczM4YzlITWx2MFUyZl9qNGJCdWNqSFZEdkxxVDY5eWdQajVQSVd0VTlVXzVzWlZ3QlpiOXFjY3pYR2ZWRmtseXQwa25nZTNBQmtWdWRkQWVqZlZrZ0dUQQ?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC revised its 2026 US measles death toll to 17. Demokratis.co.id reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-4bc523dadc074633",
-      "title": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy",
-      "url": "https://www.cidrap.umn.edu/state-us-vaccine-policy/early-measles-vaccine-babies-and-study-vaccine-burden-and-autism-state-us",
-      "date": "2026-12-10",
-      "source": "CIDRAP — measles",
-      "summary": "A CDC measles alert and new measles guidance were issued, along with a definition of a measles death and coverage of a study on a \"vaccine burden index\" and its relation to autism.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-245eba92a88519e9",
-      "title": "Watch Nearly 7,000 U.S. measles cases in 2026, 150 in Florida - FOX LOCAL Orlando - FOX One",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGg0dURrUldKYjY5TmFTOHpEdWlFVzdBNF9uc0FldThNeUs2dDRub0RuY2swak1qUHNFd3pBel9RLUg3RGZrbUVWMWhiaG9ZNFlNYkJoMFVpbWV0VmxCR3VxMWdaUmlBZHh1NGQydzFjOU1CbDdsWXVOeEhjQlIzVHowWG91Ylpfdy1YeEpWZlJham9uengzVV85YmRVZmo2TnFUak5HRUE?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News — US measles cases",
-      "summary": "Nearly 7,000 U.S. measles cases occurred in 2026, with 150 in Florida, FOX One reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

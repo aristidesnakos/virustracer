@@ -1,13 +1,6 @@
 {
-  "lastFetched": "2026-12-11T20:57:18.462Z",
+  "lastFetched": "2026-12-12T09:11:31.557Z",
   "processedIds": [
-    "news-34b68754ce10b4f5",
-    "news-a1f6de51009e8c41",
-    "news-72aa0633e717c3c0",
-    "news-618ea149843dbace",
-    "news-22a620d99e13f7f9",
-    "news-1af8f546a2f3a2c0",
-    "news-a41363ba774a761f",
     "news-a6608d105e4fae09",
     "who-d5cf70a0b5dde570",
     "news-7e85cf343b52be9a",
@@ -1000,9 +993,46 @@
     "news-02dd97ba91f57a94",
     "who-27dfbe5d706c2c86",
     "who-56ce51bf21c0eb65",
-    "who-016194efe4ffc5b9"
+    "who-016194efe4ffc5b9",
+    "news-71673c0f9416a49b",
+    "news-4a4873fb9377452f",
+    "cidrap-235760bef9e473e6",
+    "news-41ee28497a9c4031",
+    "news-e0d25f5acb43bdf1",
+    "news-955859485d01ae97",
+    "news-fb293ebf385a6b97"
   ],
   "recentItems": [
+    {
+      "id": "news-41ee28497a9c4031",
+      "title": "Congo's Ebola outbreak passes 13,000 confirmed cases as WHO says conflict is blocking efforts to reach patients - Medical Daily",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnlBZWViNFBoR1J3dTNmVWpuUE9FUl9zNFFDMDluTXJTRzl4YVQyUHBieTUtQXl2eTBaVHkzMzQ1cFV5cy02aElnQkl3b1dwbDdzOHFEOF93T3k4bFlIU1BiUDE4am1DTmRTYXgwTUQ2SmFPNUZSV0lULVI1elNmMkU3Q18?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola outbreak in Congo has surpassed 13,000 confirmed cases, and the WHO says conflict is blocking patient access, Medical Daily reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e0d25f5acb43bdf1",
+      "title": "Ebola outbreak in DR Congo surpasses 13,000 cases as death toll exceeds 6,400 - UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81eUd3MmJvZmtVWEF5eWY2V0V3UWxhYVR6MDVsaF9QUFNrcDROVTJXZ0FqdFlfN3FPdDkybzlkeXRCZjV1RnZKbTVuS0cwdGVmT1p3QnNrUEE3NHNodHNReWNOQ2g0MFpRYzIwTzRYTG5kdWpC?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola outbreak in DR Congo has surpassed 13,000 cases with over 6,400 deaths. UkrMedia News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "cidrap-235760bef9e473e6",
+      "title": "Quick takes: More Gavi funds for Ebola, flu vax efficacy in UK, LA County bird flu alert",
+      "url": "https://www.cidrap.umn.edu/ebola/quick-takes-more-gavi-funds-ebola-flu-vax-efficacy-uk-la-county-bird-flu-alert",
+      "date": "2026-12-11",
+      "source": "CIDRAP",
+      "summary": "Gavi approved an additional $50 million to support Ebola vaccine access in DR Congo, if needed.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-0e12dc6065602eac",
       "title": "Ebola cases in DR Congo surpass 13,000 - Sharjah24",
@@ -1134,6 +1164,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-fb293ebf385a6b97",
+      "title": "WHO Health Emergencies EPI-WIN webinar: Epidemic of Ebola Bundibugyo virus disease (BVD): what WHO’s updated recommendations mean for countries - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQQldVd1pCQUczZzRLbDV2UGpIVl81eUlrYmlXcjF1OE1kRE9kX05Db0V5ejVDLWRFOWlHdkI1UXBiMTBHUWRac1B3enRCUWtxcHN0Z1lsekZiMFQzX3hPMWxuXzRsNEFRbHVnZWV1NHJlQlUtUi1NdWpNUE1iVWZldnowN3lELXhIcjAwbmRfYi1vY2JNYWhSdGN2VEZCYVQxLTdOZkZja2w4OGhJR2ZOUjZoak5QM0JXWFAyak5Pcy1jWU9JLUVDamN2ajVndVM3T0JjX25oRU9HMWRSN1FvVFFNSlJHRlIwRE50QWYxc1dSMjMyb3ZfalBmTExZcVNFZG93Nkk1eE9kQ2ZRX2RtajBnSng4TGtNdy0xS1hIazExdkRXd2w1RUt0QkFjRWM4Rkk4RnZtZmk?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "WHO's updated recommendations on the Ebola Bundibugyo virus disease epidemic for countries were discussed in a webinar.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "who-08588f3386af8c62",
       "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeWRLOEtoX1FNRlN6T0FLQWJwR1BUckFRUFo1bk5WR0d5Y1dMS3dMUFp2djUzTVF4X3NqRE5ORmVMSWxjZXM1aE5INTdwaVA3UFZRbDVCdEhoWEJxak42VVlESlljTjVzSGRjMF9OeTRiVFhUVm4tRXl5bkQxam80MVBrdnBFT19DdnJmR1FUQlFDMmNfTDBWX2ZCM2VjdjlGNVprYWgySXZiUdIBrwFBVV95cUxPUVVGM2hyM1NDZWhVbDBjOFFkOUZBVUVXdE1NWmxFWHpkMXFmZ2tYajZJczlQOUtXanJlRkQ5NGVRa2lRa0F1dGZ2aFRRTzVlbmJvUVZFM0dvVnFFemxidnZjYTlENXM2UFdwdzdMMjJoRE1BS3YwUlVUbTdHSTE0MEEtWHU1M3FuRkRVbWpweE4tdUk1S3FyNmNackJqNTJsaTBqaWdIdzQxX3QtYlBr?oc=5",
@@ -1160,46 +1200,6 @@
       "date": "2026-12-09",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "A suspected Ebola case in Australia tested negative, but malaria was confirmed. Latin Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-54d3ec13345f8c52",
-      "title": "Weaknesses In Ebola Response ‘Unacceptable’ After 200+ Days - Health Policy Watch",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWHZEUzA0NVRreFc4TS1wQm1reU04eFdJbGZnV3VMV0VIblFja3l3TWdfRXprS0lYMjF2TF8zMWpBOTVvVmoxLW5NYzZFb2ZMMXZOeGtTTm5YUHV5eS1kUXpETGhBVTNwRzRtMnFmRkVVeHZvOUpJUmlpendfYVN5VTNWdU9hd01aZ2I5ZGVDb2pzNTdN?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Weaknesses in the Ebola response after 200+ days were called unacceptable. Health Policy Watch reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-93973d4cbd96bc7e",
-      "title": "Ebola vaccine trial bolsters Democratic Republic of the Congo outbreak response - WHO | Regional Office for Africa",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDdDeEZ2dlRIUTNUakQwUHJ5TmU0cnE2RHo0Z0ZfeFpHRDdWSnZnQWF5d0djLVdFUW5sSUZTUDBBMEV3eTE5R0lYemxlVlByV0t4UU45SXNYVU9XSV93NEs4RWJvazhyS3lULVJFNzEtR2pWaEFkYnN4dVlBTkF1RUw2Yl9yR0dfaEJNazRYX1JRWjV5RzJLNVdoUVpXT0Q1dFVnZ1FGTVBSdXNUR015Tk5MSnVWMFdaZUNRRk9SZ2xrYXB4RGlCckN3X0hubzBXcHMtVU96Ti0?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A WHO Ebola vaccine trial bolstered Democratic Republic of the Congo outbreak response. Regional Office for Africa reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9681a30e1ab37323",
-      "title": "Statement from WHO on Ebola! Death toll exceeds 6,200 - Haberler.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFpkNjhGdmxzRjFQWEFJdXVuY1RFaTdtZXg3eEV4TTJKWHE3Wm05WHc2ZWlPQmM4T0xqUUxGSHcxb0VrNlRSalB4Q2hrb285Mi1OUDN1d3p0X1l2QVdWQ21DQVBoVnhFZi1oQnEwNWhYYkZ6dXRFY2lNT18zZzVVdWVZenJrMEU?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — Ebola death toll",
-      "summary": "The WHO issued a statement on Ebola after the death toll exceeded 6,200. Haberler.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f4ce165647f72b01",
-      "title": "Moderna Joins Bundibugyo Ebola Vaccine Trial in DRC - Contagion Live",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSHlPU0pJc2pNZ0Y5YWIyUnNVVDNVbFN0d3NpNExjV1ZjMkRPemZ6ZDdramcxUEZ3dUNFVlEwODUzV0NrMlMzWTk2ZEd4R1BvLXdlUTFYNnJNSTdkSTdTRW5CcFluaE5NRFM2T05UTUZQRy14NGt0ZVVUQ1RPcjZVbk5hcXVURVdVNkhoSVBwQQ?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Moderna joined a Bundibugyo Ebola vaccine trial in the DRC. Contagion Live reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
