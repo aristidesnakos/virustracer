@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-13T09:34:06.950Z",
+  "lastRun": "2026-12-13T20:44:21.191Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -5058,6 +5058,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGk5aExyb0dfUzFtZzJzX2RIakc4WXN4SXZSbTRFRE9rQ2g5Q1MyOGRsVlcxLUZHX2YxRmFxQ0t1Q0V4SDc1YU94ZU9YNzduNVJaNjAzajlWZkxzU1M4Z0ZMLTJFVXZBbXhtNzVIa0RsajFxbjVORVJQaWVmd2Nxd05EMU5iczBEajRRdXJjX0MyaXNnSExER1FqNEtDZFItNEdWMEc5MUJqSVMxVVhsOGdEeWl4VWcyRUpQV0lxYW80Q2tKeDRfOWdZWmtVbTk4b0p6ZFBickpUcEdUUC1QeFVn?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC Agrees To States' Measles Death Count Of 17 After Months Of Dispute: US Cases Cross 7,800 - Health and Me",
+      "publishedAt": "2026-12-13",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObWdDNlF6Z0tkREo4dmFIRU9tMWI5ajV4dC13VmJ1Z0tRVXZVLWdKdFBWTFYzLWhzRXloY0cwci1KSkUyUExMWUYxOG8zYWtONmJXdUw1STU4eUtFZXAzOE0xZkZra2k2MktrMmE2TE95Y2FPeFZSeG5Fc1dhZ19pOTBfYlZjMXVhTFhqMF9sT0xmbzlUeTI3RXNpTW4xamtpMVFTOTZvTVFydzJaSlRCT2FmLXlnbFk5QU44YU4zUW5lTkR3UktPVEdhdzZFeXZnVjFGeFpBRlVSZ0NLMnZBcUV3?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -7112,6 +7125,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wWHlaSDR2VFRBb09GODNRUFMyZlNLRGRVd1Y2VExfSUNWbS1mVjY3dVQ5NFAxc2xaT1RFYUJ1TWJFRlZsSWpsVzdJRFZVQmhxNVgzNmNiMnpURWM?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Five More Measles Deaths Reported in Bangladesh, Total Toll Hits 1,452 - https://www.businesstimes-bd.com/",
+      "publishedAt": "2026-12-13",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55Ni1SdTJQWmFORnNzX3VKdUNoUURINGZBUHBnYzE3WWljdjFiRE1HdVFER0M3endKODNYZjd6REkyS2FEN0ZWY1RvbzFYZEQ1S1F3LUZJTXFuVnM?oc=5": {
       "archivedUrl": "https://web.archive.org/web/20261122203722/https://www.businesstimes-bd.com/national/12673",
       "archivedAt": "2026-11-22T20:37:22Z",
@@ -8930,6 +8956,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKdkxqbjlaeDVQbzVrRVREc1Nnemp2ai1UQnBrMWVKOS1uUE1qT1BUdWxOU3NIbXg0bFh3cEdPQXJJNFgwRnZyb0hsVnllNkUwdUtMdGlEZUlnVnFGZ3RoaFpRYzdjRHJPTC1NMERoVW1oc0E?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh reports two more suspected measles deaths - New Age BD",
+      "publishedAt": "2026-12-12",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqT204V0VCVEh4cUZXVmVTV2JyYThsN1RkMmhrdVNVdWZ1ZVBtY1JJUmZvUXcxNkFnVTdVeW1ERWhxTzVWZTBzWEdxcXh4R2llZDZUdzlSUHN1c2dYX2hvRXVkLXY1LWtqNF9NR1VjVkNKRmc?oc=5": {
@@ -13924,6 +13963,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNEdrYTdNVFN6YUlKMXRzYzhhbTdzU2N3UDk1YUxtUzYzUlJBTnp3Sy10ZEhuMEs4OWhYWXpzNmY0RVlkSElLX2pxU0Q4aW9YSVVKRmNZRVV6VW9pLUxsd3FEZGN4ZnpmQkZyUVl6amdIZ004ZU1OLVgySzhEdVJObE1RSjZsOWNlNXYwNXdiOVE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC director advocates for measles vaccine amid spike in cases - Yahoo",
+      "publishedAt": "2026-12-13",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNnQ2UHVCOWVkc1NiRnl2ZGY1aVpXMzZlcHhnamhkV2dHQ01vM2swLVJjWHh4aWotRXZUX0ZaNVNrMlpFUnhmMFpDbnFpQnA4SUlfMmJ3YTVtRGxVQVktU3RmUUdSU0p6RjA0dUk3eFF6d2JzOTVtdmxENGduZXJwM0hFTG4tMHkxUlkyZndjNXg?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15081,6 +15133,19 @@
       "outbreak": "candida-auris-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmlXcnBxNGduZW1CRjZRQXVPMWQwNlcydUpoaGRlU3lURkNwUkZ4QXZZS0l5TW9yNURsZUhmb0JMc2dMRk95WTROVVZxamJGcWtad1hJMmFVWXlRTkxoY1V3ZGZNUXZUTGEzU3dIWWpySWlwRUVwdmplem5aNnVyaHI3NzR5bFp4ZHF3a1paNmRXQ1E1cnc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Makkah Study Links Expanded Screening With Lower C. auris Incidence - Bioengineer.org",
+      "publishedAt": "2026-12-13",
+      "source": "Google News — C. auris outbreak",
+      "kind": "news",
+      "outbreak": "candida-auris-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXJyT3FNaEtPbFp5T3B1VG1sUjJWWk1VbnR1aTM1SWFJWEFuMEo3RE5qRHdZM0JCS3V2Smg2NmlZNWl6NVh3U3JNMTF2NlM5RWVwV3B6SE9MYUdGUEVPZW1zZG9aYVJaQThLMFBwR1o1VXh4X2lvckhvRFh2UGNjc1RDN09iYk9qZS1PWE5VSDFoWFRFUGc?oc=5": {
       "archivedUrl": "https://web.archive.org/web/20261115084325/https://www.maliweb.net/en/africa/dr-congo-ituri-adf-attacks-kill-35-civilians-3121489.html",
       "archivedAt": "2026-11-15T08:43:25Z",
@@ -15388,6 +15453,19 @@
       "lastAttempt": "2026-10-26T20:24:57.292Z",
       "title": "Ebola scientists to probe Nigeria case origin, Africa CDC says - WTVB",
       "publishedAt": "2026-10-26",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0pDNzdJZXhGMDJUM0pLQWcwdXRpR3huRGpfYmRZYzhpeUszTHVpOHdDVHNVM2xxTUxCYlkwQUduaVRMcXAyN2ZMV3lYVF8wUUtVb3FZSFptZkdUMnZnQmxaSVVxX01VbnFGdElQVXJvaXdVemVfYW5FTnRjQlNoMlc5QVpsOW04WVFJU0pJSkk3WER5R0dJ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola Outbreak Passes 13,000 Cases as DRC Deaths Near 6500 - Contagion Live",
+      "publishedAt": "2026-12-13",
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
@@ -17252,6 +17330,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1g5dEwxanN4NVQxWFpiMjU0SG9QMGNrYTNvUHRIM0I5VEpWTE1DMm12XzFuaWFDd25UOXJyY1pxekVCTnYtcXN4eVpsSXNPTDE0VW8wTVNpZUtPYVFwVXZWajBLeVZoSURXdlFoZHRSRU4zVDY1T2wwMTRxM19IcXdWWkNjLUdKUzJkZDB4WWtWYUZqSnpMUkU5NnZlSTQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC says 8,000 cases of measles have been reported in the U.S. in 2026 - CBS News",
+      "publishedAt": "2026-12-13",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaG9EQjE1ZHhwNGN2amtuSVdUUE5fTjF2WXA4NHVoMjlfVW9VZ3lOa1NReGo1MGt0dDVrZTNzWUxoTWpOSUhyZENqQjdrLUk2d29LRWxnQVYwRkxQREFkZWc3Q1ZBd08zRmx0bWdKb0FVbjYwSkZwazRCZVZwN3QxSzkyR3FYWC02aFJHb1RvUkFqWl9hUzQ3TVpPbnoyNFk?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -19044,6 +19135,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxObFdhWXVDLTNKYXpOTDFnb0poZFg3c1dZRkJ3RXdZb3ZGbll0TXpuSktXdk1JbDlvNzVDZFlLcTRENndfWnk1NkxnX1hvLUxZWTZQN2ZIODRDalFqRzNWNlBCV3lLSzdxb1AxZlhuMUZIUDVZR3UwRlh0VThDX0ZucXc4eXpXUUloR0Q3VlNqWjJ3SGo1MG1WQVVPVVFVQjVvYm83YzZn0gGrAUFVX3lxTE5hRUpzMEtYWUlCOWwtYkpGSngyMy1CZXY1UFlHamd6OUtodUxXcW5PLUI5NkhZbExybmU3UFhQdEFVb3BGTkNiZXBEWWRmRWYwWFRiQjlWUlAwUEcxMEg3MU1LZ3d0TlgxOGpwZHA0MXBHWXJodmxuU0s0QTlBR2Yta3kzaFVFNFlUUHY1Sl8yY1BNUFpUeEgyZWNiZTFZM2ZMRVVIcTlfd0ZEVQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles outbreak: Death toll reaches 1,452 as five die in 24 hours - Dhaka Tribune",
+      "publishedAt": "2026-12-13",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGl0Y0p1ZHIyQ01mRUJkcDVVU0xESXFyRzhROWRqclhpd1plR2hJY0pQVmV6Z1R6Zlczd19Qd0lnaHJ6NUp1d2JpajRMUGNRVDdzdVo2d2Z1NnlDRnIwMGtQLXFKZVpwTVR1V0haZU91S0t2X2ZnY2Jpby1BbmVVaUxXcDhvSThlb01qQmFKN0V3QWYwT3VYblFoSUI0dzh5RmpHUkt30gGrAUFVX3lxTE1Ta2ZSc21TUkM5SlRyZ2tQVmdWYkxINWF4LUk0QnNoY29MRlA5NVFmSjVGVzgxNUpJem9vS1Axa1A3Rml3amJsVi1tOHp6SEFIdHJVVE9va1dqRENWVzVwa3FDXzVkclJqai1GSnNDUEYxSU5pVzAyak5UVjJkYUhiMzRJbjU2ek9qNlVESzRZZDRKZmU4U3Q1bkVWcThNOG4tYjRJU0NZclh4VQ?oc=5": {
