@@ -1,9 +1,6 @@
 {
-  "lastFetched": "2026-12-12T20:52:56.579Z",
+  "lastFetched": "2026-12-13T09:34:02.111Z",
   "processedIds": [
-    "news-ddf8f1976617e85f",
-    "news-187c4bf3c9242786",
-    "news-6b92b2558ff12f2a",
     "news-f2a6b6304e5a734f",
     "news-71a6a05323ae5d8e",
     "news-5dfc97ae574d67dc",
@@ -1000,7 +997,10 @@
     "news-8582a0a0d052dd17",
     "news-af0f6bcbdc4be928",
     "news-df07dd56deb13acd",
-    "news-f6cced1b0a77c91c"
+    "news-f6cced1b0a77c91c",
+    "news-343929d77ef3df50",
+    "news-c96c2550052bb097",
+    "news-d499ab1daecdf203"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,16 @@
       "date": "2026-12-12",
       "source": "Google News — US measles cases",
       "summary": "The CDC announced a COCA call offering measles guidance for frontline clinicians. Avian Flu Diary reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-343929d77ef3df50",
+      "title": "Health Groups Fill CDC Gaps as Measles Outbreak Spreads - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGJJT2p1Y0dGUFNZNkxvSWRQZVpnXzlLV0MyRVNpbVpneEQweGp6NXFua1ZOUXJWa3VCdFFQMzUxUFJrcG9vSmlaTEM0Y3VETnA5cU1qckdianczem9iRE1UQ0lWamQ4bFlKSExrbGNFaWZCNUFMdGw3TFhtYnlfT0ZKaVVMU1Vh?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — US measles cases",
+      "summary": "Health groups are filling gaps left by the CDC as the measles outbreak spreads, Yahoo reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1190,16 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — US measles cases",
       "summary": "The AAP broadened its early MMR vaccine guidance due to rising US measles cases. Infectious Disease Advisor reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8dfa47c0fb333349",
-      "title": "CDC director: US eliminated measles once. We can do it again | Exclusive - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUR3YV9Pc3o4UlFLem0xRjYyTFhHdU9HcFlaYjZjX19iSTJlaHl3Qm1Pa2JhVFVteUdLUzkzZlpwTGlSN185VTZORXFta3VmY2RQdU5aMWFiVG1yMFZBd1p1bENPMHFCT0RXSi1JRHE0c2gxZXI2bWdhSmRQTVhiUVlPa2ZGUU1keXNIenZzeU1CTHhWZUFSQU9QQWM?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC director stated the US eliminated measles once and can do it again, USA Today reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
