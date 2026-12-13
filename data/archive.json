@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-12T20:53:06.154Z",
+  "lastRun": "2026-12-13T09:34:06.950Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3311,6 +3311,19 @@
       "lastAttempt": null,
       "title": "Wikipedia toll snapshot 2026-12-12: 13068 confirmed, 6499 deaths",
       "publishedAt": "2026-12-12T14:15:25Z",
+      "source": "Wikipedia",
+      "kind": "toll",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://en.wikipedia.org/w/index.php?oldid=1391216228": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Wikipedia toll snapshot 2026-12-13: 13136 confirmed, 6549 deaths",
+      "publishedAt": "2026-12-13T02:07:49Z",
       "source": "Wikipedia",
       "kind": "toll",
       "outbreak": "ebola-bundibugyo-2026",
@@ -12154,6 +12167,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGJJT2p1Y0dGUFNZNkxvSWRQZVpnXzlLV0MyRVNpbVpneEQweGp6NXFua1ZOUXJWa3VCdFFQMzUxUFJrcG9vSmlaTEM0Y3VETnA5cU1qckdianczem9iRE1UQ0lWamQ4bFlKSExrbGNFaWZCNUFMdGw3TFhtYnlfT0ZKaVVMU1Vh?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Health Groups Fill CDC Gaps as Measles Outbreak Spreads - Yahoo",
+      "publishedAt": "2026-12-12",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmJjM29fejZaeUw0VG5BWlA1NGNGV1RLeTRPWVlkYUhITWtiY0NqeUVMVVVMc2d5MVNyVlVaYU1KMnlta1VKa09XUmJjWlhUTjM2Yk0wNGgwaFcwWDl1Z0M2XzhXeF9RR3pXTVpuSHZqRVlkQ0lwVDBfS2h0Zzh0OWtPcF95SHNw?oc=5": {
