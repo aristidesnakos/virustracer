@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-13T09:34:04.636Z",
+  "lastFetched": "2026-12-13T20:44:18.380Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -281,9 +281,20 @@
     "news-045f6ba253ac928a",
     "news-f38665003232c3a5",
     "news-951967ff531e41a0",
-    "news-383f7fee6d2e5954"
+    "news-383f7fee6d2e5954",
+    "news-111f46df495b901a"
   ],
   "recentItems": [
+    {
+      "id": "news-111f46df495b901a",
+      "title": "Makkah Study Links Expanded Screening With Lower C. auris Incidence - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmlXcnBxNGduZW1CRjZRQXVPMWQwNlcydUpoaGRlU3lURkNwUkZ4QXZZS0l5TW9yNURsZUhmb0JMc2dMRk95WTROVVZxamJGcWtad1hJMmFVWXlRTkxoY1V3ZGZNUXZUTGEzU3dIWWpySWlwRUVwdmplem5aNnVyaHI3NzR5bFp4ZHF3a1paNmRXQ1E1cnc?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — C. auris outbreak",
+      "summary": "Expanded screening is linked to lower incidence of C. auris, according to a Makkah study. Bioengineer.org reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-5c8e96f26e2b87ee",
       "title": "Candida Auris: CDC Warns Of Possible Patient-To-Patient Spread Of Drug-Resistant Fungus - Health and Me",
@@ -471,16 +482,6 @@
       "date": "2026-08-21",
       "source": "Google News — Candida auris cases",
       "summary": "A drug-resistant fungus is spreading in Kentucky, the Lexington Herald Leader reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4dec791dbd330277",
-      "title": "Intensive screening, infection control can contain C. auris - UW Medicine | Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa1VEX1BrdGNhWEcwZUs0WFVycmVTaDV5MGprRnV6VnAtS1ZVMnhoczdzTXR3VmtiVXdyekJ2aWo2azJKanB3TnNDWkpHaHNlRmUwYl9RWWRNTHdPOExmRDNTNUNsc3RPbzlNa01leWFmYWNPWHdjUjZ3UmNjMGRUS2xYNlJtWXROUkxzQWVaTjE4aUZmbVRELWFfNA?oc=5",
-      "date": "2026-08-20",
-      "source": "Google News — C. auris outbreak",
-      "summary": "Intensive screening and infection control can contain C. auris, UW Medicine stated.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

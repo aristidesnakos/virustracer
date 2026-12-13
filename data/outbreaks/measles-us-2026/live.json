@@ -1,14 +1,6 @@
 {
-  "lastFetched": "2026-12-13T09:34:02.111Z",
+  "lastFetched": "2026-12-13T20:44:14.528Z",
   "processedIds": [
-    "news-f2a6b6304e5a734f",
-    "news-71a6a05323ae5d8e",
-    "news-5dfc97ae574d67dc",
-    "news-0d41ebaffae9153f",
-    "news-49ae16dc270e2f5c",
-    "news-fd6a04eb96c2daa3",
-    "news-b6704b44b8cf19be",
-    "news-b8ecc159a9492d52",
     "news-66f1e074f4029254",
     "news-d2424a195cc8797d",
     "news-39c46d1a648b0275",
@@ -1000,9 +992,47 @@
     "news-f6cced1b0a77c91c",
     "news-343929d77ef3df50",
     "news-c96c2550052bb097",
-    "news-d499ab1daecdf203"
+    "news-d499ab1daecdf203",
+    "news-aa8b1582c181e773",
+    "news-e77c46c90cbed1d2",
+    "news-1efbbd9cf5eb4c54",
+    "news-07234fbba69bd1f4",
+    "news-a6cbf2ba74963fe0",
+    "news-81eb6fdc563ec2af",
+    "news-6e4d13dd442d31e1",
+    "news-c613fb6abb658e7c"
   ],
   "recentItems": [
+    {
+      "id": "news-07234fbba69bd1f4",
+      "title": "CDC director advocates for measles vaccine amid spike in cases - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNEdrYTdNVFN6YUlKMXRzYzhhbTdzU2N3UDk1YUxtUzYzUlJBTnp3Sy10ZEhuMEs4OWhYWXpzNmY0RVlkSElLX2pxU0Q4aW9YSVVKRmNZRVV6VW9pLUxsd3FEZGN4ZnpmQkZyUVl6amdIZ004ZU1OLVgySzhEdVJObE1RSjZsOWNlNXYwNXdiOVE?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC director advocated for the measles vaccine amid a spike in cases, Yahoo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1efbbd9cf5eb4c54",
+      "title": "CDC Agrees To States' Measles Death Count Of 17 After Months Of Dispute: US Cases Cross 7,800 - Health and Me",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGk5aExyb0dfUzFtZzJzX2RIakc4WXN4SXZSbTRFRE9rQ2g5Q1MyOGRsVlcxLUZHX2YxRmFxQ0t1Q0V4SDc1YU94ZU9YNzduNVJaNjAzajlWZkxzU1M4Z0ZMLTJFVXZBbXhtNzVIa0RsajFxbjVORVJQaWVmd2Nxd05EMU5iczBEajRRdXJjX0MyaXNnSExER1FqNEtDZFItNEdWMEc5MUJqSVMxVVhsOGdEeWl4VWcyRUpQV0lxYW80Q2tKeDRfOWdZWmtVbTk4b0p6ZFBickpUcEdUUC1QeFVn?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC agreed to states' measles death count of 17 after months of dispute as US cases crossed 7,800. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e77c46c90cbed1d2",
+      "title": "CDC says 8,000 cases of measles have been reported in the U.S. in 2026 - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1g5dEwxanN4NVQxWFpiMjU0SG9QMGNrYTNvUHRIM0I5VEpWTE1DMm12XzFuaWFDd25UOXJyY1pxekVCTnYtcXN4eVpsSXNPTDE0VW8wTVNpZUtPYVFwVXZWajBLeVZoSURXdlFoZHRSRU4zVDY1T2wwMTRxM19IcXdWWkNjLUdKUzJkZDB4WWtWYUZqSnpMUkU5NnZlSTQ?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC reported 8,000 measles cases in the U.S. in 2026, CBS News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-1e77f0ef0c3895e4",
       "title": "Upcoming CDC COCA Call: Measles Guidance for the Front Line: What Clinicians Need to Know - Avian Flu Diary",
@@ -1170,36 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — US measles cases",
       "summary": "The CDC director promised improvements and shifted responsibility regarding the national measles crisis. USA Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-60cb97e7893c9493",
-      "title": "After months of conflict, CDC changes US measles death total - CNN",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYNXhSdWxlcm1KWFdYMjdadGtpOGt5QWlFcnVIVkpLTXliVHplY2RiQ3NXc1VkekFjRnVlQ3gtY0IxQzJEWmFtYS1ncFlBMVI4QlRlenlVYl9oOFVXWC1WemZJX3FBM0U2TDVaeEJ3?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "After months of conflict, the CDC changed the U.S. measles death total, CNN reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7373b2724384f61b",
-      "title": "Why did Wisconsin's measles cases jump by 722? A CDC team found cases that were never reported - Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3A1cGVnUzlINTB2TmRhWlRVVFBrTWs4RnBYLVE3WmtKUzB5S3Z2SmdnMXZkVFFJb0VLQzktUi14MERsSE1vX2U1M0lWd3RCeHhLSDgtU3pTb3hlNUhiRGdvaWVHU0R4NFlFdWNiTm0wYk9VYWplUjZqcHJIeUFiYXo5RTZNcTlDMTRNc21GNkVmemNQQzhiMnRaeDVSNlhMS2J2clZ2bnhFSk0?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "A CDC team found that unreported cases caused Wisconsin's measles cases to jump by 722. Nacionale reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7c22defefd83b92c",
-      "title": "AAP Broadens Early MMR Vaccine Guidance Amid Rising US Measles Cases - Infectious Disease Advisor",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMjVDdnptTjNRQjdkU0hJZWlvQW9kU0VZNnpBRk5qSElFaF9PZGMtMW1RRzhyUmFBOHpPVmRsUGVsWldwOXBlenNObHVhQU1UQS0tTXdxTVlwcDFfU2hjS1N0Mkd0Y1lpd1BOZkNYX3J2RGxQcXgxcFZkYnBEMlphOG5SdUptTl9BeGFsM1NIamlBa2xUa0FCRmlHc3laaVQtZnRZOGs4OFdUUUJPTEcw?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The AAP broadened its early MMR vaccine guidance due to rising US measles cases. Infectious Disease Advisor reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

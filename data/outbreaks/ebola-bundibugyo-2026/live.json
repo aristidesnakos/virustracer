@@ -1,8 +1,6 @@
 {
-  "lastFetched": "2026-12-13T09:33:58.733Z",
+  "lastFetched": "2026-12-13T20:44:09.474Z",
   "processedIds": [
-    "news-d05dd3869f85fdc6",
-    "news-5a5580d5fafc7e29",
     "news-8c7a133b2fbd8c03",
     "news-3dd309d6ba73e53b",
     "news-50566ff2e2d4a7e3",
@@ -1000,9 +998,21 @@
     "news-1ecd8e84482837a5",
     "news-8199e767a87a0c6b",
     "news-36c94b033e3bcafd",
-    "news-f73d09e6d66c194d"
+    "news-f73d09e6d66c194d",
+    "news-ff4777635621192b",
+    "news-067c5ecaa93efe3b"
   ],
   "recentItems": [
+    {
+      "id": "news-067c5ecaa93efe3b",
+      "title": "Ebola Outbreak Passes 13,000 Cases as DRC Deaths Near 6500 - Contagion Live",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0pDNzdJZXhGMDJUM0pLQWcwdXRpR3huRGpfYmRZYzhpeUszTHVpOHdDVHNVM2xxTUxCYlkwQUduaVRMcXAyN2ZMV3lYVF8wUUtVb3FZSFptZkdUMnZnQmxaSVVxX01VbnFGdElQVXJvaXdVemVfYW5FTnRjQlNoMlc5QVpsOW04WVFJU0pJSkk3WER5R0dJ?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "The Ebola outbreak surpassed 13,000 cases and deaths in the DRC approached 6,500, Contagion Live reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-41ee28497a9c4031",
       "title": "Congo's Ebola outbreak passes 13,000 confirmed cases as WHO says conflict is blocking efforts to reach patients - Medical Daily",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-09",
       "source": "Google News — Ebola death toll",
       "summary": "The Ebola outbreak in Congo has killed over 6,200 people. Haberler.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-41c9fd87f890d3cc",
-      "title": "Australia's Suspected Ebola Case Tests Negative, but Malaria Is Confirmed - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUC1HTlN2aDZIbkp4MV81c01oS2xOMWNRMG9fdkFhUjBJQnF1VzNQZXN5ODR3Z2RlajlvR3hQTEhDblYyZWgyUDl3WGljUmh3YkVYYVJCZHJYY3FfMFhJbC1RVHNCSVkzZmJSeHZ5aUF2MUhtYW44S213Qm90czIxUW9R?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A suspected Ebola case in Australia tested negative, but malaria was confirmed. Latin Times reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
