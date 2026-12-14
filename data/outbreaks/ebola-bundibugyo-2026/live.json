@@ -1,12 +1,6 @@
 {
-  "lastFetched": "2026-12-14T10:15:19.653Z",
+  "lastFetched": "2026-12-14T21:04:36.156Z",
   "processedIds": [
-    "cidrap-613a365a8eff4c23",
-    "news-72e049afaca37f07",
-    "news-d2afe6fdb0673439",
-    "news-2bd667dc97365160",
-    "news-b8505800444117d4",
-    "news-8ac05f9db56b8e25",
     "news-d9275c21458901e4",
     "news-0b3af5d9b80f5ea7",
     "who-ebe03437fb18e07b",
@@ -1000,7 +994,13 @@
     "news-5a5580d5fafc7e29",
     "news-523e8c9538d9d5bd",
     "news-dc9c4e7476e98b2a",
-    "news-92dc22e6d9eec2ec"
+    "news-92dc22e6d9eec2ec",
+    "news-9d56337c47d32e07",
+    "who-1685d58639cbac92",
+    "news-c2d7e26c5b893091",
+    "news-106bfb1f00bcace8",
+    "news-1685d58639cbac92",
+    "news-a4afb95c89d48525"
   ],
   "recentItems": [
     {
@@ -1014,12 +1014,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-c2d7e26c5b893091",
+      "title": "Congo’s Ebola Patients Face Deadly Delays in Getting Care Despite Months of International Aid - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaTRpeEt6d0ZpQ0g4dTh2MmtLUkhfTkJaWDlNemo5b1hyNnlNSzFOc0kzUXBHYm9GcFVVV1RwRkY2VWVKd3pCSXdacEN4bWQwTEFtaWNxWUxreld4ZkliemRYcmJNQ2hhQXRYbHRlZ0h0UThWSUQwc1Y3YmJFYl9iQkdmMW5YT3hCcUNXUmNDUkhyckZ2NF9IS01tSTdLREt6VklCeWQzMG5xeWVENjdCV0hEU0hsOHRzX2Y3cWZBVmN5ZHc?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — Ebola death toll",
+      "summary": "Despite months of international aid, Ebola patients in Congo face deadly delays in receiving care, Bloomberg reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-067c5ecaa93efe3b",
       "title": "Ebola Outbreak Passes 13,000 Cases as DRC Deaths Near 6500 - Contagion Live",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0pDNzdJZXhGMDJUM0pLQWcwdXRpR3huRGpfYmRZYzhpeUszTHVpOHdDVHNVM2xxTUxCYlkwQUduaVRMcXAyN2ZMV3lYVF8wUUtVb3FZSFptZkdUMnZnQmxaSVVxX01VbnFGdElQVXJvaXdVemVfYW5FTnRjQlNoMlc5QVpsOW04WVFJU0pJSkk3WER5R0dJ?oc=5",
       "date": "2026-12-13",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "The Ebola outbreak surpassed 13,000 cases and deaths in the DRC approached 6,500, Contagion Live reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-106bfb1f00bcace8",
+      "title": "Congo-Kinshasa: Ebola Still Holds Secrets 50 Years On, As DR Congo's Worst Outbreak Continues - allAfrica.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13eTNLY01aWVlIZ1lSWlBUY3BIT0tZWWdocWgwRFpNYVlmbEQ0QVdHdUtKMWxmQ3VMZTJyRVk5dHF1VXE2a3pTOEl1TFhzMFVkNDVpU2h6SmNtNEU?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola still holds secrets 50 years on as DR Congo's worst outbreak continues, allAfrica.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1180,26 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — WHO DON",
       "summary": "The Ebola outbreak in Congo has worsened, with case numbers exceeding 13,000. Euronews.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-361fb53e34b96031",
-      "title": "WHO calls for truce in DR Congo, says lack of security is biggest challenge to controlling Ebola",
-      "url": "https://www.cidrap.umn.edu/ebola/who-calls-truce-dr-congo-says-lack-security-biggest-challenge-controlling-ebola",
-      "date": "2026-12-10",
-      "source": "CIDRAP",
-      "summary": "The outbreak is nearing 13,000 confirmed cases, and the World Health Organization (WHO) called for a truce in DR Congo, stating that the lack of security is the biggest challenge to controlling Ebola.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-dc9c4e7476e98b2a",
-      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 10 Dec 2026 - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQelBmMGNnWXg5U1hweFl0d3pjV0ZlZ3pXWm1nU1hlVTlDejVKSmo1TnpkSExiM2ZYOURpSmdXYnJsY3FxdlVfTWxYbzlrMng2RUlRX0dWZmhVbnZkXzF5YWxCbDd6eWUwSnlNcHZRSzRMaUx3cUMxeVlfQlJzNGZPakhDTFJMenRROHd5blJZVUphWDNuWDFGNU13MTd2cmRjTnk5aDJDMEtwcndFN2lWakFObHJyS2E1ZGZvQ0ZKVFhLTXBWdkE?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A situation update was issued for the 2026 Ebola outbreak caused by the Bundibugyo virus on 10 Dec 2026. ReliefWeb reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
