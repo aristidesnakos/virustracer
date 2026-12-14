@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-14T10:15:32.268Z",
+  "lastRun": "2026-12-14T21:04:49.688Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -4031,6 +4031,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2xSYXRLVGpaellvMWpPV0ctZUR0TDROSm1yam1oejZqaUxFNTNqdXhNczN4cWRxd2VyY1R5VGl6UWVvODBwMWpVZUVDZEp4TUlsWm1YaVg5X0VSMzJYaUFQbkp3WU4zNWE5WUZ3WUxnbUlydnVrRy1nMnBFZmZiMFhOaVhxeWJON3hmMU9sc2RuOExnYnhtUmQ3cFVHUjhTX25oUzdKakJzSHplZTJpX1RWcVA1Tl8ycXlUQ3ZNZmVXQ0M5QUNLQ3gtcHcxbW5lOEEw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "State Dept. of Health confirms 66 new measles cases in Pennsylvania since Dec. 9 - FOX43",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMnc4NG1LRFpxdXV3d2pOajJwVU9kWmdYdWlJeHpVZTZJYmlBaTNINHo1RDlpNS1nZ19Nai1KTFc4Y1k2bDRWZGFRVS1FUXN5Q3RkS05OX3g2VU96QzRtYWdMN2pMRjQxa0xoU2xaQVdrdXYwXzU0N09NMUdYNXJxVnpfdXR3UXZ3SkVhSzN3cEFCQkRFZEZoUWJPdEJNSTZKTUtQZFlQVDhTejFQNFhyZFZhb21MMW1waUEtcUczV2M0VUNZOWlyWGZSU285NUZnMDRv?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -4494,6 +4507,19 @@
       "lastAttempt": null,
       "title": "Pennsylvania Measles Cases Rise to 1,561 - Erie News Now",
       "publishedAt": "2026-11-16",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOTZJNEFkQlYwd1dQeFpZUDR4Um4xakwxX0dZR0xzamJDSDNIZWxiWWtYQW1QOGNvRF9fcVl3amxMU2dYY2hGQ0Zucl9oVGdvUDRkUTFESzk0TFo1VHNWemlseVdIYk1XaC1Ka1AzaFdkSDRCUFJIX21NWXhObU4zQmtRWW1EXzFPX1pFNWNXOGVnVEZtcVpxMGk1V3g3X0YzdEdaS3gyd0pHZlFaelR2X3NxOGVzZFBSaGlBOWMzUzVrbnBPZTNGQWFyQjlwVDd1MTFhOG1ldFk5QQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Group tapped by the CDC to define measles deaths is urging the agency to accept states’ counts - Mon Valley Independent",
+      "publishedAt": "2026-12-14",
       "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
@@ -7032,6 +7058,19 @@
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13eTNLY01aWVlIZ1lSWlBUY3BIT0tZWWdocWgwRFpNYVlmbEQ0QVdHdUtKMWxmQ3VMZTJyRVk5dHF1VXE2a3pTOEl1TFhzMFVkNDVpU2h6SmNtNEU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Congo-Kinshasa: Ebola Still Holds Secrets 50 Years On, As DR Congo's Worst Outbreak Continues - allAfrica.com",
+      "publishedAt": "2026-12-12",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNFF4OVl1SGtiNWNlUDRJLURYX3lBWUpla2Rrb1c5RUpWZEZaM2t2S2Q2NE9rR3UwUmd1NERidGdwaGdqNnhFd0ZIdzFkN2hqbUJqUDFtMlF5Wlk?oc=5": {
@@ -12429,6 +12468,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMFdlMnVoZkRtUFp1R1hvZDZUZzN1ZThmamJZUUYyamZhNjFlSHBNcGUxQW5DamhrR2xkdzNRS3h4VkZPU1N2R2lQUEs3WmpHTGxhdWc4TlhYOHBVY3FHWHFLekI0Y2FzUUZvNURCNWFtR2ctcWVHc3BzeS1WdTdqd09JV2R5djJOU1E?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles cases rise nationwide as CDC updates death toll - Yahoo",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUJ1TTBibkEwUDVyVldkQU5jb1ZkNmRySDN5aFdvOVpCYzlPbDBHaFZKX0VYamhLMkRna0JaZ01PQnk5OTVBcDlJXzA3UHEwVVRoaE9qRVFxM0V5Z2R4cEt0al8zVGthYjFwZGhDalZNeTZrT0pLcHF6T3NEN0JtcmdBNGdCOVduTlE?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -12970,6 +13022,19 @@
       "lastAttempt": "2026-11-14T08:39:38.223Z",
       "title": "FILE PHOTO: US CDC reports five-fold increase in weekly measles cases as Texas outbreak grows - The Daily News | Texas' Oldest Newspaper",
       "publishedAt": "2026-11-14",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNa2lnOW1Wam03VnZ0OEZ3OXFKZEdnV0pMd1pvdEgyTkRlT0x4YldWa09xY2k5VUFaWnRBeHh4dWttN0FnRk1jTkp3dTZVVVJ2Ti1UeHVFSmdLR2hCUkdQeXA5eURiN3R2OERTQ0RQeTMtUzVDUWp0c3pyUEtPTlRmZkhWWmRvWUZVTVg3Y0JESW9yNjhuV3FzOTd5TEpROWJRRDZYelVTeUk4NlFmY2JycDZ3NkVScHV5bHI2Z2FjbEk3MzdUN1p2WEZDWUtOMnR2NHpwWXpERUNxMG40N0wzR2JHSEJUd0cwcGVlS3VsSFhRX2R5dndRd1hXODFMUUJVbzR4ZFV1OHl4VEU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US CDC reports five-fold increase in weekly measles cases as Texas outbreak grows - The Lufkin Daily News",
+      "publishedAt": "2026-12-14",
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
@@ -15965,6 +16030,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa2VMUmtZVjFpWmZsMmdnOUVfYzFTUDVNRFJEdHRRZW40TjdmUHlNSWNqQWJTU0YtYkFEeFRYZ1dWZWRCT3N2TkJvRWFfdE9VLVh5bUxzYXBORVV6WmhRaDVWb0t3d1lydGlUd19lVmpzWFBodmZDTzg2b1VvZVgxaXN3aFFoT2dudXVabG1WRzN0TWgyQ003M2hn0gGfAUFVX3lxTE5EVFhyYzZ0Vjc2Zm9Ca21lMXdEUW1Yb3U3eWphdzM2Zk5rRmh1V1BGd3Fuek5NTl9DYldwMkZCWkJjV2dXRThqcWx2aURqQjJEbVd1TlppV2hDRHBmUG42ZHJ0Zzd5WTBvN2Q2X3pBb0EyXzJpLThQYmNveHNFNU13SUVhRzNOWUdXb21SMmNXQXo3VDA3YTFMWGFnaU9ZZw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ohio reports first measles death in decades, in Wayne County - ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXU4emVhY1E2WHpHU0lHVUZWYXM1MExONkYxR21ONDZVUUI5MGxSaThVR0dsSUVUTVpXdDJfMmttUkY5Y2VUdjNRYm13c3l4TDZQaUx2VGd2Ym16VlhDY0RULWZ0cFdiLTZwQ2ZTdkxTSDRTV3JyTzVPWDVDWlA1VHlqckV4MnpOdzRKN3RjYi1YZEp3ZFg0U2dR?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -18786,6 +18864,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT09yUW1hSkYwejJqSHVMekRFam9BWVU4V3VocVpLa2V1Q2RMNGx0UFZhVkpteGUzdzA4am1LU2U3VGM3SFh4VjJLU2dWLTdZMkU2N3QtdWhHRF9rbnZEamdjejRiOWFNY2E2R1lnTFJBQV8wRHZwaFIxYzJBWFFMcVBva2I3SEJtSE5MZld6SmJiSnZKbnQyb21JUExuSE9UNkhOWA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ohio announces state’s first measles death since 1982 amid US outbreak - The Guardian",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEpmcVA2bFlJQmZpMVB3bWZTSl9oNTBNeXltRWhNRTZOUWZiZGp4eC1mUkZJMVE4eDV2RUFKNURWamkycTBNY0RfckEzeWtOQjdsdmpGaUltSGR1dmx4WmdBc3JwcXNvQ3FlQVJNNFpmNGJPT3VHaU5DcVVyWWxiZnhfd2dzdVpFVlIxbkxUYU9tanAtMDM3RVZHUXhYN2JZT0lmZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -19119,6 +19210,19 @@
       "lastAttempt": null,
       "title": "Bangladesh is battling measles. It's a 'real warning' to other nations - Reuters",
       "publishedAt": "2026-10-17",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMGtFX1NwVWEyeGEwUXJaWUtHX05yNGJaamxGWV9ETy1EOE5TdDVpWVFyZm4tSXBvXzdXN0cyLU5YQ1hQZFNjQUdkcU5Vek9OXzl3WHQ0WTBfOURZclJGb1Atc1h2emVmVVVSd29VNWFIZGdJazFqZEFldUhrYU1Yel9WN3JmOHd0Sm5kUUo5dkxrbWFJODhQY0xINGJrZENYa2pSeGV30gGrAUFVX3lxTE5iN0VWQk5MZWVDamdEUE44RFJNY2hYUG1ibEh1QVphN0oydmYyQzdGM0RNZTJEV2Y5c1BKR0FGU3E0MjZjSTY3ZDBMdHlvVzVEejNYNE1lc3J4WTdPYzN1aWx0Q0xibkdlcVpkX2pwTUl5YUlIc2ZPRW96SDBQX0QxZmY1UF9zUzJqZHE5T29jdi1peVBDOW0wN3lRbTB6ZHVNUXd5bEJUdUFjcw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles outbreak: Death toll reaches 1,456 as four die in 24 hours - Dhaka Tribune",
+      "publishedAt": "2026-12-14",
       "source": "Google News — Bangladesh measles outbreak",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
@@ -19915,6 +20019,19 @@
       "source": "Google News — Candida auris cases",
       "kind": "news",
       "outbreak": "candida-auris-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWGxveGMtQXJBTWRxc3pRMkpHRE54V05DbndVYkJBNUJFeEk5ZFJhcTBZbFNLTEZsOVllY1d4VV9Ic1VZUXlfVk0zYmRjOWd6aGwtRDlHM1YtbGhkTjJGM3NONy1RX3hOenVkLTdjNnl6c0s0NXk0Zm1BeGpsZmlZdWtPc2RVOWl2SXpyMzM4MUtUM25FbTJvdFhobEtrUklQTGowUmVveG8?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ohio measles death 2026: Gov. DeWine speaks about outbreak - Cleveland.com",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYzY2NTEtelBjX3lXUG5hWENZOEhTR0hKUTQzVlNoUER0cF9vcXd0Y3dDRDNnNXVvSFdjWC1iWmdhRXFTdG9TMnQyb2h3bTdVVkJJc1FTNzdoVDEzR0ZPVHBxRmo5QlJKSDRMdVpyRXlsUm1CWGhFTmc5SWExY05IS29qdW5UZkt2OENZcVNUN3JmNVhWRURUVEtVc3JPY1R5NlcwcGktZUrSAa4BQVVfeXFMUEp1YXJ2ZXRZVFNkQlpKdmdsbXNpVlJJb2liQ2ZSNU1SRklCVU1zRmx0NEFIbG9Hc3pNWWVXTWNTQWFZcGtjY0N0V1JUMV9nNGNwME5OSjlxYzlxMjdjSzRvMTk2X2RSRDZ4VFpDMDJpLWVTSktCM1c5VnhrNkxVQjBGbjIwQmxMNjY3NWdtTXg2OGdjeHlTclFSbTFPb00tNkVUV3k2bS1PMlRONTJ3?oc=5": {
@@ -20927,6 +21044,19 @@
       "title": "Measles-related deaths in Pennsylvania rise to nine - Honolulu Star-Advertiser",
       "publishedAt": "2026-11-24",
       "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnNBNVZOeVYtRW1POVZxMjBoU3czOWRUQWY3NnV0TmxRbkFsV1ZRZklvSUlaNTExVUtnd1ZyLXlDRWRFQy1NeGtGT2NHUlBWaGMtNmF6dDZ4NGtIOUFaNFZfc2NpSGNENEhJVUZMZ2lsUHloYjNJN1JubTF4RUg5ckFHTTdfWlpRLVdQcnlVVlZqakFGM09uTlRodGZ6OUc0QnlMamk2djVTTW5w?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Map Shows States With Most Measles Cases as Ohio Teen Dies - Newsweek",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -22270,6 +22400,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnFPZ0F5UTNoa3V5N1IxOXFWV09WNDN4SzQ3b053UEVYaTZ1OWZUVTRzY0VvaEV2dmtBZmhfUUtOUFktUU9XLUhuZ1Q3WEFzc2xHalZiMWEwMkV0VzJ0bzU4TkFrTldNeXJldUJlTjlmdkRhVF9va0xMa3JHa3pGOFJRdTd5TkpsZTZoOHdYclNyMEthZzFZajA3UEt5d1A4SDFham10eEdmYjU3Y09Ha3RSYw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Grim milestone as Ohio teen dies from measles, first in state in decades - The Columbus Dispatch",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYktKYWllQ2RjQ2RyX080UW92dGdEREFJSnFyOWo2SlRUR2tUV2RVYUMtNmhaamVnbkFrOTh0NmRPeUdHWGpLNjd6WXFnejd5OHdBUkx0aUI1aV80dlhkLXRGVGl3Z3ZSdS1kT25xWi1NTWxnZWZ1Q3JtaEtoWTd2ZXp3S21YNzF6UWFUbFNiOGh2YjJ5LWp5YUkyRm8ySXdwWHpuZmRSV1B1cHlPUVJDZXNsRQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22881,6 +23024,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFI5Yng1bVloVnlKZlNsQWVfaG1yZlR4UG1rUnhnbTFpeEd1THgxcDBlRUJfLUYwYzlhT0xTTWFlWXV5QTNwaVhmQU1UY25DR1NjSk95OFc3TUFWX1Mza01qMkpsYlNhZ0IxU2FncThQNHFNUXRtUHlpTXZoSEk0OVVLWmxVZUFIRFNUdVpiUXl5M25uYThPYmVjUEotM3ppeHlfMjdtMU00NTVPbEdKdlR0WDZxdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania measles cases top 1,900 as nationwide outbreak surges - Reuters",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVJ2WDRLV2VDc2Y4S0JpQktIc051UzVWd3ZnZkQwQlJvUHZ4YWx1a05DR0R1Tmw5Q1ptU051VHJDNkduN09SUktRRWNWa3lTSHFnUmZ4TmVDdWR6dnUxZDZWV3NlRWVuaFA3MVVQSHdndGNnbWlCNE9KSWMxUlVRNUJlNDV0R2p5c1ljT3M0LUhPS0dYWkdoazlpZUE5X21ueVFPZEMtRERSeHRJelVJSEwxQXdXUQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22905,6 +23061,32 @@
       "source": "Google News — Hantavirus",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN05fZUpiVDBfd292Ung1OVdJVWdOa0pfU2dQTVBRVmlRTkF0aTE5U3BvREhSZ3pBMmdoVERCVG93NGtKZUJYMGpuTkJSUl8yRWE5NTBYOHRnSllnNy1vMU9Lb3g1YU82OUZQbThncmJoTUV6Z0h4bzRCc1RhT1pvRURqblBBOGVuaXA4S1lXODFPSlg2YURtclF3UG9rdkpRTS1UNHFzY2RIamt6SzY4dllMTVo0TVU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "National documentary spotlights Post-Gazette’s coverage of Pennsylvania’s historic measles outbreak - Pittsburgh Post-Gazette",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNUdkdkQxdE5qR3lHZXhoVnR1RlNpRjlWSG5tMmZOTnUwQU9rWEZETE5oaGtXc2pwOWRtRk40WjZHVWZ2WHJWcmVmVWp1MzZyR3R3Ul95YXRoUUY5dHJUSXJPVU1TU0F0bU1Lck85QWgzdnlUaXd4V3ZfQ2tsdms3NjZsTVh6VDhEc2oxX19QcEt4X29ISF9iTm9VbmVUYkRyUkhzU1B4ajRoSHNCNXRjSm1QdTBtZWs?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "How can measles kill you? What you need to know amid Ohio outbreak - Akron Beacon Journal",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRWt4czZVNjhobkYyRTE2Ui1zYUlqNkZ3c2hDRXIxajlkenVJLXc2VjZXcVlvbHB4aG1EOW5MQVpPczhfSk9KbEJKV2NxYlJsSFJQUVFOX25sOE5meTBYb0VJNEVtaVZJSEdnNlpxbFhoYUF6WHpqekZNbk5pVzRGSnhqNmZtUWdQTDl3X0NlV3FlcDNxSzJ1enM1Wk84ODM5T0dIZFRLdTA5WTgyYlFfc1lQeGhkNzTSAbMBQVVfeXFMT3k0SWdVYl9ZSy1XUVlRbHo1T19vYkR4UGFRV2syQ3haaVdqZDMtSDVjbUplQ2pYcGE0aFNtU0xDT05wcm94Ri1tTGxqeHFkaV9VTUhjWnh6T1FKbmtKaWc2SUJTR0tLQkhWYW0wdWx1amRqS2RaTDB5dTRpU1BlQS1CSEUxN2FqVGdwTk5JRWpYM2NLdUU2Mzc0RWdhNlhLMWYwXzJBY3ZIUnphUFYwTDNDcHc?oc=5": {
@@ -24753,6 +24935,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaTRpeEt6d0ZpQ0g4dTh2MmtLUkhfTkJaWDlNemo5b1hyNnlNSzFOc0kzUXBHYm9GcFVVV1RwRkY2VWVKd3pCSXdacEN4bWQwTEFtaWNxWUxreld4ZkliemRYcmJNQ2hhQXRYbHRlZ0h0UThWSUQwc1Y3YmJFYl9iQkdmMW5YT3hCcUNXUmNDUkhyckZ2NF9IS01tSTdLREt6VklCeWQzMG5xeWVENjdCV0hEU0hsOHRzX2Y3cWZBVmN5ZHc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Congo’s Ebola Patients Face Deadly Delays in Getting Care Despite Months of International Aid - Bloomberg",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamFfYk5aYV9INk9qREUtdkY5dVlDTFZoNzg1Nl9HTFNtLUFhRUNkRnZ4cVhwV0h5dUw3Z3dlSkxqRWV5Z3BDemN1NDlfLXhWZU9IQW52cDV5SEdWWGdwRFUwR3RqTFV2YUhMTjhtTHU1LXNSSUJjV3lhdUtFdTRkV0tIU3d1dVQ5ZmZCRTJLQjdzLWlMcHVwbXFrUEQxSmVkY0ZNc1lGR3pHSTZVdk1RUTZXTVUxOHB3M25RLWJFV19qUzA?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -24870,6 +25065,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlZGMkhWeTZudFhUSWNScnFWOVhvWjJRa0g2ZmJZOG1wV3NaTnEzRlFmVmVRSHZaU1FrVWdTUjNIUVd1aFFkd3VCYjh0YkxtZkhwcUVKWTU5QzlrNnRCSWNTZ1pJZ25LU2g5UERwS2FLZzB2cFVkaHVYWkRDXzhaZUdNYklHcU5yNHJ4aU9kOGlUYkNUWDk4T016UGUzdFFhaEtZTmpNMlg1SC0wbF9BR3c0Y0tRN1hianZJQURydmtGWUgz?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles in the U.S., climate change health risks and surprisingly smart fish - Scientific American",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2o2WmY1cTNKbG9HQkh2ZmkzUWprTzFNYy1USUdZZE4yYUhfd0JyMVNWeFY1MkdlQVFaN3Rib1A5dEpPTWdncHRUVkYwb0l5RTlCU2ZoS1pHVWJ6bEFVZ3IyZWpLeDlCTHBhUmVNT3pSOFVvQlgzYUVlcUdxejZwUEpzS05ZeHV3X25MWDAtdTVPWm15NTRCSm5KWmV6dVdUZnp6d190WTl4TTlyeW1rTF95UWNyNi1JOFFaNDYzRzlTbGJH?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -24891,6 +25099,19 @@
       "lastAttempt": null,
       "title": "CDC Maintains Measles Response Amid US Outbreak - Voice of Healthcare",
       "publishedAt": "2026-11-11",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9tbjJrZHBnOGE0azFCMDRYRTlfQjFPcFhFeUZjMFJZQTdvemQ5MlZGaTFCWVRUS2dodnh6cXhuOVNsRjhXcTUtS1RhU2Nfd19oVHU2eDJleV9YVFVzc3FOTkNnZTNIRlhQb3phUHB4UnpxOS15Z0hlX2xyOU5PMG16Y05xQ0lDTE5nd1pDbGx1cVRBeFRtZnB0bUhrTEJhRWF3LTRlTl9tX1BFMWdVUTlOTE13VUwwbWVtTjVObGVzMDRZVGc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "New CDC Standard For Counting Measles Deaths Pushes 2026 Toll To 17 - U.S. News & World Report",
+      "publishedAt": "2026-12-14",
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
@@ -26316,6 +26537,19 @@
       "lastAttempt": "2026-12-04T08:57:35.759Z",
       "title": "Quick takes: Definition of measles death, plan to re-earn US measles elimination, CARB-X award for diarrhea drug",
       "publishedAt": "2026-12-03",
+      "source": "CIDRAP — measles",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://www.cidrap.umn.edu/measles/unvaccinated-teen-ohio-dies-measles-complications-states-first-such-death-decades": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Unvaccinated teen in Ohio dies from measles complications, the state's first such death in decades",
+      "publishedAt": "2026-12-14",
       "source": "CIDRAP — measles",
       "kind": "news",
       "outbreak": "measles-us-2026",
