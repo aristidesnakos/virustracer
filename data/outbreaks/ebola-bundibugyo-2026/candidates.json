@@ -1,6 +1,20 @@
 {
-  "lastExtracted": "2026-12-13T20:44:11.140Z",
+  "lastExtracted": "2026-12-14T10:15:20.844Z",
   "candidates": [
+    {
+      "id": "news-523e8c9538d9d5bd",
+      "country": "New Zealand",
+      "iso": "NZ",
+      "flag": "🇳🇿",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "The article is published by New Zealand Doctor but does not report cases or deaths in New Zealand; it covers the Bundibugyo Ebola outbreak and vaccine search.",
+      "sourceTitle": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus - New Zealand Doctor",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDJIRjFzS2FNbUoxX3lGWXluVUx0N2pJRnVXZGJIaDcyWFRzNG9OdzBlMjlfRjRUMFFwYm52RTFnaHVGTlZ6S3RHYURvajlyNndGNUdQNkFzSVZZUlpEVlVycXRSOFpCVHplcVAybFRVUU1ySkZFbDhfYXJsQVpHWEJXa25EUnhlYnp0S0g2QkI0LUFxSTdtVEE0YmRXcFhFLVhKUDI2YzI2RUZIRWxZ?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-12-14",
+      "extractedAt": "2026-12-14T10:15:20.562Z"
+    },
     {
       "id": "news-165c85cf8c9c27ba",
       "country": "Nigeria",
@@ -1080,6 +1094,10 @@
     "news-36c94b033e3bcafd",
     "news-f73d09e6d66c194d",
     "news-ff4777635621192b",
-    "news-067c5ecaa93efe3b"
+    "news-067c5ecaa93efe3b",
+    "cidrap-3f67ccb82cccc6b0",
+    "news-523e8c9538d9d5bd",
+    "news-dc9c4e7476e98b2a",
+    "news-92dc22e6d9eec2ec"
   ]
 }

@@ -1,13 +1,6 @@
 {
-  "lastFetched": "2026-12-13T20:44:14.528Z",
+  "lastFetched": "2026-12-14T10:15:23.247Z",
   "processedIds": [
-    "news-66f1e074f4029254",
-    "news-d2424a195cc8797d",
-    "news-39c46d1a648b0275",
-    "news-437eecf12a0d7973",
-    "news-29b2a24d4d17352f",
-    "news-8789b0da2073927d",
-    "news-a509d7c3ee86819f",
     "news-bcc574dfd7bf2b9e",
     "news-ca6f698f731d7a60",
     "news-2f3f8c00dcd67a58",
@@ -1000,9 +993,36 @@
     "news-a6cbf2ba74963fe0",
     "news-81eb6fdc563ec2af",
     "news-6e4d13dd442d31e1",
-    "news-c613fb6abb658e7c"
+    "news-c613fb6abb658e7c",
+    "news-8d90108d36ea444e",
+    "news-07c4448f62050ab4",
+    "news-3eae7e44725aef80",
+    "news-f8ce6a146f30221f",
+    "news-47cdb1dca0f87e1a",
+    "news-33ec8ef48b7c8170",
+    "news-1b0caf85a890ecf8"
   ],
   "recentItems": [
+    {
+      "id": "news-3eae7e44725aef80",
+      "title": "US Measles outbreak hits Amish community - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1JybllWNkR3cVBNZDJ3OEJJV0JkVF8tM2lJZmpuMXJ3ZEk2Y0E3YW43NHJWVUpYcVlRSXEzNkEzTUhFMV9feVU2UVlUOF9sVEFJOG9QeVdib2FqSFR6Ty05cmJmdkt5VVhUcnEzY3NfeW9YcXE5WlJKc3lBcGwwVWdNdy1CWTdLWC1FNnJZYUx3VVJzUm9v0gGcAUFVX3lxTE9LSlBIV09xYkpOSDEtbnREcVA2cFpvU2tnaVRnTnVYN0E1cUhqd29wajg3RHd4UFl4NkpMek5ncjZSS3ZaTG1NWG1GUDhxbHpTSzJjNGVPZWZNOElsNm9hODBxeTRmQ29LRFdTTEpRNTM0Q2oxeHNWMTdIMkE2ZGw3Rkd3YjdkZVcwMUIwX0xIZ2ozd2VZbXM4RGlyQw?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A measles outbreak in the United States has hit the Amish community, Al Jazeera reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f8ce6a146f30221f",
+      "title": "Ohio reports first measles death in decades amid worsening outbreak - upi",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUzMtNVQwN2JGR3loSHFFNUJKS3gxb0NJQXMtRUFrdTQyM21fcmhBMUFWLXkzajctaUx0cHVmSk5TZU5taWd4N0piYVVaZDZ3ajUzOElycldlYkdNbFV4bDlQQ1dXdzZiRUNoTDBLM0dVd2Zib0pLaGZGRmg0U3hGOUNTN3FFME1kbS1uTzV6UGo4R2x20gGaAUFVX3lxTE9jUWpoN2haYjdFTkZnUlZIVmJXVWczT1NSRXRKZUtzV1FKRmliVWtwRU9OVlBFV1lYY0daWU9YekFWdTNmUVZNQTVjSFhVWUZKb19XQWs2VnRxUFNHenQ1SV9YaVl6Z200ZHFSWEJ1ZGtObm5VM3k0Mmw1Y3dfLVNWZl9CZldaLXg3aE9PaTFlQ0Jwa0pXNldvYUE?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Ohio reported its first measles death in decades amid a worsening outbreak, upi reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-07234fbba69bd1f4",
       "title": "CDC director advocates for measles vaccine amid spike in cases - Yahoo",
@@ -1014,12 +1034,42 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-1b0caf85a890ecf8",
+      "title": "The measles outbreak is getting a new plan — just not from the CDC - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEpmcVA2bFlJQmZpMVB3bWZTSl9oNTBNeXltRWhNRTZOUWZiZGp4eC1mUkZJMVE4eDV2RUFKNURWamkycTBNY0RfckEzeWtOQjdsdmpGaUltSGR1dmx4WmdBc3JwcXNvQ3FlQVJNNFpmNGJPT3VHaU5DcVVyWWxiZnhfd2dzdVpFVlIxbkxUYU9tanAtMDM3RVZHUXhYN2JZT0lmZw?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A new plan to address the measles outbreak is being developed, but not by the CDC. The Seattle Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-1efbbd9cf5eb4c54",
       "title": "CDC Agrees To States' Measles Death Count Of 17 After Months Of Dispute: US Cases Cross 7,800 - Health and Me",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGk5aExyb0dfUzFtZzJzX2RIakc4WXN4SXZSbTRFRE9rQ2g5Q1MyOGRsVlcxLUZHX2YxRmFxQ0t1Q0V4SDc1YU94ZU9YNzduNVJaNjAzajlWZkxzU1M4Z0ZMLTJFVXZBbXhtNzVIa0RsajFxbjVORVJQaWVmd2Nxd05EMU5iczBEajRRdXJjX0MyaXNnSExER1FqNEtDZFItNEdWMEc5MUJqSVMxVVhsOGdEeWl4VWcyRUpQV0lxYW80Q2tKeDRfOWdZWmtVbTk4b0p6ZFBickpUcEdUUC1QeFVn?oc=5",
       "date": "2026-12-13",
       "source": "Google News — US measles cases",
       "summary": "The CDC agreed to states' measles death count of 17 after months of dispute as US cases crossed 7,800. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-33ec8ef48b7c8170",
+      "title": "Measles exposures reported in Warrenton, as Virginia cases continue to climb - WTOP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEpGV3J4UWtNTmxlOWNNcTBJOU9BTUlTanl6RVdKMnlVLXBPOVVrclZrVkh2TWcwNmVfUzhsZWt1TTRNT3pIU3VaN2Npal8wUVZ6SEVfYUpoSWl6d0RCU00yVzN3VENtQ2pWZkRMTzcxT1JheHBneVZpN3lpNVJ4T0VoZkZkOXIwYVRmVEN0M3BTUWxSdkoxMmNmXzJlZ3NuQ21xT2lwMWVzcnc?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Measles exposures were reported in Warrenton while Virginia cases continue to climb, WTOP News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-47cdb1dca0f87e1a",
+      "title": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wTm01YVZtRXdDRE9VRWRNOXp5ZzFTSmxIUVB5RldTa2hGcXF3Snk3ZG1rRmQ1WUZVOXZ4SzBMU0s2NkhNTlhxc3p2a3J3Nmx2d000UERvX0tDTG1xXzFpbTUtUFNleTg1M05jQjdjOG1mbVNoUVo5ei16QQ?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Measles cases have surpassed 7,000 in the US, with infections confirmed in 45 states.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1114,6 +1164,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-07c4448f62050ab4",
+      "title": "C.D.C. Updates Measles Death Tally to 17, Ending Feud With States - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54YV9ROWpWLXhId2VaVW01dUpSRV8tMnR4cTdIdUhzemh5Xy1ZMGcwUFVPUHZUSUxBS2s4UnIzR19qaFVjTVRab0FvaXFUN3dSVzBGSHNiSTFNTkhWd2RoZkNyXzM4bmpMbE5VaHVuaVF0bUk?oc=5",
+      "date": "2026-12-11",
+      "source": "Google News — US measles cases",
+      "summary": "The C.D.C. updated its measles death tally to 17, ending a feud with states. The New York Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-0e69bc18857c671d",
       "title": "CDC: Measles death toll reaches 17 nationwide - upi",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZE1WVUVvaVpmWUhRLXNrb3hVYkFWY3lrQUNOQnpTYjlYdndJZkJ4WVJ6bFYxaHlIQkF4aW95dFkyTndXSDh4ZHgtMDhkU3RVSHdINkRUTzNVUHFXajJrMUFaVGZMa2dtNHhDOWdTVC16VlhhUnFEX2FBaVpScFRTaEhXbkM5ck5DQmE4RUF3RjEyd9IBlwFBVV95cUxPQVM5dl9sSlBLVGZaN0MtYTJ3VENlTEpnbEROcm1uZFVUN1NsR0EzTVJHS3pMcTM1SUdlY2FNOG1wMVZQd242WkV3S09VamVsbFdvcTYtVWFvb0IzVmxwdFk4aVk4Qmc0S0VoaS1VSkc0NWhhcG1NV0RUMm84RGFrXzFVSG1VZUtCREc1Y1NDSXl3eER3QWxn?oc=5",
@@ -1140,66 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — US measles cases",
       "summary": "U.S. measles cases approach 8,000 in the worst year since 1991, Axios reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2bb18634a1f60460",
-      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC finally reported all measles deaths after RFK Jr. deleted some from the data, Ars Technica reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-34ca6d508859bc8d",
-      "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10cm44amV6UEx4RjY1QlJRQUp3OTZTUVJsaThteF8xNTVvMDR1X1UtVHdLbDJ3UTNGN3BndUJQTmFwd1k0WW5UYlB5RDRhVF95MHFHNXNSblVsNlhNUTFYSVJLNVh1cjg?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The US CDC reported 13 measles-related deaths in 2026 as a nationwide outbreak surged, The Jerusalem Post reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-46a80f702134c2a8",
-      "title": "CDC Updates Measles Death Count to 17 to Match State Reports - GV Wire",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTFFZ3VTZ0h6TFhMSU5abUhpTkI1Ti16RXJWU1p1S1BwZ1hpOTlybXFDVzV5eXNESGxDT0d4cGw3bTRYZjdzYUdIX2MtdkxWX0tGVElwSnJmZlZ1eUtrdEFuamNyQzRMVy1QSTd1cFNYaHJjN1p0X1FVMXF6WTQ5TWU2SU0xVThUbHRVQTVYRkdvbHNXdkE?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC updated the measles death count to 17 to align with state reports. GV Wire reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-51ee7a2c87d88962",
-      "title": "Wisconsin measles cases spike by 722 after CDC investigation - WAOW",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT0d4bWNRSkRhbjNuMS1oM3NJVno1ZW9DT1psamdxcGNhaTlzVnVRQWJlWjJiRTVkUWtwMUFQYXQ1N0FuT2txQVJpUkE0R3E1VE9KeVVDWWlveUVPbmhVdUw1VDBidVoxV2kzYU1NcXB6NkpnMXpTbVlIMFo2cGIyN0ZkT3lTRzRRS29faHV0RFg5VUtfSmxnYU5XSllLWXlENDBBUWVhYWZib2pXd2JZY21pNm1FWHE4ZjUxbkNZc25nRHFod2ZDc2tsbG9aYTdYemc?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "Wisconsin measles cases increased by 722 following a CDC investigation, WAOW reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5bb21e1522c341fb",
-      "title": "CDC confirms 17 measles-linked deaths this year in line with state figures - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaE14YWg2OGJtSHpRYldfWTR5akFFc2k3VkE1LWxsWFQyZ1VRSERGUnFUd0pGUG9haWVGN0xUZmpRX2JjNlRLSkNJNUpPTXdGY0Nkd3hiOEtnaXV3MzNHLU9pTWFBMEMyZDZBU1p1TnlMam5qbjNfYVBObnNYQVlEY2Y2dUgzc0dvcWJZ?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC confirmed that measles-linked deaths this year match state figures. Seeking Alpha reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5d6aec3274cf2979",
-      "title": "CDC director vows fixes, deflects blame over nation's measles crisis - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWpNZDhXRmpxN09kb2N5VGM2TElvdjJ4RGUwRFNxYXlESHhMY1gtZmtYX1p1YXVPQ2tQem9wZmdZX1JMU3R4T3VRYUpKSzlkRU1QdTJoMWhvanE1a1EtRTBoTHRJbEdjaktWak5UMG9rOTR6WlNlbkhxd0VLbUJSZ3FSNGx1NWk3N0tUSzVHR2lHOFc5cm5oZGNvX1FWTmZkbGlxcEhBZGM1cWpsMjNJWEJ1THp1QQ?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC director promised improvements and shifted responsibility regarding the national measles crisis. USA Today reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

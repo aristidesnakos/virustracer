@@ -1,12 +1,6 @@
 {
-  "lastFetched": "2026-12-13T20:44:09.474Z",
+  "lastFetched": "2026-12-14T10:15:19.653Z",
   "processedIds": [
-    "news-8c7a133b2fbd8c03",
-    "news-3dd309d6ba73e53b",
-    "news-50566ff2e2d4a7e3",
-    "news-851b9a421af4bffe",
-    "news-e0a7bdb58056b020",
-    "news-9d56337c47d32e07",
     "cidrap-613a365a8eff4c23",
     "news-72e049afaca37f07",
     "news-d2afe6fdb0673439",
@@ -1000,9 +994,25 @@
     "news-36c94b033e3bcafd",
     "news-f73d09e6d66c194d",
     "news-ff4777635621192b",
-    "news-067c5ecaa93efe3b"
+    "news-067c5ecaa93efe3b",
+    "news-27dfbe5d706c2c86",
+    "cidrap-3f67ccb82cccc6b0",
+    "news-5a5580d5fafc7e29",
+    "news-523e8c9538d9d5bd",
+    "news-dc9c4e7476e98b2a",
+    "news-92dc22e6d9eec2ec"
   ],
   "recentItems": [
+    {
+      "id": "news-523e8c9538d9d5bd",
+      "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus - New Zealand Doctor",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDJIRjFzS2FNbUoxX3lGWXluVUx0N2pJRnVXZGJIaDcyWFRzNG9OdzBlMjlfRjRUMFFwYm52RTFnaHVGTlZ6S3RHYURvajlyNndGNUdQNkFzSVZZUlpEVlVycXRSOFpCVHplcVAybFRVUU1ySkZFbDhfYXJsQVpHWEJXa25EUnhlYnp0S0g2QkI0LUFxSTdtVEE0YmRXcFhFLVhKUDI2YzI2RUZIRWxZ?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "An outbreak of Bundibugyo Ebola is the largest of this rare virus, and a vaccine is being sought. New Zealand Doctor reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-067c5ecaa93efe3b",
       "title": "Ebola Outbreak Passes 13,000 Cases as DRC Deaths Near 6500 - Contagion Live",
@@ -1040,6 +1050,16 @@
       "date": "2026-12-11",
       "source": "CIDRAP",
       "summary": "Gavi approved an additional $50 million to support Ebola vaccine access in DR Congo, if needed.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "cidrap-3f67ccb82cccc6b0",
+      "title": "Quick takes: More Gavi funds for Ebola, flu vax efficacy in UK, LA County avian flu alert",
+      "url": "https://www.cidrap.umn.edu/ebola/quick-takes-more-gavi-funds-ebola-flu-vax-efficacy-uk-la-county-avian-flu-alert",
+      "date": "2026-12-11",
+      "source": "CIDRAP",
+      "summary": "$50 million in additional Gavi funds were approved to support Ebola vaccine access in DR Congo.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1174,32 +1194,12 @@
       "summaryVersion": 2
     },
     {
-      "id": "news-fb293ebf385a6b97",
-      "title": "WHO Health Emergencies EPI-WIN webinar: Epidemic of Ebola Bundibugyo virus disease (BVD): what WHO’s updated recommendations mean for countries - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQQldVd1pCQUczZzRLbDV2UGpIVl81eUlrYmlXcjF1OE1kRE9kX05Db0V5ejVDLWRFOWlHdkI1UXBiMTBHUWRac1B3enRCUWtxcHN0Z1lsekZiMFQzX3hPMWxuXzRsNEFRbHVnZWV1NHJlQlUtUi1NdWpNUE1iVWZldnowN3lELXhIcjAwbmRfYi1vY2JNYWhSdGN2VEZCYVQxLTdOZkZja2w4OGhJR2ZOUjZoak5QM0JXWFAyak5Pcy1jWU9JLUVDamN2ajVndVM3T0JjX25oRU9HMWRSN1FvVFFNSlJHRlIwRE50QWYxc1dSMjMyb3ZfalBmTExZcVNFZG93Nkk1eE9kQ2ZRX2RtajBnSng4TGtNdy0xS1hIazExdkRXd2w1RUt0QkFjRWM4Rkk4RnZtZmk?oc=5",
+      "id": "news-dc9c4e7476e98b2a",
+      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 10 Dec 2026 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQelBmMGNnWXg5U1hweFl0d3pjV0ZlZ3pXWm1nU1hlVTlDejVKSmo1TnpkSExiM2ZYOURpSmdXYnJsY3FxdlVfTWxYbzlrMng2RUlRX0dWZmhVbnZkXzF5YWxCbDd6eWUwSnlNcHZRSzRMaUx3cUMxeVlfQlJzNGZPakhDTFJMenRROHd5blJZVUphWDNuWDFGNU13MTd2cmRjTnk5aDJDMEtwcndFN2lWakFObHJyS2E1ZGZvQ0ZKVFhLTXBWdkE?oc=5",
       "date": "2026-12-10",
       "source": "Google News — Bundibugyo outbreak",
-      "summary": "WHO's updated recommendations on the Ebola Bundibugyo virus disease epidemic for countries were discussed in a webinar.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-08588f3386af8c62",
-      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeWRLOEtoX1FNRlN6T0FLQWJwR1BUckFRUFo1bk5WR0d5Y1dMS3dMUFp2djUzTVF4X3NqRE5ORmVMSWxjZXM1aE5INTdwaVA3UFZRbDVCdEhoWEJxak42VVlESlljTjVzSGRjMF9OeTRiVFhUVm4tRXl5bkQxam80MVBrdnBFT19DdnJmR1FUQlFDMmNfTDBWX2ZCM2VjdjlGNVprYWgySXZiUdIBrwFBVV95cUxPUVVGM2hyM1NDZWhVbDBjOFFkOUZBVUVXdE1NWmxFWHpkMXFmZ2tYajZJczlQOUtXanJlRkQ5NGVRa2lRa0F1dGZ2aFRRTzVlbmJvUVZFM0dvVnFFemxidnZjYTlENXM2UFdwdzdMMjJoRE1BS3YwUlVUbTdHSTE0MEEtWHU1M3FuRkRVbWpweE4tdUk1S3FyNmNackJqNTJsaTBqaWdIdzQxX3QtYlBr?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News — WHO DON",
-      "summary": "The World Health Organization requested a six-month truce to contain the Ebola outbreak in DR Congo. Al Jazeera reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-38b03a317653fda4",
-      "title": "The Ebola outbreak in Congo continues to take lives! More than 6,200 people have died. - Haberler.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGRTU08wcEtOQ21VcXh2V184WXJtM1gzWFlkRHc1X0V5ZFNhQm9vM1lNaThIYkcxSnFRQ3N2Q3doTE5LdmlRV1pOVUlTR0N0LWJSWWJaRG5QNzRIZ2FxaW1FYUpLd3BwaE9zVHRQVGFlLWJzOEl1UGNxbTZpWHRzdEowMmM?oc=5",
-      "date": "2026-12-09",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Ebola outbreak in Congo has killed over 6,200 people. Haberler.com reported.",
+      "summary": "A situation update was issued for the 2026 Ebola outbreak caused by the Bundibugyo virus on 10 Dec 2026. ReliefWeb reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

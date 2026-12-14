@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T08:54:09.300Z",
+  "lastUpdated": "2026-12-14T10:15:20.564Z",
   "signals": [
     {
       "iso": "KE",
@@ -131,6 +131,22 @@
       "seenIds": [
         "who-6f06b2366034d4ca",
         "who-5240f1b35108f3d4"
+      ]
+    },
+    {
+      "iso": "NZ",
+      "country": "New Zealand",
+      "flag": "🇳🇿",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "firstSourceTitle": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus - New Zealand Doctor",
+      "firstSourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDJIRjFzS2FNbUoxX3lGWXluVUx0N2pJRnVXZGJIaDcyWFRzNG9OdzBlMjlfRjRUMFFwYm52RTFnaHVGTlZ6S3RHYURvajlyNndGNUdQNkFzSVZZUlpEVlVycXRSOFpCVHplcVAybFRVUU1ySkZFbDhfYXJsQVpHWEJXa25EUnhlYnp0S0g2QkI0LUFxSTdtVEE0YmRXcFhFLVhKUDI2YzI2RUZIRWxZ?oc=5",
+      "firstSourceName": "Google News — Bundibugyo outbreak",
+      "mentions": 1,
+      "maxCasesMentioned": null,
+      "maxDeathsMentioned": null,
+      "seenIds": [
+        "news-523e8c9538d9d5bd"
       ]
     }
   ]
