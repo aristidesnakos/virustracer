@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-14T21:04:37.094Z",
+  "lastExtracted": "2026-12-15T09:48:46.542Z",
   "candidates": [
     {
       "id": "news-523e8c9538d9d5bd",
@@ -168,20 +168,6 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-11-17",
       "extractedAt": "2026-11-17T08:48:19.807Z"
-    },
-    {
-      "id": "news-1e62cbf85c82e8b7",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "The weekly external situation report includes Kenya.",
-      "sourceTitle": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 27, Data as of 15 November 2026 - ReliefWeb",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZC15UXFPeXNDRlNEbzlsRW9zbkR2RlJWM2J6cEI3d0YtdkhIN1BwNFRuVnBvQmlWS3Myc3p5MkhBUTFqbDNsRGhWVGswLUI0aXZoSzFSbUxWNHBWM1ZLcEl6V3ZFS094bjZvUVhUZENqSS1yRHc3VHJ2U1NHd3h4OEtyOWItdkNVWURQQV9lOGJGcUQ0UEMwX09QV0VqcWJrV0kzeENPM0trZ0EtdnhFcERrTDZELWtTdTllUkh6TGR3MWdlZ3k2V2hDVVNpUVk4S1U4SDNTcklCWHhDVFNTbmEtcUpjTk9wT3Z3NjBIbkNnVnlHT0pQOWZfV0k0YWZXU0VfM3l0aGR2SzNLbFUtdjh0MkJ0TW1KSVI2TA?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-15",
-      "extractedAt": "2026-11-19T08:52:25.815Z"
     }
   ],
   "checkedIds": [
@@ -1101,6 +1087,11 @@
     "news-92dc22e6d9eec2ec",
     "news-c2d7e26c5b893091",
     "news-106bfb1f00bcace8",
-    "news-1685d58639cbac92"
+    "news-1685d58639cbac92",
+    "cidrap-36e89aa68f16528a",
+    "news-b4759dec0559a503",
+    "news-94b912e6e8144732",
+    "news-ea4bb4917d7e4ea1",
+    "news-df7731d5bc9ef70f"
   ]
 }

@@ -1,14 +1,6 @@
 {
-  "lastFetched": "2026-12-14T21:04:36.156Z",
+  "lastFetched": "2026-12-15T09:48:45.308Z",
   "processedIds": [
-    "news-d9275c21458901e4",
-    "news-0b3af5d9b80f5ea7",
-    "who-ebe03437fb18e07b",
-    "who-9b9efd83ce301f8d",
-    "who-8872e9bab338c972",
-    "news-33f72ea44d058907",
-    "news-124eaa3302f00260",
-    "news-83b38ef8c17967d1",
     "news-f6e736c42758ef53",
     "news-3cc4326a5c73d525",
     "news-43c653418058a567",
@@ -1000,9 +992,27 @@
     "news-c2d7e26c5b893091",
     "news-106bfb1f00bcace8",
     "news-1685d58639cbac92",
-    "news-a4afb95c89d48525"
+    "news-a4afb95c89d48525",
+    "news-4aaae349fdcb860e",
+    "cidrap-36e89aa68f16528a",
+    "news-b4759dec0559a503",
+    "news-d2afe6fdb0673439",
+    "news-2bd667dc97365160",
+    "news-94b912e6e8144732",
+    "news-ea4bb4917d7e4ea1",
+    "news-df7731d5bc9ef70f"
   ],
   "recentItems": [
+    {
+      "id": "cidrap-36e89aa68f16528a",
+      "title": "Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600",
+      "url": "https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response",
+      "date": "2026-12-14",
+      "source": "CIDRAP",
+      "summary": "Deaths from the Ebola outbreak in DR Congo and Uganda have topped 6,600, and Doctors Without Borders reports that militant fighting has reached the Plaine Savo displacement camp in Ituri province, which is home to 76,000 people, hindering the Ebola response.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-523e8c9538d9d5bd",
       "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus - New Zealand Doctor",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — WHO DON",
       "summary": "Ebola cases in DR Congo surpassed 13,000 while insecurity continues to affect impacted areas, Al Jazeera reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-56ce51bf21c0eb65",
-      "title": "Ebola outbreak in Congo worsens as cases top 13,000 - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3dRTHFGb0dER1MwYVNyQkJNZndnMzNfUHJRRkFJYXBqQjc1LUpMREl5R2cwRzBueml2S21FVTNHak0yenNUa2pJU2NZeVYwOTRDbjJqVEUya3dBZWdTN3hZUDVwMW1EYkVrNUtDUFhiUDNZOUNPV0x2YUZOaEFLWW90TDFQTEdBX3hERE53Yw?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — WHO DON",
-      "summary": "The Ebola outbreak in Congo has worsened, with case numbers exceeding 13,000. Euronews.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

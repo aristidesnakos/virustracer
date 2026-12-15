@@ -1,21 +1,6 @@
 {
-  "lastFetched": "2026-12-14T21:04:41.208Z",
+  "lastFetched": "2026-12-15T09:48:48.768Z",
   "processedIds": [
-    "news-60c4d9f19397d55a",
-    "news-1211852cdd01cde1",
-    "news-6693883cff86f927",
-    "news-ab59883c9eb1abcb",
-    "news-669d8bb248797007",
-    "news-e84fc972e66c84ec",
-    "news-5cb19612771e8793",
-    "news-e52bfcaef1ebd1f8",
-    "news-0d9f0f075b52b7f6",
-    "news-3027fb87fa7d63fd",
-    "news-43d2705cde81a93b",
-    "news-3d4e95765e4cb319",
-    "news-3e2fabb457f41f47",
-    "news-a61f86c5b9f55741",
-    "news-a09a84d73db21620",
     "news-dee8f7d36bd28485",
     "news-8f1181b44d18440a",
     "news-a507900881f3cb30",
@@ -1000,9 +985,34 @@
     "news-e11208428859d025",
     "news-cca76277d34df4c7",
     "news-528843e93ba757e7",
-    "news-1a8a478a18fc85da"
+    "news-1a8a478a18fc85da",
+    "news-0f408e294a3b76f3",
+    "news-c7e78887e3134fa7",
+    "news-f64b820b1c85986e",
+    "news-e7ba118ec62040be",
+    "news-6d38aaa3cd9ce3c8",
+    "news-b5e8f64c44f07094",
+    "news-0a817502c75db46d",
+    "news-1f5a01813e84b83e",
+    "news-9f695dae582251c7",
+    "news-acac0ec9f81bf98c",
+    "news-2a8d5117e4f011c1",
+    "news-5683c7c3995409e4",
+    "news-fa65b5d0d4b66be5",
+    "news-8acacd10a0483d21",
+    "news-7877b853fb2ed012"
   ],
   "recentItems": [
+    {
+      "id": "news-f64b820b1c85986e",
+      "title": "After disputes in Pa., four new deaths now included in the CDC’s total of measles-related fatalities - Pittsburgh Post-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDBGdnhVU1FJcms5N3ZkZFYxOXc4clNOTTZqVk5kYUF5OXd4QmRyYjg4ektBMThxeDBvQkNnR2NPODBkWmlSNE9kbGVWOU43VkhjTjhuMEllNjNtajQzYkhjZlB4M3pMbzB1cGxyS1JlRUZ5N01FTTJja05Lbnl4YnhLUTFJZGJqbTNFOElzY1V1UWYtR3p4UFVzOVRjY3JYeFdmS3hDMW0?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — US measles cases",
+      "summary": "Four new measles-related deaths in Pennsylvania have been added to the CDC’s total after disputes.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "cidrap-5bf39a9d2d76287e",
       "title": "Unvaccinated teen in Ohio dies from measles complications, the state's first such death in decades",
@@ -1030,6 +1040,16 @@
       "date": "2026-12-14",
       "source": "Google News — measles outbreak United States",
       "summary": "A grim milestone was reached as an Ohio teen died from measles, the first such death in the state in decades. The Columbus Dispatch reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-2a8d5117e4f011c1",
+      "title": "Baldwin blames Trump, HHS as Wisconsin measles outbreak becomes largest in U.S. - WBAY",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmZKN1BJRy1iLW9QR0hhUGpLTzlpTlNHVW5kLWpZRGowMHJ0WTN0Z0YtUEhtT3g2OXdhX0dPVDFIRTNaRFJkRlpFRUU3cGxzR01WQktfZmU5MjJfYkdSc0NDcUVDNjJCazJtN2FjQTNVUW9TbVBSdXNTcTJjQnNrTE1KamRKb0RUeGdsdmU0eHR6a3ktZ0ZTTlNoSDBsTDJ0VkNUWnVB0gG6AUFVX3lxTE9Ocm13ZzhQZlhKSGFNcG56eVBPcjl3NjBBbWgtdl95aUVqUXF1ZjRkRXBfQWZhSUJUVlVMMS1ybFlnTVRZNWdyM0Q0UEZKRTM0NzN0MVZRYktBbW5OSDIzNW83NDFUQ2FfQ2dhdmo2Nm9ldTMtaEtvZE43RlV6TjRDaXJHSDdVV2dFSDZsejRfUXNBMkVOUXUzbE85UzVnRkFCU0pPdTJZNnp6WFNBSnV3eVRJcTduc2xMUQ?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "summary": "U.S. Senator Baldwin blamed Trump and HHS as Wisconsin's measles outbreak became the nation's largest. WBAY reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1084,6 +1104,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-5683c7c3995409e4",
+      "title": "'Measles is back': Ohio leaders urge vaccination as state's outbreak turns deadly - WLWT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRk04ZGh4dWV1cWdSR2xPSndCUmVKLXQ4OC1lRERVSUwzVXQtQnMtUlBvVUxnc014dW9naTRrcTcwRmFiNU1TNHFSUHR5NGppTmR4Z0xSYi15OUZ6VllFY1F6V3g0aDZvbXQ5Q3lrMHA4VnRtRzA5d21XVm1YU0tDNnFlVQ?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Ohio leaders urge vaccination as the state's measles outbreak becomes deadly, WLWT reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-5a34c2c6cd14d787",
       "title": "US CDC reports five-fold increase in weekly measles cases as Texas outbreak grows - The Lufkin Daily News",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNa2lnOW1Wam03VnZ0OEZ3OXFKZEdnV0pMd1pvdEgyTkRlT0x4YldWa09xY2k5VUFaWnRBeHh4dWttN0FnRk1jTkp3dTZVVVJ2Ti1UeHVFSmdLR2hCUkdQeXA5eURiN3R2OERTQ0RQeTMtUzVDUWp0c3pyUEtPTlRmZkhWWmRvWUZVTVg3Y0JESW9yNjhuV3FzOTd5TEpROWJRRDZYelVTeUk4NlFmY2JycDZ3NkVScHV5bHI2Z2FjbEk3MzdUN1p2WEZDWUtOMnR2NHpwWXpERUNxMG40N0wzR2JHSEJUd0cwcGVlS3VsSFhRX2R5dndRd1hXODFMUUJVbzR4ZFV1OHl4VEU?oc=5",
@@ -1110,6 +1140,16 @@
       "date": "2026-12-14",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "A national documentary highlights the Pittsburgh Post-Gazette's coverage of Pennsylvania's historic measles outbreak.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-acac0ec9f81bf98c",
+      "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18 - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBGcENWQmRWS0R2aUpXazhUbFVYaXJxUzd3TTJOUWlCNTBvWFhSZXdaektkakFUa2pKQzlTcnJZeEZ5VEJQV0RKcFVBeTNkd1JpWmNmcXk4TVFzVmgyemYzUk5jcVVPaE5RZzNqZzRueE1UYnNBYzBMd1pZbTRTNHFhUGdQcnVsbjg5OXVPRWR5SzdCajNabU5ldTBUUnUtd1VQZnppaVlBQ0hNU1Y3amFwcjFqX2lva3Jr?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Ohio reported its first measles death in decades, raising the U.S. total this year to 18, NBC News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1160,46 +1200,6 @@
       "date": "2026-12-14",
       "source": "Google News — US measles cases",
       "summary": "Measles cases rise nationwide as the CDC updates the death toll, Yahoo reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f8ce6a146f30221f",
-      "title": "Ohio reports first measles death in decades amid worsening outbreak - upi",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUzMtNVQwN2JGR3loSHFFNUJKS3gxb0NJQXMtRUFrdTQyM21fcmhBMUFWLXkzajctaUx0cHVmSk5TZU5taWd4N0piYVVaZDZ3ajUzOElycldlYkdNbFV4bDlQQ1dXdzZiRUNoTDBLM0dVd2Zib0pLaGZGRmg0U3hGOUNTN3FFME1kbS1uTzV6UGo4R2x20gGaAUFVX3lxTE9jUWpoN2haYjdFTkZnUlZIVmJXVWczT1NSRXRKZUtzV1FKRmliVWtwRU9OVlBFV1lYY0daWU9YekFWdTNmUVZNQTVjSFhVWUZKb19XQWs2VnRxUFNHenQ1SV9YaVl6Z200ZHFSWEJ1ZGtObm5VM3k0Mmw1Y3dfLVNWZl9CZldaLXg3aE9PaTFlQ0Jwa0pXNldvYUE?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Ohio reported its first measles death in decades amid a worsening outbreak, upi reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-07234fbba69bd1f4",
-      "title": "CDC director advocates for measles vaccine amid spike in cases - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNEdrYTdNVFN6YUlKMXRzYzhhbTdzU2N3UDk1YUxtUzYzUlJBTnp3Sy10ZEhuMEs4OWhYWXpzNmY0RVlkSElLX2pxU0Q4aW9YSVVKRmNZRVV6VW9pLUxsd3FEZGN4ZnpmQkZyUVl6amdIZ004ZU1OLVgySzhEdVJObE1RSjZsOWNlNXYwNXdiOVE?oc=5",
-      "date": "2026-12-13",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC director advocated for the measles vaccine amid a spike in cases, Yahoo reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1b0caf85a890ecf8",
-      "title": "The measles outbreak is getting a new plan — just not from the CDC - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEpmcVA2bFlJQmZpMVB3bWZTSl9oNTBNeXltRWhNRTZOUWZiZGp4eC1mUkZJMVE4eDV2RUFKNURWamkycTBNY0RfckEzeWtOQjdsdmpGaUltSGR1dmx4WmdBc3JwcXNvQ3FlQVJNNFpmNGJPT3VHaU5DcVVyWWxiZnhfd2dzdVpFVlIxbkxUYU9tanAtMDM3RVZHUXhYN2JZT0lmZw?oc=5",
-      "date": "2026-12-13",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A new plan to address the measles outbreak is being developed, but not by the CDC. The Seattle Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1efbbd9cf5eb4c54",
-      "title": "CDC Agrees To States' Measles Death Count Of 17 After Months Of Dispute: US Cases Cross 7,800 - Health and Me",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGk5aExyb0dfUzFtZzJzX2RIakc4WXN4SXZSbTRFRE9rQ2g5Q1MyOGRsVlcxLUZHX2YxRmFxQ0t1Q0V4SDc1YU94ZU9YNzduNVJaNjAzajlWZkxzU1M4Z0ZMLTJFVXZBbXhtNzVIa0RsajFxbjVORVJQaWVmd2Nxd05EMU5iczBEajRRdXJjX0MyaXNnSExER1FqNEtDZFItNEdWMEc5MUJqSVMxVVhsOGdEeWl4VWcyRUpQV0lxYW80Q2tKeDRfOWdZWmtVbTk4b0p6ZFBickpUcEdUUC1QeFVn?oc=5",
-      "date": "2026-12-13",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC agreed to states' measles death count of 17 after months of dispute as US cases crossed 7,800. Health and Me reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

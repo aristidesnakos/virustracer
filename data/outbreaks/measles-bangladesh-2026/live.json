@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-14T21:04:38.770Z",
+  "lastFetched": "2026-12-15T09:48:47.136Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -652,7 +652,10 @@
     "news-3e5d8b34238b3256",
     "news-3b62f31314c93fa2",
     "news-67485e7f00933d06",
-    "news-12a3749100608a08"
+    "news-12a3749100608a08",
+    "news-42c0595aeb7f45c7",
+    "news-e7bf3ce77bf504eb",
+    "news-85830caa7a2f189b"
   ],
   "recentItems": [
     {
@@ -662,6 +665,26 @@
       "date": "2026-12-14",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "The death toll from the measles outbreak reached 1,456, with four people dying in 24 hours, Dhaka Tribune reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-85830caa7a2f189b",
+      "title": "Bangladesh Reports Five More Suspected Measles Deaths - Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WdFh1emtfdjVZOWtDYWU5cnhnWUhPaWkzYWdZckpoUGhna1N1dmxTQkpueUVETTJtRlE4U0VITXgtZGR0bnMxZlRISWE3U0JCdmwyZlFIRUZqYmZ3SV82Yjl6X0U?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "Bangladesh reports five more suspected measles deaths. Peradaban.id reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e7bf3ce77bf504eb",
+      "title": "Bangladesh Measles Death Toll Reaches 1452 After Five More Child Deaths - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QNmNzLXVNaG1yMjc2d2hMV2NZekdyQ2NJYzhJWlNBVndSYmNfOTNzQnk4dnhURVVVem9WYzJOWnlKRktabkFlY1lhZlJOUzRlNUVqUFAtd01sM0I3c256UzRsSmlzMmdM?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "Bangladesh measles death toll reaches 1452 after five more child deaths. Limapagi reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -832,26 +855,6 @@
       "date": "2026-12-06",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Bangladesh recorded eight more deaths with measles symptoms, bdnews24.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e8c320a38c0d6896",
-      "title": "Measles: Bangladesh records 8 more deaths - dailycountrytodaybd.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaUpmSzdMbk5mcmRGdVZCTVc1NWJPY1VuWUo1WUJCSnJmMFYwYWduNlNyOTdNSWp2c20wWGV0LVJBUkd6Y1hvQU9PU0hnWndCTlFJZUl1d0VNdldSTXJoQlVoTEstZjlENFRCWHFUZEItVGFMR0wzM2I4RlVEd2NTYXp3NklLZw?oc=5",
-      "date": "2026-12-06",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh recorded eight more deaths from measles, dailycountrytodaybd.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-69f295f6d99c408b",
-      "title": "Bangladesh records five more deaths with measles symptoms - bdnews24.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50bFJ6bVREQlItWHJQZE83VlF5ZklfTzB6UUk0aDRCa1RNSjd6dWhUUThDTWw1SE56WS16b2NXXzI4WHF1X3ZLdHNfZzByQVE?oc=5",
-      "date": "2026-12-05",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh recorded five more deaths with measles symptoms, bdnews24.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
