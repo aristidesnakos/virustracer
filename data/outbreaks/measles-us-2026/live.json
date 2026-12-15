@@ -1,19 +1,6 @@
 {
-  "lastFetched": "2026-12-15T09:48:48.768Z",
+  "lastFetched": "2026-12-15T20:57:24.528Z",
   "processedIds": [
-    "news-dee8f7d36bd28485",
-    "news-8f1181b44d18440a",
-    "news-a507900881f3cb30",
-    "news-98200f428249fb48",
-    "news-f8e2d517b09928ea",
-    "news-421e9d75a26c24dd",
-    "news-01d60fb3a0c1355d",
-    "news-47f9829958cdeffe",
-    "news-9fd134a233c3d394",
-    "news-d95ea943f317c69b",
-    "news-4a3da5c16d8a5426",
-    "news-e3702897f26e5aac",
-    "news-2b98a7732ba0987b",
     "news-ce8c5003f87edd82",
     "news-bfc04eebd9df2ac7",
     "news-eb25e7e84cc5c84b",
@@ -1000,9 +987,92 @@
     "news-5683c7c3995409e4",
     "news-fa65b5d0d4b66be5",
     "news-8acacd10a0483d21",
-    "news-7877b853fb2ed012"
+    "news-7877b853fb2ed012",
+    "news-56aa54ff17c176d2",
+    "news-7b5e8835c1935f4e",
+    "news-8fd2ff504314d318",
+    "news-5b4a1c24f46645c0",
+    "news-feaa5a110643e6f2",
+    "news-89a84534717986cf",
+    "news-58cb4d1ef6873ed6",
+    "news-54a5ac64df47c04c",
+    "news-7df37902c6f69693",
+    "news-ab59883c9eb1abcb",
+    "news-f360ad42802dff0d",
+    "news-7ede484c751c5b95",
+    "news-449eac35272ae4ed"
   ],
   "recentItems": [
+    {
+      "id": "news-449eac35272ae4ed",
+      "title": "Ohio teenager dies in state's first measles-related death in decades - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLTdWR1VuUnhzTmE3TUNtM2xpcjVwYVlJTGVKWkRrS1A3RFVLVG8xczlFR2p2T3NuSnNfdmhoR19JWjE4RzVjSHJjcUVGaGdobDRuTW42UEEwLVFULXl1cG9PdnB6TE5TUFpfa3JzdUpPSUszMTFMdzV6eGRaRy1nSlExMEI1RzJGZmszVXNHMHNhZHYt?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — measles outbreak United States",
+      "summary": "An Ohio teenager died in the state's first measles-related death in decades, USA Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-54a5ac64df47c04c",
+      "title": "Wisconsin eclipses Pennsylvania with most measles cases in US - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE8zcWkzWGNIZEZiQjdTWDJrajJKUmR4ZlFNaVczTnhJUmtiR1ZuS1hWZ0Q2a3gyMnVtTkFxRENrSUNVRkJxb0lHdW1naktsVlVlMWd2ekx0SE83VldVVVBERlE5RUt5SnktT0Y1ZTU2dzQxRHJ2SEQ4QkhidWtOTlc2dE9veURNanRqWHNvOTlPZw?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Wisconsin has surpassed Pennsylvania to record the highest number of measles cases in the United States, CIDRAP reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-56aa54ff17c176d2",
+      "title": "The CDC takes an overdue step forward on measles-related deaths - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFFpOUVwQjFjTTFDTWhSLWd0N3Qzc080RndfTTVCc3RtQVNMWVE0Qk9neWRQVm1uSzIxWVowUzNWeF9YZUV3NmhzN0VNblQ0aHpLdnlPeEROa3hJNGRUNVJhV1dPMXoyRllMR3g3SDNxb1RGa0N6NzNlQmxtZGRtbGlCNNIBiAFBVV95cUxOZkFMWTduaXBWVU5mNjJRQnFucmhKMnZzVTNCdW1nTmJmQlpZTXhGT3U3eDh0dHVhWUd6SXZwb3FfYl9aVEl2TmdGR19WdUlLSHFMT2dtOVlxbVZCUFJkQTRlVElpMVdOWnluQ1VRd1ZPb2h2MmZaaS1Ba1NCQmlCdlUxbGhqcTZG?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC took an overdue step forward on measles-related deaths, The Hill reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5b4a1c24f46645c0",
+      "title": "New York measles cases rise to 449 as US outbreak spreads - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEekxwb3kyOGxIY2dMZUIxaldGdFFDMUJyQWRWOWM5NDZ3dTBVZHdwc19QcDVGNzJMWDRnNldkWTBzZmh6TkZlRG9hT3d0NjBQcjg2eF9ZeVI1dlhDQ1I1R0N3QkxkUTZTek9zbm1tUEc0RmR2SG41ZDhBWQ?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — US measles cases",
+      "summary": "New York measles cases rise to 449 as the US outbreak spreads, AOL.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7df37902c6f69693",
+      "title": "Pennsylvania nears 2,000 measles cases, with 9 deaths this year - PennLive.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT1JWd0dhWFVIZGgwM0pzZmYzRkFKSzdMU2VIMFF1cXRsTVNTQU00bVBQUS0yemF4ZkNKYS1SemFhUXE3QXh1VFlEQjlwMVBTcTQ5dzVEcVQ5WlZWOEtuY2Ffcm1GWjgtbXFhUTFXTk9ZYXRlMkQ1QkxBQlh5aGtoQTI0UFdDRnFCTnlMZG1NaFhCZ19HMVJVWHg2SXFfX3JrWHlZM2lDYmQwYVhlQi04RGdDVkl2LVJCakVTa3F30gG-AUFVX3lxTE1PUlZ3R2FYVUhkaDAzSnNmZjNGQUpLN0xTZUgwUXVxdGxNU1NBTTRtUFBRLTJ6YXhmQ0phLVJ6YWFRcTdBeHVUWURCOXAxUFNxNDl3NURxVDlaVlY4S25jYV9ybUZaOC1tcWFRMVdOT1lhdGUyRDVCTEFCWHloa2hBMjRQV0NGcUJOeUxkbU1oWEJnX0cxUlVYeDZJcV9fcmtYeVkzaUNiZDBhWGVCLThEZ0NWSXYtUkJqRVNrcXc?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania has nearly 2,000 measles cases and 9 deaths this year, PennLive.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7ede484c751c5b95",
+      "title": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOajFDbExjdzVTZmVYSkI2NTBNWVJkTXhiX2FGT2JidXlyc1ZyZS14REpYbTZiMzMxNW5vOVFfcmNiN0diX21qbHF5bFhmTmw1SFFoM19RLVl4eDhqM2F6OXd6TXI4LXY1dUVhQXF2QjhZQnlpS0xXODdHcDgybm5PN2NaWEN0SUNuQ1BGTnRnTVMwYTVCdW1IWGxFU2theWJVNUU0WFhPc2hSc29qUktrM2JoNTNLU09jSG5j?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak was provided, NBC News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-8fd2ff504314d318",
+      "title": "Ohio Reports First Measles Death in Decades as US Cases Top 7,800 - Contagion Live",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXRFUGVnZXBXXzlJWjRwM2xubU1tUGxUOGt2OU9MUmxTcGtsMjhYWGFwWHFwd05jc2pYWG9tdXd1REcwdVh1SmI3V0Z4YWtOUjJwN0diOXhsckRhRXJzMTd2OUwtVmhqeGlFWllMc3RHYk5aWl80ejNXOVZjZGZWU2NWa3ZhRzFvZlRvM1FJT25LZ0tVVWxqRHRvbTY3Q1ZJT1E?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — US measles cases",
+      "summary": "Ohio reports first measles death in decades as U.S. cases exceed 7,800. Contagion Live reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-f64b820b1c85986e",
       "title": "After disputes in Pa., four new deaths now included in the CDC’s total of measles-related fatalities - Pittsburgh Post-Gazette",
@@ -1130,76 +1200,6 @@
       "date": "2026-12-14",
       "source": "Google News — US measles cases",
       "summary": "A map shows states with the most measles cases as an Ohio teen dies from the outbreak, Newsweek reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8c673a750eb11063",
-      "title": "National documentary spotlights Post-Gazette’s coverage of Pennsylvania’s historic measles outbreak - Pittsburgh Post-Gazette",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN05fZUpiVDBfd292Ung1OVdJVWdOa0pfU2dQTVBRVmlRTkF0aTE5U3BvREhSZ3pBMmdoVERCVG93NGtKZUJYMGpuTkJSUl8yRWE5NTBYOHRnSllnNy1vMU9Lb3g1YU82OUZQbThncmJoTUV6Z0h4bzRCc1RhT1pvRURqblBBOGVuaXA4S1lXODFPSlg2YURtclF3UG9rdkpRTS1UNHFzY2RIamt6SzY4dllMTVo0TVU?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "A national documentary highlights the Pittsburgh Post-Gazette's coverage of Pennsylvania's historic measles outbreak.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-acac0ec9f81bf98c",
-      "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18 - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBGcENWQmRWS0R2aUpXazhUbFVYaXJxUzd3TTJOUWlCNTBvWFhSZXdaektkakFUa2pKQzlTcnJZeEZ5VEJQV0RKcFVBeTNkd1JpWmNmcXk4TVFzVmgyemYzUk5jcVVPaE5RZzNqZzRueE1UYnNBYzBMd1pZbTRTNHFhUGdQcnVsbjg5OXVPRWR5SzdCajNabU5ldTBUUnUtd1VQZnppaVlBQ0hNU1Y3amFwcjFqX2lva3Jr?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Ohio reported its first measles death in decades, raising the U.S. total this year to 18, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-ca0b0bf6bdb4c459",
-      "title": "State Dept. of Health confirms 66 new measles cases in Pennsylvania since Dec. 9 - FOX43",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2xSYXRLVGpaellvMWpPV0ctZUR0TDROSm1yam1oejZqaUxFNTNqdXhNczN4cWRxd2VyY1R5VGl6UWVvODBwMWpVZUVDZEp4TUlsWm1YaVg5X0VSMzJYaUFQbkp3WU4zNWE5WUZ3WUxnbUlydnVrRy1nMnBFZmZiMFhOaVhxeWJON3hmMU9sc2RuOExnYnhtUmQ3cFVHUjhTX25oUzdKakJzSHplZTJpX1RWcVA1Tl8ycXlUQ3ZNZmVXQ0M5QUNLQ3gtcHcxbW5lOEEw?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "The State Department of Health confirmed 66 new measles cases in Pennsylvania since Dec. 9, FOX43 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-cca76277d34df4c7",
-      "title": "How can measles kill you? What you need to know amid Ohio outbreak - Akron Beacon Journal",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNUdkdkQxdE5qR3lHZXhoVnR1RlNpRjlWSG5tMmZOTnUwQU9rWEZETE5oaGtXc2pwOWRtRk40WjZHVWZ2WHJWcmVmVWp1MzZyR3R3Ul95YXRoUUY5dHJUSXJPVU1TU0F0bU1Lck85QWgzdnlUaXd4V3ZfQ2tsdms3NjZsTVh6VDhEc2oxX19QcEt4X29ISF9iTm9VbmVUYkRyUkhzU1B4ajRoSHNCNXRjSm1QdTBtZWs?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A measles outbreak in Ohio raises questions about how the disease can be fatal. Akron Beacon Journal reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-de9102627c329a0b",
-      "title": "Pennsylvania measles cases top 1,900 as nationwide outbreak surges - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFI5Yng1bVloVnlKZlNsQWVfaG1yZlR4UG1rUnhnbTFpeEd1THgxcDBlRUJfLUYwYzlhT0xTTWFlWXV5QTNwaVhmQU1UY25DR1NjSk95OFc3TUFWX1Mza01qMkpsYlNhZ0IxU2FncThQNHFNUXRtUHlpTXZoSEk0OVVLWmxVZUFIRFNUdVpiUXl5M25uYThPYmVjUEotM3ppeHlfMjdtMU00NTVPbEdKdlR0WDZxdw?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — US measles cases",
-      "summary": "Pennsylvania measles cases have exceeded 1,900 as the nationwide outbreak continues to increase, Reuters reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e11208428859d025",
-      "title": "Ohio announces state’s first measles death since 1982 amid US outbreak - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT09yUW1hSkYwejJqSHVMekRFam9BWVU4V3VocVpLa2V1Q2RMNGx0UFZhVkpteGUzdzA4am1LU2U3VGM3SFh4VjJLU2dWLTdZMkU2N3QtdWhHRF9rbnZEamdjejRiOWFNY2E2R1lnTFJBQV8wRHZwaFIxYzJBWFFMcVBva2I3SEJtSE5MZld6SmJiSnZKbnQyb21JUExuSE9UNkhOWA?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Ohio announced its first measles death since 1982 during a US outbreak, The Guardian reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e5774600accbc243",
-      "title": "Measles cases rise nationwide as CDC updates death toll - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMFdlMnVoZkRtUFp1R1hvZDZUZzN1ZThmamJZUUYyamZhNjFlSHBNcGUxQW5DamhrR2xkdzNRS3h4VkZPU1N2R2lQUEs3WmpHTGxhdWc4TlhYOHBVY3FHWHFLekI0Y2FzUUZvNURCNWFtR2ctcWVHc3BzeS1WdTdqd09JV2R5djJOU1E?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — US measles cases",
-      "summary": "Measles cases rise nationwide as the CDC updates the death toll, Yahoo reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

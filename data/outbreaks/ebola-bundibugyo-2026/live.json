@@ -1,11 +1,6 @@
 {
-  "lastFetched": "2026-12-15T09:48:45.308Z",
+  "lastFetched": "2026-12-15T20:57:16.907Z",
   "processedIds": [
-    "news-f6e736c42758ef53",
-    "news-3cc4326a5c73d525",
-    "news-43c653418058a567",
-    "news-8dd921bfecc7879e",
-    "news-8dd90d9ecbc51d53",
     "news-b322628412588a36",
     "news-a2cf1f9986af5b22",
     "news-a6ca031d13b0de7a",
@@ -1000,9 +995,24 @@
     "news-2bd667dc97365160",
     "news-94b912e6e8144732",
     "news-ea4bb4917d7e4ea1",
-    "news-df7731d5bc9ef70f"
+    "news-df7731d5bc9ef70f",
+    "news-41d9b0251415d413",
+    "news-124eaa3302f00260",
+    "news-83b38ef8c17967d1",
+    "news-df1be175505bf77a",
+    "who-19d90bf22b882406"
   ],
   "recentItems": [
+    {
+      "id": "news-df1be175505bf77a",
+      "title": "Fighting and funding shortfalls threaten Ebola response. See maps - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFZaODNPUWxsM2UtOTFjT1ZBYm5fMVpzZ2djdGZGQWkzZUV4TnVBNmQxUFduT3hESkprZEljRWZRcURDTk9FeDItQ2N2YzRfQlFtelpUMTNJMlVJYWw4eExkeFdzaEVzdEFzWUwtR0Rvc0lRdmhMaU9QWlFtSzd0LXdEYW81YWhxWU1EUjlHWkZlRFk2OWVXM3pJaFFjb1Y4TkJKakFmZzQ5bDV5X2pJWFp1UQ?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Fighting and funding shortfalls threaten the Ebola response in the 2026 Bundibugyo outbreak, USA Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "cidrap-36e89aa68f16528a",
       "title": "Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — WHO DON",
       "summary": "An Ebola outbreak in Congo has surpassed 13,000 confirmed cases, WDIV Local 4 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-27dfbe5d706c2c86",
-      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3R1ZGlZR21vZmxtTmlrM2x1YlVxMEg1UklBZjdPZDlxNUJwRXJocDZvQ1haSld6Nm9iYU9HeGNfbVh6Tm1fTFQ1YjFtMXV6NE9TNW5lZEw0cUZzRE5VSnBEZzBNZTZoaDNQQ0RtSF9ZYjZBSWNDbXdJTUdKcjg2VmJueFVVTXliaVczSzF2aEJkZHVsOXVsM3Y1OUp4eFRNaDJpMnF2LXA5bzd2VnfSAbMBQVVfeXFMTzV2R0l3TkwzdVM0N1Z0RDJENWJKZ2x1bXBFRGV3aTNmSG9DSXJaNDJoOUZNLU52VXlWX2VhTFZEVHdERlRpbzZZRjQtMHo0Z1QtVVBFMm9adEl6aGxTMkpUWEVqNGRpNi1QWGZZVEd3N0lkQWdXYl9VSGMwVkNJQWdBSEo2VFFaTVN2N1Back1JcGhTZTZpdDVYTC1Xc24weU9Fa20yVEZtbUpjellXOEswUUk?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — WHO DON",
-      "summary": "Ebola cases in DR Congo surpassed 13,000 while insecurity continues to affect impacted areas, Al Jazeera reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

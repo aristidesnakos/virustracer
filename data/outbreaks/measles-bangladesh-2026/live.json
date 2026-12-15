@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-15T09:48:47.136Z",
+  "lastFetched": "2026-12-15T20:57:20.785Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -655,9 +655,48 @@
     "news-12a3749100608a08",
     "news-42c0595aeb7f45c7",
     "news-e7bf3ce77bf504eb",
-    "news-85830caa7a2f189b"
+    "news-85830caa7a2f189b",
+    "news-3675c47057e57489",
+    "news-a9c01e68f27c513e",
+    "news-11a87e6f5d02ebc0",
+    "news-9acbf7685b4dd0e9",
+    "news-1c121fc3d1bf7b0e",
+    "news-f650048657755684",
+    "news-25a660ff977a8d2c",
+    "news-d7f08379e1844651",
+    "news-13a617c330b9ac7d"
   ],
   "recentItems": [
+    {
+      "id": "news-11a87e6f5d02ebc0",
+      "title": "MEASLES OUTBREAK: Eight more children die in Bangladesh - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jRXQ1YUY4dzNaZWxscVc0ZzlNMFBkTnV3SkM2T2lxdmVpN0ZyTGRlQ3R4bURZeXI5NXVuUE5uUDdIREJTS1ZBSDFCRTA0bTJGUm51TnpQWnZ2a3ZsYlBQTlBqVmw2YjdiOVk2TA?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "Eight more children have died in Bangladesh's measles outbreak, New Age BD reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1c121fc3d1bf7b0e",
+      "title": "Bangladesh records five more deaths from suspected measles as 1,053 developed symptoms - bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MbjBRQ3lsZXg5V192TUV4b2Y2VEVLM0dTZElESE5VRVA0YzhBeUZoal80aDA3WmdyVFItdjVUM2tGQ3J2UHEtZ3lzTERVUTQ?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh recorded five more deaths from suspected measles as 1,053 people developed symptoms, bdnews24.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9acbf7685b4dd0e9",
+      "title": "Three more children die from measles-like symptoms in 24 hours across Bangladesh - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zd18xQVFGOThRcGVBZ3F6dldoOFk1VjNyc1Rzd2hZdEZVTFc1QVk1TVRtbjEwRDd0RHo3M0pkMHhJR0UyekZJa1hGa08yR0R1dXdyVkNaaW5UQnJTd3Y5WjFCZFdhUHJsUS1IREVoZU8?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Three more children died from measles-like symptoms across Bangladesh in 24 hours. New Age BD reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-67485e7f00933d06",
       "title": "Measles outbreak: Death toll reaches 1,456 as four die in 24 hours - Dhaka Tribune",
@@ -699,12 +738,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-25a660ff977a8d2c",
+      "title": "5 more children die with measles-like symptoms - United News of Bangladesh",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWY5VHU5T2dtTVRuSVB3WV80cmEyNjNYMGhfWHEtY0pZMXNTRmNSOXBteGFoQ0drREhUTTVBZTNPRU1vZkZBZkVSQU82cWlyNk96QnJmbXVYMHdQYnpCMlFyN3dHTGJPdG4zQ2Nnd2lUcl9NdHdxcWpQbWFZYkVXVE9JSnBhalVTVFc4NGt5OGZrdERBTXVr?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Five more children have died with measles-like symptoms, United News of Bangladesh reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-6c18a53255db0751",
       "title": "Five More Measles Deaths Reported in Bangladesh, Total Toll Hits 1,452 - https://www.businesstimes-bd.com/",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wWHlaSDR2VFRBb09GODNRUFMyZlNLRGRVd1Y2VExfSUNWbS1mVjY3dVQ5NFAxc2xaT1RFYUJ1TWJFRlZsSWpsVzdJRFZVQmhxNVgzNmNiMnpURWM?oc=5",
       "date": "2026-12-13",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "Five more measles deaths were reported in Bangladesh, raising the total death toll to 1,452.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f650048657755684",
+      "title": "Five more children die with measles symptoms across Bangladesh - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HXzhwNnhGZXlhSXJEb3BwUnRqZUxpM2NBV2cxY0dGSURodjRVTDJfWk9xN2JPLWZCenNrUVlodmN5dWI2d0kzY1phTk9vT1lRLUY2bk5rcnYtdEc3REJTY2NfWV9ReUxwMzdTd0ZIODNPaWROX0pEZA?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Five more children died with measles symptoms across Bangladesh, New Age BD reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -805,56 +864,6 @@
       "date": "2026-12-08",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Bangladesh records seven more deaths with measles symptoms, bdnews24.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-dbc9c75896a277a0",
-      "title": "7 more children die with measles symptoms in Bangladesh - The Report",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbG92WEZVZ2luQVpucFd0OUQtTWR6WkFMYzhXTFhKaW1PVnpsbE5Kb3hiamhPUzVrUHFzdlprQ29Ed3lvMmFWZWJtVmtDUHlKSmJKZ3J6NnFUcVlRZ2VpZTNUMFZWc1c5NExDR2ppVGFpT3FlR3JDaXV3dkJSbHZka1Fucm9CUzJuZEgzVm5RY0JBaVhTZlE?oc=5",
-      "date": "2026-12-08",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "7 more children died with measles symptoms in Bangladesh, The Report reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-001e93776d4be289",
-      "title": "Bangladesh reports three more deaths with measles symptoms - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHY0Ny0xRTBfQ0xmQy14dU56NkhMVUx5WTk2OGNBUk80RVhoU0lqdUpiZjVodDdLdXF2NkhqbnF4Q2V3bFBtc0RwLWFzVG1RZENRMTVKbDAzQnZfUWlfaW5keVVtSEpud19OTkhFSXhmWm9JRFV1N3RpV0hCQ2ptWWRVUDdJNUtTd29rejNQZ2dhdXpjaDZRNWxNekU1M28?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh reports three more deaths with measles symptoms. The Financial Express reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9cb865278ddb4641",
-      "title": "Dhaka tops measles toll despite mass vaccination - https://dailyasianage.com/",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTFBU3lzWGxuNmc1ODI4VGpQUmxBNm1LWm8yTDRYUUNzNnNlQUxxeE55Ukh6dHdHbG5pWkhDZlpzYUJzR0tSTDR2RkRGTWRHTC1OYk1PYWdkem1tQ1hEa3RfYlM5djRacUxlZW4td2UwNktJRTBFeU9GZFB0bWdZNHV0N1pTZmlOYWM5YWg5cw?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Dhaka has the highest measles death toll despite a mass vaccination campaign. https://dailyasianage.com/ reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2c6182f444bf98cf",
-      "title": "Bangladesh Reports Eight More Measles-Related Deaths - https://www.businesstimes-bd.com/",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JemhNLVFmaFB1NUpMSElmZWR2RGZaR2wycjBHYW1aTFZOcHdmZmFCbXpPUWlob2JnbF95a0lYbVIwLTlscUxuRk15REY1NGFxS2NGOEx5dlQtUWs?oc=5",
-      "date": "2026-12-06",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "Bangladesh reports eight additional deaths related to measles.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-882fea5ba93a911a",
-      "title": "Bangladesh records eight more deaths with measles symptoms - bdnews24.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1admI3UUhOd1lwczBVUUhwSDg3R3RGVDJZYk9KejlaYURzbm1rdG5hUDlQVTBlbEptN0hOaVhtRE9IVGR3c3FvMDJzUjdTUjA?oc=5",
-      "date": "2026-12-06",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh recorded eight more deaths with measles symptoms, bdnews24.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
