@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-14T21:04:49.688Z",
+  "lastRun": "2026-12-15T09:48:53.198Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -8269,6 +8269,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WdFh1emtfdjVZOWtDYWU5cnhnWUhPaWkzYWdZckpoUGhna1N1dmxTQkpueUVETTJtRlE4U0VITXgtZGR0bnMxZlRISWE3U0JCdmwyZlFIRUZqYmZ3SV82Yjl6X0U?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Reports Five More Suspected Measles Deaths - Peradaban.id",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLanA5QXB4dDYzcndZMjRNXy01QnE3ZHZhWmtkdmZ1dWQtblRoZWxqNXN3NU9YQi1YU3hVbnpxelByMDBkMUFMZkNZMjhRTUtWSzliRDJUd2NiNTJZTXl0MlBnckk?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8501,6 +8514,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QNmNzLXVNaG1yMjc2d2hMV2NZekdyQ2NJYzhJWlNBVndSYmNfOTNzQnk4dnhURVVVem9WYzJOWnlKRktabkFlY1lhZlJOUzRlNUVqUFAtd01sM0I3c256UzRsSmlzMmdM?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Measles Death Toll Reaches 1452 After Five More Child Deaths - Limapagi",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RdEszbm5ONlRxMHlzZEM0d09RaV9iX09lZkJyVWtNaWtVWkpMbHJ3TWxVLUR0QWRGN0dfMUZEbU5pVDFiSzNOZml5Z0MzRk9ldS1lVzluVmZGMlpZYjgwUlNoOEZwXzk2?oc=5": {
@@ -11229,6 +11255,19 @@
       "title": "U.S. Loses Measles Elimination Status - Wisevoter",
       "publishedAt": "2026-12-02",
       "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRk04ZGh4dWV1cWdSR2xPSndCUmVKLXQ4OC1lRERVSUwzVXQtQnMtUlBvVUxnc014dW9naTRrcTcwRmFiNU1TNHFSUHR5NGppTmR4Z0xSYi15OUZ6VllFY1F6V3g0aDZvbXQ5Q3lrMHA4VnRtRzA5d21XVm1YU0tDNnFlVQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "'Measles is back': Ohio leaders urge vaccination as state's outbreak turns deadly - WLWT",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -19527,6 +19566,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmZKN1BJRy1iLW9QR0hhUGpLTzlpTlNHVW5kLWpZRGowMHJ0WTN0Z0YtUEhtT3g2OXdhX0dPVDFIRTNaRFJkRlpFRUU3cGxzR01WQktfZmU5MjJfYkdSc0NDcUVDNjJCazJtN2FjQTNVUW9TbVBSdXNTcTJjQnNrTE1KamRKb0RUeGdsdmU0eHR6a3ktZ0ZTTlNoSDBsTDJ0VkNUWnVB0gG6AUFVX3lxTE9Ocm13ZzhQZlhKSGFNcG56eVBPcjl3NjBBbWgtdl95aUVqUXF1ZjRkRXBfQWZhSUJUVlVMMS1ybFlnTVRZNWdyM0Q0UEZKRTM0NzN0MVZRYktBbW5OSDIzNW83NDFUQ2FfQ2dhdmo2Nm9ldTMtaEtvZE43RlV6TjRDaXJHSDdVV2dFSDZsejRfUXNBMkVOUXUzbE85UzVnRkFCU0pPdTJZNnp6WFNBSnV3eVRJcTduc2xMUQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Baldwin blames Trump, HHS as Wisconsin measles outbreak becomes largest in U.S. - WBAY",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipgJBVV95cUxObHdPMUNIWTMtUFpwZm5vUDlpbzYtMmlGcnNLVDEyVnEyTW50QWliYXBGTDlrSUg4S0gyNnd0MTJxUms2bFQ2aTF5S3dGaEFKZ2FQYUV2MWY4OC1tRU1CQkpUSWpiZy04SGZSNHdPZGFPU1gtMUp1cTk1el83NElwUzh6Z3AtcnpGWVotTkh1MjduSmFwdU1uSEVncWFmMk1LQVJqb0hqWEREaGQwTWJ2VF9hN2tLZHVJMEdINlVMMG1FRndzNmlBelVYZkRwRkxNMk84Q0RMOVlHcnVNNVJSZk5RRkpBV1dmaEJYeTdLR2NPY3YyejBWVU4yVXVqc2pEWTkxcFFfVVFXNVVFTHRiYi01Z2QwVnplT3V3cHI1SjRHRzRIbWc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -20043,6 +20095,19 @@
       "title": "NJ warns of potential measles exposures at Morris County Walgreens, LegionsCon - ABC7 New York",
       "publishedAt": "2026-11-14",
       "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDBGdnhVU1FJcms5N3ZkZFYxOXc4clNOTTZqVk5kYUF5OXd4QmRyYjg4ektBMThxeDBvQkNnR2NPODBkWmlSNE9kbGVWOU43VkhjTjhuMEllNjNtajQzYkhjZlB4M3pMbzB1cGxyS1JlRUZ5N01FTTJja05Lbnl4YnhLUTFJZGJqbTNFOElzY1V1UWYtR3p4UFVzOVRjY3JYeFdmS3hDMW0?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "After disputes in Pa., four new deaths now included in the CDC’s total of measles-related fatalities - Pittsburgh Post-Gazette",
+      "publishedAt": "2026-12-15",
+      "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -23947,6 +24012,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBGcENWQmRWS0R2aUpXazhUbFVYaXJxUzd3TTJOUWlCNTBvWFhSZXdaektkakFUa2pKQzlTcnJZeEZ5VEJQV0RKcFVBeTNkd1JpWmNmcXk4TVFzVmgyemYzUk5jcVVPaE5RZzNqZzRueE1UYnNBYzBMd1pZbTRTNHFhUGdQcnVsbjg5OXVPRWR5SzdCajNabU5ldTBUUnUtd1VQZnppaVlBQ0hNU1Y3amFwcjFqX2lva3Jr?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18 - NBC News",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbG5xRV9WUnUyV0hMT1lVUmlEX1gtNkg3R2VzUjlhUW96YVgxTExMOVBGcWcxS1BraUFudVBDTk1XWVRheGFJZ0VWQ05zYWVIU3M4Rmh6djN1bGVFNXlSRTRxSk1rT3NPR2RNaTV0U09NN0I5NnpCd2FHWDB2clczdlVBVE8tcXdNUGRzb05QMnNGQU5nV19zS1o1SllCc3BDUVpCVEhUemJJSzlFcUVXb2pnZFRaemhNdnk4?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -26018,8 +26096,8 @@
       "archivedUrl": "https://web.archive.org/web/20261205211136/https://outbreakfiles.com/",
       "archivedAt": "2026-12-05T21:11:36Z",
       "status": "archived",
-      "attempts": 0,
-      "lastAttempt": "2026-12-06T08:42:46.207Z",
+      "attempts": 1,
+      "lastAttempt": "2026-12-15T09:48:53.198Z",
       "title": "outbreakfiles.com/",
       "publishedAt": null,
       "source": "Own site",
@@ -26644,6 +26722,19 @@
       "source": "CIDRAP — measles",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600",
+      "publishedAt": "2026-12-14",
+      "source": "CIDRAP",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://www.cidrap.umn.edu/viral-hemorrhagic-fever/wider-use-ervebo-vaccine-urged-dr-congo-ebola-outbreak-nears-11000-cases": {
