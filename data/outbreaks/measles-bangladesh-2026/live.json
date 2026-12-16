@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-16T08:44:22.032Z",
+  "lastFetched": "2026-12-16T20:26:07.240Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -669,7 +669,8 @@
     "news-2760dbfe9f9de6a0",
     "news-c321dbb572220a89",
     "news-7fec318f5cbcb65d",
-    "news-8f9559bdb2d70fb2"
+    "news-8f9559bdb2d70fb2",
+    "news-e4b0f5d950ff55bd"
   ],
   "recentItems": [
     {
@@ -719,6 +720,16 @@
       "date": "2026-12-15",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Deaths from measles and its symptoms have exceeded 700 in Bangladesh, New Age BD reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e4b0f5d950ff55bd",
+      "title": "Measles death toll nears 800 as Bangladesh reports 4 more fatalities - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd1owMnZfaDdISlNSX3hzT25fMmhseHRqeWxWQmlIYktHT0F1SFMybXJiLXNHUFVoOVoteHhGN0VUS3J4YmxWWWxYazZZNE14VWl6cWd2V2d1Q1Y2ZnFSMTJ3LUtNOXlsV0tGRXdISjFCTWptUGlHNEp4bUUwZGRZdA?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Measles death toll in Bangladesh nears 800 after 4 more fatalities. New Age BD reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -859,16 +870,6 @@
       "date": "2026-12-10",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "The measles death toll in Bangladesh reached 1,436 on December 9. Peradaban.id reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d4b5172d353f0999",
-      "title": "Bangladesh Measles Death Toll Reaches 1436 as Cases Rise - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13am9TNXljeDRlb1VHTTJ2SFU0bnlYRUhXb1dDWWx0dGlOLTFRYVlpb0d3dC1PRmN1dUFsdnczdFBqMzVGQzJtZHdpb2U0WmpQYlhyOGh0MkJuMVoyVlJncTc5RDFRM1FUWHc?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News — measles vaccination Bangladesh",
-      "summary": "The measles death toll in Bangladesh reached 1,436 as cases increased, cwibc.co.id reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

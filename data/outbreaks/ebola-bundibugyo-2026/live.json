@@ -1,11 +1,6 @@
 {
-  "lastFetched": "2026-12-16T08:44:19.740Z",
+  "lastFetched": "2026-12-16T20:26:03.906Z",
   "processedIds": [
-    "news-c20e6f7cdc380ae0",
-    "news-eb8a16899dc54db6",
-    "news-bcb491f25c058445",
-    "who-2141769afe0570e3",
-    "who-ec3bca73146f4511",
     "news-4fa2441d678b29d2",
     "who-853c2d567e828212",
     "news-9357ed415104e8c4",
@@ -1000,9 +995,24 @@
     "news-43c653418058a567",
     "news-8dd921bfecc7879e",
     "news-8dd90d9ecbc51d53",
-    "news-fb4bba80b35c8199"
+    "news-fb4bba80b35c8199",
+    "news-3c0fb5800ab05bf6",
+    "news-444c275f3ac305b9",
+    "news-b322628412588a36",
+    "news-0b2bf1c7aa44a800",
+    "news-0bc210a285f778db"
   ],
   "recentItems": [
+    {
+      "id": "news-0b2bf1c7aa44a800",
+      "title": "Perspective Sets Evidence Rules for Cross-Species Ebola Vaccination - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0RTMGNsRnVUclpGVTFOMVpBYU5hX3Flb28wMlAtLU1MNnA0NUtSVnkwY2liWDkzVzhVamd6U19pUEJyUV9sQTg4R1diWHFjdGhSdXd2Ql82VDhtVTZkblBiNDQ3VnlOUVJ5NjlaOEVwYlp4UWd3djRONHN5VnEya3FfUXM4Vy0wZTdtMEtpY3RraTZVaW9Z?oc=5",
+      "date": "2026-12-16",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A perspective piece establishes evidence guidelines for vaccinating against Ebola across different species. Bioengineer.org reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-df1be175505bf77a",
       "title": "Fighting and funding shortfalls threaten Ebola response. See maps - USA Today",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — Ebola death toll",
       "summary": "A confirmed Ebola outbreak in Congo has topped 13,000 cases. Courthouse News Service reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-96de04a8788f80a7",
-      "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response - ET HealthWorld",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbmVMalE5aWoyMGowMzBYR25YQTVqSzhPS2EzU1djMU1KRURhbDdObUdjS2I1ZFE0NUo4WURIRXJ2R3VhWjFzWFJwd0NWU0txdHVMcGo0RDMtcHV5Y2l1N3d1MDlKRFdxS1lEcjdQemZnM3NpMHZkcVN5RjFVNUpqaFlkVl9vRXF0LXM5ZGFTdEZoRW42WDRHejZEVHhOSGwycWlDMWU0djJUYm9mSVZHb2cwTzNOVUdmaTQ1blpKYjYwUHpIVDJ4NHFTS1lBeTjSAdQBQVVfeXFMTzlqNmY5dm5EdUM0dUZIeUVRYnVaVzlhbWU4WkhIdHRONi1PUzRqbDVUX1FmWkxFcDVLVEFqNWZhTzVIZEhFTVNCa1IzZlk2ZFktZlFLeDVwQTRlSUJiRnFlVFRra194NE1rbUVQU3pSSEhUNGt2VEdCN0hZZ2ZOOUQ4Tzk2QVBiSWlyVkdDMUFZTVc0YzRFTTNFbTNLLTFibmNLclNESGNPM3Jjdm5ZRnlXOUpodEpLNENEUGhZb3JzYUU3dEhKaWI0b0VCZktjdkdFSkI?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Congo's Ebola cases have exceeded 13,000, with insecurity hindering the response, ET HealthWorld reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
