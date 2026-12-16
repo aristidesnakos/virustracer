@@ -1,13 +1,6 @@
 {
-  "lastFetched": "2026-12-15T20:57:16.907Z",
+  "lastFetched": "2026-12-16T08:44:19.740Z",
   "processedIds": [
-    "news-b322628412588a36",
-    "news-a2cf1f9986af5b22",
-    "news-a6ca031d13b0de7a",
-    "news-1ef7c703b6b5fc41",
-    "who-e4517d7b8b1a5519",
-    "news-18a35b0263cfbc28",
-    "news-444c275f3ac305b9",
     "news-c20e6f7cdc380ae0",
     "news-eb8a16899dc54db6",
     "news-bcb491f25c058445",
@@ -1000,7 +993,14 @@
     "news-124eaa3302f00260",
     "news-83b38ef8c17967d1",
     "news-df1be175505bf77a",
-    "who-19d90bf22b882406"
+    "who-19d90bf22b882406",
+    "news-cf586388b5865cb9",
+    "news-78c069ac4f1edfce",
+    "news-3cc4326a5c73d525",
+    "news-43c653418058a567",
+    "news-8dd921bfecc7879e",
+    "news-8dd90d9ecbc51d53",
+    "news-fb4bba80b35c8199"
   ],
   "recentItems": [
     {
@@ -1040,6 +1040,16 @@
       "date": "2026-12-14",
       "source": "Google News — Ebola death toll",
       "summary": "Despite months of international aid, Ebola patients in Congo face deadly delays in receiving care, Bloomberg reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-cf586388b5865cb9",
+      "title": "Nation's Ebola fatality rate reaches 50 per cent - The Nightly",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTFZBT2toRWJPeXhoZ2RLQWlldnRGemZMZVhvdjRPQVh2aEszbmZnd1htZXVkbFQ4U0RFTF84VTd1Q3otYkRiTVMzUE5GVkFJNTIwc0xXZnZyRlZGNGYxdG1fNDVzdG1GQ0doT05QQWxjckJuR2d6bnR2R3dsa2lvTkRYcE5LdlZVV1RtZngya0xWaU0?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola fatalities have reached 50 percent in the nation. The Nightly reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1190,16 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Congo's Ebola cases have exceeded 13,000, with insecurity hindering the response, ET HealthWorld reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-016194efe4ffc5b9",
-      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases - ClickOnDetroit | WDIV Local 4",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0w5Y1BWRU9kZ2NQaWdvaXVMZ2p0X1pKcGZNMC1LWkZlWmE4NG12SE5KUVhUU2hlbHpSYWpzdnhVUmFRVzVEVTktcGNCbHZta2xPRC1MLV9ydE5Yck8xUXZBZTB2Y1Yzdm5vLWhsUEJjdWlmM3I3akdIa21fYlUzUDRhM0J0ekRKc2JpM1VhcUdHZno1cmJfMEJIRkU1cFc0d0E?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — WHO DON",
-      "summary": "An Ebola outbreak in Congo has surpassed 13,000 confirmed cases, WDIV Local 4 reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

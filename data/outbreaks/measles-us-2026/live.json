@@ -1,22 +1,6 @@
 {
-  "lastFetched": "2026-12-15T20:57:24.528Z",
+  "lastFetched": "2026-12-16T08:44:23.361Z",
   "processedIds": [
-    "news-ce8c5003f87edd82",
-    "news-bfc04eebd9df2ac7",
-    "news-eb25e7e84cc5c84b",
-    "news-f5d33b60b9dbbe0c",
-    "news-c84c41cd6c55c511",
-    "news-0d7a5e09c65812f6",
-    "news-cfb2a2183220c841",
-    "news-6ada6a26ff3a1a5f",
-    "news-e1ae66ee7a1f1a7e",
-    "news-79987e4ec4c2de69",
-    "news-7db9ac048e04a864",
-    "news-d9e116c687d0b90b",
-    "news-6e62858638e51e33",
-    "news-de33c69d4388f403",
-    "news-bb1a3683f8f545cb",
-    "news-02604618d9bf9c6e",
     "news-dcd6eaab9af4e0c6",
     "news-af39b74fc143ecf1",
     "news-ef8e6634b14c198f",
@@ -1000,9 +984,55 @@
     "news-ab59883c9eb1abcb",
     "news-f360ad42802dff0d",
     "news-7ede484c751c5b95",
-    "news-449eac35272ae4ed"
+    "news-449eac35272ae4ed",
+    "news-bb90ad85bd8a2083",
+    "news-6ec9aa120c97da38",
+    "news-8f1181b44d18440a",
+    "news-c8cfb17d962a63cd",
+    "news-8cdc2e08c5827310",
+    "news-b217dbe9c45c6d75",
+    "news-669d8bb248797007",
+    "news-0db815b522b6906a",
+    "news-3955c60a5ce9be2c",
+    "news-08c6891339c7831a",
+    "news-9fd134a233c3d394",
+    "news-098aad12612bc3ed",
+    "news-9b0e87b86a2f36e3",
+    "news-7976d8f9ea9d2784",
+    "news-e5a3ad9bce1d58ca",
+    "news-e982776438a044cb"
   ],
   "recentItems": [
+    {
+      "id": "news-0db815b522b6906a",
+      "title": "Key Takeaways From an Investigation Into Pennsylvania’s Measles Outbreak - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWl9SYjdHa25TUEphdm5JbFBETzdOaXNpdHExbE1WT2hUZkRmVFVhdGl3azZyN191WDMwQjlFMEZmN0ZpalFVMVhEYjc1V2ZvX3J5anE3ZWpjSWFKbVoxT19OZXAyRFRYeXB4LVJnZVZjUmRrRFp2V0VyRHdsc0pJU0ZjY2t5QWpLTHRNb0plNzJlUE16UmU1WlNDeEpvUmpieFlz?oc=5",
+      "date": "2026-12-16",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "An investigation into Pennsylvania’s measles outbreak provided key takeaways, PBS reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-098aad12612bc3ed",
+      "title": "Unvaccinated Ohio Teen Dies from Measles as Governor Issues Dire Warning - People.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenRhRWMwMXNsN2xZSXozNm5XUTB6Mk9WR1c2WTlRVDZRQU4yV29PX0NZdVp3cUZ1OE1rWUFsSVIxdWN5X3lQeHNldEhNN2VSWkRDSUFXTHBYSGV0Q1ZyR0ItOHY1dzJzRzRmNTlPMFNMeV91QWxhNGt0Zk05R3JIWDBRLTFCUklpblVQNEM1RG5McFdJZmE4ODY4YUp5enprUjQ0NUc2d3pJcTB0a3g4?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — measles outbreak United States",
+      "summary": "An unvaccinated Ohio teen died from measles, and the governor issued a dire warning, People.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-3955c60a5ce9be2c",
+      "title": "Pennsylvania Measles Outbreak Prompts Philly-Area Adults to Seek Booster Shots - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVlhbHExa3k4aXlJRjJQeEctZzZIcWhGRHl6ZGhSQXg0LVRSVmNiTTRuMHpSQ3JlMmxRNjRtWjlnbUJUZHNwQ3F0Nkc1OVdBenVvYXdFdUhuZU9vQW12a3FHOGZraTkwR1ZfVVpWUjhBQWxmMU90NXVhRnhfN3R2cHJWMVNTNFlFZGdBMmo0TU01ZVU1TlRqNHRPeVZCSi1WdjBQcTNOc0d1R09v?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "An outbreak of measles in Pennsylvania led adults in the Philadelphia area to obtain booster shots, Hoodline reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-449eac35272ae4ed",
       "title": "Ohio teenager dies in state's first measles-related death in decades - USA Today",
@@ -1064,12 +1094,42 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-8cdc2e08c5827310",
+      "title": "Adults in Measles Hotspots May Need More MMR Vax Doses, CDC Says - MedPage Today",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fZHZYS254OWdRLWo3ZHZ3SFhKYmRIcTdJRTZRVS13dlZQNU1ueUZJRnlZZFZsOTJwaHNmeFBuWEo1c1FSVWNnTzRqcVZwNGsxSmxDSUEwTmJXamdyTC1PbEg4Xy1FeEg1T0V0Ylc1Zw?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — US measles cases",
+      "summary": "Adults in measles hotspots may need additional MMR vaccine doses, according to the CDC, MedPage Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-8fd2ff504314d318",
       "title": "Ohio Reports First Measles Death in Decades as US Cases Top 7,800 - Contagion Live",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXRFUGVnZXBXXzlJWjRwM2xubU1tUGxUOGt2OU9MUmxTcGtsMjhYWGFwWHFwd05jc2pYWG9tdXd1REcwdVh1SmI3V0Z4YWtOUjJwN0diOXhsckRhRXJzMTd2OUwtVmhqeGlFWllMc3RHYk5aWl80ejNXOVZjZGZWU2NWa3ZhRzFvZlRvM1FJT25LZ0tVVWxqRHRvbTY3Q1ZJT1E?oc=5",
       "date": "2026-12-15",
       "source": "Google News — US measles cases",
       "summary": "Ohio reports first measles death in decades as U.S. cases exceed 7,800. Contagion Live reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9b0e87b86a2f36e3",
+      "title": "Wisconsin leads the nation in number of measles cases - Wisconsin Examiner",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNUJEcEZfZHEtRUxhX1RpNy1HS2pHWG96WHVSWmJmbkxTemJNcDhUeWVaTExEeFFyUV9RLXRVVjVlT0xsYzNEZHI3UkprZnNSMi1BRzdJcXdNYnp6OGtfVFA3czdnZVAzVmtJSXZBQ0xyQXNMMVZ3TTNPeXp5ZzE0M1NTTzVXWUNiOFo5c2FSaEZWX0dzeEZ0UjhjTQ?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Wisconsin leads the nation in number of measles cases, Wisconsin Examiner reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c8cfb17d962a63cd",
+      "title": "CDC Now Shows 6 Measles Cases In W.Va., Raising Concern About Unvaccinated Patients - West Virginia Public Broadcasting",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT25zbnRLSUZKMHZuYXRLbXFzQmR6c1B6MkhvZ0ZXbnVzdERVWUdpN2JlbU9qQXhZZ09tb3hKb2ZyYko0WXpudEJmeXdCWEVDajlicGw4cG5vNXV4UHJMeURYYk9KcE80eTBTcC1YNFRQdllNNTlaejhZblluTkJ3OGdDODA2MEtBREJUcVFLQ2c3Yk9SOHRlZjBUZzdtMDg1SVRJTGVBVXFNZ25FQlUtSnpGX2tnUWlkZUlIVzVJTDBKZw?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — US measles cases",
+      "summary": "CDC now shows 6 measles cases in W.Va., raising concern about unvaccinated patients. West Virginia Public Broadcasting reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1090,6 +1150,16 @@
       "date": "2026-12-14",
       "source": "CIDRAP — measles",
       "summary": "The 18th measles-related fatality reported by states this year is an unvaccinated teen in Ohio who died from complications, the state's first such death in decades.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-08c6891339c7831a",
+      "title": "Pennsylvania measles cases reach 1,930 across 46 counties; 21 counties report no cases - fox56.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXp1WnlzOFh3QW1QQklieHdLMFFKYUU3WlNPaURUUF80SmtoR1hUbnJCbFBxamlNT2NYSGJkNHdDa2QtbFpMNUhPN1pzNm1iRlJYMUpIYmlyTno1UEt0SHVrU2g2RUpNZ29mbENJVE9iQlB4M1VhSWd3Q0FIN1RFZnpSWGVFV1ZiQmJVak1MdUQ2d2xlUm15c3hlMVNZU3F1czZuVV9ja2tTMm0tRXRXV1ZDYw?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania measles cases reached 1,930 across 46 counties, while 21 counties reported no cases, fox56.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1130,76 +1200,6 @@
       "date": "2026-12-14",
       "source": "Google News — measles outbreak United States",
       "summary": "A measles outbreak in the United States has hit the Amish community, Al Jazeera reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4af338fc93268d8d",
-      "title": "Group tapped by the CDC to define measles deaths is urging the agency to accept states’ counts - Mon Valley Independent",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOTZJNEFkQlYwd1dQeFpZUDR4Um4xakwxX0dZR0xzamJDSDNIZWxiWWtYQW1QOGNvRF9fcVl3amxMU2dYY2hGQ0Zucl9oVGdvUDRkUTFESzk0TFo1VHNWemlseVdIYk1XaC1Ka1AzaFdkSDRCUFJIX21NWXhObU4zQmtRWW1EXzFPX1pFNWNXOGVnVEZtcVpxMGk1V3g3X0YzdEdaS3gyd0pHZlFaelR2X3NxOGVzZFBSaGlBOWMzUzVrbnBPZTNGQWFyQjlwVDd1MTFhOG1ldFk5QQ?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "The CDC-selected group defining measles deaths is urging the agency to accept states' counts, Mon Valley Independent reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4d562ae975112c06",
-      "title": "Ohio measles death 2026: Gov. DeWine speaks about outbreak - Cleveland.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWGxveGMtQXJBTWRxc3pRMkpHRE54V05DbndVYkJBNUJFeEk5ZFJhcTBZbFNLTEZsOVllY1d4VV9Ic1VZUXlfVk0zYmRjOWd6aGwtRDlHM1YtbGhkTjJGM3NONy1RX3hOenVkLTdjNnl6c0s0NXk0Zm1BeGpsZmlZdWtPc2RVOWl2SXpyMzM4MUtUM25FbTJvdFhobEtrUklQTGowUmVveG8?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A measles death in Ohio in 2026 prompted Governor DeWine to speak about the outbreak, Cleveland.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-54e808f83848ca49",
-      "title": "Measles in the U.S., climate change health risks and surprisingly smart fish - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlZGMkhWeTZudFhUSWNScnFWOVhvWjJRa0g2ZmJZOG1wV3NaTnEzRlFmVmVRSHZaU1FrVWdTUjNIUVd1aFFkd3VCYjh0YkxtZkhwcUVKWTU5QzlrNnRCSWNTZ1pJZ25LU2g5UERwS2FLZzB2cFVkaHVYWkRDXzhaZUdNYklHcU5yNHJ4aU9kOGlUYkNUWDk4T016UGUzdFFhaEtZTmpNMlg1SC0wbF9BR3c0Y0tRN1hianZJQURydmtGWUgz?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Measles outbreaks in the U.S., climate change health risks, and surprisingly smart fish were covered. Scientific American reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-55f1459612154648",
-      "title": "New CDC Standard For Counting Measles Deaths Pushes 2026 Toll To 17 - U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9tbjJrZHBnOGE0azFCMDRYRTlfQjFPcFhFeUZjMFJZQTdvemQ5MlZGaTFCWVRUS2dodnh6cXhuOVNsRjhXcTUtS1RhU2Nfd19oVHU2eDJleV9YVFVzc3FOTkNnZTNIRlhQb3phUHB4UnpxOS15Z0hlX2xyOU5PMG16Y05xQ0lDTE5nd1pDbGx1cVRBeFRtZnB0bUhrTEJhRWF3LTRlTl9tX1BFMWdVUTlOTE13VUwwbWVtTjVObGVzMDRZVGc?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — US measles cases",
-      "summary": "A new CDC standard for counting measles deaths increased the reported 2026 toll to 17, U.S. News & World Report reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5683c7c3995409e4",
-      "title": "'Measles is back': Ohio leaders urge vaccination as state's outbreak turns deadly - WLWT",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRk04ZGh4dWV1cWdSR2xPSndCUmVKLXQ4OC1lRERVSUwzVXQtQnMtUlBvVUxnc014dW9naTRrcTcwRmFiNU1TNHFSUHR5NGppTmR4Z0xSYi15OUZ6VllFY1F6V3g0aDZvbXQ5Q3lrMHA4VnRtRzA5d21XVm1YU0tDNnFlVQ?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Ohio leaders urge vaccination as the state's measles outbreak becomes deadly, WLWT reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5a34c2c6cd14d787",
-      "title": "US CDC reports five-fold increase in weekly measles cases as Texas outbreak grows - The Lufkin Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNa2lnOW1Wam03VnZ0OEZ3OXFKZEdnV0pMd1pvdEgyTkRlT0x4YldWa09xY2k5VUFaWnRBeHh4dWttN0FnRk1jTkp3dTZVVVJ2Ti1UeHVFSmdLR2hCUkdQeXA5eURiN3R2OERTQ0RQeTMtUzVDUWp0c3pyUEtPTlRmZkhWWmRvWUZVTVg3Y0JESW9yNjhuV3FzOTd5TEpROWJRRDZYelVTeUk4NlFmY2JycDZ3NkVScHV5bHI2Z2FjbEk3MzdUN1p2WEZDWUtOMnR2NHpwWXpERUNxMG40N0wzR2JHSEJUd0cwcGVlS3VsSFhRX2R5dndRd1hXODFMUUJVbzR4ZFV1OHl4VEU?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — US measles cases",
-      "summary": "The US CDC reported a five-fold increase in weekly measles cases as the Texas outbreak grew, The Lufkin Daily News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5b6930fb9f56e6f4",
-      "title": "Map Shows States With Most Measles Cases as Ohio Teen Dies - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnNBNVZOeVYtRW1POVZxMjBoU3czOWRUQWY3NnV0TmxRbkFsV1ZRZklvSUlaNTExVUtnd1ZyLXlDRWRFQy1NeGtGT2NHUlBWaGMtNmF6dDZ4NGtIOUFaNFZfc2NpSGNENEhJVUZMZ2lsUHloYjNJN1JubTF4RUg5ckFHTTdfWlpRLVdQcnlVVlZqakFGM09uTlRodGZ6OUc0QnlMamk2djVTTW5w?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News — US measles cases",
-      "summary": "A map shows states with the most measles cases as an Ohio teen dies from the outbreak, Newsweek reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

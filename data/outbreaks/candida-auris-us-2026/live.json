@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-15T20:57:31.041Z",
+  "lastFetched": "2026-12-16T08:44:26.030Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -291,7 +291,10 @@
     "news-407f7cbc80cef7ec",
     "news-033500c3826f5f65",
     "news-d1fdb6bacb81a242",
-    "news-55e2a34526a386a9"
+    "news-55e2a34526a386a9",
+    "news-f3367a9f738f0571",
+    "news-c2768cffc274b1a7",
+    "news-2bad1b89f93eb315"
   ],
   "recentItems": [
     {
@@ -415,6 +418,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-f3367a9f738f0571",
+      "title": "Candida auris: A harbinger of further dangerous fungal species? - Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0ZMZHl3SkJ6aHdmRURQZVZfUnR4QjkycnRaZ0I3Sjk5MTFWbFQ4RnhKWnEzVlJILXFPNnVFblM2XzFLSXlsbHJQVGxCa05IR2dxb2kzd05yWmowbVpXWHBRdi1oRXNzTHFOTUZRUUNQd0lIekpCVVQ1WThrOW9mdQ?oc=5",
+      "date": "2026-10-21",
+      "source": "Google News — Candida auris cases",
+      "summary": "Candida auris may signal that more dangerous fungal species are coming, Phys.org reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-426501b52756a374",
       "title": "Tracking C. auris | Candida auris (C. auris) - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiUDktOGU4ZlJVWThmV21KbjdBQUNTVmFLN1JsTVVlcmlrSHhrZ0VHc0VPWlNNMGhmUkQtTlBXZ3FrQ0lNeFZRbndoWlZUYjFTaGlDVUVsU0pqT2dSNmhaQWtVVkhMZjJiMmNMS1ZR?oc=5",
@@ -481,16 +494,6 @@
       "date": "2026-08-21",
       "source": "Google News — Candida auris nursing home",
       "summary": "A chloramine-based antiseptic polymer outperformed chlorhexidine in decolonizing Candida auris from skin in a murine model. ASM Journals reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-96968723940d28bf",
-      "title": "A drug-resistant fungus is spreading in Kentucky. Here’s what we know - Lexington Herald Leader",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wT2JDYUEwdHUwWGdnRERnMXlJVUMzSVB5UnBlc21pQlUtbTlPRGdBQVRXUEhvRnc1eHdXYnJ0TjFzWlFEdXJZMGJLcFIyaW1XcFJOcTZHakR4ckIyeTFjZ3hLQ0c0a0xs0gFoQVVfeXFMTmpQNXl3T3V1c19nNTBUeFNVdkZTMkxYNG1hdVdHV0NaTkxLLVZlMHMzcGt6ckRCMkpZdkd1aG9WaGlQRnJQdEI3MWpSU2dXTUJmOWF0cXhpSlkzLWxxMWd4VFpjV1FKRWU?oc=5",
-      "date": "2026-08-21",
-      "source": "Google News — Candida auris cases",
-      "summary": "A drug-resistant fungus is spreading in Kentucky, the Lexington Herald Leader reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
