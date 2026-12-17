@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-16T20:26:07.240Z",
+  "lastFetched": "2026-12-17T08:39:40.619Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -670,7 +670,11 @@
     "news-c321dbb572220a89",
     "news-7fec318f5cbcb65d",
     "news-8f9559bdb2d70fb2",
-    "news-e4b0f5d950ff55bd"
+    "news-e4b0f5d950ff55bd",
+    "news-114ba4d56714cfe8",
+    "news-64bc54edfd132787",
+    "news-53b606fc95cf17a2",
+    "news-6891fdbd3a39ae56"
   ],
   "recentItems": [
     {
@@ -794,6 +798,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-53b606fc95cf17a2",
+      "title": "Bangladesh logs one more suspected measles death - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2tpRV9xQmh3dnI2WTRyMmpKWGZWWjRTTTJjM0dlbl9fZ2RUdUZOdXRQUTl0SkdENW1jcldPTnVoVTV1VnRiMXVrNmhTLTB3ZlBfMGRJNDlXWGFmUXBBQzRySlRjNGJ6SXd2ai1jb0xBMTAxVGlLRHNQc3A3TjNNaHdLbzRmdw?oc=5",
+      "date": "2026-12-13",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh logs one more suspected measles death. New Age BD reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-6c18a53255db0751",
       "title": "Five More Measles Deaths Reported in Bangladesh, Total Toll Hits 1,452 - https://www.businesstimes-bd.com/",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wWHlaSDR2VFRBb09GODNRUFMyZlNLRGRVd1Y2VExfSUNWbS1mVjY3dVQ5NFAxc2xaT1RFYUJ1TWJFRlZsSWpsVzdJRFZVQmhxNVgzNmNiMnpURWM?oc=5",
@@ -860,16 +874,6 @@
       "date": "2026-12-10",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Bangladesh recorded 1,436 deaths linked to measles by December 9. Limapagi reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b47dcc7d79c93f41",
-      "title": "Bangladesh Measles Death Toll Reaches 1,436 on December 9 - Peradaban.id",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hM0VKVnM5SF9KM3ZkaGMxTkpmVEY3aGh6bjNSVDZoRzNoRUdRRjN3NWdiNjRzTWtFVkVBU3h1TDJmMkJCbWowTkxlVHFPWEFGWHE0TUY3bGg1WENITlFWRkNRRFdhdW5rZXNVTQ?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "The measles death toll in Bangladesh reached 1,436 on December 9. Peradaban.id reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

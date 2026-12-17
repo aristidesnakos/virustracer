@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-16T20:26:05.530Z",
+  "lastExtracted": "2026-12-17T08:39:39.792Z",
   "candidates": [
     {
       "id": "news-523e8c9538d9d5bd",
@@ -154,20 +154,6 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-11-21",
       "extractedAt": "2026-11-23T09:08:46.887Z"
-    },
-    {
-      "id": "news-6340134081cb9382",
-      "country": "Uganda",
-      "iso": "UG",
-      "flag": "🇺🇬",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "The article discusses Uganda's Ebola preparedness before the 2026 Bundibugyo outbreak, but no cases, deaths, or contacts are reported.",
-      "sourceTitle": "Uganda Outpaced Congo in Standing Ebola Preparedness Before the 2026 Outbreak - Bioengineer.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXltUUpnZG1ZMFcwSUZNMnB5WE1UZ1VaRkpWRFYwTVo4ZU1tTjAxZEhXWmFzc3ZlLXQ1d2l4RWxwQngzYndIa3FHSnFRWUp2b0ZkRXU4eS1Hc2wxTmFMOG9RakNnemJKZEt6RDh0SFF3NWhMaUR0dXBJLVRGdF9xdVdnSzl2NUtwZTlzWnZaN2pkQUl5c184X3d3TXhVbEdwWGo4eg?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-17",
-      "extractedAt": "2026-11-17T08:48:19.807Z"
     }
   ],
   "checkedIds": [
@@ -1101,6 +1087,16 @@
     "news-fb4bba80b35c8199",
     "news-3c0fb5800ab05bf6",
     "news-0b2bf1c7aa44a800",
-    "news-0bc210a285f778db"
+    "news-0bc210a285f778db",
+    "news-58c22691d982352a",
+    "news-14603378bbe8b930",
+    "news-f3de0bd28f576f36",
+    "news-11371e5d59e12ea3",
+    "news-a1ecfcfd90a65afa",
+    "news-ea4e485efc3a6bd3",
+    "news-988b8a90bbf5ad58",
+    "news-4cef9d1e718fc638",
+    "news-96356f02dd8261ad",
+    "who-e9af4715fd14b795"
   ]
 }

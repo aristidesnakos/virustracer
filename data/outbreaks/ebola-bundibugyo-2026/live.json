@@ -1,17 +1,6 @@
 {
-  "lastFetched": "2026-12-16T20:26:03.906Z",
+  "lastFetched": "2026-12-17T08:39:36.070Z",
   "processedIds": [
-    "news-4fa2441d678b29d2",
-    "who-853c2d567e828212",
-    "news-9357ed415104e8c4",
-    "news-326f289eec24fc5a",
-    "news-85e1d622e32e01dd",
-    "news-194805424f085fae",
-    "news-432e6782e48d6751",
-    "news-b201251f2bbb2d6f",
-    "who-85d82f1729af7ae3",
-    "who-b468bf43c89fe2c9",
-    "who-aa45fe564a8d3801",
     "who-598970860b8a9e67",
     "who-3c063c9ffa99d32f",
     "news-aa45fe564a8d3801",
@@ -1000,9 +989,40 @@
     "news-444c275f3ac305b9",
     "news-b322628412588a36",
     "news-0b2bf1c7aa44a800",
-    "news-0bc210a285f778db"
+    "news-0bc210a285f778db",
+    "news-dcbbe9b136729d74",
+    "news-58c22691d982352a",
+    "news-14603378bbe8b930",
+    "news-f3de0bd28f576f36",
+    "news-11371e5d59e12ea3",
+    "news-a1ecfcfd90a65afa",
+    "news-ea4e485efc3a6bd3",
+    "news-988b8a90bbf5ad58",
+    "news-4cef9d1e718fc638",
+    "news-96356f02dd8261ad",
+    "who-e9af4715fd14b795"
   ],
   "recentItems": [
+    {
+      "id": "news-58c22691d982352a",
+      "title": "Ebola death toll reaches 6,678 in the Democratic Republic of the Congo - Gulf Daily News (Bahrain)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWJnVzVGVnJ1UDlOcWs5Ri1JNTRMbnNKWFNvVnZXdURLSlF6S0dGSGhILXpINVlBVFhxVzNvamFIMkViR3ZwLUh1enZvbHpYZ2oyNzljbHZkTDVyQUN5ZTBzb0NHcmg3TjdjdjRlMU5aUEJCb3oyYkF0TnpiUWhoNzZkN0trT2p0MDBIVGZ5NmJ1Z3hDNDMtWjBkV082Z0d6ODIwbHNpNmFYVnJWclFESE5n?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola death toll in the Democratic Republic of the Congo reached 6,678, Gulf Daily News (Bahrain) reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-a1ecfcfd90a65afa",
+      "title": "Ebola survey in DRC reveals what people know and who they trust with their lives - The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0NVRTVqMkN5dGJiaWpWLTU3UldVWlhuLVQ3MjFuT2hnNEZZS2xFTFlkR1NmVlA3U0Q5YmowNGlweUFCdEp0ajVfdndZOHpFR1Z4MTVrYVJqRWRvdlRTeVhLWklGdmwyOWN5czNBLTVEaHhsZ0ZrUHhnSm52VUNvd2ZGY3VDdXctLWhXWTRjSTQ4Z25xSFhlMnMyVzFxeW42QXZNbmFwUkZBa0RydTVvdVVqYkM4QQ?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A survey in DRC during the Ebola outbreak reveals what people know and who they trust with their lives. The Conversation reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-0b2bf1c7aa44a800",
       "title": "Perspective Sets Evidence Rules for Cross-Species Ebola Vaccination - Bioengineer.org",
@@ -1180,26 +1200,6 @@
       "date": "2026-12-11",
       "source": "Google News — Ebola death toll",
       "summary": "DR Congo's Ebola death toll keeps rising, while Uganda's response shows the effectiveness of preparedness. Development Diaries reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-58ecf01e1279a686",
-      "title": "DR Congo Ebola Outbreak Exceeds 13,000 Cases as Death Toll Rises - allAfrica.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjQkZkUGtPTHJZU050MUpSeFdvMTFBejFvM191WUJVQVVvTGVMbDJlUlZwV2RzemxhSmFDY0JnbXhqa2R1YnY0dzZlUVdQQzhKOVRHbWxZWUZBUU5pNWIyWmdFcnJRc1I3QXFn?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Ebola death toll",
-      "summary": "The DR Congo Ebola outbreak has exceeded 13,000 cases as the death toll rises, allAfrica.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-65318dc0b014b239",
-      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases - Courthouse News Service",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRWFFcHRmMjRVNFFCNG1yZVlsVmpEd1k3OFVEQ2docUVaYmhzdlhDUVV1Q01jZjZIMUFJakdOVXVybjdGVWxqSXB1Sy01aVlQMEZsSTRGM0dMUFJ6aUpvQUNUb3BIUW1qUUNQU2wtSFExcUgwa1VwSXZqRDVHWnBmZFQtQTNhM1RMZWc?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Ebola death toll",
-      "summary": "A confirmed Ebola outbreak in Congo has topped 13,000 cases. Courthouse News Service reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
