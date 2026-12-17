@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-17T07:30:06.475Z",
+  "lastChecked": "2026-12-17T19:30:05.873Z",
   "snapshots": [
     {
       "date": "2026-07-15",
@@ -252,6 +252,18 @@
       "sourceSha256": "df5c49a6fa06f64b6ed95fe44d38d51b3255d05d2f492a0c3ea3e571e451665b",
       "rawPath": "data/raw/report/eody-wnv-2026-12-10-dd8b44056280.txt",
       "rawSha256": "dd8b4405628053f3bb1a883fd8d8f138a044d211b11dfb243ab4776009fedd14"
+    },
+    {
+      "date": "2026-12-17",
+      "confirmed": 465,
+      "suspected": null,
+      "deaths": 61,
+      "recovered": null,
+      "source": "EODY weekly West Nile virus report",
+      "sourceUrl": "https://eody.gov.gr/images/%CE%95%CE%B2%CE%B4_%CE%B5%CE%BA%CE%B8_%CE%99%CE%94%CE%9D_17_12_2026.pdf",
+      "sourceSha256": "046f592a66610a8fa94b48b3ddcb0792e09888a78a488048992a878c2f3eb286",
+      "rawPath": "data/raw/report/eody-wnv-2026-12-17-102e2d21772f.txt",
+      "rawSha256": "102e2d21772f893eb23b71b924f21e37eec241e3a26c8401e070c79d78c46d20"
     }
   ]
 }
