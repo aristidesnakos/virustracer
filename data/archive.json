@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T08:39:48.883Z",
+  "lastRun": "2026-12-17T20:26:38.505Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3550,6 +3550,19 @@
       "outbreak": "west-nile-greece-2026",
       "resolvedUrl": null
     },
+    "https://eody.gov.gr/images/%CE%95%CE%B2%CE%B4_%CE%B5%CE%BA%CE%B8_%CE%99%CE%94%CE%9D_17_12_2026.pdf": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "EODY weekly West Nile virus report snapshot 2026-12-17: 465 confirmed, 61 deaths",
+      "publishedAt": "2026-12-17",
+      "source": "EODY weekly West Nile virus report",
+      "kind": "toll",
+      "outbreak": "west-nile-greece-2026",
+      "resolvedUrl": null
+    },
     "https://eody.gov.gr/images/%CE%95%CE%B2%CE%B4_%CE%B5%CE%BA%CE%B8_%CE%99%CE%94%CE%9D_19_08_2026.pdf": {
       "archivedUrl": "https://web.archive.org/web/20260916090443/https://eody.gov.gr/images/%CE%95%CE%B2%CE%B4_%CE%B5%CE%BA%CE%B8_%CE%99%CE%94%CE%9D_19_08_2026.pdf",
       "archivedAt": "2026-09-16T09:04:43Z",
@@ -5565,6 +5578,19 @@
       "outbreak": "candida-auris-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZExDXzR0aWI0aGZxRk5XVmNkbXRzVU1zRzc2T1RtQ0RwWm0xeVBrVEhkdzJQSW9pUlFmU2VScjlBRG5qLXVFVDNwakZybkIzMUl3VndjSl9INU0yRGFmT1RJQ1A1OEFUTkFJaVhxOVdCOFZteXJ2WkpWYTJTSHB0SjE0Tlc3amUyaGNJWU1QakF6UGxBYXU2OEhfdXJYc3pIV05sLUR0TTRpR2ZnekdEaEJWWGdtOW9HeEpFZ0VOR2F5UDBBQnRSaVdtU3pCU3I1YlJqeDlrWGltNDFndVRuczhyQ0w3U2g1?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania confirms 2 more measles deaths, nearly 2,000 cases in 2026 - Lebanon Daily News",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTUdrU1VRNExzb1FDLXIteUJoYXFmOGtEdHVxTFFWcGRwTEFERW9DcElpcDhwaFR5RzhEQ09Rb1FaZ3JyY0lxNmxDNnpGY1Nyb1dlMzlKWVRkeHZCdmdXS0ZqVFh0Mk9TT21oVVdxQnpOSXMtb0NYU0p5U001ZS1JcjE0Z2ZYQmpaLXpJdFFzRjVQdDBsSHhWdW5iRkhlNzRGNFhiOUpoX3RqWDRkeExRVnkzekhOekJGVHJNWjF4TmlKbEJfYUxtU252UDU3QnlKdDE1R1phdzBjdTZxdDVZcm1NZ2VJRnJ60gH8AUFVX3lxTFBIUFgwTlJSM2tpR2dKMkFnWl80NWQ1S1d0UDlGM0JqSTNPMExLNFd6d21pcmZyaDRfLTRQTHZsQzY1UkphRWJXQTR2a0tzNk9kbnU2V2NEQzNhVFNhM3F3TzR3MEVFSUFFRjhvTWJia2k4NjZjOFVHaktic0g1MlpMalo5R1g2b0xoSG1YWFJ2eHVMYXU3YlRPNTMtV3g0Z0RZTG5tYVdVMWRZVjg3a0N1ZzJ5SF9XMllDLVJISHZNYm5MbTMtZGlPWGVPbFBCaThjR2dIOFhDa2ljNFIzdGxNVm8wbExzcmRYZlBpRUFHYTJzaGVGRHdqbm5qZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -6470,6 +6496,19 @@
       "lastAttempt": null,
       "title": "Bangladesh records 7 more suspected measles deaths - bdnews24.com",
       "publishedAt": "2026-10-18",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vbnRKQldwQkpzQXM3bFNhci1GYVZjU04zVVJVU2ZzNFRlSG9fX2lYVUdTT0tIa0lqdnBEZE5GX2c5c2FGckN6MVBlaEw5QWc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "3 die with measles symptoms in Bangladesh while suspected cases rise by 845 - bdnews24.com",
+      "publishedAt": "2026-12-17",
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
@@ -11207,6 +11246,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGZybVZ1LWhnRElaem12b2k2MnM0UVNIWXdhZldTRElXdHZuX3pfNTBic0NjOTJiRmJBUmoxOWNpUmwxMkhqQko3TzB0RDJKelI4X05nM3FMYk91MzdPZXF0azc4S0VOVE1yamN2bldfcnBzaXdZZWkyNl9UaGRhaVV3?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Malnutrition major risk factor for severe measles in southern Bangladesh: study - New Age BD",
+      "publishedAt": "2026-12-13",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VOdU9pa2d1TExRejJnV0NVMExhMVR0ZkliNW1fakgxdnZZbGFpM3Q3eTNsOGFFdHZwTUV4OXpqdWtGdmZCcTIzMFJOVjllVG1vMk1MVFhJTlNqdFVoRWlYbGlVTzdnZ2NmOTdZTHJCdjVnN0p0MUJxYVBLcllUMzhR?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -11593,6 +11645,19 @@
       "title": "The CDC takes an overdue step forward on measles-related deaths - The Hill",
       "publishedAt": "2026-12-15",
       "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3k5RkRqNG9WSHFHSGNBdmJjc2RpM0IyOVhIZUJodFhkMnlKV19SSWVvRmRvbDZGcE1CUE1Na0QtY3RGYTBweWFoaGRxNHJSQWZkNjR0eEtVU2t0UGd6dHJXUVpONi1fcWpTcjhFa0JzZzdxakFWVUNvOXRYWmpieGtOMA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania Measles Deaths Climb to 11 as Two More Unvaccinated Residents Die in Worst US Outbreak in Decades - International Business Times Australia",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -12323,6 +12388,19 @@
       "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTWdfT1BGVER5d1pDeXgySmNsc2U3Y3NoUHFlcFhZemIzR3pOYnBlNGRwNEhDQS1VQnI3LVNPRWFyM0FtZjBpaXBqUnpEbC1vcHdYa0MzMzdZM0xIbThfclh6bEo4WGNzeDNoUWJocFBlWEx4d3doUGVLV0FacmtwSzBLejFDTG_SAYcBQVVfeXFMTUVvdEs4MGZSTjFTU2Myd014VlMzODU0c2FLSHZDZVhLU0JMcHo5UjJmTnlYbFk0UkVKZUd3ckZGSGxxa01tRk8tQmhxeTRnWURobkp0amg1YkUzV095N01iRzY3aGVGODdaSXh0M01QT0gzN19mWHVPNkpHVkotMUhyVURYQ3Mw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola death toll climbs to 6,678 in DR of Congo - Qazinform",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmlEWTRDd3ZLc21fM0NzQXRzV3VZaklVZ2NsYnk2Qk1ad29qLTNKWnE5TzlvNGxZVktfUThKOU9RZ2xYdWNWUGVlbTFLSEtJRVdlVlRyaU41YXBjbUVPdmMyYnphUVc1Q2w3c1FPMEw1NS00TXRHcEw1Mndqdmp0WWptN282S3M?oc=5": {
@@ -13649,6 +13727,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXQ4RkFlb3VJRFQ0Y3Q2cVBzelJpbmZXUWxvNHRpVlo2SzlPWVRYUVU2aktpNnV6WmRVR3EzZndWeGxIaFdYWHpwRjdIbWdXaFIyMmNEOUg1TFNqTTBVS0tHczVTQ0ZtZTZKVkkyckQyUXYtLVN2eG1uemN6am83RHFrNlY4T1dmU1ExSHdB0gGTAUFVX3lxTE5GT3ItMjJ5VnFrLVRrSGx4cVdQNWtpWTZSV0ZZRldmUUQ5WDJVTHY1Q3FHblNZVlFnR1FYV3J5VG5DQkNjLXF1VG9rQi1VZW1uWDU1UDE5dlhGOEo5bVg0d2h6REMtQl9wMXBuLUhseTFSNkM1S0Y5LUFkODVhWjJpVjR0TGZJWlFiTkUxZXdwZ0RoUQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania reports two more measles-related deaths - upi",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUdVNFpSS0J0aTdHRnhrdWVRdEo3N3RQcGdZVng5XzlUSGJ1cTN3QW1HZmVHLUhhMkR1ZXdxUDVGVl9KVnhZeW9MbG4yejdwWUZsUHdnT3NYYXRhVGNiOEZsZGpTMndLR2JwOF9jU2xSWHpLWVJCZlY0c1RmSzNHUmlyS29Hbnl2azZnTU9R?oc=5": {
@@ -15302,6 +15393,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZE5nVHBaNHUwQ2RXQlI4X3B5NllucnFBMlZfS2d5SDY4c2haVXRFYTBuMlBrRXdKRXNvSkZycUNJRHhlTDBWNU5mOWstNWRQRnZrWFpCWFA3NlNwZjljNXVlNjZCUlVDQks3T0NUUUlzbjVzUkE2bi1rWW1xSWd3QlNmTVFTR3BRV1BWOWw4ZlZrakxG?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania records two more measles deaths as outbreak worsens - inkl",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXlOUEFFNjZ3czRnTUNTNXpqVzFjUmx5N2xoSTNrV3FvYmlZMWJBdjRxV3JKQUZGbjZSMUJaVF9LdnBXOS00RmxwTDJ1VE5OUmp0aWRXNTZOTUNndHRJQWo0RnRobmU4MDQtdmprRDJJRmJuV0lXUFZxNHNNNWcyUENWSzRYck1ZaTJmSWU0U1NCQ3JC?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15744,6 +15848,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekV0QzlOX0NkUkhOSTRvZFdfdG9Qc3BUZkNkcmdycW5PVk9vWk1sb1hFT0RmWElwaVFzYVdpeUc4VDhzaUVXUTRXd2pNeDBmZk9YaWdEZkhKQ2VBTUZDRHdUWnRTM0pISDVsZlZuNU1LMXRGdW1xWFlVT0RqWVFwUW8zRmlsQVY0SE5MNWJsOHV3S05nWGc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania reports two more measles-associated deaths as outbreak reaches 1,961 cases and 432 hospitalizations - Medical Daily",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMFZ0NVJiV0pWUzY5ZnhybU1YVU9KSVZQajJadlpsTDdEaDFkUUNseGljM1hSMzNIcW4ya3VjT0R6b2lyRVhpcXpMb0dubk52THdNNV9IODN4ZTlnV0RGSVBQZ3dnSUNlc1FKVjFzWWR1eVB0a1dwVWpYSzRyYXdXWjBXZUVycExSUXNEOTBHMlVfb2Uyanc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15846,6 +15963,19 @@
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGJVWUhNdXhURW0zaWpwdzZHZk5SaWsyLW1tOW5nODJvVDFKUy1wVUxrT05CV2FtWnZyZ19WLWFCNDM3V2xBSVA5VnNRX0s5OFhDZjV6VUY5aXk0QURIS0RfSzJaRGh6YmdwX3E1am5HSHBKZGlLcUpOQU5HOUZaZHRXdHp3S1BVazBZdTMxeWFSZWdhUFdF?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "A Proposed Framework Maps Bottlenecks in Congo’s Bundibugyo Response - Bioengineer.org",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1MxaEs3VTBaZV8xOHl5dERTMFBlWmpXVy00WXNIa3hqeXVDWVFmMS12WGhJR1NmcXJuNEs2bk5ELTVxUDJ5OExMWXM2NkVqR2UxQTJKV196X0FqQ1dscTRrQTk3TmVlTU5udWZkUHZwc1pfV255YTlqdkRFQTgySmhmZGd0amgyZjBOQ1Jid0s3T1kxVTk0?oc=5": {
@@ -18500,6 +18630,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFBPWWloUFpPUU9LOVlNR0ljbVdGVVZjSTlvSEJQWDljMG5oekIwNUhrMzBzRUg2NEtTWWJQU1V1MFJ1Q1F3NDNJamhsYWhMNTVfY2NXTUU2Ui1RM0tiS2tCMko0WmM4dGRLNmhsMEZaaVVpRThiS29SUlRiYmNHMWVUVHhORHUwbllRYjVNSGZsWVp0N2RLbVVBWWdHa0NTZUE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Health workers of all kinds step up amid Bundibugyo disease outbreak in DRC - Gavi, the Vaccine Alliance",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzEtNHFFTHVBSnNhY3Q2V3UwYmYxSFAwTHNNT3VFU0JNRDUzUTZPMklVTnFhODdKQmhEYnFGdnMyT2xBVUNmV2dWOUlibV9WSWxvTG9vdHJxSmZ0ZXZrTkdkSXlZYzFDQlpWMk84Rmh5al9SWnd3MHhCdEcwbzlhWW5qQVVpVFNfOVBxWXh1UFVqTEJDMnNRUjU5c2Fvc2Z1cHc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -18810,6 +18953,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRndYdl9adTFsdzVWdHFmb3ZzdkhfRmhyNlA1blVwemQ1NXgzRW5xRkZwYzU4NGVhZkhHdlZqMkF0RUgtcXJoTnlyMkV2eV9GdjBKY3VrTnZKUVctcmdZMkd6QUM2TWtxOF9JUTBBZ0w0c1ZJbEpxX1l5V0VGaGVsbjV3cXB3b0NmZTZKWGJPekhOVDFYaEdQS1ItN1Zmb2NRVkg4?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US measles death toll rises to 20 after two more fatalities in Pennsylvania - inkl",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEZZR3ZSYmNQY1o5bU1HRFBhX093dEdtWVBZTkN5T1p6SmpvaHd0YVBwT2VDdHVidm5qSzd5dUxvdnBnYmZWWWhuSnBkQ2NBazkyNzNCV0FPcEpNSlFsNkNMZ1VLbngzSzE3bFFFM0E0dWt2R3Q4dGg3bVVpM1NNTXY1dGgtSFA4eE5Fb1kzRmRoOWs4LVdkLURhMWhQUDEyeGs0?oc=5": {
@@ -20396,6 +20552,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMlp2QmgzNXU3S3BjeWdCM09fRnVfcW5BM2QybzFqdWgwN2RkM0dBa0t2Z2RJMExZcGdPeFVYRjBfNjNnSm83eGc0aHpseE0xbVdYS3kwdExKOVFodWQzZ1NHaTNZUS1ZUFEyVVZoa2FHT0FNMnkwOWttUXgwLWZ0VWtzU2ctNnFqdWZxb2k0TzByUXFXRmlweGh0N3dKd2RNeE1yWVZ4MS04TVAtSUtURnhxT3VKbEVpSGk4Q3Frcm9xTVM4UWNiYzVBT1JfVDRWNjN0MDhrVk45QXpaVkcxYkRfZXlibXBEejNseEdCTVI4NWRmMnRsZDZJSjd0MFlrRk5Ed3hQbHVFU3JwZGtWeDNYRVJMVDVVWkM5QzJqTGxRNkdrX2Zr?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania Department of Health Confirms Two Additional Measles-Associated Deaths, Provides Statewide Update on Measles Outbreak as Cases Reach 1,961 in 46 Counties - Beaver County Radio",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMipwNBVV95cUxNVFpBYkkxaFgtaG1lckN0Ym9iVktaa2czRWYyR2F4UTFHUURKcXRqM3RLN1ZucWlkMGt4amZMV29kRl90VGwzNDZOa1JYWVczNjJOdmdBVFRJR3lNUlUxOHVScFh2eEI1Qi1ONXlEakl3MTE2WGkxYjhodndONjFyOGpUd2tlWDZxaGFLSDJ5ZFRKVnVIQnRUMFFtTTdCWmstUi13SE5QUDJBUDJzZGpSR24tdFpPOFBGbUhYclhjYWlibGVtV1JJMmk5WG1qQ2pZT3RjT2drUDFtU3hIMEhTc2s1X2ZFZ2hjVEVsc3ZzUFJSU09SbFlHNGlCN3RjUnhKR3dEVC1YbEVIYU5EUWNLblEwdTRVSmhYNEFud0VmMmpvTDFobEh4YS1Gd0d1YS1Ia08zcUtlYlo5d2NFc2t3OE1MRDNVYmRRTDBtRm1EX0YzLU1kQnh3SnktMXBfdmpkZ2pSbWJ4YjFPb2dTdXlUR2pxZGowbERmeEt3Zi1ydUtWUFVBQWRzcHJVd00xLVRPZElkeFVjZEFQYkViNkt4U2hubEozelk?oc=5": {
@@ -25897,6 +26066,32 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzZfYXh5cHBqbm90NE5kSU5hVkJONmNLTmxiRDI0T3RaR3R3YWRhZXhINnZVbG9oSFlwbERIa0t4Q2ZzSjFkdFNQNkNoS1RDd0lIYlNTaEV5ZGxwOVFkSEtJQndIbGdxQTRZQmg0ZEZ2OE9DUHcyYnpHR3RvRGo0djFQUzZaWVRaLUFzSUhnQzc3OWEydXQ5VWVraU9iSUQwb1dXQzZFUGpjZ3RMRWV1U1NwbHc0OG9ZbmppMHMwbTlKQ1BvRGc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 15 Dec 2026 - ReliefWeb",
+      "publishedAt": "2026-12-15",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDlOMXh1a1M0cmhBTDlPUGNBb3p3RDhMU2gweGJ5eElSWlprdXgwY2xKanFWdlJaV19KcjU0WTNYUjJrU2tRaHR3cG9Pbmd1OUI4emQzVXN5WTZaWkVPRU1IeTlwN21fam1MVjRwdHp4MmVoRHJyNDU1bXVvU3NraHhDV2hhSmEzT24wekFVN2daLUpwS2xIRzFBUTI0REtzdDdoN3ZuNGE1LS1MakNJLUNPSlB1MlFZMFpGcVdWRHdmelRmc1E?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 14 Dec 2026 - ReliefWeb",
+      "publishedAt": "2026-12-14",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdWVmc0x4YjF5MGYyTl9kNHQ2VjhlTDZDSHlpQU9odGwzVnVUUDRYbkotOTdNSWJ2MzBWYTN4Qlk0aDhGaGhuX0NMNzNCZU5tMmNzYl92NnpIZ0o4NU5nYTMzd1h1VlNFdlZIZmZ6T1FQbzRyZXN2cTJMZk1hUXgyZkRLaFdjanBVRmdHOFFEdmNCTy1SbVRDMFBnR0wwRlZ2ZURmZm4tdnpFTXpPX20yUlJPb1VCZGpGYWFibTRDLThrSDZfUEE?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -25960,6 +26155,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHRFVHJJS2xxdFhNbjZNR3d3MUpsVnlKajZGeU45R2FOS3QtM0g0TUZsVW02TFdGWVJTN1pqNUZlblNiNi1XZjk1WjBFOVJqdWtJNGJnUTB0djl2SG41VXpEbFlGMS1iSzJEaTVPWEo5b1o1aDhRMHpHSGpkU0ZwVmtSTGFVNTZQR3pQZDM1Um1ESEFtMHE3M0ViVWVyUG1XeEFDWkVqaTloT1dFVVdjTGhHMlV3R1k3anJobVBjS3J0WGZfYUE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 12 Dec 2026 - ReliefWeb",
+      "publishedAt": "2026-12-12",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSldyMktXNDZENldzTzdoSmM4aUZkczM0ZkEzTG9VT3BXRzQ4YUt0WFV5MGxXNHFSdzV4Zm11UWN4MmxUUUQ2SER2OE0xVHVYRWoxZjJ5RmhDcXJtb3g4ZzlTODFCelByWkdiWGZ4aVRXT2daVmVFSlpiaW1lT0xob1JPazBCSnZDd21VM0VkU3B1TVlNaXFOOWFrOHVmMFZkaWNib2NVZjFsZk1PV0JIY2U4VFNDcjVrNThwdThVSlh4SHlvN3c?oc=5": {
@@ -26038,6 +26246,19 @@
       "source": "Google News — West Nile virus Greece",
       "kind": "news",
       "outbreak": "west-nile-greece-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDQwSnJnZmF2NXlNUTA2ckFyRXNUc3d1YWNVdFRNeG5sVHBac0R4V3h0U0lzeExLMlc0N1lObG0yTk9SRzRlOUVjaUQtMkE1RVNZWVA5SHZuck5yeE8tQXBJX29Xd1N6bXI1TG1NSmd0NDBteFlpalpvSUtsWW9iLXBVYmY0YXJkSWhGVm5mQjljUmtNek1WRDdLUlE1UzF6QjNuYlREc2JFd1BxM0hBXzc2c2NEZlp2clRSZ2dNcmRoMmVNR0hn?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Wisconsin Has the Most Measles Cases in the U.S., with 99 Percent Among Unvaccinated People - Discover Magazine",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcC03d0JyLVY3TVBNQnRFR3dyZXhWOHN6NEFwNW14WnNIMmQ2MlF5QjB3QWVxNWh4bFBGTnlHOEI4YlNadHJmUE9CMm9rSkRPUUpSYTJHdUlYWTNUeGdEeU5FeVUwamlEeGhwVXpGOTB4dHlYZzF2a1Jrelo0SjA0QUJRMVJ6SkRzYk1CSHJEOG9MQThEWk15Q1JqYU8zTmwwamFRZUlIVU83WW5YbTgyaFVIbVVObmotYjltQU5YVzZqTDZRVDJr?oc=5": {
