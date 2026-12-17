@@ -1,23 +1,6 @@
 {
-  "lastFetched": "2026-12-17T08:39:41.661Z",
+  "lastFetched": "2026-12-17T20:26:32.101Z",
   "processedIds": [
-    "news-432cd5033b4eb20f",
-    "news-4c9a9a6f3892d2f1",
-    "news-c8a8a04231065bdf",
-    "news-b72fb4abb21bd096",
-    "news-1a69ffac2450fe38",
-    "news-f4fccb1656e949e3",
-    "news-06b71e1d59b8e928",
-    "news-b4a66b43733e78d0",
-    "news-a4f0ea0fdc92d52e",
-    "news-5c069d098c56f4dc",
-    "news-301b37c6d7a987f7",
-    "news-baca26d1b9b72035",
-    "news-52598b229f953a0a",
-    "news-d0d5cd508794f797",
-    "news-e9804fe62ab64b17",
-    "news-f8fdc729d253a172",
-    "news-2785e42d9c3fb237",
     "news-4777fab10a582d59",
     "news-125d5085d9cf6cf5",
     "news-da75dfb6525e6b56",
@@ -1000,9 +983,76 @@
     "news-6b2eca24c17e32e1",
     "news-24f87e64a5847752",
     "news-d7e7a7dd62b16494",
-    "news-b3d884361b303d66"
+    "news-b3d884361b303d66",
+    "news-034bf24542288f1e",
+    "news-3a27e657aa2ececb",
+    "news-7e98a28dd73287e7",
+    "news-ec5dfd3a1cfec224",
+    "news-fc9b8c882a29165a",
+    "news-6f04b3a364f94630",
+    "news-cdc089b48f42d4b0",
+    "news-6f3634eb309d3fce",
+    "news-c72e529ba14684a8",
+    "news-22c2d97ab6a85094",
+    "news-0255578a4c678751",
+    "news-0bc423c2aefa7882",
+    "news-1a20e9424a91604f",
+    "news-1193657dce5939a7",
+    "news-a4d3c2cd56943b3c",
+    "news-4c3f2b5d16c14fc3",
+    "news-60d7abaf7555335f"
   ],
   "recentItems": [
+    {
+      "id": "news-0255578a4c678751",
+      "title": "Pennsylvania Measles Deaths Climb to 11 as Two More Unvaccinated Residents Die in Worst US Outbreak in Decades - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3k5RkRqNG9WSHFHSGNBdmJjc2RpM0IyOVhIZUJodFhkMnlKV19SSWVvRmRvbDZGcE1CUE1Na0QtY3RGYTBweWFoaGRxNHJSQWZkNjR0eEtVU2t0UGd6dHJXUVpONi1fcWpTcjhFa0JzZzdxakFWVUNvOXRYWmpieGtOMA?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Two more unvaccinated residents died, raising Pennsylvania's measles deaths to 11 in the worst US outbreak in decades. International Business Times Australia reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-0bc423c2aefa7882",
+      "title": "Pennsylvania reports two more measles-related deaths - upi",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXQ4RkFlb3VJRFQ0Y3Q2cVBzelJpbmZXUWxvNHRpVlo2SzlPWVRYUVU2aktpNnV6WmRVR3EzZndWeGxIaFdYWHpwRjdIbWdXaFIyMmNEOUg1TFNqTTBVS0tHczVTQ0ZtZTZKVkkyckQyUXYtLVN2eG1uemN6am83RHFrNlY4T1dmU1ExSHdB0gGTAUFVX3lxTE5GT3ItMjJ5VnFrLVRrSGx4cVdQNWtpWTZSV0ZZRldmUUQ5WDJVTHY1Q3FHblNZVlFnR1FYV3J5VG5DQkNjLXF1VG9rQi1VZW1uWDU1UDE5dlhGOEo5bVg0d2h6REMtQl9wMXBuLUhseTFSNkM1S0Y5LUFkODVhWjJpVjR0TGZJWlFiTkUxZXdwZ0RoUQ?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania reports two more measles-related deaths, upi reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1193657dce5939a7",
+      "title": "US measles death toll rises to 20 after two more fatalities in Pennsylvania - inkl",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRndYdl9adTFsdzVWdHFmb3ZzdkhfRmhyNlA1blVwemQ1NXgzRW5xRkZwYzU4NGVhZkhHdlZqMkF0RUgtcXJoTnlyMkV2eV9GdjBKY3VrTnZKUVctcmdZMkd6QUM2TWtxOF9JUTBBZ0w0c1ZJbEpxX1l5V0VGaGVsbjV3cXB3b0NmZTZKWGJPekhOVDFYaEdQS1ItN1Zmb2NRVkg4?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "The US measles death toll rose to 20 after two more fatalities in Pennsylvania, inkl reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1a20e9424a91604f",
+      "title": "Pennsylvania records two more measles deaths as outbreak worsens - inkl",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZE5nVHBaNHUwQ2RXQlI4X3B5NllucnFBMlZfS2d5SDY4c2haVXRFYTBuMlBrRXdKRXNvSkZycUNJRHhlTDBWNU5mOWstNWRQRnZrWFpCWFA3NlNwZjljNXVlNjZCUlVDQks3T0NUUUlzbjVzUkE2bi1rWW1xSWd3QlNmTVFTR3BRV1BWOWw4ZlZrakxG?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania recorded two more measles deaths as the outbreak worsened, inkl reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-22c2d97ab6a85094",
+      "title": "Pennsylvania Department of Health Confirms Two Additional Measles-Associated Deaths, Provides Statewide Update on Measles Outbreak as Cases Reach 1,961 in 46 Counties - Beaver County Radio",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMlp2QmgzNXU3S3BjeWdCM09fRnVfcW5BM2QybzFqdWgwN2RkM0dBa0t2Z2RJMExZcGdPeFVYRjBfNjNnSm83eGc0aHpseE0xbVdYS3kwdExKOVFodWQzZ1NHaTNZUS1ZUFEyVVZoa2FHT0FNMnkwOWttUXgwLWZ0VWtzU2ctNnFqdWZxb2k0TzByUXFXRmlweGh0N3dKd2RNeE1yWVZ4MS04TVAtSUtURnhxT3VKbEVpSGk4Q3Frcm9xTVM4UWNiYzVBT1JfVDRWNjN0MDhrVk45QXpaVkcxYkRfZXlibXBEejNseEdCTVI4NWRmMnRsZDZJSjd0MFlrRk5Ed3hQbHVFU3JwZGtWeDNYRVJMVDVVWkM5QzJqTGxRNkdrX2Zr?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "The Pennsylvania Department of Health confirmed two more measles deaths and gave a statewide outbreak update as cases hit 1,961 in 46 counties. Beaver County Radio reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-24f87e64a5847752",
       "title": "Pennsylvania measles deaths reach 11 as US toll rises to 19 - Sharjah24",
@@ -1020,6 +1070,16 @@
       "date": "2026-12-17",
       "source": "Google News — US measles cases",
       "summary": "Two more measles deaths were reported in Pennsylvania, with US cases nearing 8,000 and 20 total deaths. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-6f3634eb309d3fce",
+      "title": "Pennsylvania confirms 2 more measles deaths, nearly 2,000 cases in 2026 - Lebanon Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZExDXzR0aWI0aGZxRk5XVmNkbXRzVU1zRzc2T1RtQ0RwWm0xeVBrVEhkdzJQSW9pUlFmU2VScjlBRG5qLXVFVDNwakZybkIzMUl3VndjSl9INU0yRGFmT1RJQ1A1OEFUTkFJaVhxOVdCOFZteXJ2WkpWYTJTSHB0SjE0Tlc3amUyaGNJWU1QakF6UGxBYXU2OEhfdXJYc3pIV05sLUR0TTRpR2ZnekdEaEJWWGdtOW9HeEpFZ0VOR2F5UDBBQnRSaVdtU3pCU3I1YlJqeDlrWGltNDFndVRuczhyQ0w3U2g1?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania confirmed two more measles deaths and nearly 2,000 cases in 2026, Lebanon Daily News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1060,6 +1120,26 @@
       "date": "2026-12-17",
       "source": "Google News — US measles cases",
       "summary": "Pennsylvania confirmed two more measles-associated deaths, raising the toll to 11, USA Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c72e529ba14684a8",
+      "title": "Pennsylvania reports two more measles-associated deaths as outbreak reaches 1,961 cases and 432 hospitalizations - Medical Daily",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekV0QzlOX0NkUkhOSTRvZFdfdG9Qc3BUZkNkcmdycW5PVk9vWk1sb1hFT0RmWElwaVFzYVdpeUc4VDhzaUVXUTRXd2pNeDBmZk9YaWdEZkhKQ2VBTUZDRHdUWnRTM0pISDVsZlZuNU1LMXRGdW1xWFlVT0RqWVFwUW8zRmlsQVY0SE5MNWJsOHV3S05nWGc?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania reported two more measles-associated deaths as the outbreak reached 1,961 cases and 432 hospitalizations, Medical Daily reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-ec5dfd3a1cfec224",
+      "title": "Wisconsin Has the Most Measles Cases in the U.S., with 99 Percent Among Unvaccinated People - Discover Magazine",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDQwSnJnZmF2NXlNUTA2ckFyRXNUc3d1YWNVdFRNeG5sVHBac0R4V3h0U0lzeExLMlc0N1lObG0yTk9SRzRlOUVjaUQtMkE1RVNZWVA5SHZuck5yeE8tQXBJX29Xd1N6bXI1TG1NSmd0NDBteFlpalpvSUtsWW9iLXBVYmY0YXJkSWhGVm5mQjljUmtNek1WRDdLUlE1UzF6QjNuYlREc2JFd1BxM0hBXzc2c2NEZlp2clRSZ2dNcmRoMmVNR0hn?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — US measles cases",
+      "summary": "Wisconsin leads the U.S. in measles cases, with 99 percent occurring among unvaccinated people, Discover Magazine reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1120,86 +1200,6 @@
       "date": "2026-12-16",
       "source": "Google News — US measles cases",
       "summary": "Pennsylvania reported two new measles deaths, bringing the national total to twenty. Breaking News, Latest News and Videos reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5391ecb8a464faa6",
-      "title": "Delayed diagnosis and undervaccination can fuel U.S. outbreaks after measles arrives from abroad - Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTk5CWS1tUHJvYWxjbXBLcXhqbnJGYTVaMENvb1dWcHNGOGlMSmgzMXVGTXBjWVdBVW9kUnRhc084QVhJc0MyaHFkME9DTWZUdU44SWYtdWl6UVg5N2pLNlJ1bXZtOXc0YmQ0UG9jbDNqSnRjMy1IVm9rMEpUTHhwa1ZqbFhKU0lUY0hwdDZiaWRzMV96QmppUw?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Delayed diagnosis and undervaccination can fuel U.S. outbreaks after measles arrives from abroad, Medical Xpress reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5a74407023ee49a7",
-      "title": "Measles is spreading in Ohio. Vaccination is the best defense - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHh0d2tFZ2ZuT0ZyN2tPdTE3enVQUXhUMXJ2VkJuLXk4N011OC1fSXZteHc3MUhOYmdPR3l5WmR2b2JSMjFXX05LSk5ScHo1bXFyOTF5SGw2WncwcjdXNjlaeWdld05qYUhKODhodk54bjhiM1lZRjNYaFU1NlZFTGswamRXTXpEQW04TGJSQ2g3MmZ4UTZYcWVmZm1mb01YaF82ZTZrODJHeF9rVWxTYkZySlF4ZXJLTGxOdw?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Measles is spreading in Ohio, and vaccination is the best defense. The Columbus Dispatch reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5f068d9424b9d773",
-      "title": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSk9mYldVWHBteVZoQWlrQlJfcHo1eVBzejR2QXBwOU9ETnhnbWxURU9iUFFBMWM3VXh0NktnMG9CelcycHppcVZEcDAzN1J3eTRPb0FWSllPN3N4eU0ta2xQUzhOaG12WjZfYkNkMVZJRmZqRHNtb1pVMi00bTRaVFItVEZrMy1UODdsaWxxUVg5SDdFVkNVTTdic2pocm9CZVpGbnJ0TXRYSnJEVDY1cXVCekhMaG1Cdy1fWVcwdmNndzdNeXZUOE80azc0Mm84Zk9WRw?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Measles-related deaths in Pennsylvania have risen to 11 as the outbreak continues to spread, Reuters reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6056c65982ae38fa",
-      "title": "Pennsylvania measles-related deaths reach 11 people as state nears 2,000 cases - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQakZleGhtRGJJNWJYTTlxRTdtVVR5Zno5LWxKWWlnX0M3ZldfMWdPME1BbnZUY2FLRkx5NVB3VzhQcUZRMkhJUFZFMWhPb0RnU1QzcHJyU0RtUzBOaVlOUUVEM1ZKSVd0RWhYdjdwSkVJekQzLWQtYXF3WDhzVVN0d3RDZjhCU0lzRk9sbXdqbUVXdEFq?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles-related deaths have reached 11 people as the state approaches 2,000 cases, CBS News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-675ed4f9c79024c3",
-      "title": "Pennsylvania reports two more measles-related deaths amid US outbreak - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa0hULVgyRlNheWxUUnRuRUZZX2hFYnFyWVRSRUgza0N3T21yQnBWU2dsWmhrYm1VMkJqelJyOEZuczluZFg1dkZuNnQxZGMxX1pKVVZscmNEd0xTT1RNNmxCSmJtTnBBWUlOdGJKR2xPMEk5TWJnZ2NmcTE1dXhxOF9NaDJoTTRuaEdOaXRERTh0YmdKdHpvZzhEa2FNZVhlM3Y4X2RVVUd6cXBTWnA3Q0NJU0hmR2NwczV3RGpuTzdBMTRra29XU1N6U0xLN3NRVWRPRlFn?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania reported two more measles-related deaths amid the U.S. outbreak. TradingView reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7ca193e4eda0acfc",
-      "title": "CDC circulates draft plan to halt measles outbreaks and regain elimination status - STAT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1o2ck9obXJiLXFjWXdjbml1NTUwU1M3bFlkeVcyRlNoV05xUFdqVWR4d21mR2pfS1ZBcU1mYmt2QVp2dkdac0hXLXNpQmZsY1UzVE43cVJndW1BZGg3c3lISWl5ZHpUS1JXb3BOdlhiY0ZOUDRfYmdNZE9NNlQ0M21odVhQUkFKdlRSWGVlZ1pSYnEy?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC is circulating a draft plan to halt measles outbreaks and regain elimination status, STAT reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-803222b87fdcf573",
-      "title": "Pa. measles death total jumps to 11, making this the deadliest U.S. outbreak in more than 50 years - Pittsburgh Post-Gazette",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY09oTURTNFNWZjNKTFY2SllBdjJya0lpWlZXRXN2UlBLb05FdHhZcUZ3NFBQM1QtUmJFd3BWU2hWeFQzTExBYnAzcGFzbWdneUxUOFJLVXpROHluV1BSYVFfSlBRRWZvRDdmdk4xZVFGTEZZVmMtTGlYU0hEZGl4RFFmZE45QkQtNENFVUwtdnk0bmUtSEpZUFRxYkhfQ21HaGc?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "The Pennsylvania measles death toll rose to 11, making it the deadliest U.S. outbreak in over 50 years.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8691fd234925002a",
-      "title": "CDC developing plan to contain nationwide measles outbreak (MRK) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHlaWl9xd2VlTFV0Y1ZrSlp0c3pfYVozcEE1VjhXVGsxZF90RnpIWW44V1dUS1lTVHBvVW1JSkQzdzZ4OFd4eE12NXNoTjZGLTVGQmtsbDdIX2JUR1A3eEVjSjhFVjdZck1nLXhWd2dSYTJXQV9YaXZrNXlqd3NEWDBES3pidURFdkNlN1NmZDROOEQ0SFdnUg?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC is developing a plan to contain a nationwide measles outbreak. Seeking Alpha reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

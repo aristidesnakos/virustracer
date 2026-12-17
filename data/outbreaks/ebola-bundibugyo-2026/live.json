@@ -1,18 +1,6 @@
 {
-  "lastFetched": "2026-12-17T08:39:36.070Z",
+  "lastFetched": "2026-12-17T20:26:26.100Z",
   "processedIds": [
-    "who-598970860b8a9e67",
-    "who-3c063c9ffa99d32f",
-    "news-aa45fe564a8d3801",
-    "news-d6f1b904a52275c3",
-    "news-6cf0085332793563",
-    "news-5eb4864ed08ef708",
-    "news-598970860b8a9e67",
-    "news-b468bf43c89fe2c9",
-    "news-f1040d62f4ee0b4c",
-    "news-74b958c0e7060e0c",
-    "news-787423477e0de988",
-    "news-b49b3b24b9af2324",
     "who-915f74ecb1a47b9b",
     "who-9486633556112778",
     "news-c57a0da0626ca1db",
@@ -1000,7 +988,19 @@
     "news-988b8a90bbf5ad58",
     "news-4cef9d1e718fc638",
     "news-96356f02dd8261ad",
-    "who-e9af4715fd14b795"
+    "who-e9af4715fd14b795",
+    "news-9d9f12596f08ba12",
+    "news-ba6094e9c51374d1",
+    "news-e8f28a4d982bbaf7",
+    "news-9b087da5f0ce7d2d",
+    "news-eef266ce9d4f2a25",
+    "news-ed9f7f3253944607",
+    "news-885773207171d65f",
+    "news-4c4720ad0f298766",
+    "news-dac7aa257752623f",
+    "news-47ac6222e166b885",
+    "news-0e95317d5bce3844",
+    "news-b201251f2bbb2d6f"
   ],
   "recentItems": [
     {
@@ -1014,12 +1014,42 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-9b087da5f0ce7d2d",
+      "title": "A Proposed Framework Maps Bottlenecks in Congo’s Bundibugyo Response - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGJVWUhNdXhURW0zaWpwdzZHZk5SaWsyLW1tOW5nODJvVDFKUy1wVUxrT05CV2FtWnZyZ19WLWFCNDM3V2xBSVA5VnNRX0s5OFhDZjV6VUY5aXk0QURIS0RfSzJaRGh6YmdwX3E1am5HSHBKZGlLcUpOQU5HOUZaZHRXdHp3S1BVazBZdTMxeWFSZWdhUFdF?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A proposed framework maps bottlenecks in the response to Congo's Bundibugyo outbreak. Bioengineer.org reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9d9f12596f08ba12",
+      "title": "Ebola death toll climbs to 6,678 in DR of Congo - Qazinform",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTWdfT1BGVER5d1pDeXgySmNsc2U3Y3NoUHFlcFhZemIzR3pOYnBlNGRwNEhDQS1VQnI3LVNPRWFyM0FtZjBpaXBqUnpEbC1vcHdYa0MzMzdZM0xIbThfclh6bEo4WGNzeDNoUWJocFBlWEx4d3doUGVLV0FacmtwSzBLejFDTG_SAYcBQVVfeXFMTUVvdEs4MGZSTjFTU2Myd014VlMzODU0c2FLSHZDZVhLU0JMcHo5UjJmTnlYbFk0UkVKZUd3ckZGSGxxa01tRk8tQmhxeTRnWURobkp0amg1YkUzV095N01iRzY3aGVGODdaSXh0M01QT0gzN19mWHVPNkpHVkotMUhyVURYQ3Mw?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola death toll climbs to 6,678 in DR of Congo, Qazinform reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-a1ecfcfd90a65afa",
       "title": "Ebola survey in DRC reveals what people know and who they trust with their lives - The Conversation",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0NVRTVqMkN5dGJiaWpWLTU3UldVWlhuLVQ3MjFuT2hnNEZZS2xFTFlkR1NmVlA3U0Q5YmowNGlweUFCdEp0ajVfdndZOHpFR1Z4MTVrYVJqRWRvdlRTeVhLWklGdmwyOWN5czNBLTVEaHhsZ0ZrUHhnSm52VUNvd2ZGY3VDdXctLWhXWTRjSTQ4Z25xSFhlMnMyVzFxeW42QXZNbmFwUkZBa0RydTVvdVVqYkM4QQ?oc=5",
       "date": "2026-12-17",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "A survey in DRC during the Ebola outbreak reveals what people know and who they trust with their lives. The Conversation reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e8f28a4d982bbaf7",
+      "title": "Health workers of all kinds step up amid Bundibugyo disease outbreak in DRC - Gavi, the Vaccine Alliance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFBPWWloUFpPUU9LOVlNR0ljbVdGVVZjSTlvSEJQWDljMG5oekIwNUhrMzBzRUg2NEtTWWJQU1V1MFJ1Q1F3NDNJamhsYWhMNTVfY2NXTUU2Ui1RM0tiS2tCMko0WmM4dGRLNmhsMEZaaVVpRThiS29SUlRiYmNHMWVUVHhORHUwbllRYjVNSGZsWVp0N2RLbVVBWWdHa0NTZUE?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Health workers mobilized in response to the Bundibugyo disease outbreak in DRC, Gavi, the Vaccine Alliance reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1040,6 +1070,16 @@
       "date": "2026-12-15",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Fighting and funding shortfalls threaten the Ebola response in the 2026 Bundibugyo outbreak, USA Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-eef266ce9d4f2a25",
+      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 15 Dec 2026 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzZfYXh5cHBqbm90NE5kSU5hVkJONmNLTmxiRDI0T3RaR3R3YWRhZXhINnZVbG9oSFlwbERIa0t4Q2ZzSjFkdFNQNkNoS1RDd0lIYlNTaEV5ZGxwOVFkSEtJQndIbGdxQTRZQmg0ZEZ2OE9DUHcyYnpHR3RvRGo0djFQUzZaWVRaLUFzSUhnQzc3OWEydXQ5VWVraU9iSUQwb1dXQzZFUGpjZ3RMRWV1U1NwbHc0OG9ZbmppMHMwbTlKQ1BvRGc?oc=5",
+      "date": "2026-12-15",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A situation update on the 2026 Ebola outbreak caused by the Bundibugyo virus was issued on 15 December 2026. ReliefWeb reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1084,6 +1124,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-ed9f7f3253944607",
+      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 14 Dec 2026 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDlOMXh1a1M0cmhBTDlPUGNBb3p3RDhMU2gweGJ5eElSWlprdXgwY2xKanFWdlJaV19KcjU0WTNYUjJrU2tRaHR3cG9Pbmd1OUI4emQzVXN5WTZaWkVPRU1IeTlwN21fam1MVjRwdHp4MmVoRHJyNDU1bXVvU3NraHhDV2hhSmEzT24wekFVN2daLUpwS2xIRzFBUTI0REtzdDdoN3ZuNGE1LS1MakNJLUNPSlB1MlFZMFpGcVdWRHdmelRmc1E?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A situation update was issued for the 2026 Ebola outbreak caused by the Bundibugyo virus. ReliefWeb reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-067c5ecaa93efe3b",
       "title": "Ebola Outbreak Passes 13,000 Cases as DRC Deaths Near 6500 - Contagion Live",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0pDNzdJZXhGMDJUM0pLQWcwdXRpR3huRGpfYmRZYzhpeUszTHVpOHdDVHNVM2xxTUxCYlkwQUduaVRMcXAyN2ZMV3lYVF8wUUtVb3FZSFptZkdUMnZnQmxaSVVxX01VbnFGdElQVXJvaXdVemVfYW5FTnRjQlNoMlc5QVpsOW04WVFJU0pJSkk3WER5R0dJ?oc=5",
@@ -1114,6 +1164,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-885773207171d65f",
+      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 12 Dec 2026 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHRFVHJJS2xxdFhNbjZNR3d3MUpsVnlKajZGeU45R2FOS3QtM0g0TUZsVW02TFdGWVJTN1pqNUZlblNiNi1XZjk1WjBFOVJqdWtJNGJnUTB0djl2SG41VXpEbFlGMS1iSzJEaTVPWEo5b1o1aDhRMHpHSGpkU0ZwVmtSTGFVNTZQR3pQZDM1Um1ESEFtMHE3M0ViVWVyUG1XeEFDWkVqaTloT1dFVVdjTGhHMlV3R1k3anJobVBjS3J0WGZfYUE?oc=5",
+      "date": "2026-12-12",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A 2026 Ebola outbreak caused by the Bundibugyo virus was reported on 12 December 2026. ReliefWeb reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-e0d25f5acb43bdf1",
       "title": "Ebola outbreak in DR Congo surpasses 13,000 cases as death toll exceeds 6,400 - UkrMedia News",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81eUd3MmJvZmtVWEF5eWY2V0V3UWxhYVR6MDVsaF9QUFNrcDROVTJXZ0FqdFlfN3FPdDkybzlkeXRCZjV1RnZKbTVuS0cwdGVmT1p3QnNrUEE3NHNodHNReWNOQ2g0MFpRYzIwTzRYTG5kdWpC?oc=5",
@@ -1140,66 +1200,6 @@
       "date": "2026-12-11",
       "source": "CIDRAP",
       "summary": "$50 million in additional Gavi funds were approved to support Ebola vaccine access in DR Congo.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-0e12dc6065602eac",
-      "title": "Ebola cases in DR Congo surpass 13,000 - Sharjah24",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EVmpidFFhRHA1RDRqU3Q3YzVBM3VPZ0w3QThpcmtYRXdZLTUwMl9yaGJWak9xZHQ0anZ6RUpMOEs5OF9sUWlJYUZ4LTJNVmpPYWItRnNxYm85aGdw?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola cases in DR Congo have exceeded 13,000, Sharjah24 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1d066a0c2ff8fb6f",
-      "title": "DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1ZGWl9zT05zR2NjWUVuYU1qaFBJTTlIY2pDWmlYR0VuNlBXM3dVN092Wmo0QmNNWXdJNGFiVmFvVkRLYk5nS1I5RUlNakw0ZUx5SVBkdzhER3FqaGhtR3BXdkI0b29PQTRZaEh2UF85eUZZUEhza1JCNlRuLWNDQ2l3NXlKMC1xNFdYdkx4ZEhzbkVwSVhJWmJaa9IBmwFBVV95cUxOUU90NXhnekJkQVNWamxSb29WVEI4UHlnVU4tT3hpcjZYM1ZKSTZqOVk0M2ltRTdBdk5jMnJnbWJtN3FxclRIRWZxZDAtSHJNdmtFZE9VVkVOQnBNbzhudUtpRVVmRV9GOHZTS1ZZcmJySHp6YU1Hck5iS0hwNUFkRFVUUmRrUnRPRGV2VXBhTml2aVA5YnQtZG5RQQ?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Ebola death toll",
-      "summary": "The worst Ebola outbreak in DR Congo has surpassed 13,000 confirmed cases.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1f33e4da5bb30a2c",
-      "title": "DR Congo Ebola Cases Top 13,000 As Fighting Disrupts Containment Efforts - Arise News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOamxpcUM1LWlVRG5sMzBVMWtmYmJiTFFnVzZUa2hEOFVUU1FVTDRzMnplZUhnZ3o1cUxLeERONHFIaF9ncTZYUkRUV2o2T2JOejUxcVh2anl0RXVLWFVPUzJWcktWcnNMUVNCaE1hbGhMMmcxanpDd2R3MEhlT1ZVcmpKXzhVbnFmSklVRk04QTlXT0VTLV9EZg?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "DR Congo Ebola cases top 13,000 as fighting disrupts containment efforts, Arise News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-24f488791191c7d7",
-      "title": "Ebola Outbreak in Congo Claims 6,495 Lives Amidst Conflict - Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDBxbGVaN3FzSEtvS1hHZ2N5QlozQXVBVExLczhURGxpZ3FndFd0QnY3MHFMWUxfaldfNkZ6VkI0WnlPaDk4b1VPdm0zU19qLThmX1dQQkowSk9BTWdqZ29SZW9Od1Rhckg1N3dCaU1yQWdBdTdtUFMxbVJHaGlNc1RWREJFX3RHWV9LYXRfRUhmaHVkX1FrM3FOUQ?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola outbreak in Congo claims 6,495 lives amidst conflict. Ratopati reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5122f697c1d63cee",
-      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQm02WjdCU0hKeWhZY2JSX25kbEN6NzJ4dk1YTHNnLXJNcDlwZlp6T3hxTGlUMjNIRWpneWRzSTU2UjZfRENhamliT0xzUGpDYWgxbGxJWGNBeVl1RndyOWE4Y3JHTm5zZk5UNkNQemw1dnBZMHlRcUNtdWhMWlNvMGVIcFhXRkJWQjBBNTRhc0ZnY3NxcmhDcWRn0gGfAUFVX3lxTFBzNUxnMG11dzNlWUZ5NkdDQW5lUmtVd0dFTmtsVG1vRU4yWlZINEtwMHFHVDNqcEQ0Ykh3bjZRZzNTQUp2eHNWTmlrazdqU2RxQXFvbGt1SjBYaW5rb1Uxbm44dVhQLVN3VGJPWms2OUtvVm5FVTdpNHhCTE51STVMUEVOVjhlcnR6YmpRa2NoeXU5ZE1ZcV9od0xmZm1jaw?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Ebola death toll",
-      "summary": "ABC News reported the Ebola outbreak in Congo has surpassed 13,000 confirmed cases. Breaking News, Latest News and Videos reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-52434df16d554b5c",
-      "title": "DR Congo's Ebola Death Toll Keeps Rising as Uganda's Response Shows What Preparedness Can Achieve - Development Diaries",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORTFLOUtsRTlxUUxqeWc4Y1N3dGM3bExYb2x4TFJNRGE3NmdzN2tsOFlWOGJnYlVqTHFOSkFzNHR6WVd1cXBQYnUwYkJoaXNhVzA4TGpES3lrbGdnR0s2bmZwM0x6S3M2SldmSERjeU9LbUMyZWktVE5SOUdhckFRdndmMXVFUjNCXzhyZWZoV1diWWtMc3U2UFVGWnczYnlSTVRVX3VHRXZvVlhKMTNvaXNMa215U2QzYWJ6eDlVZXlsNHZ0WXc?oc=5",
-      "date": "2026-12-11",
-      "source": "Google News — Ebola death toll",
-      "summary": "DR Congo's Ebola death toll keeps rising, while Uganda's response shows the effectiveness of preparedness. Development Diaries reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
