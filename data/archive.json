@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-17T20:26:38.505Z",
+  "lastRun": "2026-12-18T08:39:25.682Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3805,6 +3805,19 @@
       "lastAttempt": null,
       "title": "Roche Diagnostics delivers laboratory equipment to support Ebola testing in DRC - PR Newswire",
       "publishedAt": "2026-10-07",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajZjMURPVTlDS1JoWXBESnZGYXVFQlNOMGk1b0hzN3dOUUd6Y0JfWWF0V190OUNsamxRelVfdmJmSkdTTGl1akEzYlhydHVVd1Bzbm1rYnhXUHVGQnRkaHU5bFh4TmtwY0g3WERBbkJhWkZNQnNUQlZ0OEZaTGlxajcyd29EQzQ5V0s4WFU4bHBULTRoekVwT3k4QXkyak5UZ1prWUpNMmdYRklELVFWSDl5czlib20tanpONFFyc0pQcmgzanRYOTV5eXFNQkpO?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Petrie Dish: A San Antonio lab tests a promising treatment as an Ebola epidemic rages - Texas Public Radio | TPR",
+      "publishedAt": "2026-12-17",
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
@@ -9010,6 +9023,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VUk0wMm4tTF9keExEVlJncFp2R081RnV5enBmRUhYS0gzRWNnMHNQU2pzLVRxQTZuNnRLTmZlT2J3TlhUcTF1NUVGYlU3RkY0eHcxODVPRDI3N2VRaWVwWm5FMEVwdnlpSHN5NHVR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "U.S. Measles Death Toll Reaches 20 as Pennsylvania Confirms 11th Fatality - People.com",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XbDlzUHh5STV1WlN5aFNMVDVIR1EwM0J6Q0twcDVmQV9WMkdJSUctTWVrXy10X1ZxaDlvRXRHQk00WmFteHZDTmZ1SHRhSVE2TEJEUGpGcHF6SVh5LUcwSWtBRkRzcVVlNHJFUnl3?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -12921,6 +12947,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV3lCSzFpcHFJVlZlaTZreVgwYXVDYnNYZDFySVNVcUFlMENFbXg2RWl1TGt6c1Y3d0lpYm55T3d5bkRqdEpRSjV5T2F5WXp0c2hEcXdUemZnQk9rbTZLWk5pNDQtQVlHNERyRHBZeWJEMElNaWtIY1pwOGhrYnlZQ0p2ZEJIaFdWM1HSAY8BQVVfeXFMTjRzTkdrWFc5TU12bHZ1WUZvUksxdkx0WDJFVmctcDFhcTZoeUtqTDNCNnVQUnBnRVdldjBVUkZWelFYV0VTOWt4SThySWI5dzYzMG5oLTkxT2NYX2JfQm1nMkdjSk02OGJTVFk1eEx4cEVtb2RRZkJVQ3V1b1dCVWtGRHpfVHVsR0Q3aWxHUEE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania reports 2 measles-related deaths, raising state death toll to 11 - The Hill",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjk1dDU5M0pUNGgxOHV1bkdGY3NiWnZLLXFWM2k0NjYwanNaa01SSXlwdEpvbjZYcTFCcU1GMk5TLWdwc0RjZFBhTkh6VHBhazdEdkNtbTBuaGNVeS1XRHZpbTc1TmhiRHRFYWt0YVdJSmtscW82SGpDU1lEbGRPVXNLRERZWjI5Vnc?oc=5": {
@@ -17265,6 +17304,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3Z1eUZSM0EwUHpFR2NhaVJXTzhldGdsQjVVQ0lCVTBIZjJHcl9oOWxTcFNfTGhXQXFIVGNPdHBfcTNfVVVrbHB3azB6cl9oRzhJWVlQTjQtRTloWFhuRk5XRFFBSzl0LWNEcTdHcFdrX3NoY1MwM20yQW5YQkN5M3E1eFRDNnk2NFMweHdyMV83UFhjdW1kdUNwdGg?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Gaining access to the heart of Wisconsin’s measles outbreak - NBC News",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQnRDVEFJS2t4M0hFemREa2xzSl9lTDA0SWQwT3F2aGhVMXdrc2QzZ3ZVN0FzTWF0amxvbUdSclVUQmJuMHFkREFkS2ZMYTdTSGNzMWhjdVhydjhGbFJSSnJVX1Z5S1Y4bjRyWTZYTTZNX2FQQS1ER0pLcVc3Vy1rb2JOSmp1enMyZFg5NXd5VGZQOE1Vb3MxRmt4dE0?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -17494,6 +17546,19 @@
       "lastAttempt": null,
       "title": "DR Congo Ebola Deaths Rise To 5,198, Cases To 10,668 - UrduPoint",
       "publishedAt": "2026-11-07",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1I1V3Z0Y2VJekpFYWlEMDdyVGowRUkyX0F1Y2Y1dEFPTngtVGZEVWh0ejNRV2lqUXJ2cl9aeHVRa1JYOEY3Z2dxa3pHRDZVVi1Bb2pCb1luS3NpZEd0a1RVUkhSdVJhOEh6bzI0akh1cmhQaHVNajR1NkpuaE04bkpmSUFRbTlRZzRjRHBwd25WN3FXbThJcy1zSjBRdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ongoing Outbreaks — Ebola Death Toll in Congo Nears 7,000 - blue News",
+      "publishedAt": "2026-12-18",
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
@@ -23102,6 +23167,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGVaVEdsbHkzaE4xaGpsMGh5Mk9COU5yV3k1QjZoc3JzQUNrLTJXcFpQYXhZN1FRRmxhNE5tVi1FWkgtaWg5MzFJTmdSbFg1ZUpSTk5wMnFBb1hqSl9iUWtQVzNTUmpxWHU4NVk5aGFaM2t0T2xiSGVQV2IwbVZydm1hb3VUc2EwVE5YejNOTWNobGg3VVB3SVlfeDN0R2FKc2ZOUERPVGszNTNaYUNYMEpPcw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "The New York Times. . Ebola has spread across the Democratic Republic of Congo for months, traveling west from town to town. Our reporter Declan Walsh visited the Congolese town of Bafwasende where the ebola response collapsed after a nurse was killed and the new treatment center was firebombed. - Facebook",
+      "publishedAt": "2026-12-17",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFZaODNPUWxsM2UtOTFjT1ZBYm5fMVpzZ2djdGZGQWkzZUV4TnVBNmQxUFduT3hESkprZEljRWZRcURDTk9FeDItQ2N2YzRfQlFtelpUMTNJMlVJYWw4eExkeFdzaEVzdEFzWUwtR0Rvc0lRdmhMaU9QWlFtSzd0LXdEYW81YWhxWU1EUjlHWkZlRFk2OWVXM3pJaFFjb1Y4TkJKakFmZzQ5bDV5X2pJWFp1UQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -25260,6 +25338,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWkzb0d4VHVZLTRzTmxrOXgtWGtUUnVHWlhXcHE5LWtBTjlVT21UZGdBZ2VoLVdlUnI4QlFERG1DQ0tqdGxZWUxwdjNzUWtPMWttRHRFZFM1Um40UEhwSjJnZGxRMzAxVG8yLTFKdWkwN1pDV2lDRmNGSWVqUkhNcFptOWF4aGhwRDk0ZEJjQnhkeUgzM1k2eTYzN3AxYmd4Y21kZ0g1am92TVh5eE5Nb0NJMHRJaFBjVDBBanV2VQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania Measles Deaths Reach 11 as Statewide Cases Near 2,000 - Nature World News",
+      "publishedAt": "2026-12-18",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxONDNpTUh2WldjVnlRM0o5d0luSDNkenJIUnFlSUprVnBkeHJ2enp2Ylk0SVV0S2pEU1I5X1VHcGdXdFlfRlNoQXQ0djNaMnpJeGhqNU5mMHB3QkZMZkR2c3N4eGN3Tml1NDVBUGN3V3RiSDVHWktOSzRPclQxbkd0ekVhNzZPVjI1ZHlhNVdXLTk1eHpVYUdjQlZULXhvYy1JSW9hcnFnLVVXSFRqYjhZUVh3WXNYd25JUjVvTTQ3UdIBxAFBVV95cUxOQU9yYUVPbWtXdlRUY2FzVTFlZWJSRmhXazZMWm82TU5IWkhCM3ItTXQyXzZNbFNjcmJDemx4R0FXNnJzZVFxYjlDNGpiOG01LXVQcTdDNzVBRFlpOEk2N1ctb2ZxLUpmdS1QVEFTTkJMaVp0NzE2NU94eS04aGF0Sms3RnQtUmZRNEJ4R1l0ZnJKa3BRZ1lvcEFPN25uNFJXM0FtOWQwWklBamlvVWNDdS01UmZfZlczczlqVlFLNnFVZnRf?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -25817,6 +25908,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWZ1VF9DSHplSTVKTlAtR0RoTG1vNjdIZ3ZicFc5aTRlR2NvVXBQMHpuQjJUUTVLaXF2dGJBbEtFeXJQU2Z4RVFKcm51SWxHT3hxUkNPOWVyU2k0UlJnY1hyVXNGeVVudHcxczM3VXlzYzlZLU90UkFZMnFVQ0txb2ZsVDhkVUhma1EzdlVjSXJ6T0htYXd2b3RrbTBMaHB6RmZUYWdhb0NzRmU3bjlScGJKRVl3T25tcWRDaHAwVldONGM?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola Has Killed 6,710 People in DR Congo, Data Shows: 8 outlets compared - NewsCord",
+      "publishedAt": "2026-12-18",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWTBjN2lISm83cGtJY1JaWVlMVnR6MnRLOHE2NWFzZ2R5NUZyT2pJaUdfUnhkajV3Sy13MzRNSXlOREhudUFfT2cwS3dxQ29qcEtsekZGc1RRWTZEcTk4aUlCWFlQWWFWbkdjOUhmQkxVd2dnMW5BUGp2N3AwS0wwS2JVQnF5RndGTGVOa0h0YTlYTXAxWEVNOFBZYXdrN2ZhWEROZ3pENGNCNEFmWEtRYlhaNFhlY01Gd0xpQmN4dzJYTHM?oc=5": {
