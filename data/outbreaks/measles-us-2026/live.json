@@ -1,12 +1,6 @@
 {
-  "lastFetched": "2026-12-17T20:26:32.101Z",
+  "lastFetched": "2026-12-18T08:39:20.577Z",
   "processedIds": [
-    "news-4777fab10a582d59",
-    "news-125d5085d9cf6cf5",
-    "news-da75dfb6525e6b56",
-    "news-d9176b91066b3b99",
-    "news-2780e51d9cbf5c9e",
-    "news-d2c6fa3fa43e5ecf",
     "news-01c5e41bad984ec2",
     "news-687bc0a449fd7842",
     "news-02a5adf361323f67",
@@ -1000,9 +994,25 @@
     "news-1193657dce5939a7",
     "news-a4d3c2cd56943b3c",
     "news-4c3f2b5d16c14fc3",
-    "news-60d7abaf7555335f"
+    "news-60d7abaf7555335f",
+    "news-558861b6f7ee0855",
+    "news-cec13cac3391496e",
+    "news-2435fed810abd628",
+    "news-441d00be3fdab092",
+    "news-8b9f33580d008246",
+    "news-cd8a93569e19037d"
   ],
   "recentItems": [
+    {
+      "id": "news-2435fed810abd628",
+      "title": "Pennsylvania Measles Deaths Reach 11 as Statewide Cases Near 2,000 - Nature World News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWkzb0d4VHVZLTRzTmxrOXgtWGtUUnVHWlhXcHE5LWtBTjlVT21UZGdBZ2VoLVdlUnI4QlFERG1DQ0tqdGxZWUxwdjNzUWtPMWttRHRFZFM1Um40UEhwSjJnZGxRMzAxVG8yLTFKdWkwN1pDV2lDRmNGSWVqUkhNcFptOWF4aGhwRDk0ZEJjQnhkeUgzM1k2eTYzN3AxYmd4Y21kZ0g1am92TVh5eE5Nb0NJMHRJaFBjVDBBanV2VQ?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania measles deaths reached 11 as statewide cases neared 2,000, Nature World News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-0255578a4c678751",
       "title": "Pennsylvania Measles Deaths Climb to 11 as Two More Unvaccinated Residents Die in Worst US Outbreak in Decades - International Business Times Australia",
@@ -1074,6 +1084,26 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-441d00be3fdab092",
+      "title": "Pennsylvania reports 2 measles-related deaths, raising state death toll to 11 - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV3lCSzFpcHFJVlZlaTZreVgwYXVDYnNYZDFySVNVcUFlMENFbXg2RWl1TGt6c1Y3d0lpYm55T3d5bkRqdEpRSjV5T2F5WXp0c2hEcXdUemZnQk9rbTZLWk5pNDQtQVlHNERyRHBZeWJEMElNaWtIY1pwOGhrYnlZQ0p2ZEJIaFdWM1HSAY8BQVVfeXFMTjRzTkdrWFc5TU12bHZ1WUZvUksxdkx0WDJFVmctcDFhcTZoeUtqTDNCNnVQUnBnRVdldjBVUkZWelFYV0VTOWt4SThySWI5dzYzMG5oLTkxT2NYX2JfQm1nMkdjSk02OGJTVFk1eEx4cEVtb2RRZkJVQ3V1b1dCVWtGRHpfVHVsR0Q3aWxHUEE?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania reported two measles-related deaths, raising the state's death toll to eleven. The Hill reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-558861b6f7ee0855",
+      "title": "U.S. Measles Death Toll Reaches 20 as Pennsylvania Confirms 11th Fatality - People.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VUk0wMm4tTF9keExEVlJncFp2R081RnV5enBmRUhYS0gzRWNnMHNQU2pzLVRxQTZuNnRLTmZlT2J3TlhUcTF1NUVGYlU3RkY0eHcxODVPRDI3N2VRaWVwWm5FMEVwdnlpSHN5NHVR?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "The U.S. measles death toll reached 20 after Pennsylvania confirmed its 11th fatality. People.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-6f3634eb309d3fce",
       "title": "Pennsylvania confirms 2 more measles deaths, nearly 2,000 cases in 2026 - Lebanon Daily News",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZExDXzR0aWI0aGZxRk5XVmNkbXRzVU1zRzc2T1RtQ0RwWm0xeVBrVEhkdzJQSW9pUlFmU2VScjlBRG5qLXVFVDNwakZybkIzMUl3VndjSl9INU0yRGFmT1RJQ1A1OEFUTkFJaVhxOVdCOFZteXJ2WkpWYTJTSHB0SjE0Tlc3amUyaGNJWU1QakF6UGxBYXU2OEhfdXJYc3pIV05sLUR0TTRpR2ZnekdEaEJWWGdtOW9HeEpFZ0VOR2F5UDBBQnRSaVdtU3pCU3I1YlJqeDlrWGltNDFndVRuczhyQ0w3U2g1?oc=5",
@@ -1090,6 +1120,16 @@
       "date": "2026-12-17",
       "source": "Google News — US measles cases",
       "summary": "The CDC’s shift on measles deaths reveals new information about the U.S. outbreak, The Washington Post reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-8b9f33580d008246",
+      "title": "Gaining access to the heart of Wisconsin’s measles outbreak - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3Z1eUZSM0EwUHpFR2NhaVJXTzhldGdsQjVVQ0lCVTBIZjJHcl9oOWxTcFNfTGhXQXFIVGNPdHBfcTNfVVVrbHB3azB6cl9oRzhJWVlQTjQtRTloWFhuRk5XRFFBSzl0LWNEcTdHcFdrX3NoY1MwM20yQW5YQkN5M3E1eFRDNnk2NFMweHdyMV83UFhjdW1kdUNwdGg?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Health officials struggled to reach and treat patients at the center of Wisconsin's measles outbreak, NBC News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1160,46 +1200,6 @@
       "date": "2026-12-16",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "The measles death toll in Pennsylvania has risen to 11. Outbreak News Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-0db815b522b6906a",
-      "title": "Key Takeaways From an Investigation Into Pennsylvania’s Measles Outbreak - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWl9SYjdHa25TUEphdm5JbFBETzdOaXNpdHExbE1WT2hUZkRmVFVhdGl3azZyN191WDMwQjlFMEZmN0ZpalFVMVhEYjc1V2ZvX3J5anE3ZWpjSWFKbVoxT19OZXAyRFRYeXB4LVJnZVZjUmRrRFp2V0VyRHdsc0pJU0ZjY2t5QWpLTHRNb0plNzJlUE16UmU1WlNDeEpvUmpieFlz?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "An investigation into Pennsylvania’s measles outbreak provided key takeaways, PBS reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-12fa16341cc1bdd5",
-      "title": "Pennsylvania’s measles-related death toll rises to 11 as outbreak spreads By Reuters - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWhjMHN1MEE2Vy1BN2h1bEJTUV90Yy1MYklQMEdyaFk3T1pYLXNLM1ducjBFenNsbk5FV2I3X0pwMjhpd3I4TG1seFNzMm53S0JUdEZsTzBXdF9hWldIWVBVUHZVaHlUVFJrUnBjdndMRnc4SjdRLU1PaEpxSzdhWGFvbGJxYlYwMnJZMVZNRzh0RlNQSWpCaFJRSVFsdjUxTzExRWJFNHJTTG5pVWxRTzQ5WnFOeWRRSi1TWGFB?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania’s measles-related death toll rose to 11 as the outbreak spread, Investing.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-131b5ba4f18808a2",
-      "title": "1 person may have spread measles at 16 sites in 5 Ohio counties - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVk85UVlpNVRjYWFvWTlmNS1kMDBMSGR3RG9JdUQ1WmRvb0U0Ui1KeEYzQjRPNW9VTTlMbHdTTzFyTnZHNGhtYXl6bGxOWVJvVFRBSW9OaHJsQzJ0alhzdkJRekl0VFhxSEVYVkNOdWMwSW5kQ0lmX3VLMGVreDh3VzgxSTVTZWpGQmtNaEpHYW8wWHViUUNudnNvcFhWVDRvdzBuRUtzVDNsSHZONlhXNEYyNlJBRGJaS0ROZ3g1OGZQcHgtMEFvNnlaWExzNGhaYkVQdGlQWFFxNVl6anc?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A person may have exposed others to measles at sixteen locations across five Ohio counties. The Columbus Dispatch reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4a25cec404e1dc67",
-      "title": "Pennsylvania reports 2 new measles deaths, bringing national total to 20 - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — US measles cases",
-      "summary": "Pennsylvania reported two new measles deaths, bringing the national total to twenty. Breaking News, Latest News and Videos reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

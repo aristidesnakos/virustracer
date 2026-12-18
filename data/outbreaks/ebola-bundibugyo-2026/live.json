@@ -1,16 +1,6 @@
 {
-  "lastFetched": "2026-12-17T20:26:26.100Z",
+  "lastFetched": "2026-12-18T08:39:16.617Z",
   "processedIds": [
-    "who-915f74ecb1a47b9b",
-    "who-9486633556112778",
-    "news-c57a0da0626ca1db",
-    "news-d2e1bda9918e4b00",
-    "news-eed2c57edd2046e0",
-    "news-4467921e10548b30",
-    "news-67e8f213df540674",
-    "news-c533ccadcb43caf2",
-    "news-09c324505bc55317",
-    "news-0b438775e0931f3f",
     "news-57e093a8f22edd1e",
     "news-02e7c8cfa4150cec",
     "news-c2b1de8e76017fdd",
@@ -1000,9 +990,49 @@
     "news-dac7aa257752623f",
     "news-47ac6222e166b885",
     "news-0e95317d5bce3844",
-    "news-b201251f2bbb2d6f"
+    "news-b201251f2bbb2d6f",
+    "news-07104284f362288e",
+    "news-88155c9647671ddd",
+    "news-33e058e2eb5805c0",
+    "news-536bbcbc52b6afde",
+    "news-b7d6e1af036a44ef",
+    "news-aa45fe564a8d3801",
+    "news-598970860b8a9e67",
+    "news-194805424f085fae",
+    "news-8c79c4489628ca2b",
+    "news-b49b3b24b9af2324"
   ],
   "recentItems": [
+    {
+      "id": "news-33e058e2eb5805c0",
+      "title": "Ongoing Outbreaks — Ebola Death Toll in Congo Nears 7,000 - blue News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1I1V3Z0Y2VJekpFYWlEMDdyVGowRUkyX0F1Y2Y1dEFPTngtVGZEVWh0ejNRV2lqUXJ2cl9aeHVRa1JYOEY3Z2dxa3pHRDZVVi1Bb2pCb1luS3NpZEd0a1RVUkhSdVJhOEh6bzI0akh1cmhQaHVNajR1NkpuaE04bkpmSUFRbTlRZzRjRHBwd25WN3FXbThJcy1zSjBRdw?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola death toll in Congo is nearing 7,000 amid ongoing outbreaks, blue News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-88155c9647671ddd",
+      "title": "Ebola Has Killed 6,710 People in DR Congo, Data Shows: 8 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWZ1VF9DSHplSTVKTlAtR0RoTG1vNjdIZ3ZicFc5aTRlR2NvVXBQMHpuQjJUUTVLaXF2dGJBbEtFeXJQU2Z4RVFKcm51SWxHT3hxUkNPOWVyU2k0UlJnY1hyVXNGeVVudHcxczM3VXlzYzlZLU90UkFZMnFVQ0txb2ZsVDhkVUhma1EzdlVjSXJ6T0htYXd2b3RrbTBMaHB6RmZUYWdhb0NzRmU3bjlScGJKRVl3T25tcWRDaHAwVldONGM?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola has killed 6,710 people in DR Congo, data shows, according to a comparison of eight outlets. NewsCord reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-536bbcbc52b6afde",
+      "title": "The New York Times. . Ebola has spread across the Democratic Republic of Congo for months, traveling west from town to town. Our reporter Declan Walsh visited the Congolese town of Bafwasende where the ebola response collapsed after a nurse was killed and the new treatment center was firebombed. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGVaVEdsbHkzaE4xaGpsMGh5Mk9COU5yV3k1QjZoc3JzQUNrLTJXcFpQYXhZN1FRRmxhNE5tVi1FWkgtaWg5MzFJTmdSbFg1ZUpSTk5wMnFBb1hqSl9iUWtQVzNTUmpxWHU4NVk5aGFaM2t0T2xiSGVQV2IwbVZydm1hb3VUc2EwVE5YejNOTWNobGg3VVB3SVlfeDN0R2FKc2ZOUERPVGszNTNaYUNYMEpPcw?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Ebola death toll",
+      "summary": "The New York Times reported that Ebola spread across Congo for months, and a nurse was killed and a treatment center firebombed after the response collapsed.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-58c22691d982352a",
       "title": "Ebola death toll reaches 6,678 in the Democratic Republic of the Congo - Gulf Daily News (Bahrain)",
@@ -1010,6 +1040,16 @@
       "date": "2026-12-17",
       "source": "Google News — Ebola death toll",
       "summary": "The Ebola death toll in the Democratic Republic of the Congo reached 6,678, Gulf Daily News (Bahrain) reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-8c79c4489628ca2b",
+      "title": "Petrie Dish: A San Antonio lab tests a promising treatment as an Ebola epidemic rages - Texas Public Radio | TPR",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajZjMURPVTlDS1JoWXBESnZGYXVFQlNOMGk1b0hzN3dOUUd6Y0JfWWF0V190OUNsamxRelVfdmJmSkdTTGl1akEzYlhydHVVd1Bzbm1rYnhXUHVGQnRkaHU5bFh4TmtwY0g3WERBbkJhWkZNQnNUQlZ0OEZaTGlxajcyd29EQzQ5V0s4WFU4bHBULTRoekVwT3k4QXkyak5UZ1prWUpNMmdYRklELVFWSDl5czlib20tanpONFFyc0pQcmgzanRYOTV5eXFNQkpO?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A San Antonio lab tests a promising treatment as an Ebola epidemic rages, Texas Public Radio reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1160,46 +1200,6 @@
       "date": "2026-12-12",
       "source": "Google News — Ebola death toll",
       "summary": "The Ebola outbreak in Congo has surpassed 13,000 confirmed cases, and the WHO says conflict is blocking patient access, Medical Daily reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-885773207171d65f",
-      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 12 Dec 2026 - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHRFVHJJS2xxdFhNbjZNR3d3MUpsVnlKajZGeU45R2FOS3QtM0g0TUZsVW02TFdGWVJTN1pqNUZlblNiNi1XZjk1WjBFOVJqdWtJNGJnUTB0djl2SG41VXpEbFlGMS1iSzJEaTVPWEo5b1o1aDhRMHpHSGpkU0ZwVmtSTGFVNTZQR3pQZDM1Um1ESEFtMHE3M0ViVWVyUG1XeEFDWkVqaTloT1dFVVdjTGhHMlV3R1k3anJobVBjS3J0WGZfYUE?oc=5",
-      "date": "2026-12-12",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A 2026 Ebola outbreak caused by the Bundibugyo virus was reported on 12 December 2026. ReliefWeb reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e0d25f5acb43bdf1",
-      "title": "Ebola outbreak in DR Congo surpasses 13,000 cases as death toll exceeds 6,400 - UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81eUd3MmJvZmtVWEF5eWY2V0V3UWxhYVR6MDVsaF9QUFNrcDROVTJXZ0FqdFlfN3FPdDkybzlkeXRCZjV1RnZKbTVuS0cwdGVmT1p3QnNrUEE3NHNodHNReWNOQ2g0MFpRYzIwTzRYTG5kdWpC?oc=5",
-      "date": "2026-12-12",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Ebola outbreak in DR Congo has surpassed 13,000 cases with over 6,400 deaths. UkrMedia News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-235760bef9e473e6",
-      "title": "Quick takes: More Gavi funds for Ebola, flu vax efficacy in UK, LA County bird flu alert",
-      "url": "https://www.cidrap.umn.edu/ebola/quick-takes-more-gavi-funds-ebola-flu-vax-efficacy-uk-la-county-bird-flu-alert",
-      "date": "2026-12-11",
-      "source": "CIDRAP",
-      "summary": "Gavi approved an additional $50 million to support Ebola vaccine access in DR Congo, if needed.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "cidrap-3f67ccb82cccc6b0",
-      "title": "Quick takes: More Gavi funds for Ebola, flu vax efficacy in UK, LA County avian flu alert",
-      "url": "https://www.cidrap.umn.edu/ebola/quick-takes-more-gavi-funds-ebola-flu-vax-efficacy-uk-la-county-avian-flu-alert",
-      "date": "2026-12-11",
-      "source": "CIDRAP",
-      "summary": "$50 million in additional Gavi funds were approved to support Ebola vaccine access in DR Congo.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
