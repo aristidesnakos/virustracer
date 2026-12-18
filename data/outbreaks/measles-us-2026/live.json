@@ -1,16 +1,6 @@
 {
-  "lastFetched": "2026-12-18T08:39:20.577Z",
+  "lastFetched": "2026-12-18T20:24:36.484Z",
   "processedIds": [
-    "news-01c5e41bad984ec2",
-    "news-687bc0a449fd7842",
-    "news-02a5adf361323f67",
-    "news-830d5db4a4381b86",
-    "news-7b53c573f8b9edde",
-    "news-8e1081ae7a3cd817",
-    "news-ad412a350f6e0b19",
-    "news-20bebc526bfe047d",
-    "news-167aa9d4dc3894ff",
-    "news-c1fc1d400e334351",
     "news-d307b18415c4b5da",
     "news-d08fed62b0144aea",
     "news-12a81f7eeed8c568",
@@ -1000,7 +990,17 @@
     "news-2435fed810abd628",
     "news-441d00be3fdab092",
     "news-8b9f33580d008246",
-    "news-cd8a93569e19037d"
+    "news-cd8a93569e19037d",
+    "news-9262c6cc1ecb1a94",
+    "news-d8c6102c09cd5e6b",
+    "news-af3c34ab574e1900",
+    "news-e502588a79f48ccb",
+    "news-32fe2b7af51d19be",
+    "news-8132f3d16e29f580",
+    "news-7540d14df111499c",
+    "news-db752cc9699f08cf",
+    "news-bc191bc66231ad5e",
+    "news-5800aa4fb0d6e5b6"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,96 @@
       "date": "2026-12-18",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "Pennsylvania measles deaths reached 11 as statewide cases neared 2,000, Nature World News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-32fe2b7af51d19be",
+      "title": "State-reported U.S. measles deaths reach 22, including Indiana infant infected before birth - Medical Daily",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUdoOEZPbENETjFJNlJCWXFwZTlFbk90OGQ3YXkwUU5KVGhNaVc1ZDhmQ2Rkb0V2aldBYWwtd1FfOU54X1E5emN0a2ZYeDQ5YU4yLVRoejRzWTI0enFZWEJpN1cyYUNWZGw3aG1xaWd0R2lsVGxJUG9DT0ktX3lHdmFwYUpqc2RDT1RB?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — US measles cases",
+      "summary": "U.S. measles deaths reached 22, including an Indiana infant infected before birth, Medical Daily reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5800aa4fb0d6e5b6",
+      "title": "Ohio reports first measles death, cases up 1,100% in 2026 - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbDEwdU9wU1g2X1BJZ0NIZ1BHdHZHOF9qOGpjMkZrTGdoNTlBSGVHaUcyVkNGSTh6UDZPakFFNXZMWTFkRWpsOXpja00xVDBwZVp0aC1CZERBYWlYRkFRaFBCaVZxOGgtdzBPODlrTTVhUVJCNzNPVnBQWThnRmdZWjgzQS02SjhFeFE4ckpHTzVXOWhEd1JWcjdJem0zcGs4SzRqQW1oWmlwVld5M0FjMExldXVEaGhzYzk0aWxPaV9Cb2FFSnpVUDRR?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Ohio reported its first measles death and a 1,100% increase in cases in 2026, The Columbus Dispatch reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7540d14df111499c",
+      "title": "Pennsylvania measles outbreak: Death toll rises to 11 as cases spread across 46 counties; symptoms to watc - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYkNIRlVKVzlZQTFwdm84cHVqallXNkFQNkcxRmF6RG1EWUYwUExDOXpLMnAxSVJ4ZXNDUVRWVmZBajFwUi11dzRhVnh3ZGl6dTdrZjRKV3hHNEhmM3RtQnYyX2Y0a2QxZmhIczlnRHphVVlaNDBvLTFENlVlRkM2MXNaWHhhb25xbExEbjNsNHk0T1cxQWJvVXFwVFFiWmRuT3JPd1A1T3Z1aVNrU0JBbHdDQVZFOU5tc0FKalROWW94cnc4aUZFMFlLaU5sZENCU1dtZGNKQlpQU1RLR3VSY3hWYWc2WTVxeXJlNjNQMkRaaGJ5TFZZREJrUGt6TTZyLXU0T19YUVFzRmtQMThBVVJaZDFhRUtCZTRMblFjdy1uSUFYUFBEWjVCMnU0UkJyNWVOTWYxMno3NzhhWkptaTdZU2FwSGY2eTZiS2gzVjRxT3hLUTB2bE9zRFc1QlRF0gHmAkFVX3lxTFBUcUxpVkVpeDMxLUhPSXBkQzRBUUc1VUFnOUJXbEdCSDBFcUhLVGdPOTRBcjYwQjhWV3Q4MXBuR1RmSWVoeHF2N1FmZmNKMmVpX2xmcVFrMjJxRkxDTmFaclJ2UHhkUWtrakFDbjNmNkhVVGZRek5BZ28xMm5Pa2xXOHdHSXhyVXM0YWVFMDJJUThNMm5DX2wxek9rVngzMzcxWjduNkhCZDd1YjZCVDZYTzRPOVYyVVg0TTF1RE1vZ01iS3ZKb3ZLaTl2elVCU1dodEJXTldoOUMxTlAzQmZET0tqVTV4Snp3RzRPcGpFUjVGS3BnbjU2NUZzQUkyNWlUQVo2X3JRUWxmYXgwQkpwbkQ0SFFHZUs4QkxsRGdkM2dWZnU4N1NDQy1HV3dPbHNETTU1aGJ1QUZxRkxhOUoxWXNsVWljQmFYRmRMblBLYUI1SGtyVFIxX1k2eXJERnoxR1JXV1E?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania measles outbreak death toll rises to 11 as cases spread across 46 counties. The Economic Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-8132f3d16e29f580",
+      "title": "US CDC reports 22 measles deaths in 2026 - The Daily News | Texas' Oldest Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWjR1X0QtbG5mYnYxZ2VyMjhGbGdndE9kNWVjZmhIemFBSXhqYUxhQjBOVDdLVnRqdGUwOGJlSGNIbVV2cHBieXh3ZEFGOEMzYlJncGRab2ZWNlUxMUJBQzZRZE84X0lNVkoydFVPVm9iOHB4MWZNRUwySjRkR1VsLUN3TDRnT1hrWHBfWnlqVXV0eElPVUYwVGpITzZjZXJ4am5vbGpzSWE1S2dOUWJiOGtCZUtiNXVQckVjMHNNS001c0JwamdPWktrTnJ4aG9U?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — US measles cases",
+      "summary": "The US CDC reported 22 measles deaths in 2026, Texas' Oldest Newspaper reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-af3c34ab574e1900",
+      "title": "US CDC reports 22 measles-related deaths in 2026 - Dewitt Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmk4TG9ycDFmSVk3NXhCVVNCWjBJMG83UWxqam1HbzBWaXlIN0pWN29TWERaZVlFNXZ0TnhiMzBRY1NDcjQ4aXIwNlZDc2xvd01fenBabGVHQXRFRV9iWGIwSDVuNUFPT0VWcjhqaWhKRnZJbldfV0UzdTFqVGxjbFFveFFfNFhw?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — US measles cases",
+      "summary": "The U.S. CDC reported 22 measles-related deaths in 2026. Dewitt Daily News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-bc191bc66231ad5e",
+      "title": "U.S. Measles Cases Are Surging - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2NpcjhDMFVFd29NTG9TWXBLWGRUZWVFUUt1RWpwemszbzVhcHRxVUhTQ3BCY2xHSXV0X2dKNTV2cHJ5SDJsSnYwa2l6Vk9NSFlNXzdwWHlXVFVCQnVDSUpibVhoeE96R2RZRTNaRF9ydmJpeWlpQnpoU25YRlVnOHdKYUU?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — measles outbreak United States",
+      "summary": "U.S. measles cases are surging, The New York Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-d8c6102c09cd5e6b",
+      "title": "Opinion | We Talked to Families at the Heart of the Biggest Measles Outbreak. Listen to Them. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjExTldpNzVWS216b0c2TXhnNV8yN1kyNGxOS3FhNl9rV3k2NzdURlRqMDRDMnNXaVdQM19VNzFWUjZSRkw5ZVRNdEpFbTE0ZWJmZFdEWGF5Uld0amVlUklINDBvSjdTNVBfVmcxZWt2VVFiMERlZ3FYWlJ6TTk1a1dxLXgwZ2pwZVJv?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "The biggest measles outbreak's affected families shared their views, which should be heard. The New York Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-db752cc9699f08cf",
+      "title": "Measles Death Toll Reaches 20 in US After Two More Pennsylvania Deaths - inkl",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGNfM1pwOWk1SzFWaU5nbnVKdDJ1dy1Nb0JNWWxlNzI2WGc5UzQ1NWllMXE2TmdmbTBnMmg4YjZvd0JDekVUaHhlbVI2cjJGT2x4MmFmQU1oUnpQMVhKekxWZm5BSG1tYTlrWVctV1dQbjVyYUx3WjROSnhpMDZoeVRJSVRNVjRCWk8tYVU4bGZZeDMtZ2hlNTltenI?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "The US measles death toll reached 20 after two more deaths in Pennsylvania, inkl reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e502588a79f48ccb",
+      "title": "CDC issues advisory urging healthcare professionals to recommend measles vaccine - American Dental Association",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2xwckNLRlg1dFhlNWV2Slo4VU92MmlEYkZvWjFMZDg0V1VTWDdJTnBFM3dwaTNBWWs3Um9sVkEyQlRnMXNsazBMZjdyR2k3NENWbTE1OXlPajRGRVNialpaRGJxTVNiU1ZVeUNScERTRlM2MDA1aTNieFpjV1AzYkxwRkpNclp6RzVWV3BGQ0hOXzdDdUpmdVZWaURVQV9yY0xnNEtrQWVscHNfV0FrMDlldFNyYVFOcENwY0k1YVVKdjN4YjJv?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC issued an advisory urging healthcare professionals to recommend the measles vaccine, American Dental Association reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1110,96 +1200,6 @@
       "date": "2026-12-17",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "Pennsylvania confirmed two more measles deaths and nearly 2,000 cases in 2026, Lebanon Daily News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-87150b41845d881a",
-      "title": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2hYR2xDc2hGOVRaYm9tdzJLZEYtdjZLU25yTzh1MC14XzRnaFJHNnRZZU9TT0NZZ1B6d2hUR1hhc0hyRzZvSlR1NUZDNndIMk9hbWRoWVVpdFJqSFFzQndwNGhnNWJHYW1uM3haQ3pWZ0ZuX2NoMjV5TXhMaGtiLXY5VUt0UEt0bzl4MEdJRk1ERDBOY1QwVURFVGk3dEVJU1BMSEdVaXAtdw?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC’s shift on measles deaths reveals new information about the U.S. outbreak, The Washington Post reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8b9f33580d008246",
-      "title": "Gaining access to the heart of Wisconsin’s measles outbreak - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3Z1eUZSM0EwUHpFR2NhaVJXTzhldGdsQjVVQ0lCVTBIZjJHcl9oOWxTcFNfTGhXQXFIVGNPdHBfcTNfVVVrbHB3azB6cl9oRzhJWVlQTjQtRTloWFhuRk5XRFFBSzl0LWNEcTdHcFdrX3NoY1MwM20yQW5YQkN5M3E1eFRDNnk2NFMweHdyMV83UFhjdW1kdUNwdGg?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Health officials struggled to reach and treat patients at the center of Wisconsin's measles outbreak, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a487578f8f09ff5b",
-      "title": "Wisconsin has the worst measles outbreak in the US - WTMJ",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHI4bGZFTWVMTmc1Q0NyWFQyVWhWa21rb0ttUG82bGR3NUxlZUZOZUsxaWRvbWsxSEdDMC15aHZDUU13TWVIY3l2T19ZcWRyRjF2T0RGM3VvNE5pZF9HVjVubDhYaW1WYWtyVmxPblphMFZLNHVFVDctM3NWa0l5eVhLbU5VMnpWYm80dQ?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — US measles cases",
-      "summary": "Wisconsin has the worst measles outbreak in the United States, WTMJ reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a712e466eaabe311",
-      "title": "Nurses bring measles vaccines to Amish farms as Pennsylvania county tops 600 cases - The Cool Down",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYldiUXloWVc2QmdUcm40aElBZzk0bTVvcU5YTEc5MnpRWVp4Qk9qX25EYVJrR2ljeThaajQ3RVdteDZadElCcldkRlRDOWx1QWs0VTFGZk1xcVBJYU1ZbHY2eGZXNmxmbjVCR3JLVFh4MGt0bFJyQUIzbF8tTWhDQW1NLVpRNTQwamtpTw?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Nurses brought measles vaccines to Amish farms after a Pennsylvania county exceeded 600 cases. The Cool Down reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-ab6a4c5a38fc12aa",
-      "title": "Pennsylvania confirms 2 more measles-associated deaths, bringing toll to 11 - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjZYZ3ZwOUMzZTVIZWdidW90eHY4dUZHQ1JpSjFkR3ZjQ1NpNVgzQUJhMEFldGEtME8wV0I4NFc0NmplSXl0WnFaU2N2YzlnNm5LRFN2S2ZaRjJMSnBVRzZYcVZaNUxHdlNaZUN5a3dSeXZ4UlRtR3JyQkQzV05VejhPc051d0VwNWd3bXJFSVVhZVJuU1ZsQTNlTGg4NnVuOVBZeGlGSTJ6UkVk?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — US measles cases",
-      "summary": "Pennsylvania confirmed two more measles-associated deaths, raising the toll to 11, USA Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c72e529ba14684a8",
-      "title": "Pennsylvania reports two more measles-associated deaths as outbreak reaches 1,961 cases and 432 hospitalizations - Medical Daily",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekV0QzlOX0NkUkhOSTRvZFdfdG9Qc3BUZkNkcmdycW5PVk9vWk1sb1hFT0RmWElwaVFzYVdpeUc4VDhzaUVXUTRXd2pNeDBmZk9YaWdEZkhKQ2VBTUZDRHdUWnRTM0pISDVsZlZuNU1LMXRGdW1xWFlVT0RqWVFwUW8zRmlsQVY0SE5MNWJsOHV3S05nWGc?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania reported two more measles-associated deaths as the outbreak reached 1,961 cases and 432 hospitalizations, Medical Daily reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-ec5dfd3a1cfec224",
-      "title": "Wisconsin Has the Most Measles Cases in the U.S., with 99 Percent Among Unvaccinated People - Discover Magazine",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDQwSnJnZmF2NXlNUTA2ckFyRXNUc3d1YWNVdFRNeG5sVHBac0R4V3h0U0lzeExLMlc0N1lObG0yTk9SRzRlOUVjaUQtMkE1RVNZWVA5SHZuck5yeE8tQXBJX29Xd1N6bXI1TG1NSmd0NDBteFlpalpvSUtsWW9iLXBVYmY0YXJkSWhGVm5mQjljUmtNek1WRDdLUlE1UzF6QjNuYlREc2JFd1BxM0hBXzc2c2NEZlp2clRSZ2dNcmRoMmVNR0hn?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — US measles cases",
-      "summary": "Wisconsin leads the U.S. in measles cases, with 99 percent occurring among unvaccinated people, Discover Magazine reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-077d2f4520bac889",
-      "title": "Pennsylvania reports 2 more measles-related deaths, 11 dead this year - FOX 29 Philadelphia",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NM1VKMkRfaFZPbDhEcWxsWXVlNzltMnJOZWdmdTBZQ1JOVE1JWUR6OTVWVEpmaEl6Tm1IWjVTdUJEa1B2SGZ4MHZMSDFJckNTTEJ1bWNqcGJSS21OLUx5TVlUdnBfdy1XY0xRYzJZTjBPS3pIaGJZadIBfkFVX3lxTE9hN0M2Wk04LWJyeXZvMEhLVTJhUGwybnVVX1dBcUVQYzUwZEFhdUczT1EtUmE0X1JUcWlINVJ0UE9nbXNYYUZzcWYtMTdBN0I5ZnB2RUNRbXdJVHI4eWVISDk4NzBadmdSaXAyRmZYc3Z5YUxHa1FzXzZMV0o3QQ?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania reported two additional measles-related deaths, bringing this year's total to eleven. FOX 29 Philadelphia reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-0c9109bf77d697f9",
-      "title": "Pennsylvania measles death toll rises to 11 - Outbreak News Today",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdS1abGkwbFJwMkk5SzJsZnhvaGt3S3hWbVFuQ2kxLWxiclVHcm1GSFJnZG56RnhtaHpFNGtjTzZOa0FSRDl6U1REa1ZwX0t5czMwRjNhVjNJX2F6NUZaVHpDcmQ3MHJELUZLa1pFTEI5dllhU2I4TExoWmVxcWRISllmdWI?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "The measles death toll in Pennsylvania has risen to 11. Outbreak News Today reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
