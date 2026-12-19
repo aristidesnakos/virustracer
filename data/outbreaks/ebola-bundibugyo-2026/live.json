@@ -1,19 +1,6 @@
 {
-  "lastFetched": "2026-12-18T20:24:29.389Z",
+  "lastFetched": "2026-12-19T08:28:41.141Z",
   "processedIds": [
-    "news-cdf297a76c51db67",
-    "news-74c024b2a06a4835",
-    "news-1888bdd67f10266f",
-    "news-6d1589f5453d80e6",
-    "news-c77d8062bec4e7cf",
-    "news-d72cf82032cc5d12",
-    "news-72251b796ff043ba",
-    "news-3e514c4b1c0a70a8",
-    "who-216b3b42be6efd5b",
-    "who-72251b796ff043ba",
-    "cidrap-2592372578d91633",
-    "news-7b4d70e117bf3eda",
-    "news-863352355c0003d5",
     "news-fd908feb24b575c7",
     "news-512296244d92dfd8",
     "news-26eb7e2ef83936cb",
@@ -1000,9 +987,42 @@
     "who-a9994bec3fcc821d",
     "who-08034aeeb6893fe0",
     "who-d165783e68a246c7",
-    "who-07c846168a686105"
+    "who-07c846168a686105",
+    "news-4ca9ec0da3a7b6de",
+    "who-c68977858563d84a",
+    "who-1317cb4a59f7896e",
+    "news-96a59cde67a2bf88",
+    "news-497e4543160a1cca",
+    "news-c68977858563d84a",
+    "news-33f72ea44d058907",
+    "news-a36f0ed0fa767cb6",
+    "news-c2b1de8e76017fdd",
+    "news-5df2a3245764e7a0",
+    "news-915f68d9810116ca",
+    "who-47b4cfea745b34fd",
+    "who-67ecf5df82432198"
   ],
   "recentItems": [
+    {
+      "id": "news-497e4543160a1cca",
+      "title": "WHO Chief Urges Ceasefire in Congo Amid Ebola Crisis - Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVThzNGdCX3VNQkREeG1RcUYwQUlsZ0tkNTJTeHd5TVZQNUs3ejFJRXFFNFdfellJZzYxMkQ5VXJybHlrWFdJbnNHeEFDUUw0SEp1SFlaR3NCb1p4bllCdDBvT3BVc0ZSd0dTNWc3aXI5cVk1dUtEU0xGOEJSZjdJX21lbEt2cEpWcmdwYXFkYVF6Nmx4VzFhaERrYVNva29QaVlPRnd3?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — Ebola death toll",
+      "summary": "The WHO chief urged a ceasefire in Congo amid an Ebola crisis. Ratopati reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-96a59cde67a2bf88",
+      "title": "WHO chief presses for Ebola truces in DR Congo as death toll tops 6,700 - The Eastleigh Voice",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRTQ1WE5vdzNDWmlGc1Q5QVpRXy1EVXJOWEpTcDdYNk1FdEliU0dxZnk2bUFGaW83RUZpQWRRU1B3akN0MGtZNnRrTlFRdVFlS1ZsM3pTTC1DU2VxU2szTG1RM0hLQXRpb2psWXZjUGFqZTlkMlVlNkJpYkFGOGh0bTdQeUtyVDlWdDdPclFGWkxEczg3UU1IMkFVZ2dfemlXUmE0SU1admRDblI2cHM1eWh6Yw?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — Ebola death toll",
+      "summary": "The WHO chief presses for Ebola truces in DR Congo as the death toll tops 6,700. The Eastleigh Voice reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-0099bf76001a7e7c",
       "title": "EU announces $3.6M to support Ebola response in DR Congo - Anadolu Ajansı",
@@ -1050,6 +1070,16 @@
       "date": "2026-12-18",
       "source": "Google News — Ebola death toll",
       "summary": "Violence threatens the DRC's Ebola response as the death toll reaches 6,700, Daily Sabah reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-4ca9ec0da3a7b6de",
+      "title": "With More Than 6,700 Dead, Health Officials Race to Keep Ebola From Reaching Kinshasa's 17 Million Residents - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85NElXRVVMblBYWnU4M2xXWE5lb0gxWV9RekV6ODBjcm43Qkd4amYxdkxEY1k2UFFyYlNYd1I3ck5YbFVqTVV2aEZUT2E4dl85NkFOZjZVdkdRLUR1OTlSc2t5YVkwOWdjbm9hOG8zeFd5dHVsaks4d2ZmanBBQQ?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Ebola death toll",
+      "summary": "Health officials race to prevent Ebola from reaching Kinshasa's 17 million residents after more than 6,700 deaths. Latin Times reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1114,6 +1144,46 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-c68977858563d84a",
+      "title": "Congo races to contain Ebola as outbreak nears city of 17 million - PBS",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHBueW1wdGhvMVN1dkFLek9TaXd2R0NmVVB1WDNOTXFlYU5pLTJTSzFna2ZGTkpFSmZsVG54eGxrOVJHbjE2QUdNazBFRFV6cVM4UHBGcTduTnR0X1NkdnF5WWZDaDUtWV9oNjQ1MmZiaF9taldQNkk4czRsa2l6RE1jSzQxcHJ3eUMxbzQxWmVmODZkZnhQbncxc1diRGli?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Ebola death toll",
+      "summary": "Congo races to contain Ebola as an outbreak nears a city of 17 million, PBS reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-1317cb4a59f7896e",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "date": "2026-12-18",
+      "source": "WHO Disease Outbreak News",
+      "summary": "As of 15 December 2026, a cumulative 13,392 confirmed cases and 6,710 deaths (50.1% case fatality ratio) had been reported across eight provinces in the Democratic Republic of the Congo, with Ituri accounting for 64.5% of cases.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-47b4cfea745b34fd",
+      "title": "Quick takes: Ebola raging in DR Congo, top CDC leader exits, new FDA tissue-bank guidance, polio in Africa - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0w2eUVzS0l0OWZQNjg1QV9TQ2VscHNYZlA0SkdQVzJlVi1MN1dfdThtSUxiWXI2S2U0eHhqemRuUHNKa3JoMzhvVnpacXpLWnY4WnBzOUZBMU5ZQmlMN2FoWmdwZC12Q2hqX182MnJQd2dqUHg2MTUzaUo0X1ZvcGFmeHFOMXdXbktMWXMzV1ZQek9iN2E3eExONmowOWZZTzJWQzdfd0lMakZNTHY5Z0FsMWJTbUJhYnVxdUliUQ?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — WHO DON",
+      "summary": "Ebola is raging in DR Congo, a top CDC leader has exited, new FDA tissue-bank guidance was issued, and polio is in Africa, CIDRAP reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-67ecf5df82432198",
+      "title": "WHO chief visits Congo to push for truce in the rebel conflict disrupting Ebola response - AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWpNRzFKUmpsbEJjakRzNGF3VDFpUUxCdFhLR3Q2UVR2aVFqQ2lvR0pwOXVLaVBpZGR6UlRRSUtzSW1Dc3VsdVMwckdZc1VRYnBNYXlrVHEtdXdaMklCeWwwa2lwMGlGZjEzR2phQ0lSdEpUMDVlazJud3ZOS2lFRDhNaHBVMjZ1ekdqT0hpNXROZDI5bUFaYkZZcEVqM1ha?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — WHO DON",
+      "summary": "The WHO chief visited Congo to push for a truce in the rebel conflict disrupting the Ebola response, AP News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "who-a9994bec3fcc821d",
       "title": "WHO chief appeals for conflict truce at Ebola epicentre - The Telegraph",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEFOWER1RGh6cENUdlluYUprd1FCYWJuUG13QjdhWDF1SGpLT2FtanhZV3FhTmxkM0tJZnl1RVVMTGhsWW53TnhvS1JVNDU2YlNlbU5YdGtpUkZOTF9zOVZkdEJJY1EyR29ia21DMV91WmlEUExCNXBIdVF3RzY5MEF1RElmNG0zb215dnpVUEdUTmx0VXZGWi1Rd2ZEU1FkYkF4U1J1QzF2NzU0ZXVUdUJBY1FlWUE1M0E?oc=5",
@@ -1130,76 +1200,6 @@
       "date": "2026-12-18",
       "source": "Google News — WHO DON",
       "summary": "The WHO chief urged an end to conflict hindering Congo's efforts to beat Ebola. Al Jazeera reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-cdf11517f4c6c2ae",
-      "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response - WANE 15",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaDE5MEpHZm5EWEIyT0FJTl9XOFlEVWlQS3VDT1F1ckNvYlppSGZEX1ZiTWRPUlhHUWh5RjRnX3l0ckZYbERQVmtCaHg2NkVJSUM1dVdsVFZ5blpaWll2RFV2VFBtUDJwX1R3ck1ydFoyb3g3WjVLR1E0dnY2NXFKUS1FQ3lJM2dubUw3MHNnR2Y5N3dCRDJUV0Y5bmxPQWR4cGJ2VFNrbnA1T1Y0aFpJYnU3YW9RekN2b3RtMGkyZ1VYTmhLbUs1bmRsR2xRMUlXZ2fSAdcBQVVfeXFMT3dWRExuUDB0X2FwY3g1LTYxWU5CMUkxSXJHd01mZmIxNEJWRVFKTFVpWmpEb1V4UEFPVHVoeEFIS1k4NTFIallaYVZKXy11VTJYZi1XRHNhdHFIdjYtNDlWZFRrU0xEQ3JERXpYNGVDV0JmQUVfTE41LWxyQmxCeXFmaV9aX3g2NnpQRXJDVFpqRFVJOHZkRE5DVDVaSGRnbkVzanptMWpsOEx1dnBCdWVNSzBUWjRWRFNVdzVLTkVZY00tVnp3V2NPcnNxaWVVYWdBNUxiRWM?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — WHO DON",
-      "summary": "The WHO chief arrived in Congo to push for a truce in the rebel conflict disrupting the Ebola response. WANE 15 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-536bbcbc52b6afde",
-      "title": "The New York Times. . Ebola has spread across the Democratic Republic of Congo for months, traveling west from town to town. Our reporter Declan Walsh visited the Congolese town of Bafwasende where the ebola response collapsed after a nurse was killed and the new treatment center was firebombed. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGVaVEdsbHkzaE4xaGpsMGh5Mk9COU5yV3k1QjZoc3JzQUNrLTJXcFpQYXhZN1FRRmxhNE5tVi1FWkgtaWg5MzFJTmdSbFg1ZUpSTk5wMnFBb1hqSl9iUWtQVzNTUmpxWHU4NVk5aGFaM2t0T2xiSGVQV2IwbVZydm1hb3VUc2EwVE5YejNOTWNobGg3VVB3SVlfeDN0R2FKc2ZOUERPVGszNTNaYUNYMEpPcw?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Ebola death toll",
-      "summary": "The New York Times reported that Ebola spread across Congo for months, and a nurse was killed and a treatment center firebombed after the response collapsed.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-58c22691d982352a",
-      "title": "Ebola death toll reaches 6,678 in the Democratic Republic of the Congo - Gulf Daily News (Bahrain)",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWJnVzVGVnJ1UDlOcWs5Ri1JNTRMbnNKWFNvVnZXdURLSlF6S0dGSGhILXpINVlBVFhxVzNvamFIMkViR3ZwLUh1enZvbHpYZ2oyNzljbHZkTDVyQUN5ZTBzb0NHcmg3TjdjdjRlMU5aUEJCb3oyYkF0TnpiUWhoNzZkN0trT2p0MDBIVGZ5NmJ1Z3hDNDMtWjBkV082Z0d6ODIwbHNpNmFYVnJWclFESE5n?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Ebola death toll in the Democratic Republic of the Congo reached 6,678, Gulf Daily News (Bahrain) reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8c79c4489628ca2b",
-      "title": "Petrie Dish: A San Antonio lab tests a promising treatment as an Ebola epidemic rages - Texas Public Radio | TPR",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajZjMURPVTlDS1JoWXBESnZGYXVFQlNOMGk1b0hzN3dOUUd6Y0JfWWF0V190OUNsamxRelVfdmJmSkdTTGl1akEzYlhydHVVd1Bzbm1rYnhXUHVGQnRkaHU5bFh4TmtwY0g3WERBbkJhWkZNQnNUQlZ0OEZaTGlxajcyd29EQzQ5V0s4WFU4bHBULTRoekVwT3k4QXkyak5UZ1prWUpNMmdYRklELVFWSDl5czlib20tanpONFFyc0pQcmgzanRYOTV5eXFNQkpO?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A San Antonio lab tests a promising treatment as an Ebola epidemic rages, Texas Public Radio reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9b087da5f0ce7d2d",
-      "title": "A Proposed Framework Maps Bottlenecks in Congo’s Bundibugyo Response - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGJVWUhNdXhURW0zaWpwdzZHZk5SaWsyLW1tOW5nODJvVDFKUy1wVUxrT05CV2FtWnZyZ19WLWFCNDM3V2xBSVA5VnNRX0s5OFhDZjV6VUY5aXk0QURIS0RfSzJaRGh6YmdwX3E1am5HSHBKZGlLcUpOQU5HOUZaZHRXdHp3S1BVazBZdTMxeWFSZWdhUFdF?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A proposed framework maps bottlenecks in the response to Congo's Bundibugyo outbreak. Bioengineer.org reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9d9f12596f08ba12",
-      "title": "Ebola death toll climbs to 6,678 in DR of Congo - Qazinform",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTWdfT1BGVER5d1pDeXgySmNsc2U3Y3NoUHFlcFhZemIzR3pOYnBlNGRwNEhDQS1VQnI3LVNPRWFyM0FtZjBpaXBqUnpEbC1vcHdYa0MzMzdZM0xIbThfclh6bEo4WGNzeDNoUWJocFBlWEx4d3doUGVLV0FacmtwSzBLejFDTG_SAYcBQVVfeXFMTUVvdEs4MGZSTjFTU2Myd014VlMzODU0c2FLSHZDZVhLU0JMcHo5UjJmTnlYbFk0UkVKZUd3ckZGSGxxa01tRk8tQmhxeTRnWURobkp0amg1YkUzV095N01iRzY3aGVGODdaSXh0M01QT0gzN19mWHVPNkpHVkotMUhyVURYQ3Mw?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola death toll climbs to 6,678 in DR of Congo, Qazinform reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a1ecfcfd90a65afa",
-      "title": "Ebola survey in DRC reveals what people know and who they trust with their lives - The Conversation",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0NVRTVqMkN5dGJiaWpWLTU3UldVWlhuLVQ3MjFuT2hnNEZZS2xFTFlkR1NmVlA3U0Q5YmowNGlweUFCdEp0ajVfdndZOHpFR1Z4MTVrYVJqRWRvdlRTeVhLWklGdmwyOWN5czNBLTVEaHhsZ0ZrUHhnSm52VUNvd2ZGY3VDdXctLWhXWTRjSTQ4Z25xSFhlMnMyVzFxeW42QXZNbmFwUkZBa0RydTVvdVVqYkM4QQ?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A survey in DRC during the Ebola outbreak reveals what people know and who they trust with their lives. The Conversation reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
