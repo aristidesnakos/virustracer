@@ -1,22 +1,6 @@
 {
-  "lastFetched": "2026-12-19T08:28:41.141Z",
+  "lastFetched": "2026-12-19T20:19:42.001Z",
   "processedIds": [
-    "news-fd908feb24b575c7",
-    "news-512296244d92dfd8",
-    "news-26eb7e2ef83936cb",
-    "news-0db2bdc07a8931a0",
-    "news-44a8ce88fd54db09",
-    "news-6a02cd19f4e4ed8f",
-    "news-b4a409a6158fe063",
-    "news-c1fe93a8373670f9",
-    "who-10976af7d67168b5",
-    "who-e9a30d430cd48377",
-    "who-3e77d731d434fb42",
-    "news-6d46b1aaa15b9c17",
-    "who-7b4d70e117bf3eda",
-    "who-24b27421d7b13dd3",
-    "who-b49b3b24b9af2324",
-    "news-9486633556112778",
     "news-136cbe17cf004aac",
     "news-9fbbd95ddb1ad1a2",
     "news-a2ecc47c097231ef",
@@ -1000,9 +984,35 @@
     "news-5df2a3245764e7a0",
     "news-915f68d9810116ca",
     "who-47b4cfea745b34fd",
-    "who-67ecf5df82432198"
+    "who-67ecf5df82432198",
+    "news-69cbda1c2f44bf0f",
+    "who-dd256300b0524e6f",
+    "who-3f2db7564691e5b2",
+    "who-2a0740bba2ec1fdc",
+    "news-23c8da6df1610a86",
+    "news-b3fe6c27c3592ab5",
+    "news-569239a5d757a5b0",
+    "news-7b4d70e117bf3eda",
+    "news-0d18413df10efe22",
+    "news-1888bdd67f10266f",
+    "news-6d1589f5453d80e6",
+    "news-c77d8062bec4e7cf",
+    "news-d72cf82032cc5d12",
+    "news-3e514c4b1c0a70a8",
+    "who-0e1252e52cceadee",
+    "who-fa9487f17c302b4f"
   ],
   "recentItems": [
+    {
+      "id": "news-23c8da6df1610a86",
+      "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response - PBS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUdBR2lNQzdWRXIwTUZqQmFJempyUlFtczRSM29QejBIbzlxQ2tNbk40eWFQMkhad3RteFhSOUswNG5PZ1B1OW9nNFc1aUlHc3F5eW1QV19SQmp3R1F0cEtBSEhId1RHLUNHRUNaSG1qRzUxWEk5YnpNY2pOVWx1UEVQUVpoYm4tS1NTMTJ6VEhGTDJjbVZkYWFJR0pUMUVSMHotX001T3U2ejBlVWNVTTFxN0pnWW5qb1Eyc0Zwcw?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — Ebola death toll",
+      "summary": "The WHO chief arrived in eastern Congo to push for a truce as violence hampered the Ebola response, PBS reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-497e4543160a1cca",
       "title": "WHO Chief Urges Ceasefire in Congo Amid Ebola Crisis - Ratopati",
@@ -1020,6 +1030,26 @@
       "date": "2026-12-19",
       "source": "Google News — Ebola death toll",
       "summary": "The WHO chief presses for Ebola truces in DR Congo as the death toll tops 6,700. The Eastleigh Voice reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b3fe6c27c3592ab5",
+      "title": "IMF Approves $755M For DR Congo Amid Ebola Outbreak - Arise News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPMWJSMUpKZkp5cjJjcUhXR3pRbFlweml4YVpRbGJhOWJnLUVPSmZEVW9KUGJraG5WZXcyZHBmbER6ZW9Db3JLRUF3T2tyT2ZLZnEyQ3JCYmNCcEQ2MXY0WTMwdVhaX1dQRmEzYUNONUlQanUteEtweHhyY0U?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — Ebola death toll",
+      "summary": "The IMF approved $755 million for DR Congo during an Ebola outbreak. Arise News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-0e1252e52cceadee",
+      "title": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response - AP News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — WHO DON",
+      "summary": "The WHO chief arrived in eastern Congo to push for a truce as violence hampers the Ebola response, AP News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1170,36 +1200,6 @@
       "date": "2026-12-18",
       "source": "Google News — WHO DON",
       "summary": "Ebola is raging in DR Congo, a top CDC leader has exited, new FDA tissue-bank guidance was issued, and polio is in Africa, CIDRAP reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-67ecf5df82432198",
-      "title": "WHO chief visits Congo to push for truce in the rebel conflict disrupting Ebola response - AP News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWpNRzFKUmpsbEJjakRzNGF3VDFpUUxCdFhLR3Q2UVR2aVFqQ2lvR0pwOXVLaVBpZGR6UlRRSUtzSW1Dc3VsdVMwckdZc1VRYnBNYXlrVHEtdXdaMklCeWwwa2lwMGlGZjEzR2phQ0lSdEpUMDVlazJud3ZOS2lFRDhNaHBVMjZ1ekdqT0hpNXROZDI5bUFaYkZZcEVqM1ha?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — WHO DON",
-      "summary": "The WHO chief visited Congo to push for a truce in the rebel conflict disrupting the Ebola response, AP News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-a9994bec3fcc821d",
-      "title": "WHO chief appeals for conflict truce at Ebola epicentre - The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEFOWER1RGh6cENUdlluYUprd1FCYWJuUG13QjdhWDF1SGpLT2FtanhZV3FhTmxkM0tJZnl1RVVMTGhsWW53TnhvS1JVNDU2YlNlbU5YdGtpUkZOTF9zOVZkdEJJY1EyR29ia21DMV91WmlEUExCNXBIdVF3RzY5MEF1RElmNG0zb215dnpVUEdUTmx0VXZGWi1Rd2ZEU1FkYkF4U1J1QzF2NzU0ZXVUdUJBY1FlWUE1M0E?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — WHO DON",
-      "summary": "The head of the WHO asked for a halt to fighting in the area of the Ebola outbreak. The Telegraph reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-bc2125924ca2324e",
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2lDMGxrNDV2NWtUY25kN1lQNUNIcExpV3M0RWhWM25jZ1pmRjZ2TUQ2NndLZ2txZUEyN003ZS15S2hidXhoSmZHTTZIQ1BwMnBYTjQ4Ul8weF9JdUFxVDgxTjIxRHRLNEdXT3lweW1xTjh2QjZwYVhFQWFPRDNFUnpPaUl5VHpGa283ZEFjd3RJVjRQMEpCdzJ2UXl4eVMwOGx4Q3R6Uks0dG4yeDFHWtIBtgFBVV95cUxOQWdiYUFUUFRqekFJakY1dGFxRTlla0sxTVVRbDRqdjFvSjFSZE5hS19MU1VzcnJYS0g2VThMWS00R3FOaG83WFFqZ3BhZC1rVlNYRUltazgwX0JCZXJ5dU9KanJHR3N6OXA5QVcyX01CdkJqay1TY01BWjlVWWhTZGd3LVN6amRBT293ZklVTUFMT082bFZabmhxNUJ4bnNyTmRYZ25hR2ZJbVVuOVBrczdlb3h3dw?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — WHO DON",
-      "summary": "The WHO chief urged an end to conflict hindering Congo's efforts to beat Ebola. Al Jazeera reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

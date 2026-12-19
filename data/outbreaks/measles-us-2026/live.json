@@ -1,14 +1,6 @@
 {
-  "lastFetched": "2026-12-19T08:28:47.722Z",
+  "lastFetched": "2026-12-19T20:19:48.770Z",
   "processedIds": [
-    "news-a16594656a90affe",
-    "news-dc53d0ec8e1b4929",
-    "news-cf9eddeaa984bf76",
-    "news-ea6db92be844431b",
-    "news-784531e420ca1b40",
-    "news-8545d5be15592c2f",
-    "news-b40f91f9eeb340f1",
-    "news-2448fe0ff1d4b9d9",
     "news-86bd26a761803671",
     "news-347338c935d60c6f",
     "news-e667c27a7e982a6d",
@@ -1000,7 +992,15 @@
     "news-ec312e079bacceca",
     "news-e62d10812621e966",
     "news-d43e05dc17c457e2",
-    "news-43f97e76bb7fd86c"
+    "news-43f97e76bb7fd86c",
+    "news-1f599d5535c10bad",
+    "news-1507a3c5babd3a23",
+    "news-267f0e12f6000bd0",
+    "news-d8ae74f62b6e99e2",
+    "news-abde857670d57310",
+    "news-412c44f070d2e63d",
+    "news-c83f90f7cdae9b61",
+    "news-b52f0bdab19bfa27"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,16 @@
       "date": "2026-12-19",
       "source": "Google News — US measles cases",
       "summary": "The CDC has reported all U.S. measles deaths for this year after a delay.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1f599d5535c10bad",
+      "title": "CDC reports sharp increase in 2026 measles-related cases, deaths - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUdjMFJaLS0zTHptM1BtMmJ5c3Y2NlVnSnFhQ0tGTlpSUU1yZWpqTEF2Q0NTZ2ZzU2lTeXVzSmVWbFRsNkN1WjdNZDJfUzdNWDdxbUkzc043V0FsUnhKZWU2UUdHQ1RVQVRMRFBFalBjbUhOZTV5UkU2Tzdrbk45WExUWldPSnNzRGfSAY8BQVVfeXFMTTVlZkNheFJrbWhOVGg5ZXlBanVGVkRTSjdMcVhYWkNsU1RJZV9CZVpJUHNHYWFqeFEtcnZObEF6bGNvTU9YRVlNa2JLRG16b3c1MUktSzRpNXpic3BqZXI0aWtxbnh0bkFzSi1Ib1o0QmN1a1JjSkdQVFQ4aDBLOHJiUWlPSHlaN2lVd2doaHM?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC reported a sharp increase in measles-related cases and deaths in 2026, The Hill reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1044,12 +1054,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-c83f90f7cdae9b61",
+      "title": "Too-young-to-vaccinate baby linked to Seattle measles after U.S. travel - KOMO",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnZwMHNPVGJsb0ZOZkVJUld4Y2xtWDZQSlhYTWd5YV90M2lsaWJRS25IUmtpM3hIODVnN0ozMEllTkJyWFE2Qm50Mkt3dE0zRHVNNTBBRVpnSXZDMzk1djdhSnloSnkzYzlPY2pzdHNJMEFsUE15cFJhWVM2SnBHbl95dmR0S3lWMXhnZDZlT1RKd05xZGpSY1dyTV9VeG95M3pNSHhjaUZGdw?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A baby too young to be vaccinated was linked to a Seattle measles case after travel within the United States, KOMO reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-ec312e079bacceca",
       "title": "U.S. measles cases hit another high - The Seattle Times",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQanRvZk04ZDJQaXJ2Z1IzT0RSbUZVUHJVSUxZbzJyTV80U0xqNGpZdzFoSGVVcUFJZFJmZlEyUFJGb3ExTTZaVTk3LWxGX2lqYkpYSHhXRDh4Sl9IUDdYcU9yWFJhalgwNDZaaVdRdlh1bERnQXhpY1NrdnRLMjdlNTVycUtBUzA4ZnFDcg?oc=5",
       "date": "2026-12-19",
       "source": "Google News — measles outbreak United States",
       "summary": "U.S. measles cases have reached another high, The Seattle Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-1507a3c5babd3a23",
+      "title": "As measles cases close in on 10,000, CDC begins work to regain control of the virus - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN09FTEMzYlllc3pxR2J0NFNUb2FTbnIyZlUwMmhsTEFwOWhwcWUwVE9tNjBmYzlJdHlwWU5YMjhqV2pEVWFOT0VUeGEwN0hLVTB0b1NJZUxTbTQ0MEdnemZtZktJYTE3OTFiMGdnS0d0bHowTzJ0WUNJd01ndENmNWZIaVRqSEJReXhHUi1GOWNPaVFOYWc?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC is working to regain control of the measles virus as cases approach 10,000, NBC News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1144,6 +1174,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-abde857670d57310",
+      "title": "Pennsylvania measles cases rise to 1,978 as outbreak surges By Reuters - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdEt5ZHM4Tk45QVdfcTN5akE1SUhZUDhuS2EyaE8xQ0ZDdmRwcVBFNkRhWHBEajdKYzdYcEczLXo2bzVKQWZYS0lBWG1UMUtxQlVZY290Mks5SEstUE1NQ0xpaGxoYWtJM05BSzUwZEdrczRVQ0lwRlpYbDZIa09TRnRtMTNMQWF3aVdGa29DaUdNN0NUb203U2lobXFSV3RSOEZIX2NlM2I5NUhpdndn?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania measles cases rise to 1,978 as the outbreak surges, Investing.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-af3c34ab574e1900",
       "title": "US CDC reports 22 measles-related deaths in 2026 - Dewitt Daily News",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmk4TG9ycDFmSVk3NXhCVVNCWjBJMG83UWxqam1HbzBWaXlIN0pWN29TWERaZVlFNXZ0TnhiMzBRY1NDcjQ4aXIwNlZDc2xvd01fenBabGVHQXRFRV9iWGIwSDVuNUFPT0VWcjhqaWhKRnZJbldfV0UzdTFqVGxjbFFveFFfNFhw?oc=5",
@@ -1154,52 +1194,12 @@
       "summaryVersion": 2
     },
     {
-      "id": "news-bc191bc66231ad5e",
-      "title": "U.S. Measles Cases Are Surging - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2NpcjhDMFVFd29NTG9TWXBLWGRUZWVFUUt1RWpwemszbzVhcHRxVUhTQ3BCY2xHSXV0X2dKNTV2cHJ5SDJsSnYwa2l6Vk9NSFlNXzdwWHlXVFVCQnVDSUpibVhoeE96R2RZRTNaRF9ydmJpeWlpQnpoU25YRlVnOHdKYUU?oc=5",
+      "id": "news-b52f0bdab19bfa27",
+      "title": "U.S. measles deaths rise to 22 in worst outbreak in decades - Honolulu Star-Advertiser",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnVWUkNJbDQ3eExPS3dvZHVOTXhFaVFCZWFtdDIwbUlLODZ5Q293TWlieFg4N29TV1BVdFlkR0tJTG5fTU9ucUNiMlR5WDVndjU1Ulk1QjVKYXlWUmg0TU1sdFpyeHpJNDZEVlktcEhWTllVeVR1M2ZYUjhDT0pfSUZSXzRnQlV2eW1IUGZoTThqWWdXN0NNT2FMQlRZVnVXaHFWNW5HOTZ5UE9jNEJsVThPR0huQQ?oc=5",
       "date": "2026-12-18",
       "source": "Google News — measles outbreak United States",
-      "summary": "U.S. measles cases are surging, The New York Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d43e05dc17c457e2",
-      "title": "US CDC reports 22 measles deaths in 2026 - The Lufkin Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEN0Q3RGQ0dSVDhGc01KM08telBkSl9OX25XUUN1YmZ1RkxvazV2RGN6VTlJa2hSMDhyS3pGTVd3cWRFbDdXbllTc2FCV1hTWGNRRkpYNHBRVE5UTmdjWEpjQU5sd2syNVdkYkxQTExtaUxpVVpxd0g3Y2NCLTZfVVJpZmFxQzVYZW4wOEJRRzZkQ013ZlBPYXF6U041dnhUYjBqbXdFZEFZVndMTE9BcEJPTWxRNnZ0dTFBcTZ4V2RDVTBmNWtTRmE1WFY5ZHIzWFVYVHdhbw?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — measles outbreak United States",
-      "summary": "The US CDC reported 22 measles deaths in 2026. The Lufkin Daily News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d8c6102c09cd5e6b",
-      "title": "Opinion | We Talked to Families at the Heart of the Biggest Measles Outbreak. Listen to Them. - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjExTldpNzVWS216b0c2TXhnNV8yN1kyNGxOS3FhNl9rV3k2NzdURlRqMDRDMnNXaVdQM19VNzFWUjZSRkw5ZVRNdEpFbTE0ZWJmZFdEWGF5Uld0amVlUklINDBvSjdTNVBfVmcxZWt2VVFiMERlZ3FYWlJ6TTk1a1dxLXgwZ2pwZVJv?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "The biggest measles outbreak's affected families shared their views, which should be heard. The New York Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-db752cc9699f08cf",
-      "title": "Measles Death Toll Reaches 20 in US After Two More Pennsylvania Deaths - inkl",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGNfM1pwOWk1SzFWaU5nbnVKdDJ1dy1Nb0JNWWxlNzI2WGc5UzQ1NWllMXE2TmdmbTBnMmg4YjZvd0JDekVUaHhlbVI2cjJGT2x4MmFmQU1oUnpQMVhKekxWZm5BSG1tYTlrWVctV1dQbjVyYUx3WjROSnhpMDZoeVRJSVRNVjRCWk8tYVU4bGZZeDMtZ2hlNTltenI?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "The US measles death toll reached 20 after two more deaths in Pennsylvania, inkl reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e502588a79f48ccb",
-      "title": "CDC issues advisory urging healthcare professionals to recommend measles vaccine - American Dental Association",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2xwckNLRlg1dFhlNWV2Slo4VU92MmlEYkZvWjFMZDg0V1VTWDdJTnBFM3dwaTNBWWs3Um9sVkEyQlRnMXNsazBMZjdyR2k3NENWbTE1OXlPajRGRVNialpaRGJxTVNiU1ZVeUNScERTRlM2MDA1aTNieFpjV1AzYkxwRkpNclp6RzVWV3BGQ0hOXzdDdUpmdVZWaURVQV9yY0xnNEtrQWVscHNfV0FrMDlldFNyYVFOcENwY0k1YVVKdjN4YjJv?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC issued an advisory urging healthcare professionals to recommend the measles vaccine, American Dental Association reported.",
+      "summary": "Measles deaths in the United States have risen to 22 in the worst outbreak in decades.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

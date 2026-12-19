@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-19T08:28:50.929Z",
+  "lastFetched": "2026-12-19T20:19:51.449Z",
   "processedIds": [
     "news-c4223b357637948f",
     "news-accd175b841b3a3b",
@@ -136,9 +136,20 @@
     "news-fd565c164fca5fae",
     "news-a48a38275101210e",
     "news-cb34571da2909084",
-    "news-a80fd421b0fcea22"
+    "news-a80fd421b0fcea22",
+    "news-25eed7c51028ef7a"
   ],
   "recentItems": [
+    {
+      "id": "news-25eed7c51028ef7a",
+      "title": "Greece: 465 autochthonous cases of West Nile virus and 58 deaths - Atlas Global de Riesgo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcXJiSkFZTURnRTV4bHJfSEl3bERuSUpueGF3RTBUYk4xTHhsa2kwTGZ2QWpxMUI0N0xJbDFHWVVRaV9iTHdvZC1qdms0UDdiWTBidm80M0VFWTdWVmlvSkxBZzM2bUFNR2NPVnZaYXY5NzdHRkFNdWZGZ3c3TG5KbEViVHdrVnhlLXl4UHRKVkFDZmtXeXVINlpPOA?oc=5",
+      "date": "2026-12-03",
+      "source": "Google News — West Nile virus Greece",
+      "summary": "Greece reported 465 autochthonous West Nile virus cases and 58 deaths. Atlas Global de Riesgo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-a48a38275101210e",
       "title": "Assessing the dispersal of the major West Nile virus vector Culex pipiens to inform control strategies: a mark-release-recapture study in Greece and Spain, 2026 - Eurosurveillance",
@@ -326,16 +337,6 @@
       "date": "2026-09-11",
       "source": "Google News — West Nile virus Greece",
       "summary": "Greece recorded a record number of West Nile virus cases. UA.NEWS reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-38d9856246c9de58",
-      "title": "West Nile Virus Death Toll in Greece Rises to 30 as Cases Reach 324 - GreekReporter.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44UnN5YUU5Nk8wR0hWTXN1SE14aDRCME5aMlp1WkFSWkF4S19xMm9TWHlJYkxMdnVRVFRWNEFDZ0d1bkFEVW5ybmIwYm5DNUpHSG40ak9xQ2JZRzJ6aEYzRXRfQVJxSlBvUHd1VmkxZXE5aTNo?oc=5",
-      "date": "2026-09-10",
-      "source": "Google News — West Nile virus Greece",
-      "summary": "West Nile virus deaths in Greece have reached 30 and total cases 324, GreekReporter.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
