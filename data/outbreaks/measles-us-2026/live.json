@@ -1,9 +1,6 @@
 {
-  "lastFetched": "2026-12-19T20:19:48.770Z",
+  "lastFetched": "2026-12-20T08:31:39.034Z",
   "processedIds": [
-    "news-86bd26a761803671",
-    "news-347338c935d60c6f",
-    "news-e667c27a7e982a6d",
     "news-1c37cda9a22a800c",
     "news-9a3391eb9501e377",
     "news-21c51d2d8b1f0355",
@@ -1000,9 +997,22 @@
     "news-abde857670d57310",
     "news-412c44f070d2e63d",
     "news-c83f90f7cdae9b61",
-    "news-b52f0bdab19bfa27"
+    "news-b52f0bdab19bfa27",
+    "news-fb9c5d64430224c3",
+    "news-a4f7ad16b6f76810",
+    "news-b77f6066b479e0f1"
   ],
   "recentItems": [
+    {
+      "id": "news-fb9c5d64430224c3",
+      "title": "CDC Matches State Reports on Measles Deaths, Updating U.S. Toll to 22 Amid Record Outbreak - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeDNVa2NGNlZSa3dCcTkxczVQNjRPdnFQdmJCdlN2SmFvNmkxNlB6cUt3N2lveHpHemVYbzNXQzhaNm1iZ3ZXYkVobjhiRzc0UUs0MGplNzA1SV9OcTlEelE1VWtQOVNXVVpWYXlZZFd5blNoajBnTkcyZHlCb3Zpdg?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC confirmed state reports and updated the U.S. measles death toll to 22 during a record outbreak. International Business Times Australia reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-1eae094405212d0a",
       "title": "CDC finally reports all US measles deaths this year after lag - Jacksonville Journal-Courier",
@@ -1040,6 +1050,16 @@
       "date": "2026-12-19",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "Measles cases in Pennsylvania rose to 1,978 as the outbreak surged, TimesLIVE reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b77f6066b479e0f1",
+      "title": "Opinion: Utah’s measles outbreak is over, but the immunity gap remains - Deseret News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkp5eG1lQ0ZwemtMQmhKZHVUbWlhZkFMTVNRYmcyRVVQN3Y2U0VaMUFtNkZvdVNCY29PZlNMZEZhVU1yU1FaQXc0SlZwZ3BaTDFERUVacFM2cHJ6RTZaR1VKajI5TFJFTzdOS1pYQ0w0VjV0Zk1PaFo0bXEzMmtkNGdnbDM1RFllbmljdVd3RQ?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Utah’s measles outbreak is over, but the immunity gap remains, Deseret News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1180,26 +1200,6 @@
       "date": "2026-12-18",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "Pennsylvania measles cases rise to 1,978 as the outbreak surges, Investing.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-af3c34ab574e1900",
-      "title": "US CDC reports 22 measles-related deaths in 2026 - Dewitt Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmk4TG9ycDFmSVk3NXhCVVNCWjBJMG83UWxqam1HbzBWaXlIN0pWN29TWERaZVlFNXZ0TnhiMzBRY1NDcjQ4aXIwNlZDc2xvd01fenBabGVHQXRFRV9iWGIwSDVuNUFPT0VWcjhqaWhKRnZJbldfV0UzdTFqVGxjbFFveFFfNFhw?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — US measles cases",
-      "summary": "The U.S. CDC reported 22 measles-related deaths in 2026. Dewitt Daily News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b52f0bdab19bfa27",
-      "title": "U.S. measles deaths rise to 22 in worst outbreak in decades - Honolulu Star-Advertiser",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnVWUkNJbDQ3eExPS3dvZHVOTXhFaVFCZWFtdDIwbUlLODZ5Q293TWlieFg4N29TV1BVdFlkR0tJTG5fTU9ucUNiMlR5WDVndjU1Ulk1QjVKYXlWUmg0TU1sdFpyeHpJNDZEVlktcEhWTllVeVR1M2ZYUjhDT0pfSUZSXzRnQlV2eW1IUGZoTThqWWdXN0NNT2FMQlRZVnVXaHFWNW5HOTZ5UE9jNEJsVThPR0huQQ?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Measles deaths in the United States have risen to 22 in the worst outbreak in decades.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

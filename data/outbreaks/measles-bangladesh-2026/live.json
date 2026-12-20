@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-19T20:19:46.413Z",
+  "lastFetched": "2026-12-20T08:31:37.764Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -703,7 +703,11 @@
     "news-11aadcd47a6e4275",
     "news-31ca415e28288fb6",
     "news-0e35e0fdb79f1d0f",
-    "news-2f9f9202e2b375ec"
+    "news-2f9f9202e2b375ec",
+    "news-1491ac10003dc556",
+    "news-c8106a327fb18e71",
+    "news-ea1cd0872e51c91c",
+    "news-def5590bfb001293"
   ],
   "recentItems": [
     {
@@ -723,6 +727,16 @@
       "date": "2026-12-19",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "The measles outbreak death toll in Bangladesh reached 1,468 after five more children died, International Business Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-ea1cd0872e51c91c",
+      "title": "Bangladesh reports 6 more suspected measles deaths - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmNvSEpGeHFGSzBUUGZaZmVqOWZOeFpGSzJjRThyQWJBcGZUVGZJYlZmRWQ1NlVsX3UtM1Uxa01CMkNmdkMxVmNyZkZfeV9xYnE1Qi1DSzhxbGtRTTE3RDJIRDFYSFBfY1JkOWtMbjZhNy1rRzl5MnE4ZXBMVGkyVXZNRkZGMjI4QkRtVWx2OHl6cHc?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh reports six more suspected measles deaths, New Age BD reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -837,6 +851,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-c8106a327fb18e71",
+      "title": "Measles shoots up among children aged 5+ in Bangladesh - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTBsOEZGUUx6WHVfblo4aGwxRVpjZE9UMDY2M1puOW1OMFk4a2pOTEVwSEVqTEZRaDRseUJ3VGhEb0V5SDRMOTJBZkpESmZ0N0N2a0JxbWdtVmZ4M2RtN0dCVE1ZbjM0NEl0Y1lRUnNXNEhOV0xSdnozUFNjb3cxTndpdkxEQQ?oc=5",
+      "date": "2026-12-16",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "Measles cases are increasing sharply among children aged five and older in Bangladesh, Asia News Network reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-d6e4c917375604cd",
       "title": "Five more suspected measles deaths reported in Bangladesh - New Age BD",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIa043Z1p1MXpsalo3V25ISW1zVkVWNThFMTlRUTRVVlNRdHhtal9Ka0k3LUtWMFk0dlhnc0dvOWhvOUNaUFhWbEFGaDJDRG9QU2VFXzlDaDZtR3NpSWROajQwWTc1YV96cHhmWWE2NXhQUnhhQWNTMk83Nmozdw?oc=5",
@@ -883,26 +907,6 @@
       "date": "2026-12-15",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "The Directorate General of Health Services reported four additional deaths in the Bangladesh measles outbreak. New Age BD reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7fec318f5cbcb65d",
-      "title": "Bangladesh reports three more suspected measles deaths - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DSnlfLUVUaFBNMFhxNGtqSkVFcm5CYmxKR3RXZXVqVlptSzg5OXlzaGc5cG1rZzR2QWFFb1hhOWV4S0FfbTBhb2Z0ODVPTDFyRWg0Qy1TRmFIUVRHWE5xR3hobzU5S2E1MDdzOXlIX1lUR1pCSlE?oc=5",
-      "date": "2026-12-15",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh reports three more suspected measles deaths. New Age BD reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9acbf7685b4dd0e9",
-      "title": "Three more children die from measles-like symptoms in 24 hours across Bangladesh - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zd18xQVFGOThRcGVBZ3F6dldoOFk1VjNyc1Rzd2hZdEZVTFc1QVk1TVRtbjEwRDd0RHo3M0pkMHhJR0UyekZJa1hGa08yR0R1dXdyVkNaaW5UQnJTd3Y5WjFCZFdhUHJsUS1IREVoZU8?oc=5",
-      "date": "2026-12-15",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Three more children died from measles-like symptoms across Bangladesh in 24 hours. New Age BD reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

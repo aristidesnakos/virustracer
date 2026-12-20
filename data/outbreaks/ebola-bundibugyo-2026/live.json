@@ -1,17 +1,6 @@
 {
-  "lastFetched": "2026-12-19T20:19:42.001Z",
+  "lastFetched": "2026-12-20T08:31:33.489Z",
   "processedIds": [
-    "news-136cbe17cf004aac",
-    "news-9fbbd95ddb1ad1a2",
-    "news-a2ecc47c097231ef",
-    "news-8a56d866c43aea0f",
-    "news-836e9df20a2a8914",
-    "news-915f74ecb1a47b9b",
-    "news-34afa324fbb446d0",
-    "news-64d945c2b6dde0e3",
-    "news-6ee5f411c877111b",
-    "news-62613d099cec7768",
-    "news-929e291911db1a05",
     "news-dd869c9110b86991",
     "news-8f57169b5aa70b55",
     "who-71bd6e098910b5f2",
@@ -1000,7 +989,18 @@
     "news-d72cf82032cc5d12",
     "news-3e514c4b1c0a70a8",
     "who-0e1252e52cceadee",
-    "who-fa9487f17c302b4f"
+    "who-fa9487f17c302b4f",
+    "news-c2a41384fe65f08d",
+    "news-64b62042315dfd78",
+    "news-67ecf5df82432198",
+    "news-44a8ce88fd54db09",
+    "news-6a02cd19f4e4ed8f",
+    "news-b4a409a6158fe063",
+    "who-45f4daff445c5d8f",
+    "who-e77f5c9a1b1fdb0b",
+    "who-bfaeed1f82857abf",
+    "who-7b4d70e117bf3eda",
+    "who-4d047c6c82a3d424"
   ],
   "recentItems": [
     {
@@ -1044,12 +1044,52 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-c2a41384fe65f08d",
+      "title": "DR Congo battles deadliest Ebola outbreak in its history - Qazinform",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGFiMzNSbGpRMTRoYS0tUklPWHR6TF9WWmRMV3ROdXpYQ1hJOEVxZGlXSFJSOHhJV2hhQW1Mb1NqRVVOUG1ldi1mVTJYSjV3T2tLODZhYU1mUHdmdVRlbGJsQ0RFNjZLREVlUVh2VlpGckVSNmtaN1hCTFRyVWgyWjJpOUlQM2NmeXF1ZzhNX1lKT0VT0gGUAUFVX3lxTE5ZT1VzN21ocHVqZ3hSR1JKd1ZObURqRVgySlhmSjZhRkRuYmNUV3AxbDhEazh5ZGFnVmh3a0M4MU1DQ2ZxeTk4c2Itc2tlVTRKT2N4ZWoxUFlSc0l5cU9RT2V1TzNWYm90Q2JXaGhfOFYyTlBhaF9RU2xDVjlGRmdMeWMtbFFxOWYtVmFoUEdMQ1BmYVM?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — Ebola death toll",
+      "summary": "DR Congo battles its deadliest Ebola outbreak in history. Qazinform reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "who-0e1252e52cceadee",
       "title": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response - AP News",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
       "date": "2026-12-19",
       "source": "Google News — WHO DON",
       "summary": "The WHO chief arrived in eastern Congo to push for a truce as violence hampers the Ebola response, AP News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-45f4daff445c5d8f",
+      "title": "WHO's chief arrives in eastern Congo to push for truce as violence hampers Ebola response - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemxXMGdwR0lBNjJSU2lVU0dqYU5WRjVNOFNXc1Fxd0pRbU1tRzktSW9vVXMtZXh0dFE5ZGpRZ3oxZTRhN1UwaVJ3eDNrZUI1c1Zqc211SzVqSVFmUkpFSUJ3V2VVZHJBR0ZKbUFDdndOMWRwLW02VWdIbnoxMTh6RkRBdi1zUFJYQmpLdlJIQWdlcG5qc2Rhc1B5dndVc1FwT1dMM9IBqgFBVV95cUxOTTl2Tmhnb2p6WFdJVUxLa3VUMmlJMFZIYVJVUkp2YmtuMm9MaER5QzBWWXFqRUFYUzFYeFltSHd2YThjZ2RsMzNHM3BvVC1aWHNYcS1jT1FTN2ZOV3VVdV9vSzA1VkNIZzMwX21EVTFRVUN0VFNfUG5VbFBxRkNsRWNIVVhvUlpWRGtHalJrNnIyZUFIc3VGQkVHZ2xVSEkteTRrR1BFdFpQUQ?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — WHO DON",
+      "summary": "WHO's chief arrives in eastern Congo to push for a truce as violence hampers Ebola response. Breaking News, Latest News and Videos reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-bfaeed1f82857abf",
+      "title": "WHO boss again visits Ebola-hit DRC as violence hinders response - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFZVekExZXU2UGQtVGwwWUVINnhUTDBVZFVPSWl5SGd3TjIzRUlwaFU4TWxVS3FZcy0xZWRXOXpPdXhnQTlfX0E0alFQYzlHRzRIX2VjbnZ1amNjNVhhZ3FQeW9sSXlac0pKZG8zc0luSlZjV3NsOVBfNlFNR0ZFRHBIbkduUmxfUDl5XzhodmJDOEctU2phQ2I3X2lWeW5Pc2VueTdyeW9WWDI0X3hVWDB1QXV3SFHSAbcBQVVfeXFMTzZNaGVoZVZIV3BrVkRPc0xqOG9SeEZwOE03S1BXcUZ1REYwaDB5aVhsUlRXZFhLeHNNZ1BIbmhnclV6MW9saWw0dFVuOUUxdHRwbVNib3lWM1B0OU5zbHZSZGVoS3VjcUpjalViNGhEZVJjUXItNXNENzQtZm44VFJSYkFNTzhGVWt6RVlsX2J5UWEzVUNCZmVudVdTMWdYNG0tUjRzNkhJcDNTcFZIbnVMMS1CQjVj?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — WHO DON",
+      "summary": "The WHO chief visited Ebola-affected DRC again, where violence is obstructing the response. South China Morning Post reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-e77f5c9a1b1fdb0b",
+      "title": "In Congo, WHO Chief Pleads for Truce to Aid Ebola Battle - Newser",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaGJndXZXb0kzbkpNVzZoc2pFMWEzWHZqQ0tkeVVGazh5WHFuRmhCdXcwOTBIcGRYWmxtOGVQdnR6RlRVNkFPVHhjNk5KTXNCYjRFTHkxVFpBblVBT1pZS0RFQXdDQzFGd3F5cUNxUlIybVVXb1Z1ek1FVHdaZ0l0cWJqblp2cjgtYXpOTU1oV2Y2MGpEOG1XaTM5d0M?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — WHO DON",
+      "summary": "The WHO chief pleaded for a truce in Congo to help fight the Ebola battle. Newser reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1124,6 +1164,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-67ecf5df82432198",
+      "title": "WHO chief visits Congo to push for truce in the rebel conflict disrupting Ebola response - AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWpNRzFKUmpsbEJjakRzNGF3VDFpUUxCdFhLR3Q2UVR2aVFqQ2lvR0pwOXVLaVBpZGR6UlRRSUtzSW1Dc3VsdVMwckdZc1VRYnBNYXlrVHEtdXdaMklCeWwwa2lwMGlGZjEzR2phQ0lSdEpUMDVlazJud3ZOS2lFRDhNaHBVMjZ1ekdqT0hpNXROZDI5bUFaYkZZcEVqM1ha?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "The WHO chief visited Congo to advocate for a truce in a rebel conflict hindering the Ebola response. AP News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-7ee61576a7eddedc",
       "title": "Ebola, an Outbreak That's Hard to Stop: Death Toll Exceeds 6,700, Violence Hampers the Fight - jiji press",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3M2ZUZFQklFMkg5bU1kWE9kTGVwakVEWmtueXdKdzRYYjJKTWNKQ2pKRUpYWWt3ZE54ZlNNOE8wS0c5OTBKMmY1OFA0M2prY2Z2U1l1U0tBYjQ2d1I1bFZBQjRQd2pBMFJxeThPSHRXcGFXd2M1ZW5GR0xLc3ZTRkZxTjQ?oc=5",
@@ -1150,56 +1200,6 @@
       "date": "2026-12-18",
       "source": "Google News — Ebola death toll",
       "summary": "Ebola has killed 6,710 people in DR Congo, data shows, according to a comparison of eight outlets. NewsCord reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a2c9a3e8c35303de",
-      "title": "DRC Ebola deaths reach 6 678 as WHO seeks six-month truce to contain outbreak - Channel Africa",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUVBJMnJJbW5acE13WUNLRGJOZ2hYeEs3UEpCQmVuSlVsZkJhajB4SGx0VjJWWU43b2kyWk03Vzg2djJ3QW1QX3R4TjBQWHJWQUZTdEF5TDROd0Vrai1EdFBWRDkySWI3cUFodWZnVjRhMkpkQUJSWXRSX01zelVycmpIczdrdC1VUEpBcjBBcW1MaHFBQkx1RVJIaEVkTDBLYzJJbkhMenZ1RnJCSDA5MDNVZ3I2eWxPZnpFSGRMVDFlZEgybHk5Vg?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Ebola death toll",
-      "summary": "The DRC Ebola death toll reached 6,678 as the WHO sought a six-month truce to contain the outbreak, Channel Africa reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a58c26fdcf2818d9",
-      "title": "WHO Urges Peace to Support Ebola Fight in DR Congo 2026 - Voice of Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0ZUbXE3c3U2Q2RodXNyajhNcTFIV2dLdW55Nk8zVUZfWU9waWl3a21Jb0ZGWThpclJtX1poWm9yRkpvemxtN3lUQzZjSl9KWmxaOEdzNnpXZ1Z3TVdxa2VGcU1rdjFMNHdFNTVVaUczRmdhN016WjI0R3VPRk1qNlBoa1RQS09KY1hoR3BTeVd4TUdqY2Q3TzB3?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The WHO urged peace to support the Ebola fight in DR Congo in 2026. Voice of Healthcare reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c68977858563d84a",
-      "title": "Congo races to contain Ebola as outbreak nears city of 17 million - PBS",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHBueW1wdGhvMVN1dkFLek9TaXd2R0NmVVB1WDNOTXFlYU5pLTJTSzFna2ZGTkpFSmZsVG54eGxrOVJHbjE2QUdNazBFRFV6cVM4UHBGcTduTnR0X1NkdnF5WWZDaDUtWV9oNjQ1MmZiaF9taldQNkk4czRsa2l6RE1jSzQxcHJ3eUMxbzQxWmVmODZkZnhQbncxc1diRGli?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Ebola death toll",
-      "summary": "Congo races to contain Ebola as an outbreak nears a city of 17 million, PBS reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-1317cb4a59f7896e",
-      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
-      "date": "2026-12-18",
-      "source": "WHO Disease Outbreak News",
-      "summary": "As of 15 December 2026, a cumulative 13,392 confirmed cases and 6,710 deaths (50.1% case fatality ratio) had been reported across eight provinces in the Democratic Republic of the Congo, with Ituri accounting for 64.5% of cases.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-47b4cfea745b34fd",
-      "title": "Quick takes: Ebola raging in DR Congo, top CDC leader exits, new FDA tissue-bank guidance, polio in Africa - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0w2eUVzS0l0OWZQNjg1QV9TQ2VscHNYZlA0SkdQVzJlVi1MN1dfdThtSUxiWXI2S2U0eHhqemRuUHNKa3JoMzhvVnpacXpLWnY4WnBzOUZBMU5ZQmlMN2FoWmdwZC12Q2hqX182MnJQd2dqUHg2MTUzaUo0X1ZvcGFmeHFOMXdXbktMWXMzV1ZQek9iN2E3eExONmowOWZZTzJWQzdfd0lMakZNTHY5Z0FsMWJTbUJhYnVxdUliUQ?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — WHO DON",
-      "summary": "Ebola is raging in DR Congo, a top CDC leader has exited, new FDA tissue-bank guidance was issued, and polio is in Africa, CIDRAP reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
