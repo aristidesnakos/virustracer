@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-20T08:31:42.983Z",
+  "lastRun": "2026-12-20T20:33:26.938Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -6111,6 +6111,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10S3dWZXVfM2NLSmQ4WV9ZRTVQZEJKTEZsUERZZVo5Z1lUUHgzZHZ4cGN6QTVRaGhzS0hF?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "DRC Ebola death toll hits 6,800 as WHO warns of armed violence - Howl.link",
+      "publishedAt": "2026-12-20",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKd2ZnZEMtaFBrWFhxM2hxZDdrMWFtUFhQOHJUMjd2VXNpbHZ6Z0tZQ0ZtNmV2QXlVaWRR?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -6236,6 +6249,19 @@
       "lastAttempt": null,
       "title": "Bangladesh logs 9 more suspected measles deaths - Daily Observer",
       "publishedAt": "2026-11-24",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4VjJwZkdpRC1DN3lEcVdCb0ZQZmtaWTV6V3g4SlZ1NkNSbkFlSUZOSkRjd2ZmX0tRclBWaDI2Z2pwdnF0UTJuMi13?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh reports 939 suspected measles cases in 24 hours - Daily Observer",
+      "publishedAt": "2026-12-20",
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
@@ -15913,6 +15939,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+      "publishedAt": "2026-12-20",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxORlE5VFROVEd4OEFVdzdOOGV3M0NwWGVfODdfOElieEc1dFNFRjNNOXlFVjdzR2tBM1hPeGVSZFdELXdkY0l0NnUzQmVCZEh1dTRsUWEzN2l2MXJ6NEM5WmQzaEtEUE9PMS0tU3NValFMMGpsSS05M3Vyb1p0bThVUFY5UnIwT2VrZWZvQnBmNVdnSUtp?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -16741,6 +16780,19 @@
       "title": "Ebola scientists to probe Nigeria case origin, Africa CDC says - WTVB",
       "publishedAt": "2026-10-26",
       "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUVleFVYb1lVbGV2RWNtQkpYTnpuc2FsRGF0NHU5bzd2UEJDLWlKZ1NTT3AxV3ZFVXNTb0F6WXZISHpGM09FeEkwVnJTcTRTMmpUckxBdjdDYVkxWXVyOThsYmg2cnlWaDAwT1J2WFFtM2R6YlNfbHM1Sm5aT3NtTm12WXh5eWE4TXN0VXppQnQ2emUtMGg4?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola - Newsday",
+      "publishedAt": "2026-12-20",
+      "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
@@ -26963,6 +27015,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQVJXWmNOSW1OQzRqb3RZNlFvMVdjdTlYa2JvUERvOG9TRmhTZVJXdXF1MGVRQ3AtWkd3MUtlTjdjOFM4a2hqTUxHQTBDeXlrMUN5V2JqUWxqRVRYVE1EU00tNGl4UFQ1Nm02bUZpQkV5Vkx5azZzY3h2Q2V1ZmdMWGlZUm9vek1EM0llNERFU3o1cUlVeFU4ZlZjZzVLOXI4YjlqcFFCMzI5dVN0UHlreXlmTk5PUGZaUm5PYVFTRTM5RDla?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "DRC Ebola outbreak death toll reaches 6,800 as armed violence hinders response - The Peninsula Qatar",
+      "publishedAt": "2026-12-20",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT21wOGRUdXBWSTd1ZXk2eEVud3NVTW1oSkJxMjNJRGlWbVlSbko0dDJ6MVNNajFHcV9QZ1NQdXBuOFlvZmNqQ1l6dl8wN2drMXlpankwSlRYRnkxWm0wRThKWWp2eFgxU2h6UGJKanN4SzVsTDlQcWpXX1hYY0NXY3UtQkpTS3ljNHpTQ1hYeG8tX21Vc1N3N2J2cGFqREcycDRVem1ZSlAzek5oTEp2WXFyVllpd2NUcm5uc3owU1d6azZ3?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -27998,6 +28063,19 @@
       "lastAttempt": null,
       "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate - Castanet",
       "publishedAt": "2026-11-26",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRldHeEtEb1JYZmdNd3g0YzlUQmZWQzNVMXBLTEpycUVDdDlHd2dmbDI5c2g0a2JsZTBzZFdmRFdUUERmaS1vc3VzLVFuWE9MSkdJVHVOMjR2RklaNnNfdE5TUndVNDE2amNOS2FBTmduVUtVWVhqeDVfb2Q3Yy1wQkNONzFFV3BiTzg2TkZDWEJaelFDWG1YWmFzZi1YZGNQLUFHN1h1QzVfWGNoSTFSZDFCbmRfeUdRdnBFcG01VXlGRG5YNFptVG1JaFJNekHSAdQBQVVfeXFMTXdjU1R2NENLZzNsQ0FEWnZkRjBxbDk3VnNvWVdhR1dDRWc0dnAzMHZKZEVIeXRGclpsd1pkX2p3bDdQSWpoSnpSVG5MdkU2VU14ek9uZW1yVU1Fc04tS25YTlBHbHRyRG1VYXFQZVR5TXhUcnZlM1NpS3d0bGV5ck1HYTNpTVVlcU1xcWo2aVB5dlFIT0J3Q2phdDZfaUZTTENtRG4zMFR2eVh6cF9VNlVqVE9OVGhpOGM1dF9PR3V3cmh0YjVhS3NHb3pmZk5nRU9pNFo?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO warns armed violence hampers DRC Ebola response as death toll reaches 6,800 - The Hans India",
+      "publishedAt": "2026-12-20",
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
