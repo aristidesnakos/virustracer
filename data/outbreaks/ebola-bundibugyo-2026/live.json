@@ -1,18 +1,6 @@
 {
-  "lastFetched": "2026-12-20T08:31:33.489Z",
+  "lastFetched": "2026-12-20T20:33:19.384Z",
   "processedIds": [
-    "news-dd869c9110b86991",
-    "news-8f57169b5aa70b55",
-    "who-71bd6e098910b5f2",
-    "who-a269587779e322a2",
-    "who-364f58e9018be4e5",
-    "who-a03832fb2e60cf09",
-    "who-301927913076cf4c",
-    "news-71bd6e098910b5f2",
-    "who-3e514c4b1c0a70a8",
-    "cidrap-cde64c88228f7beb",
-    "news-71658fcab30de77f",
-    "news-3ccd3ed60f569af5",
     "news-d2c8f20af242a068",
     "news-257d9ed8c15487bb",
     "who-1a1dc53c2b34cdd8",
@@ -1000,9 +988,71 @@
     "who-e77f5c9a1b1fdb0b",
     "who-bfaeed1f82857abf",
     "who-7b4d70e117bf3eda",
-    "who-4d047c6c82a3d424"
+    "who-4d047c6c82a3d424",
+    "who-21a0720cc656a256",
+    "news-2380b89cf47db2e9",
+    "news-6233e28cdb2d21da",
+    "news-84a0fcd3cadb00c3",
+    "news-26c30889a716c0d4",
+    "news-bfa5dfbf57e2b5be",
+    "news-915f74ecb1a47b9b",
+    "news-34afa324fbb446d0",
+    "news-64d945c2b6dde0e3",
+    "news-6ee5f411c877111b",
+    "news-929e291911db1a05",
+    "who-1f1078296b2088cd"
   ],
   "recentItems": [
+    {
+      "id": "news-2380b89cf47db2e9",
+      "title": "DRC Ebola death toll hits 6,800 as WHO warns of armed violence - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10S3dWZXVfM2NLSmQ4WV9ZRTVQZEJKTEZsUERZZVo5Z1lUUHgzZHZ4cGN6QTVRaGhzS0hF?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — Ebola death toll",
+      "summary": "The DRC Ebola death toll reached 6,800 as the WHO warned of armed violence. Howl.link reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-6233e28cdb2d21da",
+      "title": "DRC Ebola outbreak death toll reaches 6,800 as armed violence hinders response - The Peninsula Qatar",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQVJXWmNOSW1OQzRqb3RZNlFvMVdjdTlYa2JvUERvOG9TRmhTZVJXdXF1MGVRQ3AtWkd3MUtlTjdjOFM4a2hqTUxHQTBDeXlrMUN5V2JqUWxqRVRYVE1EU00tNGl4UFQ1Nm02bUZpQkV5Vkx5azZzY3h2Q2V1ZmdMWGlZUm9vek1EM0llNERFU3o1cUlVeFU4ZlZjZzVLOXI4YjlqcFFCMzI5dVN0UHlreXlmTk5PUGZaUm5PYVFTRTM5RDla?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — Ebola death toll",
+      "summary": "DRC Ebola outbreak death toll reaches 6,800 as armed violence hinders response, The Peninsula Qatar reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-84a0fcd3cadb00c3",
+      "title": "WHO warns armed violence hampers DRC Ebola response as death toll reaches 6,800 - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRldHeEtEb1JYZmdNd3g0YzlUQmZWQzNVMXBLTEpycUVDdDlHd2dmbDI5c2g0a2JsZTBzZFdmRFdUUERmaS1vc3VzLVFuWE9MSkdJVHVOMjR2RklaNnNfdE5TUndVNDE2amNOS2FBTmduVUtVWVhqeDVfb2Q3Yy1wQkNONzFFV3BiTzg2TkZDWEJaelFDWG1YWmFzZi1YZGNQLUFHN1h1QzVfWGNoSTFSZDFCbmRfeUdRdnBFcG01VXlGRG5YNFptVG1JaFJNekHSAdQBQVVfeXFMTXdjU1R2NENLZzNsQ0FEWnZkRjBxbDk3VnNvWVdhR1dDRWc0dnAzMHZKZEVIeXRGclpsd1pkX2p3bDdQSWpoSnpSVG5MdkU2VU14ek9uZW1yVU1Fc04tS25YTlBHbHRyRG1VYXFQZVR5TXhUcnZlM1NpS3d0bGV5ck1HYTNpTVVlcU1xcWo2aVB5dlFIT0J3Q2phdDZfaUZTTENtRG4zMFR2eVh6cF9VNlVqVE9OVGhpOGM1dF9PR3V3cmh0YjVhS3NHb3pmZk5nRU9pNFo?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — Ebola death toll",
+      "summary": "The World Health Organization warned armed violence is hindering the Ebola response in the DRC as the death toll reached 6,800. The Hans India reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-bfa5dfbf57e2b5be",
+      "title": "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700 - Contagion Live",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Ebola outbreak cases surpassed 13,400 and deaths exceeded 6,700 in the DRC, Contagion Live reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-1f1078296b2088cd",
+      "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola - Newsday",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUVleFVYb1lVbGV2RWNtQkpYTnpuc2FsRGF0NHU5bzd2UEJDLWlKZ1NTT3AxV3ZFVXNTb0F6WXZISHpGM09FeEkwVnJTcTRTMmpUckxBdjdDYVkxWXVyOThsYmg2cnlWaDAwT1J2WFFtM2R6YlNfbHM1Sm5aT3NtTm12WXh5eWE4TXN0VXppQnQ2emUtMGg4?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — WHO DON",
+      "summary": "The WHO chief visited eastern Congo as fighting disrupted efforts to contain Ebola. Newsday reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-23c8da6df1610a86",
       "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response - PBS",
@@ -1150,56 +1200,6 @@
       "date": "2026-12-18",
       "source": "Google News — Ebola death toll",
       "summary": "Health officials race to prevent Ebola from reaching Kinshasa's 17 million residents after more than 6,700 deaths. Latin Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-594ac68e0b6fbef3",
-      "title": "WHO Chief Returns to DR Congo as Ebola Crisis Worsens - allAfrica.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zNjV3X3dDMTl5cWhnVHB6Q2Fta3haYU0zWUFDc0VzRFdzbDFLNXBwU1lIWVFWMWxKSDRpdDJPWFY1ekphQ25ZNkpHX0kwSVhkRlE5SWotQnZxM1F0TDN6Y0RaT0xXeTRTWHpj?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Ebola death toll",
-      "summary": "The WHO chief returned to DR Congo as the Ebola crisis worsened, allAfrica.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-67ecf5df82432198",
-      "title": "WHO chief visits Congo to push for truce in the rebel conflict disrupting Ebola response - AP News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWpNRzFKUmpsbEJjakRzNGF3VDFpUUxCdFhLR3Q2UVR2aVFqQ2lvR0pwOXVLaVBpZGR6UlRRSUtzSW1Dc3VsdVMwckdZc1VRYnBNYXlrVHEtdXdaMklCeWwwa2lwMGlGZjEzR2phQ0lSdEpUMDVlazJud3ZOS2lFRDhNaHBVMjZ1ekdqT0hpNXROZDI5bUFaYkZZcEVqM1ha?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "The WHO chief visited Congo to advocate for a truce in a rebel conflict hindering the Ebola response. AP News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7ee61576a7eddedc",
-      "title": "Ebola, an Outbreak That's Hard to Stop: Death Toll Exceeds 6,700, Violence Hampers the Fight - jiji press",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3M2ZUZFQklFMkg5bU1kWE9kTGVwakVEWmtueXdKdzRYYjJKTWNKQ2pKRUpYWWt3ZE54ZlNNOE8wS0c5OTBKMmY1OFA0M2prY2Z2U1l1U0tBYjQ2d1I1bFZBQjRQd2pBMFJxeThPSHRXcGFXd2M1ZW5GR0xLc3ZTRkZxTjQ?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola outbreak death toll exceeds 6,700, and violence hampers efforts to stop it, jiji press reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-85820a19bf8af596",
-      "title": "A Proposed RCCE Model Centers Feasible Action in Ebola Response - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQk5OZHlTeEhUQ1ZCak9fNF9BR09RTlJFN1R4VjlpRUJlMlpVczU4TzBwMGE5QmlyMEthZlA5b0Z2Uk9YWVc3dU5Pb1kwNkJIeWJwRnVqOW1RS1ZKTTJrRHVHVFUzaVBxdlRudWNsRGRiMWg1VV9fZUJReGlVN2xxQ21NUzVCWDFXWDh4OWF6YnBnZw?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A proposed RCCE model focuses on feasible action in Ebola response. Bioengineer.org reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-88155c9647671ddd",
-      "title": "Ebola Has Killed 6,710 People in DR Congo, Data Shows: 8 outlets compared - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWZ1VF9DSHplSTVKTlAtR0RoTG1vNjdIZ3ZicFc5aTRlR2NvVXBQMHpuQjJUUTVLaXF2dGJBbEtFeXJQU2Z4RVFKcm51SWxHT3hxUkNPOWVyU2k0UlJnY1hyVXNGeVVudHcxczM3VXlzYzlZLU90UkFZMnFVQ0txb2ZsVDhkVUhma1EzdlVjSXJ6T0htYXd2b3RrbTBMaHB6RmZUYWdhb0NzRmU3bjlScGJKRVl3T25tcWRDaHAwVldONGM?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola has killed 6,710 people in DR Congo, data shows, according to a comparison of eight outlets. NewsCord reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

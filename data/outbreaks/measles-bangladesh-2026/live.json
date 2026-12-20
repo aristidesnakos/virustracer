@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-20T08:31:37.764Z",
+  "lastFetched": "2026-12-20T20:33:22.654Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -707,9 +707,22 @@
     "news-1491ac10003dc556",
     "news-c8106a327fb18e71",
     "news-ea1cd0872e51c91c",
-    "news-def5590bfb001293"
+    "news-def5590bfb001293",
+    "news-43dc6e2af363abae",
+    "news-214d1ea7cde02612",
+    "news-def924600a1cc636"
   ],
   "recentItems": [
+    {
+      "id": "news-def924600a1cc636",
+      "title": "Bangladesh reports 939 suspected measles cases in 24 hours - Daily Observer",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4VjJwZkdpRC1DN3lEcVdCb0ZQZmtaWTV6V3g4SlZ1NkNSbkFlSUZOSkRjd2ZmX0tRclBWaDI2Z2pwdnF0UTJuMi13?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh reported 939 suspected measles cases in 24 hours, Daily Observer reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-11aadcd47a6e4275",
       "title": "Three die with measles symptoms in Bangladesh while suspected cases rise by 750 - bdnews24.com",
@@ -897,16 +910,6 @@
       "date": "2026-12-15",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Measles and dengue killed 6 people in Bangladesh within 24 hours, bdglobaltimes.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-542d3a2e9e9b1fa4",
-      "title": "Bangladesh Measles Outbreak: DGHS reports four more deaths - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUklOSm5kWUpOM2lXenJ2aTExMmZNSkFZZURGZ29BcEhNUTZfOG9aOUx4TFZfMUVCdFZHVTZIdjB0LU1FY2o5QkFzTHJESTZCVkx3bmJfUVZybW41Y05zZlRDcEwtSVR5aHZsSFR3bE1zcnZqYW42bnRIMzNxUUxnc1RqbjQ0TVR2dktQZw?oc=5",
-      "date": "2026-12-15",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "The Directorate General of Health Services reported four additional deaths in the Bangladesh measles outbreak. New Age BD reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
