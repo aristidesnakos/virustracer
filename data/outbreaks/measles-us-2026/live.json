@@ -1,11 +1,6 @@
 {
-  "lastFetched": "2026-12-20T20:33:23.638Z",
+  "lastFetched": "2026-12-21T08:48:26.232Z",
   "processedIds": [
-    "news-1c37cda9a22a800c",
-    "news-9a3391eb9501e377",
-    "news-21c51d2d8b1f0355",
-    "news-989f43eb8de73de8",
-    "news-09a7500d05299972",
     "news-a201e112405c4c63",
     "news-797ed255c35d40ee",
     "news-a99b6360fc327d49",
@@ -1000,9 +995,44 @@
     "news-b52f0bdab19bfa27",
     "news-fb9c5d64430224c3",
     "news-a4f7ad16b6f76810",
-    "news-b77f6066b479e0f1"
+    "news-b77f6066b479e0f1",
+    "news-2f1fe8ab3a686b84",
+    "news-00369c376eef93e4",
+    "news-db05aa6618b2e856",
+    "news-f1e1a16af19e2a9f",
+    "news-b9a5a8821c472d3b"
   ],
   "recentItems": [
+    {
+      "id": "news-00369c376eef93e4",
+      "title": "US measles cases may exceed 20,000, warns expert - tennews.in",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ieUoyeXFtQmoxOVIwZVhUWUVtcnFINGFiaGRXdUJybjEwdHpwXzZkZF9iXzlMOFpDYzNEcElya0NxM0RBNFY0alozUUNneEJBOGxjcDNxOHhLTHdRd2RPVXhxWWNZU0hSaFdvUlRiTXNLbXRW?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — US measles cases",
+      "summary": "Measles cases in the United States may exceed 20,000, warns an expert, tennews.in reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-db05aa6618b2e856",
+      "title": "From Texas to Pennsylvania: How measles made a deadly comeback in America - Texas Public Radio | TPR",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbGJud2FyOGxaaTZxcDhpOGREeHZaMWZldVVha3YzLXBFWVhQMTdadG9vTHNld0RWYjUwYldWLV9kM09VYk1KdHNXbllERGZQYi1TN245TFNaeFl5LU12bkhpZzdneWpYcmYwNE1wN3JFZUlyTTVWVkZpczR0RnNVZzh4S1E0SXF4dS1NbGE1bFhhUWYzaDBONk5WcEpHTUJBVDFwNkZDb20xaERrUmt1Z09hSzhoWThhRzNkSDVGYw?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Measles made a deadly comeback in America, spreading from Texas to Pennsylvania, Texas Public Radio reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f1e1a16af19e2a9f",
+      "title": "Two more Pennsylvanians die from measles, death toll now 11 - 90.5 WESA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Two more Pennsylvanians died from measles, raising the death toll to 11. 90.5 WESA reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-fb9c5d64430224c3",
       "title": "CDC Matches State Reports on Measles Deaths, Updating U.S. Toll to 22 Amid Record Outbreak - International Business Times Australia",
@@ -1170,36 +1200,6 @@
       "date": "2026-12-18",
       "source": "Google News — US measles cases",
       "summary": "U.S. measles cases have exceeded 9,200 in 2026, Apa.az reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7540d14df111499c",
-      "title": "Pennsylvania measles outbreak: Death toll rises to 11 as cases spread across 46 counties; symptoms to watc - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYkNIRlVKVzlZQTFwdm84cHVqallXNkFQNkcxRmF6RG1EWUYwUExDOXpLMnAxSVJ4ZXNDUVRWVmZBajFwUi11dzRhVnh3ZGl6dTdrZjRKV3hHNEhmM3RtQnYyX2Y0a2QxZmhIczlnRHphVVlaNDBvLTFENlVlRkM2MXNaWHhhb25xbExEbjNsNHk0T1cxQWJvVXFwVFFiWmRuT3JPd1A1T3Z1aVNrU0JBbHdDQVZFOU5tc0FKalROWW94cnc4aUZFMFlLaU5sZENCU1dtZGNKQlpQU1RLR3VSY3hWYWc2WTVxeXJlNjNQMkRaaGJ5TFZZREJrUGt6TTZyLXU0T19YUVFzRmtQMThBVVJaZDFhRUtCZTRMblFjdy1uSUFYUFBEWjVCMnU0UkJyNWVOTWYxMno3NzhhWkptaTdZU2FwSGY2eTZiS2gzVjRxT3hLUTB2bE9zRFc1QlRF0gHmAkFVX3lxTFBUcUxpVkVpeDMxLUhPSXBkQzRBUUc1VUFnOUJXbEdCSDBFcUhLVGdPOTRBcjYwQjhWV3Q4MXBuR1RmSWVoeHF2N1FmZmNKMmVpX2xmcVFrMjJxRkxDTmFaclJ2UHhkUWtrakFDbjNmNkhVVGZRek5BZ28xMm5Pa2xXOHdHSXhyVXM0YWVFMDJJUThNMm5DX2wxek9rVngzMzcxWjduNkhCZDd1YjZCVDZYTzRPOVYyVVg0TTF1RE1vZ01iS3ZKb3ZLaTl2elVCU1dodEJXTldoOUMxTlAzQmZET0tqVTV4Snp3RzRPcGpFUjVGS3BnbjU2NUZzQUkyNWlUQVo2X3JRUWxmYXgwQkpwbkQ0SFFHZUs4QkxsRGdkM2dWZnU4N1NDQy1HV3dPbHNETTU1aGJ1QUZxRkxhOUoxWXNsVWljQmFYRmRMblBLYUI1SGtyVFIxX1k2eXJERnoxR1JXV1E?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles outbreak death toll rises to 11 as cases spread across 46 counties. The Economic Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8132f3d16e29f580",
-      "title": "US CDC reports 22 measles deaths in 2026 - The Daily News | Texas' Oldest Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWjR1X0QtbG5mYnYxZ2VyMjhGbGdndE9kNWVjZmhIemFBSXhqYUxhQjBOVDdLVnRqdGUwOGJlSGNIbVV2cHBieXh3ZEFGOEMzYlJncGRab2ZWNlUxMUJBQzZRZE84X0lNVkoydFVPVm9iOHB4MWZNRUwySjRkR1VsLUN3TDRnT1hrWHBfWnlqVXV0eElPVUYwVGpITzZjZXJ4am5vbGpzSWE1S2dOUWJiOGtCZUtiNXVQckVjMHNNS001c0JwamdPWktrTnJ4aG9U?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — US measles cases",
-      "summary": "The US CDC reported 22 measles deaths in 2026, Texas' Oldest Newspaper reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-abde857670d57310",
-      "title": "Pennsylvania measles cases rise to 1,978 as outbreak surges By Reuters - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdEt5ZHM4Tk45QVdfcTN5akE1SUhZUDhuS2EyaE8xQ0ZDdmRwcVBFNkRhWHBEajdKYzdYcEczLXo2bzVKQWZYS0lBWG1UMUtxQlVZY290Mks5SEstUE1NQ0xpaGxoYWtJM05BSzUwZEdrczRVQ0lwRlpYbDZIa09TRnRtMTNMQWF3aVdGa29DaUdNN0NUb203U2lobXFSV3RSOEZIX2NlM2I5NUhpdndn?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles cases rise to 1,978 as the outbreak surges, Investing.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

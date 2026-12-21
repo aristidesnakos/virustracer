@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-20T20:33:22.204Z",
+  "lastExtracted": "2026-12-21T08:48:24.294Z",
   "candidates": [
     {
       "id": "news-523e8c9538d9d5bd",
@@ -140,28 +140,9 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-11-28",
       "extractedAt": "2026-11-28T20:37:20.240Z"
-    },
-    {
-      "id": "news-998129a44fc7c7e4",
-      "country": "Kenya",
-      "iso": "KE",
-      "flag": "🇰🇪",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria (20 November 2026)",
-      "sourceTitle": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria (20 November 2026) - ReliefWeb",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSzA1LVhFb1lHbnBEclRWVG0zclV0MHhqTGU3SzlfcDhhUGYwT2taTjNWLVhRcV9FTVdpTmJNZEFYTXNVSEE0SFQtWndjVnZlS1RveDNaejhPLU5vS1lpa010d2tyQ2lWZlNTNW9lTEVTSGFUeVVlaTE4VTdBM25fdnFUNGxWX0Zyak5vaHkxaHlyNzA4LXhISDR3TUFJYzJqVE1adXk3ZW4xTkNhTmUydjFoYm5HVS1OVkU1U0gtVnZ0Q29kQTZyaEVJUHBXVUFmc1FNT3FXWGFWNmtnaXhuRVhqdGgzR3dENEQ0Qm5CdXV6LVVDcC11bEs4YlpvbnJ5cXJYMFlR?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-21",
-      "extractedAt": "2026-11-23T09:08:46.887Z"
     }
   ],
   "checkedIds": [
-    "news-4e2aa71ab0d488dc",
-    "news-32ece14b980dbf5a",
-    "news-cf91f243b0c3967f",
-    "news-4b6c0be484fb2421",
-    "news-9e292d64721a3c3f",
     "news-1ddbf6ef441c8767",
     "news-f0928c4a679debdc",
     "news-42918bff10e9d944",
@@ -1156,6 +1137,11 @@
     "news-84a0fcd3cadb00c3",
     "news-26c30889a716c0d4",
     "news-bfa5dfbf57e2b5be",
-    "who-1f1078296b2088cd"
+    "who-1f1078296b2088cd",
+    "news-cc4b88797b33cff2",
+    "who-d476120b57a031ee",
+    "who-7ba68243440350f5",
+    "who-3e514c4b1c0a70a8",
+    "who-3b6dfe413796a82a"
   ]
 }

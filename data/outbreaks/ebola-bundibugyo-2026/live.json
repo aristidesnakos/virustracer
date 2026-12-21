@@ -1,17 +1,6 @@
 {
-  "lastFetched": "2026-12-20T20:33:19.384Z",
+  "lastFetched": "2026-12-21T08:48:23.378Z",
   "processedIds": [
-    "news-d2c8f20af242a068",
-    "news-257d9ed8c15487bb",
-    "who-1a1dc53c2b34cdd8",
-    "who-9d56337c47d32e07",
-    "who-44a8ce88fd54db09",
-    "who-6a02cd19f4e4ed8f",
-    "news-216b3b42be6efd5b",
-    "who-aea989648a9ea1a9",
-    "news-992352db28d604f1",
-    "news-d90b12c4c2522fde",
-    "news-1e62cbf85c82e8b7",
     "news-36b298f290c964cd",
     "who-b25c647327768046",
     "who-0bc210a285f778db",
@@ -1000,9 +989,30 @@
     "news-64d945c2b6dde0e3",
     "news-6ee5f411c877111b",
     "news-929e291911db1a05",
-    "who-1f1078296b2088cd"
+    "who-1f1078296b2088cd",
+    "news-cb41653cb03dd3a7",
+    "who-5684fae27dfa59cd",
+    "news-cc4b88797b33cff2",
+    "news-8f57169b5aa70b55",
+    "who-d476120b57a031ee",
+    "who-7ba68243440350f5",
+    "who-71bd6e098910b5f2",
+    "who-a03832fb2e60cf09",
+    "who-3e514c4b1c0a70a8",
+    "who-3b6dfe413796a82a",
+    "who-301927913076cf4c"
   ],
   "recentItems": [
+    {
+      "id": "news-cc4b88797b33cff2",
+      "title": "Ebola Deaths in DR Congo Reach 6,800 Amidst Ongoing Violence - Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0RhV1JDSGRfYXc5WTZSZ3Z0QjhEazg0MHlPSDU5TExRVlhRYi1HOTdPN3RQZDhmeXdlLXhrN0ViNGVnZFA4YUFQZXFGejlJNVVpV21NUHNObTAyQlloU2hZVlBWZGdJRGNobFpHcVMxdmhRbEZ1LVU4WWtva3RCakF1cDJiaVk3Xzl2ZTZzSFBHWTdlZXNkOHhEVTdvb1haajZqUw?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola deaths in DR Congo reached 6,800 amidst ongoing violence. Ratopati reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-2380b89cf47db2e9",
       "title": "DRC Ebola death toll hits 6,800 as WHO warns of armed violence - Howl.link",
@@ -1050,6 +1060,16 @@
       "date": "2026-12-20",
       "source": "Google News — WHO DON",
       "summary": "The WHO chief visited eastern Congo as fighting disrupted efforts to contain Ebola. Newsday reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-d476120b57a031ee",
+      "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola - AP News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW4wanZDU0k1N3E4bVFOd0NtWmFoX0ZuTWN4amktaWQ0d0N4ZWxrcmJCOU1GcmxfVU1fTFlYQTNMaEZWY0Z4cndMQzhZYzFIcV9MenRnUzNVOHZDZVNTdDlONWNnT2NUNHZyTk5TREE3ZlBKRjlkNzUyRk50cnhyM09zb1JDd085TDRtempNbTZHYkhqWGwwUHVfNGg4Vm1YdkFSZFNNcWxKRy1IcGc?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — WHO DON",
+      "summary": "The WHO chief visited the Ebola epicenter in eastern Congo, stating that ongoing violence could prolong the outbreak until vaccines and treatments are ready.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1124,6 +1144,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "who-7ba68243440350f5",
+      "title": "Violence and insecurity driving Ebola outbreak, WHO chief warns - Africanews",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWMwcGxYNmJpSW5OLVM4azRmNFpBUzV3Y09JbHYzMDRNb2Y5MHJaaS1ueXpDYm1lcUx5akthTi1rWXVGV3NxcmRwN2RWY0R0Y29CLTU2STc1amJubzYzWk9oeUFQbWRlS3dGb2RIZ1F1Y0dSUWl6UnV0SlczcmZ6NWh5dmd0ZWQ3OWNVcGlKSWdnbVVtbTlGS3BQYTRGOTY3YUZJ0gGoAUFVX3lxTFBYLTVSMzVQcjRfbUJ5SXhJckpfMW9IcGROMG1IbGRWaW83ckpNc0FkNzZwUE9ObHhGZGhRSHVPN2N6UFB5MVhsWlVnUWhucGpIdzlBU2kybWJHdGpnUUlfN29nNkszVVNxbFRjaXFCSTZiY05Qb01Md29SVWFXOXp6czNEX0JWZjZMX2RjLVFkRkMzam9lN1pJSzZjNkYwMUZNTHMzeUdPRw?oc=5",
+      "date": "2026-12-19",
+      "source": "Google News — WHO DON",
+      "summary": "Violence and insecurity are driving the Ebola outbreak, the WHO chief warned, Africanews reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "who-bfaeed1f82857abf",
       "title": "WHO boss again visits Ebola-hit DRC as violence hinders response - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFZVekExZXU2UGQtVGwwWUVINnhUTDBVZFVPSWl5SGd3TjIzRUlwaFU4TWxVS3FZcy0xZWRXOXpPdXhnQTlfX0E0alFQYzlHRzRIX2VjbnZ1amNjNVhhZ3FQeW9sSXlac0pKZG8zc0luSlZjV3NsOVBfNlFNR0ZFRHBIbkduUmxfUDl5XzhodmJDOEctU2phQ2I3X2lWeW5Pc2VueTdyeW9WWDI0X3hVWDB1QXV3SFHSAbcBQVVfeXFMTzZNaGVoZVZIV3BrVkRPc0xqOG9SeEZwOE03S1BXcUZ1REYwaDB5aVhsUlRXZFhLeHNNZ1BIbmhnclV6MW9saWw0dFVuOUUxdHRwbVNib3lWM1B0OU5zbHZSZGVoS3VjcUpjalViNGhEZVJjUXItNXNENzQtZm44VFJSYkFNTzhGVWt6RVlsX2J5UWEzVUNCZmVudVdTMWdYNG0tUjRzNkhJcDNTcFZIbnVMMS1CQjVj?oc=5",
@@ -1170,36 +1200,6 @@
       "date": "2026-12-18",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "The role of pregnancy in Ebola was examined. Gavi, the Vaccine Alliance reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-33e058e2eb5805c0",
-      "title": "Ongoing Outbreaks — Ebola Death Toll in Congo Nears 7,000 - blue News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1I1V3Z0Y2VJekpFYWlEMDdyVGowRUkyX0F1Y2Y1dEFPTngtVGZEVWh0ejNRV2lqUXJ2cl9aeHVRa1JYOEY3Z2dxa3pHRDZVVi1Bb2pCb1luS3NpZEd0a1RVUkhSdVJhOEh6bzI0akh1cmhQaHVNajR1NkpuaE04bkpmSUFRbTlRZzRjRHBwd25WN3FXbThJcy1zSjBRdw?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Ebola death toll in Congo is nearing 7,000 amid ongoing outbreaks, blue News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4baba4d214c52c0e",
-      "title": "Violence threatens DRC's Ebola response as death toll hits 6,700 | Daily Sabah - Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUZJaENXWHFDUXRmaS1NeDd2ZUdRT2pQaHJpS2VjemRYMHN0NTIxaGFnYXE3V1hLX0JjT3d4VEtwWGJldzB5NkI2VjZWb2dmNHNqTGIyQWpwcUpoTVNPcEFPLWNhbEEzY1V3MkpVR2EzcUd0Zy1rdHFnX1ZzMGR5WHVZdWRpb1NHOWJ6Um95Si1ULTVtTF9sckdzelIwSk01SFRWaNIBqgFBVV95cUxOdE83Q2tBZjRyS3M0SVlHYzF5cG1tWGxfZ0p6UUtCeFZMMTdHYzZ2Sm5pU0RUc2l4ejJ5bm5yWWpVLW5PZVhRaWhpZVNxeUVQQXVac2NtdGxkZmNuaHhNRXktX0pkOVhIYWF1N1BUSDlsNXJnY3dObDh4dTZBUmcxMnlKQ3ZheXlQSy1UQmFpVFNjMlFNYmNod2NHeG9JTjF5b2M0QmpYdUpadw?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Ebola death toll",
-      "summary": "Violence threatens the DRC's Ebola response as the death toll reaches 6,700, Daily Sabah reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4ca9ec0da3a7b6de",
-      "title": "With More Than 6,700 Dead, Health Officials Race to Keep Ebola From Reaching Kinshasa's 17 Million Residents - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85NElXRVVMblBYWnU4M2xXWE5lb0gxWV9RekV6ODBjcm43Qkd4amYxdkxEY1k2UFFyYlNYd1I3ck5YbFVqTVV2aEZUT2E4dl85NkFOZjZVdkdRLUR1OTlSc2t5YVkwOWdjbm9hOG8zeFd5dHVsaks4d2ZmanBBQQ?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Ebola death toll",
-      "summary": "Health officials race to prevent Ebola from reaching Kinshasa's 17 million residents after more than 6,700 deaths. Latin Times reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
