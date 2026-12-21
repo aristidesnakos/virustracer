@@ -1,15 +1,6 @@
 {
-  "lastFetched": "2026-12-21T08:48:26.232Z",
+  "lastFetched": "2026-12-21T20:28:25.126Z",
   "processedIds": [
-    "news-a201e112405c4c63",
-    "news-797ed255c35d40ee",
-    "news-a99b6360fc327d49",
-    "news-d36e1ceff66aac96",
-    "news-8084cad9c2cdb916",
-    "news-b972fca0ad0ffd9e",
-    "news-7c020e135ada0b87",
-    "news-36b43a39be1040cf",
-    "news-ae99600cedf1ea13",
     "news-45fcdbfff4a87522",
     "news-1956b8df73c9b231",
     "news-bb6230466d66b0eb",
@@ -1000,7 +991,16 @@
     "news-00369c376eef93e4",
     "news-db05aa6618b2e856",
     "news-f1e1a16af19e2a9f",
-    "news-b9a5a8821c472d3b"
+    "news-b9a5a8821c472d3b",
+    "news-6f06649e67319d6d",
+    "news-fd0e7fc02dcc5527",
+    "news-217be20425f3d48c",
+    "news-5082897d7680a6f8",
+    "news-a7459a7ef14c0eff",
+    "news-ad4dc8c6b407c538",
+    "news-d630ab4cea7021dc",
+    "news-91b7fdd0cc2b7608",
+    "news-675f23acd3af5196"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,76 @@
       "date": "2026-12-21",
       "source": "Google News — US measles cases",
       "summary": "Measles cases in the United States may exceed 20,000, warns an expert, tennews.in reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-217be20425f3d48c",
+      "title": "Ossoff pushes for CDC to rebuild staffing as measles cases rise - WRDW",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZllWbjNITGlHWUxob0tGTjRYNEZtRURlbXE4YzRwRkdsRDhWbjVnWFJvRzdzQ2IxYVgzOUlYZW10bVBXNTBXYjM3M2VhZzJqQmhNb2VSa2h3bTlubTQ5MENQNy0xaktDZXhRWWNvZGlBOVE0aGRfZmF2eWt6QkhuUzl1allfaTVwZVR0VkZjQdIBowFBVV95cUxOS2NpaXFLY1lxMHdfNkZ2YTBsbzNsd2taakdMX3hYUlhqMGxRTVJISmVaZ2xYM2M5RENQaHdISW5PaFo1bHFkTXF6bE9acGRxRXNpbkcxcm1nYV82eE5FSVJuekZSSVc3OVp6cDRPRGxXcXlFRThybzN1WU5saXVJM1FTNzFRTzItNVdyMlFnMjlxZy1POFU2alV0SFBRTFNRNXdv?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — US measles cases",
+      "summary": "Ossoff pushes for the CDC to rebuild its staffing as measles cases rise. WRDW reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5082897d7680a6f8",
+      "title": "Alarm as US measles cases reach 35-year high - pharmaphorum",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FVnFWT016SEZCU2hxaTFNYTFHRjNFZTVlX2xOdl9PZlluREpVZlVwNDFycWZBRTIyUzBpLTE4UzNKdnFYbTl5TUF5SmFtWVg4eVA2T01ydGJ1Tm4weG9Ea1cwc3I4YjhQMHRRRmw5QU1wcUY0bzUyZmNLcw?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — US measles cases",
+      "summary": "US measles cases have reached a 35-year high, causing alarm, pharmaphorum reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-675f23acd3af5196",
+      "title": "US Measles Cases Top 9200 as Kindergarten MMR Coverage Slips - The American Journal of Managed Care",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWUyTXYwQ3ctZk1INHM4a292Zl9MVUhiQVd0WXVXWjcwMWJkYzhIcmduR3lLS3R6MUgxdnAxc0duVnJLNGJfa281QzF4ODFKam1faDFmOWxkX3ljVVFZOHJCWXJBUE9CZVI1ZldLZWlQZVNaemxkNmxKamRUTlpDMmFGb2NUTTI1VFRSQUtMQQ?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Measles cases in the US have surpassed 9,200 as kindergarten MMR vaccination coverage declined. The American Journal of Managed Care reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-91b7fdd0cc2b7608",
+      "title": "Pennsylvania measles cases rise to 1,984, state health department says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania measles cases have risen to 1,984, the state health department said, Reuters reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-a7459a7ef14c0eff",
+      "title": "U.S. Measles Cases Could Exceed 20,000, Former FDA Commissioner Warns - INDIA New England News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWHJNQXFJbHFqcEtnSDRXLTgyMTBRUG9nU1hwbGR3MXNudUNNYXNsckFIdktPUUhZV1RUam04Vnk2TFM0WjY3bG4teWRNdlJkZVZUYjFFT2kwRnoxM3lTMi1tSnNtNHJlcmtoVDE1X3YzX3lRMlkxN05CWmJIbjRRemRzZ3E2ek9saGZKM0FfSFVtaWdBeWRoX0JRVQ?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — US measles cases",
+      "summary": "A former FDA commissioner warns U.S. measles cases could exceed 20,000. INDIA New England News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-fd0e7fc02dcc5527",
+      "title": "CDC Reports Sharp Rise in US Measles Cases and Deaths as Toll Hits 22 in Worst Outbreak Since the Early 1990s - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVklBWkhmUmtXZm5tX2Fwd1VHRkhWQzJFajJkc0FYVGlRWUxfUW9LZlRVSE1GcGx4SjMzYU5wODlUOUhaTjQ1Y1dUbDFoNEtDSXRQUnlOeFRCQWpKWFh2akFkZXU3aTdWeXZDNE0wcXJKNEtOcHZURExzZVYweUE3cGdFMA?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC reported a sharp rise in U.S. measles cases and deaths, with the toll hitting 22 in the worst outbreak since the early 1990s. International Business Times Australia reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-ad4dc8c6b407c538",
+      "title": "CDC Aligns With States, Raises U.S. Measles Death Toll to 22 - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IR21WMkNTNDBLbnJuanlaYWtSMVhoc2VYVmZSUGN1RUNMeE52V3V3cGJFcl9sc0NBZGg0bm5sM3N6UlhYbGNFZHpuVlRwSmM1MDdiLUswSkdzVm1iWHpucDdB?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC aligned with states and raised the U.S. measles death toll to 22, International Business Times reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1130,76 +1200,6 @@
       "date": "2026-12-18",
       "source": "Google News — US measles cases",
       "summary": "The CDC is working to regain control of the measles virus as cases approach 10,000, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-17203e5ccbdf8c15",
-      "title": "Pennsylvania Measles Cases Surge to 1,978 Amid Nationwide Outbreak; Officials Call for RFK Jr. Accountability - Forth.News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NeVpwZUVPSi1HVkVNRGg3d0FVVlF0Y29rSlhGdU94MHNHYUV6TF9vbFRiUFowY0xHd1ZLLUM2dnVXbHlFNlBEQ2dhaFhHU19iZ0YzdUZHb1kwLVFxcDB5Sm5R?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Measles cases in Pennsylvania surged to 1,978 during a nationwide outbreak, and officials called for accountability from RFK Jr. Forth.News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1827ad6bc2c4c1d2",
-      "title": "U.S. at more than 9,000 measles cases - American Hospital Association",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aZ1ZYd191OF9XWEVYV0RTRk9CQlZLRUJkR0xRNEVlWmVLUDhWNkVzY0U4WTluV1RlTzZBUGRCQ3FzV0owZm4xRHpLR0JPM0J6ZjlpcFdmUW9hWG12aWR1X2VLUjFRamxvang5M2tuaHNRYndEbnBkVDNYOA?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — US measles cases",
-      "summary": "The United States has more than 9,000 measles cases, the American Hospital Association reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2435fed810abd628",
-      "title": "Pennsylvania Measles Deaths Reach 11 as Statewide Cases Near 2,000 - Nature World News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWkzb0d4VHVZLTRzTmxrOXgtWGtUUnVHWlhXcHE5LWtBTjlVT21UZGdBZ2VoLVdlUnI4QlFERG1DQ0tqdGxZWUxwdjNzUWtPMWttRHRFZFM1Um40UEhwSjJnZGxRMzAxVG8yLTFKdWkwN1pDV2lDRmNGSWVqUkhNcFptOWF4aGhwRDk0ZEJjQnhkeUgzM1k2eTYzN3AxYmd4Y21kZ0g1am92TVh5eE5Nb0NJMHRJaFBjVDBBanV2VQ?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles deaths reached 11 as statewide cases neared 2,000, Nature World News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-32fe2b7af51d19be",
-      "title": "State-reported U.S. measles deaths reach 22, including Indiana infant infected before birth - Medical Daily",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUdoOEZPbENETjFJNlJCWXFwZTlFbk90OGQ3YXkwUU5KVGhNaVc1ZDhmQ2Rkb0V2aldBYWwtd1FfOU54X1E5emN0a2ZYeDQ5YU4yLVRoejRzWTI0enFZWEJpN1cyYUNWZGw3aG1xaWd0R2lsVGxJUG9DT0ktX3lHdmFwYUpqc2RDT1RB?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — US measles cases",
-      "summary": "U.S. measles deaths reached 22, including an Indiana infant infected before birth, Medical Daily reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-486ece1ebe9720cf",
-      "title": "As US measles cases pass 9,000, Indiana reports two more deaths - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEVfS29lUGlNVHYtSzVPMU85UE5YNWwybE9hSXNJM2lmMXFST3hHMW50SVVMUmRtYkNYbFczb2s0Z29JV0ZCOUpBcjhQRW92UkFDY2dwZ3poXzVDU2pUbHdtMkx2cWZVSmtKOEc3N28zM0NIWm5nWTlxVXJicWVtN1BrVVVGZjhOcXRsQ25JVzA5bUlHbGxoSw?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — US measles cases",
-      "summary": "Measles cases in the United States have surpassed 9,000, and Indiana has reported two additional deaths, CIDRAP reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5800aa4fb0d6e5b6",
-      "title": "Ohio reports first measles death, cases up 1,100% in 2026 - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbDEwdU9wU1g2X1BJZ0NIZ1BHdHZHOF9qOGpjMkZrTGdoNTlBSGVHaUcyVkNGSTh6UDZPakFFNXZMWTFkRWpsOXpja00xVDBwZVp0aC1CZERBYWlYRkFRaFBCaVZxOGgtdzBPODlrTTVhUVJCNzNPVnBQWThnRmdZWjgzQS02SjhFeFE4ckpHTzVXOWhEd1JWcjdJem0zcGs4SzRqQW1oWmlwVld5M0FjMExldXVEaGhzYzk0aWxPaV9Cb2FFSnpVUDRR?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Ohio reported its first measles death and a 1,100% increase in cases in 2026, The Columbus Dispatch reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-61796db41332736f",
-      "title": "U.S. measles cases surpass 9,200 in 2026 - Apa.az",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtM21aMTVIejRRRE90dElmN3hRVU52SVBmR2Fudzk3YlZaMVhkQnFKWkNzdngwLTBqajN0SXhpb0kyUDJfUUZYOTd0bXVpTlpKTE5XV0JqeG41ek9FN0JxOXdFZDJLazJKNVl6UmpZUXd3TVZHd1V4TjR3?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News — US measles cases",
-      "summary": "U.S. measles cases have exceeded 9,200 in 2026, Apa.az reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

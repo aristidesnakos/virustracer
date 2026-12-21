@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-21T08:48:25.607Z",
+  "lastFetched": "2026-12-21T20:28:23.765Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -712,9 +712,54 @@
     "news-214d1ea7cde02612",
     "news-def924600a1cc636",
     "news-ea2f65bcb1ec93c7",
-    "news-bcc16d3f971c0088"
+    "news-bcc16d3f971c0088",
+    "news-27c6e4a79b3e9e20",
+    "news-49491dd335b28c0a",
+    "news-23a4f891f31a82be",
+    "news-fca60d4c5ce5df51",
+    "news-93656ad8624a3453"
   ],
   "recentItems": [
+    {
+      "id": "news-23a4f891f31a82be",
+      "title": "The Fight Against Measles in Bangladesh - The Borgen Project",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ySi1GNVlTejFOaVk4YVYxQUZUVUIzUmZsNURKbGF4TkVuQnRFSExjRGtLcXpHYXpQRkpiSUVCQzMtdFhpSGJfYWMyVm94eTlWNUVXYnpzRU1HZl82?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "A fight against measles is occurring in Bangladesh. The Borgen Project reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-49491dd335b28c0a",
+      "title": "Bangladesh is fighting hard to quell a nine-month-old measles epidemic - Gavi, the Vaccine Alliance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWdKTFpvWlcxZDg4NUh0b2M3TjE1TUNqcjdnSmpkUGdTMzRDZnNOSTFndVEtMTZtaXRQWE95WTVBVjFjOVlzb1BNSUlyTHlITmNhbmswUzhaZnpGZDcyWXREdkNHOU9sREIwQ3JfRkZnbUZCaUtZVWsxY2wweEdFVzRHZzBVVE5jUERzQzZVMWtNTUpFUVBZeWVUUng?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "Bangladesh is fighting hard to quell a nine-month-old measles epidemic, Gavi, the Vaccine Alliance reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-93656ad8624a3453",
+      "title": "6 more children die with measles-like symptoms - United News of Bangladesh",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUG1hemk3bDdXR1EwR0pRSktYblI5NlRTamx5M3FESmlqNVlETWptZ19zMGtzSmV6TDFlNm0zT0JkQWNydDlha0hBQnZKWHlUU25mNHR1OW0tNUM0UzJiQzlYSzhoY0JLN2JSNWRWUm5nZDFUTTk0TFc3cU1TQjBxd21RWktQT2swSzBtQ2piYUo1dVdFanBr?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Six more children died with measles-like symptoms, United News of Bangladesh reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-fca60d4c5ce5df51",
+      "title": "Bangladesh logs 6 more deaths with measles symptoms - bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UQjlIVWswNDhwNGpnNGZFbktIRndSRXE2NDNka0FfYlBqZXUzQ0lEMm1mQmVmcjhUb04zcTNBT2VvOTJRM3pwS1I5aDk4MFE?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh logged six more deaths with measles symptoms, bdnews24.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-def924600a1cc636",
       "title": "Bangladesh reports 939 suspected measles cases in 24 hours - Daily Observer",
@@ -872,46 +917,6 @@
       "date": "2026-12-16",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "Measles cases are increasing sharply among children aged five and older in Bangladesh, Asia News Network reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d6e4c917375604cd",
-      "title": "Five more suspected measles deaths reported in Bangladesh - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIa043Z1p1MXpsalo3V25ISW1zVkVWNThFMTlRUTRVVlNRdHhtal9Ka0k3LUtWMFk0dlhnc0dvOWhvOUNaUFhWbEFGaDJDRG9QU2VFXzlDaDZtR3NpSWROajQwWTc1YV96cHhmWWE2NXhQUnhhQWNTMk83Nmozdw?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Five more suspected measles deaths were reported in Bangladesh, New Age BD reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-11a87e6f5d02ebc0",
-      "title": "MEASLES OUTBREAK: Eight more children die in Bangladesh - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jRXQ1YUY4dzNaZWxscVc0ZzlNMFBkTnV3SkM2T2lxdmVpN0ZyTGRlQ3R4bURZeXI5NXVuUE5uUDdIREJTS1ZBSDFCRTA0bTJGUm51TnpQWnZ2a3ZsYlBQTlBqVmw2YjdiOVk2TA?oc=5",
-      "date": "2026-12-15",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "Eight more children have died in Bangladesh's measles outbreak, New Age BD reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1c121fc3d1bf7b0e",
-      "title": "Bangladesh records five more deaths from suspected measles as 1,053 developed symptoms - bdnews24.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MbjBRQ3lsZXg5V192TUV4b2Y2VEVLM0dTZElESE5VRVA0YzhBeUZoal80aDA3WmdyVFItdjVUM2tGQ3J2UHEtZ3lzTERVUTQ?oc=5",
-      "date": "2026-12-15",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh recorded five more deaths from suspected measles as 1,053 people developed symptoms, bdnews24.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-50e43f3f2c1735f4",
-      "title": "Measles and dengue kill 6 in 24 hours in Bangladesh - bdglobaltimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXI3VmhZQjdhb2dkaFo0eWdreDN5R1FqbENzeExidVhjRU5QbjhKcE9aSmdLeTJjazd2XzdlVjY5YV95ZHJXc2dRTWs2MkNhY1VVZ3pFa2VOYXg1MzN3TGdaRG9vaTJqSE1mMWtlMmhHaWE5a3ZhMzhDYkZpS3o3Y2xUWmFZTm9p?oc=5",
-      "date": "2026-12-15",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Measles and dengue killed 6 people in Bangladesh within 24 hours, bdglobaltimes.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
