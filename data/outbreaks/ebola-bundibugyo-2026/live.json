@@ -1,21 +1,6 @@
 {
-  "lastFetched": "2026-12-22T08:43:25.595Z",
+  "lastFetched": "2026-12-22T20:30:34.899Z",
   "processedIds": [
-    "news-f8e7028119fff371",
-    "who-5bb7750dbdac053d",
-    "who-c966f1e6aad25f21",
-    "who-c02b6a172518e0d0",
-    "who-d93a1b2c0ec62228",
-    "who-af2e7000d8d23292",
-    "who-1888bdd67f10266f",
-    "who-0cc7b0ee300e002a",
-    "who-444ea52a7bb7da61",
-    "who-122c2f4acd3edfa7",
-    "who-6b8b2cef338123e8",
-    "who-5b7eb70c87ae2c87",
-    "who-c77d8062bec4e7cf",
-    "who-a32b6183829fb19d",
-    "who-92db03451b65205e",
     "who-7017d100aedfcaa4",
     "news-31a8e970dd5bd491",
     "who-fda54bd39b7ebbd6",
@@ -1000,9 +985,54 @@
     "who-0bc210a285f778db",
     "who-a26cec7eefd25e55",
     "who-07accb593ea31494",
-    "who-34afa324fbb446d0"
+    "who-34afa324fbb446d0",
+    "who-c466073ff6112dbe",
+    "news-c466073ff6112dbe",
+    "news-94618a65ffe30de9",
+    "news-545bb48dbe12f01a",
+    "who-f4a77dd017e6ec17",
+    "who-ad8357f6ed92f2cd",
+    "who-6bf7cb26801498ec",
+    "who-c50183da4a688b15",
+    "who-789557be26a8c92d",
+    "who-02dd97ba91f57a94",
+    "who-37d7526d03289799",
+    "who-c2fef26991186b53",
+    "who-c4511cb2a931e6ad",
+    "who-929e291911db1a05",
+    "who-9bf8ce383b444617"
   ],
   "recentItems": [
+    {
+      "id": "news-545bb48dbe12f01a",
+      "title": "UNHCR Preparedness and Response: Ebola (Bundibugyo Virus Disease), June 2026 - June 2027 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbE9DT0dzTnVZSzU5cVRZT2I3ZXFWTVFzZ0FFOGc0a0ZSWjU4WHBKZkdBeVZKb1BCUUhZamVWcHlDc1FINEotZjEwN0pvOFFzeGZmMmREdnMtV3VVSjI4dk5hWU9aQ082SDRjdW9MM24zeEZvbUZranl4NHNmX2N1a3FQRlRxVG1GeWhKOF9XTTdSS0JkcC1HMnhGMU9xZnplNS1yTUhYSE4zcXRHRWJ0RWt0SnhxVVZuazRTRnRROUtSQ2tFUnQ4Z3dnRElrRUxDYmFV?oc=5",
+      "date": "2026-12-22",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "UNHCR's preparedness and response to Bundibugyo Ebola virus disease covers June 2026 to June 2027. ReliefWeb reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-94618a65ffe30de9",
+      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 21 Dec 2026 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV01VNlh5UDI3OV9WRVpFd0E0a2l0enJxeVJ1cXJuazJEUjhZYUg1R1JQOFdxV0tVTXRyS2tvZVpSX0VMV0xQUUY3TkxKVnFFRUZFN2R5S0JsN0pmTmNLS2l0S19XVHpBVjhIam50Nm9RUWwwYzN5dmFzX1FLQlVDSWpkZjAxOW0zaWp4VUZjSmFlVmJVM0JpSHdzb1NoM2h1eUk0TldVX05hZ0hleVVtT21DY29ycnZ2WUFCclRfd180U01vYmc?oc=5",
+      "date": "2026-12-22",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A situation update on the 2026 Ebola outbreak caused by the Bundibugyo virus was released on 21 Dec 2026. ReliefWeb reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c466073ff6112dbe",
+      "title": "Ebola Outbreak Nears 13,700 Cases as DRC Deaths Top 6800 - Contagion Live",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXBpZDUzS2FqRVI4OEdWZ3N3LVp5YzJnajFqQmdfLWQ5NnBuZ21sTlEwNzhpYmRDVWd4YTZWYWZ5eG9LWmpieUp6Y0xjeHhVVEhha3FrcjhBLXNHZnBGM1hyV1cyY05yNWNjb0Etd2lKVWQyMzdZQU93X1F4MnFfLXB0b3M5QncxV2ZGVThvQzY3aXN2?oc=5",
+      "date": "2026-12-22",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "An Ebola outbreak has nearly reached 13,700 cases, with over 6,800 deaths reported in the DRC. Contagion Live reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-14bde2360cea9711",
       "title": "WHO warns violence hampers DRC Ebola fight as deaths hit 6,800 - Free Malaysia Today",
@@ -1170,36 +1200,6 @@
       "date": "2026-12-19",
       "source": "Google News — Ebola death toll",
       "summary": "The WHO chief presses for Ebola truces in DR Congo as the death toll tops 6,700. The Eastleigh Voice reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b3fe6c27c3592ab5",
-      "title": "IMF Approves $755M For DR Congo Amid Ebola Outbreak - Arise News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPMWJSMUpKZkp5cjJjcUhXR3pRbFlweml4YVpRbGJhOWJnLUVPSmZEVW9KUGJraG5WZXcyZHBmbER6ZW9Db3JLRUF3T2tyT2ZLZnEyQ3JCYmNCcEQ2MXY0WTMwdVhaX1dQRmEzYUNONUlQanUteEtweHhyY0U?oc=5",
-      "date": "2026-12-19",
-      "source": "Google News — Ebola death toll",
-      "summary": "The IMF approved $755 million for DR Congo during an Ebola outbreak. Arise News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c2a41384fe65f08d",
-      "title": "DR Congo battles deadliest Ebola outbreak in its history - Qazinform",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGFiMzNSbGpRMTRoYS0tUklPWHR6TF9WWmRMV3ROdXpYQ1hJOEVxZGlXSFJSOHhJV2hhQW1Mb1NqRVVOUG1ldi1mVTJYSjV3T2tLODZhYU1mUHdmdVRlbGJsQ0RFNjZLREVlUVh2VlpGckVSNmtaN1hCTFRyVWgyWjJpOUlQM2NmeXF1ZzhNX1lKT0VT0gGUAUFVX3lxTE5ZT1VzN21ocHVqZ3hSR1JKd1ZObURqRVgySlhmSjZhRkRuYmNUV3AxbDhEazh5ZGFnVmh3a0M4MU1DQ2ZxeTk4c2Itc2tlVTRKT2N4ZWoxUFlSc0l5cU9RT2V1TzNWYm90Q2JXaGhfOFYyTlBhaF9RU2xDVjlGRmdMeWMtbFFxOWYtVmFoUEdMQ1BmYVM?oc=5",
-      "date": "2026-12-19",
-      "source": "Google News — Ebola death toll",
-      "summary": "DR Congo battles its deadliest Ebola outbreak in history. Qazinform reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-0e1252e52cceadee",
-      "title": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response - AP News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
-      "date": "2026-12-19",
-      "source": "Google News — WHO DON",
-      "summary": "The WHO chief arrived in eastern Congo to push for a truce as violence hampers the Ebola response, AP News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

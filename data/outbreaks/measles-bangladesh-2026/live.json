@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-22T08:43:28.801Z",
+  "lastFetched": "2026-12-22T20:30:40.106Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -718,9 +718,21 @@
     "news-23a4f891f31a82be",
     "news-fca60d4c5ce5df51",
     "news-93656ad8624a3453",
-    "news-02641254f3d1c761"
+    "news-02641254f3d1c761",
+    "news-26bc85f28ede0a8d",
+    "news-8762ba6394bcf3fa"
   ],
   "recentItems": [
+    {
+      "id": "news-8762ba6394bcf3fa",
+      "title": "Bangladesh logs 4 more deaths with measles symptoms - bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UakdiWm00U05qT0hNYWRkU1JNWDZFQnlGOVR1RU1kOUR0OHk1eUxzekhsY1M1TVltZUxlelRMSmt1bnBpT1ZDYjVTYl9uc2s?oc=5",
+      "date": "2026-12-22",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh recorded four additional deaths with measles symptoms, bdnews24.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-23a4f891f31a82be",
       "title": "The Fight Against Measles in Bangladesh - The Borgen Project",
@@ -908,16 +920,6 @@
       "date": "2026-12-17",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Bangladesh reports three more suspected measles deaths. New Age BD reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c3a4f510f67a9fe4",
-      "title": "Four more suspected measles deaths reported in Bangladesh - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkY3RVTEk5eTRWd3B5S0pWQzlXR3dtbTdVZVZlNVAtS1V5UlB4ZGZDenBzaW1lNVphcXRUdFFvdS02RzhETllMMlpDX0hiN2kwbEZRbmY0OFBCUWlFcXJaMFZsM1NaSFRYbjhNLU9rR0JFaUlvUHU5MlF4eFM?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Four more suspected measles deaths were reported in Bangladesh, New Age BD reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
