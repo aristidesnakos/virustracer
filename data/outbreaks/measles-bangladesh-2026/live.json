@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-21T20:28:23.765Z",
+  "lastFetched": "2026-12-22T08:43:28.801Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -717,7 +717,8 @@
     "news-49491dd335b28c0a",
     "news-23a4f891f31a82be",
     "news-fca60d4c5ce5df51",
-    "news-93656ad8624a3453"
+    "news-93656ad8624a3453",
+    "news-02641254f3d1c761"
   ],
   "recentItems": [
     {
@@ -881,6 +882,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-02641254f3d1c761",
+      "title": "Measles outbreak: Death toll reaches 1,465 as three die in 24 hours - Dhaka Tribune",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RCa2ZYVTk0azlZVVNMZThzYXkwSjJiZEdVbWZPclBBeTlrUDA5eVpxLTRjZmFJbUhPM2Y1VklzMjI5TWo1V2N3WlkwN29mMTNtSGNrSE16T0NhclRWNTNobl90aVVraklQVGd4OGwtcU95WUFucHdNdk5jQlk4RU9NOWg2VFZkWkw1Q1ZQQU1wVGZvTXNQVldvMHhtS03SAaQBQVVfeXFMTU1aZVN6aFUybHpJaGRlVFR6RWRjNXlJNW5ZREg0QUJUS2Nyb1dvbkdNUDBydmRPZWFObi1lS1A4bGNiSW9tYTJDMUxWQzRXRXRCVmJjbnhPQmpIeFdIRzRLQlRMZVJUQ0NRSUlLeFBiR0d5MFhVRWNrU2xqT05MdnM0RDM4ZkhWcENwdGwwTGZyX3FtSUliQ2tFLW5IOU5ab0lBeGs?oc=5",
+      "date": "2026-12-17",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "The measles outbreak death toll reached 1,465 after three people died in 24 hours, Dhaka Tribune reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-6de871d78cb094c4",
       "title": "3 die with measles symptoms in Bangladesh while suspected cases rise by 845 - bdnews24.com",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vbnRKQldwQkpzQXM3bFNhci1GYVZjU04zVVJVU2ZzNFRlSG9fX2lYVUdTT0tIa0lqdnBEZE5GX2c5c2FGckN6MVBlaEw5QWc?oc=5",
@@ -907,16 +918,6 @@
       "date": "2026-12-17",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Four more suspected measles deaths were reported in Bangladesh, New Age BD reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c8106a327fb18e71",
-      "title": "Measles shoots up among children aged 5+ in Bangladesh - Asia News Network",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTBsOEZGUUx6WHVfblo4aGwxRVpjZE9UMDY2M1puOW1OMFk4a2pOTEVwSEVqTEZRaDRseUJ3VGhEb0V5SDRMOTJBZkpESmZ0N0N2a0JxbWdtVmZ4M2RtN0dCVE1ZbjM0NEl0Y1lRUnNXNEhOV0xSdnozUFNjb3cxTndpdkxEQQ?oc=5",
-      "date": "2026-12-16",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "Measles cases are increasing sharply among children aged five and older in Bangladesh, Asia News Network reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

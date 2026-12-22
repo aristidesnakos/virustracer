@@ -1,20 +1,6 @@
 {
-  "lastFetched": "2026-12-21T20:28:21.094Z",
+  "lastFetched": "2026-12-22T08:43:25.595Z",
   "processedIds": [
-    "who-f4a77dd017e6ec17",
-    "who-ad8357f6ed92f2cd",
-    "who-6bf7cb26801498ec",
-    "who-c50183da4a688b15",
-    "who-789557be26a8c92d",
-    "who-02dd97ba91f57a94",
-    "who-37d7526d03289799",
-    "who-c2fef26991186b53",
-    "who-3a5bc3840e676d07",
-    "who-c4511cb2a931e6ad",
-    "who-f30948047427598b",
-    "who-929e291911db1a05",
-    "who-9bf8ce383b444617",
-    "news-368783979dcda8d8",
     "news-f8e7028119fff371",
     "who-5bb7750dbdac053d",
     "who-c966f1e6aad25f21",
@@ -1000,7 +986,21 @@
     "who-1a1dc53c2b34cdd8",
     "who-9d56337c47d32e07",
     "who-44a8ce88fd54db09",
-    "who-6a02cd19f4e4ed8f"
+    "who-6a02cd19f4e4ed8f",
+    "who-836297a5c06da3ba",
+    "who-59f6d2b71d55fa4c",
+    "news-2b88ef37fa12ce93",
+    "news-35c187e03115ecf4",
+    "news-36b298f290c964cd",
+    "who-2aecb64fce19405d",
+    "who-b9319f3cd47c9d4f",
+    "who-7fdfb8e3d89ce2ac",
+    "who-09a198ba1d524a40",
+    "who-b25c647327768046",
+    "who-0bc210a285f778db",
+    "who-a26cec7eefd25e55",
+    "who-07accb593ea31494",
+    "who-34afa324fbb446d0"
   ],
   "recentItems": [
     {
@@ -1124,6 +1124,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "who-2aecb64fce19405d",
+      "title": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — WHO DON",
+      "summary": "The WHO director warned the huge Ebola outbreak will not stop until a targeted vaccine is available, CIDRAP reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "who-d476120b57a031ee",
       "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola - AP News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW4wanZDU0k1N3E4bVFOd0NtWmFoX0ZuTWN4amktaWQ0d0N4ZWxrcmJCOU1GcmxfVU1fTFlYQTNMaEZWY0Z4cndMQzhZYzFIcV9MenRnUzNVOHZDZVNTdDlONWNnT2NUNHZyTk5TREE3ZlBKRjlkNzUyRk50cnhyM09zb1JDd085TDRtempNbTZHYkhqWGwwUHVfNGg4Vm1YdkFSZFNNcWxKRy1IcGc?oc=5",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-19",
       "source": "Google News — WHO DON",
       "summary": "The WHO chief arrived in eastern Congo to push for a truce as violence hampers the Ebola response, AP News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-45f4daff445c5d8f",
-      "title": "WHO's chief arrives in eastern Congo to push for truce as violence hampers Ebola response - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemxXMGdwR0lBNjJSU2lVU0dqYU5WRjVNOFNXc1Fxd0pRbU1tRzktSW9vVXMtZXh0dFE5ZGpRZ3oxZTRhN1UwaVJ3eDNrZUI1c1Zqc211SzVqSVFmUkpFSUJ3V2VVZHJBR0ZKbUFDdndOMWRwLW02VWdIbnoxMTh6RkRBdi1zUFJYQmpLdlJIQWdlcG5qc2Rhc1B5dndVc1FwT1dMM9IBqgFBVV95cUxOTTl2Tmhnb2p6WFdJVUxLa3VUMmlJMFZIYVJVUkp2YmtuMm9MaER5QzBWWXFqRUFYUzFYeFltSHd2YThjZ2RsMzNHM3BvVC1aWHNYcS1jT1FTN2ZOV3VVdV9vSzA1VkNIZzMwX21EVTFRVUN0VFNfUG5VbFBxRkNsRWNIVVhvUlpWRGtHalJrNnIyZUFIc3VGQkVHZ2xVSEkteTRrR1BFdFpQUQ?oc=5",
-      "date": "2026-12-19",
-      "source": "Google News — WHO DON",
-      "summary": "WHO's chief arrives in eastern Congo to push for a truce as violence hampers Ebola response. Breaking News, Latest News and Videos reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

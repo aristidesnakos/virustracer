@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-21T20:28:28.322Z",
+  "lastFetched": "2026-12-22T08:43:33.296Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -311,9 +311,22 @@
     "news-e80a1c4ca699d388",
     "news-9e70b7644b3edf0f",
     "news-f51ac8b5d9187435",
-    "news-866ce080646273dd"
+    "news-866ce080646273dd",
+    "news-bae004888332bb14",
+    "news-f71cda6885d5e6cf",
+    "news-cb3f2e6019295eb4"
   ],
   "recentItems": [
+    {
+      "id": "news-bae004888332bb14",
+      "title": "OSDH: Health alert issued as Oklahoma sees 129 cases of C. auris - KOKH",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmt3QnNQWk84OEZsM3AxT2NOU2IwNGJZM2t4Tm55SmZfakNzaHM0eTZNOS1SV3VnQTZOV1FHOTRvMUE2WFp4Mm9Ud3NvT0dkakVTd3RjNXVSRXpGYnpEQnVCOGRmUmZzYTNCdXE3dl9WdDZVdGVPaTBVTUtsS1JpSEJiOWlJSHpucFB4Y3g1d3lvY0hmMEhDLV9jcjVVcmlEb1drMVBvbEl6OHctZHVLRExpb2piakZScm1YVXl6cTNJRW51RmRaeVRJa0EwaGd6cDVZdUJPcGNUY2xXXzhydGU0SlAwVV9RUnZxM3dHNWp1QQ?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — Candida auris cases",
+      "summary": "The Oklahoma State Department of Health issued a health alert after 129 cases of C. auris were reported; KOKH reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-111f46df495b901a",
       "title": "Makkah Study Links Expanded Screening With Lower C. auris Incidence - Bioengineer.org",
@@ -501,16 +514,6 @@
       "date": "2026-08-24",
       "source": "Google News — Candida auris cases",
       "summary": "Cuyahoga County has the most Candida auris cases in the state, Spectrum News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2d48a71afb11925f",
-      "title": "A chloramine-based antiseptic polymer improves Candida auris skin decolonization compared to chlorhexidine in a murine model - ASM Journals",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aMlpneV9LYmd5dzFia2x6MDV2ZjcyczBKc3NqMEJRT2YyajFUcGFDYzN5cVdCR0YyZUhncTRjeTlrV3g0ZkZqN2hia24yLUw1YUFjME1Xb25CWE9lZkE?oc=5",
-      "date": "2026-08-21",
-      "source": "Google News — Candida auris nursing home",
-      "summary": "A chloramine-based antiseptic polymer outperformed chlorhexidine in decolonizing Candida auris from skin in a murine model. ASM Journals reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
