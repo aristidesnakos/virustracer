@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-22T20:30:50.892Z",
+  "lastRun": "2026-12-23T08:43:56.369Z",
   "entries": {
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
@@ -3342,6 +3342,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://en.wikipedia.org/w/index.php?oldid=1392952013": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Wikipedia toll snapshot 2026-12-23: 13790 confirmed, 6921 deaths",
+      "publishedAt": "2026-12-23T05:51:50Z",
+      "source": "Wikipedia",
+      "kind": "toll",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://en.wikipedia.org/wiki/2026_Bangladesh_measles_outbreak": {
       "archivedUrl": "https://web.archive.org/web/20261017202025/https://en.wikipedia.org/wiki/2026_Bangladesh_measles_outbreak",
       "archivedAt": "2026-10-17T20:20:25Z",
@@ -4278,6 +4291,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMjQyWjg1Y3JOZTZid3Q2WU5Tb3lCMUd1RGxGQWlZa3UxajZtUzhtRmxXNlNTM2VHTEp6SUFnYi0wSWpkT3djeDJRc0ViSmplVno5VUdfM0w1VFBFUmtrTjNlaUVhbzU3akJtWFAyWkVWV05QMEVJelp3NVg0cEFQUllPLUZRbnBRMHctM3FnRUdiUGJnOFpFWENQV2txamh0WjFSdEdDUWtQNWJrbTFNbXdkSE5mbl9adXZRSzF6ckFjbTJscjR6NGVZM2laemJzYjhCQw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC’s Plan to Regain US Measles Elimination Status - Respiratory Therapy",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSk9mYldVWHBteVZoQWlrQlJfcHo1eVBzejR2QXBwOU9ETnhnbWxURU9iUFFBMWM3VXh0NktnMG9CelcycHppcVZEcDAzN1J3eTRPb0FWSllPN3N4eU0ta2xQUzhOaG12WjZfYkNkMVZJRmZqRHNtb1pVMi00bTRaVFItVEZrMy1UODdsaWxxUVg5SDdFVkNVTTdic2pocm9CZVpGbnJ0TXRYSnJEVDY1cXVCekhMaG1Cdy1fWVcwdmNndzdNeXZUOE80azc0Mm84Zk9WRw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -4456,6 +4482,19 @@
       "title": "Measles outbreak continues to grow; deaths reported in Pennsylvania, Wisconsin, New York this week - CBS News",
       "publishedAt": "2026-11-07",
       "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjFTRzJKTEMwLVlZXzFaTHoxUElkLXIxbGlNU2ZFNkFtMlBNUGNXUEFqM2U1bjQwWWVuU2xuY2FSVlBxR1NKQXh4SVZNTHM0ejRjdHBmV1NlcjB1SFAwUjgzQW5JNmZiSDdfQVhCalpwNWx5YVBXUldadzQzVzhoWVpCYnVZSHVmWHI4T1dnV1diNFFRTmp3VDRaZEVVMWE2cXJIaHJSUDVLODZIMS15OEdZNDNPTGE0SVlDWUxHb2VtZ0gxbVhBRHo3ZWtoZ0ZNZk1PWFpB0gHqAUFVX3lxTE1pTGRXanN3MlgwdG1Pdy1qWjRZUUFBbk1UdzVraWhnZzFMRy0yWjEwbEpGSE5fbHI1RlZzUnhBT3VWMnJvNGo4dWoyUTM4cHpsa2c0UVh2dzdNMzVhTjJBaDBZeGM3cDZIdHFYUDFDVzVnZ3NWQVpta0ZNaC1mdG9RWWR6a1JQcXBiWGM3XzRSTnIzVEhFR1lYWTAyV1dPU1pYUjZ1NWV6ZUJ5RV9pV080T2hidEJVVm9ReF9feXpsdzI4VXhaWlBJMGtUMG0tQXZBUFM1aEpUS2M4UmtXeFg2eTVrNTlXYlFNdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "“It’s a good start”: Local pediatrician welcomes steps by CDC to battle measles outbreak - WSB-TV",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -10362,6 +10401,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHMllESUw1LUVqWFVONFFlYXdNUzY3RndOVEtqRDJBWkFmcVdrOUJNcG8yd184aG52dTZwa2JidnFXRWZPNk5uLTlvTFUyRXFNSmVXY1NUTWpCQXBoYTZvaWVwMjZmMEhMeEpzcGpOcEpDZ2UyY3BsVDNSWQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "The U.S. Lost Measles Elimination Status After 25 Years—and the CDC Says Recovery Could Take 3 to 7 Years - Latin Times",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKVGJwMWdwTENKbnBYQ0p5aEpkU1cxUzRXQVBCTlpfQi1jRnNpSmhZbmJuMTBUbUJ3UFhkRnJhSnlibm4zWHdxZlJ4OFhfR0RBQ0RlM0Y5UUIwVWFhZmp4TDEwRDkyaURKQ0Nqam5CQkllVERQZDZRT1prVQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -10604,6 +10656,19 @@
       "lastAttempt": null,
       "title": "The U.S. has lost measles elimination status. Here's what that means and who is most at risk. - CBS News",
       "publishedAt": "2026-11-14",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wWC1KOGwzVS1PcFc3QU5sZnhWdURWRmtMb2g2VmJDNXdrSGF1MWhPYXRGbl96a3Z6ZEZfZDhYcEk4RTZYVk9haDFSdVdQaEZDSGNIZGFIV0RxdjloTXpKVmlDdnBEbzV6VExTbEdTY1Q1ckpTZUxfVDZB0gF_QVVfeXFMT1FLRXVyamwwQkd4SEg4el8zaHplZllUZjhaM01yMFlYZWFIRk5sSG9ua3hIdC02SVhBLTNPMWMwZS16WWVGMmhyTDJ2UTBHSzFHQkozS29LQUR4TTZWX3NkaGpZazRxNEdiRzR4NGFmOTRyaU9XRng3U1NlZmE5QQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "2 new King County measles cases in kids; CDC targets US high - FOX 13 Seattle",
+      "publishedAt": "2026-12-22",
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
@@ -13261,6 +13326,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0dPbTRsOTFNRFFSdUZ5VXkwMy03ZTRPdWtSa25fWGhIRUpWN3NfZ3psNVV0ZHFQT0dYZXZqNWRqSjVhTDdhSmpEdFdHa29aempQdmE3R0o1TzFnZlBOMmlPS0daemstTVI1TGYtQVZ3UHA1ck90VmUyOW03UklyNGFOQkpLa0M1?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC Releases a Measles-Response Plan, but It’s Short on Specifics - Lakeland PBS",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmk4TG9ycDFmSVk3NXhCVVNCWjBJMG83UWxqam1HbzBWaXlIN0pWN29TWERaZVlFNXZ0TnhiMzBRY1NDcjQ4aXIwNlZDc2xvd01fenBabGVHQXRFRV9iWGIwSDVuNUFPT0VWcjhqaWhKRnZJbldfV0UzdTFqVGxjbFFveFFfNFhw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -13400,6 +13478,19 @@
       "title": "One week of new measles cases in Ohio tops total from all of 2025 - Yahoo",
       "publishedAt": "2026-12-04",
       "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa0w0dTBrVDRZem9UN2NMMXN4WEZSdWEzTFhaY3hUOVhmNEoxX0VRZUdESWo2eUQ1cnVlYlI4eVB3cC0zem1fR3FYNnhBSnZjSldIWE1seGZxVDRWeF8wODJQazRDbEVTU3doUmdKVTcxSHlwVmxEamQ2QUkyMzF6N21fNVZkTTFo?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC unveils plan to regain U.S. measles elimination status - The San Joaquin Valley Sun",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -15523,6 +15614,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnozRXZrWVlZd3BJNlBnVFI2aGh1TjJFd2JZNm9vc0RWdThNTFRkZ2xITl9FaWFYbWpXU3NDc2ppY3R5LXp0TFZHRHNlWmRlby0yRHRqMi0xNG5xM3NEczRZcW5XN2xSX0IwNWhRMTNGUEg4dE1zNGxNcVpQNVo2MTBscmNTeHFFOTNOQ3JMWTZNQQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Kenya declares end of Ebola outbreak after 42-day countdown - WHBL News",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHpETkthZlFzM3NOWDBQLUJ1LTlNMkwxUFBMejVMeEdIRkpCek5NZlFfVXpxRjJIWHoxTzh2TzdCN0kxRnU5UUJKQTlpRXZFdXVpaUVkazlQMGJhcnVockQyMVd4S3pybWo4LWdfNFhfVXIweUdIZVVsbTFKUDgwWVNIT0lUNjFqTlMxY2EwZERhZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15586,6 +15690,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMy1DMndiLS10SWRSRDFtMTBIbE1TVWFzb3NzRTFoa0R3dk5PcjhmZWhiQ00xdnVobWg5eno5eXJXSEJuSURuN3J4M3R3ZGV2c1k1WVZsaGxjTGxVeThRVFhhaHpwdVRzYXhvT2gzOS1hd1B6a3Z3aXNGUDlrUUdQSkx2WVJWaDAxc3hLbjA1Q29Zdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC lays out 15-step plan to win back US measles elimination status - MLQ.ai",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQUU1QU11Z252ZE9TOUNYMU5LX3FYX2R5WV94UFd4VU1VY2VDRTRBdExXUDJpZDhkVWpodlEyOVRjem5DRDE5VTFnVGRyUWgySXkzV205MXp6M19UZmZpRC16aWkwMzZDXzZoX0FmYmZxUjc4NV9pcE5xV3lQTGpwcGEzVjBRQlVDNTJpdkkwWUwwZw?oc=5": {
@@ -17018,6 +17135,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOEduUllLdElZOUhLdGtGMTNzeWVtbVFLclF4WWRGMDJwcWZ5dkhGT2RKUG5QdVFDVVFzRGZQNVE2WlpibTBVS3I3T3pyLVR2cmJxTFBkZ2tiYjVqWFNzekl4MldZTTZZc2VIU213LWxkSllHeFJMZzVLclFqRE5nM3U2a0ZaNFlHa3FxVURkcnNxLU9ZZGdB?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "U.S. measles plan focuses on immunity, surveillance and research - WGAL",
+      "publishedAt": "2026-12-22",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSW11ck8yOF90YVlmNG9RTGhRdWJBUFRBeDFLWGpxUkNSRGpzSHlodGFuZDlUblJ0TzhYd0RkZW52SHFiYlVzSjBHMDNjN2xtTmFWTHVoUWF2ZmhheUxDTUNwaE1ja0h5NkJYaWR2OWJRLUQtOEp2WEtiOUFvODJONFpYS2w0MG54TE5QRjltcTd1VVRVd1JJ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -17718,6 +17848,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTREQm1HYldrVzgzS2xfNDlhdDBna2ZKNExnLVNadTlFM1JjNTRzY1dDS1UzdjBuVGJEdDNvdGlQcFA5T192Z0NVVEpXMHlQMWZLYjlaZ0psLUktcGVRcVdBWW1MSnN0RkhUbW5MMHhEb2FRRVZ5UWlKNG5RNVhtQXpWNEFlUVlrcFJ3VW1CR2JtMkRxZ3c1b2pR0gGfAUFVX3lxTE1Lanc2WlZwaTY4emNfQjVNbzVrMmw3S3V1OTJxYjU4SE4wbGpHQ25FMHQ3MTlRMWU2WDYtUFQwYlh2WnBrMmNJOElWUDZ1X1JxT01wSlg2cUU5bnNmUllOQm81R2JSVDh3Z2ttQlZsakI1T21XdjY2TndHbWVZa1UzbENTSExOOHdYd3ZEaERlNFpGQnlseUNKakt1a3lYTQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US CDC sets out plan to regain measles elimination status - CNBC",
+      "publishedAt": "2026-12-22",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRW5kWTRPemxYR3dDUXluWE1NMmZ4dUFubDFEcjNNcmVHMGo5aE53WDAtX3lQdzdZaUdWV3gydkN5QkhXeExaV0VFUFBha080SllON0wtaEJHaVhNdmM2UldGZ0o1WEJ6V3dqUHdGOHpJaEJRVVFqd3lwWG5VSkxDZ2JoUl90VUZVQmdtc29wRGQzWnRiMW1ucG13?oc=5": {
@@ -21178,6 +21321,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUV6ZFZwLWVWUloyMl95T1Itc3k3a0NIUUtkU05PZWVUMmlkVzV2SUxNS3ZIa1dEaFR2TzJiV05lOVNieXJxVFpCQmZYeDNFa1o3MnlrNUlPc3p0eWREZnlDMjRFUUlKT2xUU29fMUptcERkc3loTm0wQWhvQ3hfZTB4dFM3VTZ4NDRqRHFBQk5aSV9hb3RYclE0bVptQ2hQU1ZTTThB?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Reported Candida auris Cases Continue to Rise - Infectious Disease Special Edition",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — Candida auris cases",
+      "kind": "news",
+      "outbreak": "candida-auris-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVdDQ0N6V1RSeHlVS2lLcmJqbjVyUlJ1ZFJFYWFlWFo0MUtWT3hmUW1MSzRxaXI5SGJza2N1dzdFUG1venFSTnpUSGlPUVpIUHRIZGV0TTBCVVc0Qk5valRHWlUwRjdDbVp6MUdRSmFiUm5MaTU0dC1mOHY0Si1kb1lqdUp2NXpDMmZaVTQzUWlMcTJUZ01JUFNUTWt4UTdqYlFlbU1R?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -21566,6 +21722,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0NIYWg5NkdRSnZMZm1ZdFgyUEZITHVBVmg3VW16bjhCVGl2S2ZvbTU5alJZSU1ZRHZCRFJZbzZjNGNTVjJ4ZEpWU1hTclRoV2VTc2NGLWhkbnF0RW1vM2tVN3ppY3ZMWWkyNmVFTXRRcWtwaGk5cjd2RkQxSTgtbUFwSVNlNmkzWEVjT09YTzNnZHo2VGxpd2FyOE1ZTVY4UFVveGFqdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC says it will take at least three years to get measles under control - Washington Examiner",
+      "publishedAt": "2026-12-22",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcm5fX2FOSzdQVEhJaUZnYy1JTDVTMG5LbmRkN0lRcnctYllMM0hmWkkyQjNBMVk0ZEh0TjF3TDBLZDlFWW1wTVRVMjBYYURmeUQ1TFlpZldUbHlDZzdadWx2Mktka2I4QlZQNVlhSTlsYTRYeU9RY3JiTVVzUV95WjFWUWRUOU1kWHdEbWl4YjBkam1pLW1yd25XUk1xcWdQWFpoNFJNRQ?oc=5": {
@@ -22361,6 +22530,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdG5Sb2hmc2J2SHd5T3FTUFJqNGFFV1RUWURXLWVrXzFhMzlmR0dwZ3RzS3Z6c3prNXlyS2c1LUZoaVlaTXJzWTU3TEZzeHljM2JlaFRObFNDRHNpQVFaNXM3S1dfWVNMRV9NVmRZWTZaVmJwSmwwRHVESkRpZnZhVG9uS01HYTR6dTVNZWphNlZOUkhkVURndllaVFo1U3hBTGhaMjZ4VWhmQdIBsgFBVV95cUxPRGRRMmwybVl0RDU5eGRnZmxuNFE1MGVEbFBKbFlKMlJ2eDNnRG90emlrM0VRcDhLTGF3a2RCZDE5ZkYxcmw1eWZJbFV1MHNOMmdBNXN1dTdrOUhXOVZsM2FRQzJ1aXlsNkluTGU4RllqeS1hZ05XeV9yMU1LTVE2V041SWlmS25laXNpa2oyYjQ5bk0xdEVkVWF4ejR1TF9neUdsWnJ5RnIwbXl5OS1Bekh3?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "U.S. measles rate hits 35-year high as CDC issues holiday travel warning - NBC Bay Area",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1VITG1DemhBbVZGb3J4V08xREptbGRVTDhIVzF5R2VBSnhKQ24tbF9PUTBJdzVKeU1Rc1NyLXc5ZDVlMmdKSUxEdXUtdl96Sl9lSjg1YlhqX2JiVlNrQ2MtaEhRMWx5aTRZRWRhNWtsT3p1azZFOXhFamo3SXljT2JHX09PQXlxOGlHMjBYOFpyWjRHbmlJa21ybVFiWmdTMlRnc0kwem5YUQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22491,6 +22673,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVotbGZzSUlQbUtKejVETjg2YVNUendpV3NVYzMtcWRVUmNSMnE2bE9ELVl3bTJFcHJ1cnpqLWNKTGtQWTRpSGJaZkl2VVd1QWp3QzZMbjhIall4SmM1TjhHU3R4blF6UmJWVXdady1hV2g3bUI0Q2pkUzJfTXJtWW40Q1BVQTYydklyc3JjMVFIMWc5TkRKTVo4QTBuSFZnMnhoeWVwR29HUdIBrwFBVV95cUxQUGZrelgzTENtUFpZelBJS0pmMVQwM1YxWXFvcUIwMkxfLVRlUm81RTROa0kwbFFSOGpmTTRnNjZPYkZZUnVaN3FBMmlCODZOcjVfMDl6NUlLS1NfMjdWNjNzVlgwMEU2TDBjRWRLRVFhcmVKRGdQSmlJbFVLZThoSTBZS3FCQUxmRmtjUkZYcjY4eG9ubnhPc0ZDWDFQcDhneUtMZkphZGNKa3lES3lJ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "U.S. measles outbreak: Doctors call new CDC response plan vague, underfunded - FOX 5 Atlanta",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdV9ONk1kN01fVlFYQURKYllnNkJCYk5LVmlHSUVudTl5bEJHMEtZUW94UVRiYzRqb1ZaaTQ5TUFGcTRobEJ3aVlrY3BQWDlBZ3k1dlp0VVFiSVBoQThDOUxiOWVfemVFLS1OeXpjenJWeW9fTHNpRjZSR20zdHBkMmxuWmM5SjQ0Vy1TZ2oyOVZGeTNub1Q0YzNzUnVrbExRYWFIUHphNC1pZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22528,6 +22723,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenFDM2MtdnBmVkdVSG10TEk4dWpja3hiQ2xXMHFHakk3aDF4Rm5KYUNDYi1qYWYtZmJUSm9OakxlU01tOFdaeFlfdUNRR1pzZGF6NVJuV1NsLW1yZEtQWGtJbzVKbHh5bDgxSGFySEx4SDlzanJJaE1DUTdYQTJSeWNtZmVtcXVzVGw2R25SOGtOYkl1LUNOVmo4Q2NpbFpwRUE4cnV3dHRYZ9IBrwFBVV95cUxOcHYxNGY0N3FnT0RCZXQ0YXhXX1FUV2xrbVhScEdNQkxIVV9IOXliRndYX3N4cnVaNVljZW9KcWlLZUphTGl2OE1uTWxvaHdONWpuNjFTYVhuZTEwOHVwV3lXeXo1c0NfRllZLUNFY2pEUHF5c0dvdFBfNW9uNUJIalBXQ1hEVUNuSnRtTzF2Zmk2bXNQbUJjRTRoekd5cFRmaEV4eFFHTzFsOWNqdGxN?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO chief urges truce as violence undermines Ebola response in DRC | Daily Sabah - Daily Sabah",
+      "publishedAt": "2026-12-20",
+      "source": "Google News — WHO DON",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUVZSDV3SDVsQTRrTFdMSlBEVEVNMmlQRWlkZ3NmcnNyTGR6Z1BOLXNHajd4RExlU21Mb2FTRHpScDEwdnlfaU11QlBsdXVycl9pNnRwR3pPaDFsSVVpcjNwSmZ3bUtsc0tqcHNNX3c4ejczQncyaldjVTZqanhPR2JzM0NyeUhEaDF1NHlZdkVHb0dBczdqcXkwU1pMQTFIUVVWTU9UdmV0YUE?oc=5": {
@@ -23596,6 +23804,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZVJpZXI5U2thSkJjUEhiUGwxV3BKb2xfZkFwOEhOUnNkb1oyRkNCLUhzZEhZS1gtWnVtUjNiQTM3Yi1OT0J1dDliMUNMOHlnMmUyc203TEJkNWdxdjgzdDBuZGo4YXhjSnB0dVpOSjZyQzVDeG9oRTZFNG82ci01OUZCUFFCSDdONl95ZFg2UTFDU0VuOHRKUmZuMTFRUW85VFBCQU0zbkxnOHdBOXdR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO, DGHS hold 3-day exercise to prepare for measles, polio outbreaks - The Business Standard",
+      "publishedAt": "2026-12-21",
+      "source": "Google News — measles vaccination Bangladesh",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnVKVndTdVpqTXFHRVVkLWdiOWprQ3VHWmFEMUlWMGR3TkIxVmZWOWY2cV9rWUhVcDJkcGV1TmlNeFhkTUV2NDBHeEtMVmxfYzRwd0gwQ2xWeFNZSlNQOVg0SGRMUUx1WlA1WDFJOTdfWDE5QTlNLTA0LVpNOHdlQmJLdUxaUUU2ZnJXSTAzMm9KVDVrUmtuWUVZWUhOWUY1SWZaeU9iYnM3UzFkeWVZ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -24075,6 +24296,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkI0SXBWY1g5cFdGU0p5ci11bTM0a0JDRFNYbURXWlpGakd5Y3hSRmMySGdFZ2VvOHlpYjZWSjFJZlRZN2pTeDBIbmZMVk5vZGRrZWRVNmtsUUllcVNiVENsSDNiejNvNk1OZmt6aXdJdmtYSVREeTZIME1Mbzl2eDBqSHB0VDg4UG1hWkQzUmdlWkhLeWtjczFWal9TYWJ1d3R1eGpHMEYzc1dxeS1Kdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC releases plan to make U.S. measles-free as St. Lawrence County reports 12 cases - North Country Now",
+      "publishedAt": "2026-12-22",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkNjc1VDSC03X0c0MzZyUm9XQjZZN09QZi1oT2ZOSHZ2U3J4VVFmcVFxUllhN0IzbVBiZnFuQy1haUlMcnd2R3hQMTJOcHBKeWh2bTBPYTZpY2pkTWlzU3hmc0tNdk5wMS04azZtVzFQZjh6bEx6bU1tYTBibkZ1OTM5SFJ1VGVFUjUxR250T3lVX3puWmc0MmpRZi1mTVhOeDhQWGs5SGZYbndaTnRvcNIBtgFBVV95cUxNWFJiSi1ybDlmb2RZQzVEMjRSNHJMZnpFd2JIVnpBdkxhcHZKejhXd1hhVU01TE9JVTBMR2tibkhIbUZZTGJLX0dJVE14a2FYMW1WSVB3U0pUWmZzNjNYYkJHdVBkc2FmNFJpb0Y5TUEtVEtWMWRCR1ZzaGZvZkRTRk8yN2VaQnBxZ0tKM0pFVWxvLWZHMFczQnJOcVNua0VEdUlSOWhtYWZyTC1JRmlQNnJxTTVpUQ?oc=5": {
@@ -26623,6 +26857,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMivAJBVV95cUxON3gxUXdUUURnRXBmcVdMX1BVb3EzUTJmdm9zMndzSVFlbnNRZEo0bU1ETFdQcmdzM2dOMGNUaFlFeTcyY2NOS05oNUJuQTc5NGtidnRKR0NLSWt5M2Z3VEQ0c2EzM25NNjhRdjlJeVNOVjlJV0R0a1l6dGRJQ185bGlQYWMzVnFwVDdKNk1hRVJieW81d3lmazBydVBwM1p1dm1KMG0wUThGZExoZmtKMkVoZEE2ZEpzNENaekxqU0paR0g4WHlQWDVVaE9Pa3hzdTdqYVg2YVh0aUV5V3kwVzhSTGZ0NTUyLV8yUk5VclU0MUZXLUZTaXY5M1IzRi1WOEp2WlpycEoyRjk1b2UtMDNFZUdLYkpqTTJEbVhWS3V2SlRTVnNSZmg0cXlDQzRHWEJ5WG5BaFpIY3k4?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC says it may take three to seven years to restore US measles elimination status - KEYE",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkNiUlNXdnRrOERCOFFKUF9WYzd5d2F5UVdLeHpUWWhyMHVkZmJXb3dydnVYNW1Ja0NUWG5TclBNc09GLVVuLVFZcDFLbGF4S2xjN2ZGVHJjUF80NkxtV1VCSTctS1Bmal94OVh3ZktsZ1VkWkRDLTJiQkFneDVGRjh1UlJ5M01ubmRyUVI0M3IySlJ4VV9GUkdmYUFIZnpySTVubUhzMmZXVkltT2dQM3M0Y2VCb0FtejFrVzdB?oc=5": {
