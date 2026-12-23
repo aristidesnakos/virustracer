@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-23T08:43:53.374Z",
+  "lastFetched": "2026-12-23T20:27:56.970Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -317,7 +317,9 @@
     "news-cb3f2e6019295eb4",
     "news-e65ee875b4da117f",
     "news-0d7273293deacf8b",
-    "news-deb5d612ea07c570"
+    "news-deb5d612ea07c570",
+    "news-70819bf416f777eb",
+    "news-26a30a54d28d95a3"
   ],
   "recentItems": [
     {
@@ -481,6 +483,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-70819bf416f777eb",
+      "title": "Emergence of pan-drug resistant Candidozyma auris in Kenya, the second globally documented case - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNkNIcGxMLTl4QmZlS0JTLXEtZ3FfZjZSSmVMN1NqaWdPYjdWN2tCbVBWLWJRLWJYWVhrMlFoeG84R2xUdUlIQVFwb0xzZWM3enJsMlN4aWlRc25zdHYw?oc=5",
+      "date": "2026-09-29",
+      "source": "Google News — C. auris outbreak",
+      "summary": "A pan-drug resistant Candidozyma auris case emerged in Kenya, the second globally documented. Nature reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-e49960c0cee482f0",
       "title": "Candida Auris Cases Are on the Rise. How Can Infection Prevention Respond? - ECRI",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelVvSGhXWXBpT1VoMkdCNzNrVnhraHpjVGpRbEVRSGlZblYwZEdLTUlOT3BWN0lFV1lwbjZ5RGdEUEJQeW52TnpVR0pHWXpuOUdydEg5V1Ntdm5CX1k4S1YxR2gyVXhidDBFazd2andmbXd4VEhRSm5sZ1lIbkdJN1pMd0dqUlFicjh3ZGtjWUJTVGtqV0Z5SzdXMHZjYjVYQ1h4czZCeHVGbkVrblZUNFU1QkJTRFVHeUkxejl5MVFuQQ?oc=5",
@@ -507,16 +519,6 @@
       "date": "2026-09-09",
       "source": "Google News — Candida auris nursing home",
       "summary": "Candida auris frequently transfers from patients to healthcare workers' gloves and gowns, a study found. CIDRAP reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4f968c843ad19093",
-      "title": "Candida auris Cases More Than Doubled in Two Years - The Scientist",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWsyaDZYUjR2U2hBc1VEa0Rwc3NEMngwckxJTDJDUHJNZ1lURW1BbndwRUpMc3pSNEJsc3RsZGE2WmNMYlZzbjNGQnZ4WE5VWE5ab1dvRmVDYVlHTVpRcDVkQXR4aV9CQ2pBZVlZYzBLekZZQ0MtNEJHamZDSXVibUZlMnFDd25CdklyY0xPOA?oc=5",
-      "date": "2026-09-05",
-      "source": "Google News — Candida auris cases",
-      "summary": "Candida auris cases more than doubled in two years, The Scientist reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
