@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-22T20:30:48.056Z",
+  "lastFetched": "2026-12-23T08:43:53.374Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -316,9 +316,20 @@
     "news-f71cda6885d5e6cf",
     "news-cb3f2e6019295eb4",
     "news-e65ee875b4da117f",
-    "news-0d7273293deacf8b"
+    "news-0d7273293deacf8b",
+    "news-deb5d612ea07c570"
   ],
   "recentItems": [
+    {
+      "id": "news-deb5d612ea07c570",
+      "title": "Reported Candida auris Cases Continue to Rise - Infectious Disease Special Edition",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUV6ZFZwLWVWUloyMl95T1Itc3k3a0NIUUtkU05PZWVUMmlkVzV2SUxNS3ZIa1dEaFR2TzJiV05lOVNieXJxVFpCQmZYeDNFa1o3MnlrNUlPc3p0eWREZnlDMjRFUUlKT2xUU29fMUptcERkc3loTm0wQWhvQ3hfZTB4dFM3VTZ4NDRqRHFBQk5aSV9hb3RYclE0bVptQ2hQU1ZTTThB?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News — Candida auris cases",
+      "summary": "The number of reported Candida auris cases continues to increase. Infectious Disease Special Edition reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-bae004888332bb14",
       "title": "OSDH: Health alert issued as Oklahoma sees 129 cases of C. auris - KOKH",
@@ -506,16 +517,6 @@
       "date": "2026-09-05",
       "source": "Google News — Candida auris cases",
       "summary": "Candida auris cases more than doubled in two years, The Scientist reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-900551b09b15ab90",
-      "title": "Cuyahoga county leads the state with the most Candida Auris cases - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXZ6MGZ1czU4R0JnU2tjSHJFNDZnOWVHT195djdyaEMtUnBjZTAyZDJWdEtoaG93NjZkTjJNZnlVc1dVU2t0ZndjbnZiZWVpMnJkQmc2dVQxMmN2U1FSaWotNWU3bXl1TDJpMkg4U3BrV3NVOVU0NVZPNzloNnUtcXkyRENIbUJFSDNFZ3FB?oc=5",
-      "date": "2026-08-24",
-      "source": "Google News — Candida auris cases",
-      "summary": "Cuyahoga County has the most Candida auris cases in the state, Spectrum News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

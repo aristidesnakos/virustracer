@@ -1,20 +1,6 @@
 {
-  "lastFetched": "2026-12-22T20:30:34.899Z",
+  "lastFetched": "2026-12-23T08:43:36.926Z",
   "processedIds": [
-    "who-7017d100aedfcaa4",
-    "news-31a8e970dd5bd491",
-    "who-fda54bd39b7ebbd6",
-    "cidrap-72d76a398d5edc76",
-    "news-ebe03437fb18e07b",
-    "news-6eb8f0829e6e15fb",
-    "news-3e50f1d0cc53b0b9",
-    "news-fda54bd39b7ebbd6",
-    "news-dce71b600fc16536",
-    "news-0b5cf9f94c96f8d9",
-    "news-933f1492b87522c2",
-    "news-e05bbc96daa3ae25",
-    "news-5f0484766fc87833",
-    "news-4fb7e5b40b1ea18c",
     "who-2d80ce7bcdbdf273",
     "who-52065b7fd2f1f1da",
     "who-dc2e14eedc3eeb9b",
@@ -1000,9 +986,33 @@
     "who-c2fef26991186b53",
     "who-c4511cb2a931e6ad",
     "who-929e291911db1a05",
-    "who-9bf8ce383b444617"
+    "who-9bf8ce383b444617",
+    "who-569a928abfeab826",
+    "news-f327c854b62e5a7a",
+    "news-ded2f5d9c3745d4d",
+    "who-58d606d8e2ce7fb6",
+    "who-5bb7750dbdac053d",
+    "who-d93a1b2c0ec62228",
+    "who-1888bdd67f10266f",
+    "who-0cc7b0ee300e002a",
+    "who-444ea52a7bb7da61",
+    "who-122c2f4acd3edfa7",
+    "who-6b8b2cef338123e8",
+    "who-5b7eb70c87ae2c87",
+    "who-c77d8062bec4e7cf",
+    "who-92db03451b65205e"
   ],
   "recentItems": [
+    {
+      "id": "news-f327c854b62e5a7a",
+      "title": "Kenya declares end of Ebola outbreak after 42-day countdown - WHBL News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnozRXZrWVlZd3BJNlBnVFI2aGh1TjJFd2JZNm9vc0RWdThNTFRkZ2xITl9FaWFYbWpXU3NDc2ppY3R5LXp0TFZHRHNlWmRlby0yRHRqMi0xNG5xM3NEczRZcW5XN2xSX0IwNWhRMTNGUEg4dE1zNGxNcVpQNVo2MTBscmNTeHFFOTNOQ3JMWTZNQQ?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Kenya declared the end of the Ebola outbreak after a 42-day countdown. WHBL News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-545bb48dbe12f01a",
       "title": "UNHCR Preparedness and Response: Ebola (Bundibugyo Virus Disease), June 2026 - June 2027 - ReliefWeb",
@@ -1164,6 +1174,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "who-58d606d8e2ce7fb6",
+      "title": "WHO chief urges truce as violence undermines Ebola response in DRC | Daily Sabah - Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenFDM2MtdnBmVkdVSG10TEk4dWpja3hiQ2xXMHFHakk3aDF4Rm5KYUNDYi1qYWYtZmJUSm9OakxlU01tOFdaeFlfdUNRR1pzZGF6NVJuV1NsLW1yZEtQWGtJbzVKbHh5bDgxSGFySEx4SDlzanJJaE1DUTdYQTJSeWNtZmVtcXVzVGw2R25SOGtOYkl1LUNOVmo4Q2NpbFpwRUE4cnV3dHRYZ9IBrwFBVV95cUxOcHYxNGY0N3FnT0RCZXQ0YXhXX1FUV2xrbVhScEdNQkxIVV9IOXliRndYX3N4cnVaNVljZW9KcWlLZUphTGl2OE1uTWxvaHdONWpuNjFTYVhuZTEwOHVwV3lXeXo1c0NfRllZLUNFY2pEUHF5c0dvdFBfNW9uNUJIalBXQ1hEVUNuSnRtTzF2Zmk2bXNQbUJjRTRoekd5cFRmaEV4eFFHTzFsOWNqdGxN?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News — WHO DON",
+      "summary": "WHO chief calls for truce because violence hinders Ebola response in DRC, Daily Sabah reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "who-d476120b57a031ee",
       "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola - AP News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW4wanZDU0k1N3E4bVFOd0NtWmFoX0ZuTWN4amktaWQ0d0N4ZWxrcmJCOU1GcmxfVU1fTFlYQTNMaEZWY0Z4cndMQzhZYzFIcV9MenRnUzNVOHZDZVNTdDlONWNnT2NUNHZyTk5TREE3ZlBKRjlkNzUyRk50cnhyM09zb1JDd085TDRtempNbTZHYkhqWGwwUHVfNGg4Vm1YdkFSZFNNcWxKRy1IcGc?oc=5",
@@ -1180,26 +1200,6 @@
       "date": "2026-12-19",
       "source": "Google News — Ebola death toll",
       "summary": "The WHO chief arrived in eastern Congo to push for a truce as violence hampered the Ebola response, PBS reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-497e4543160a1cca",
-      "title": "WHO Chief Urges Ceasefire in Congo Amid Ebola Crisis - Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVThzNGdCX3VNQkREeG1RcUYwQUlsZ0tkNTJTeHd5TVZQNUs3ejFJRXFFNFdfellJZzYxMkQ5VXJybHlrWFdJbnNHeEFDUUw0SEp1SFlaR3NCb1p4bllCdDBvT3BVc0ZSd0dTNWc3aXI5cVk1dUtEU0xGOEJSZjdJX21lbEt2cEpWcmdwYXFkYVF6Nmx4VzFhaERrYVNva29QaVlPRnd3?oc=5",
-      "date": "2026-12-19",
-      "source": "Google News — Ebola death toll",
-      "summary": "The WHO chief urged a ceasefire in Congo amid an Ebola crisis. Ratopati reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-96a59cde67a2bf88",
-      "title": "WHO chief presses for Ebola truces in DR Congo as death toll tops 6,700 - The Eastleigh Voice",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRTQ1WE5vdzNDWmlGc1Q5QVpRXy1EVXJOWEpTcDdYNk1FdEliU0dxZnk2bUFGaW83RUZpQWRRU1B3akN0MGtZNnRrTlFRdVFlS1ZsM3pTTC1DU2VxU2szTG1RM0hLQXRpb2psWXZjUGFqZTlkMlVlNkJpYkFGOGh0bTdQeUtyVDlWdDdPclFGWkxEczg3UU1IMkFVZ2dfemlXUmE0SU1admRDblI2cHM1eWh6Yw?oc=5",
-      "date": "2026-12-19",
-      "source": "Google News — Ebola death toll",
-      "summary": "The WHO chief presses for Ebola truces in DR Congo as the death toll tops 6,700. The Eastleigh Voice reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

@@ -1,6 +1,20 @@
 {
-  "lastExtracted": "2026-12-22T20:30:38.550Z",
+  "lastExtracted": "2026-12-23T08:43:38.492Z",
   "candidates": [
+    {
+      "id": "news-f327c854b62e5a7a",
+      "country": "Kenya",
+      "iso": "KE",
+      "flag": "🇰🇪",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Kenya declares end of Ebola outbreak after 42-day countdown.",
+      "sourceTitle": "Kenya declares end of Ebola outbreak after 42-day countdown - WHBL News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnozRXZrWVlZd3BJNlBnVFI2aGh1TjJFd2JZNm9vc0RWdThNTFRkZ2xITl9FaWFYbWpXU3NDc2ppY3R5LXp0TFZHRHNlWmRlby0yRHRqMi0xNG5xM3NEczRZcW5XN2xSX0IwNWhRMTNGUEg4dE1zNGxNcVpQNVo2MTBscmNTeHFFOTNOQ3JMWTZNQQ?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-12-23",
+      "extractedAt": "2026-12-23T08:43:37.763Z"
+    },
     {
       "id": "news-523e8c9538d9d5bd",
       "country": "New Zealand",
@@ -143,8 +157,6 @@
     }
   ],
   "checkedIds": [
-    "news-261caf7237b8a4bb",
-    "news-4f438ef16f01cecb",
     "news-5a809fe1dd4af128",
     "news-70773080e50d1c4d",
     "news-058b857b20b273bf",
@@ -1142,6 +1154,8 @@
     "who-c2fef26991186b53",
     "who-c4511cb2a931e6ad",
     "who-929e291911db1a05",
-    "who-9bf8ce383b444617"
+    "who-9bf8ce383b444617",
+    "news-f327c854b62e5a7a",
+    "who-58d606d8e2ce7fb6"
   ]
 }

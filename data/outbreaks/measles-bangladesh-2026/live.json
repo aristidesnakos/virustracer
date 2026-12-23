@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-22T20:30:40.106Z",
+  "lastFetched": "2026-12-23T08:43:39.002Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -720,7 +720,9 @@
     "news-93656ad8624a3453",
     "news-02641254f3d1c761",
     "news-26bc85f28ede0a8d",
-    "news-8762ba6394bcf3fa"
+    "news-8762ba6394bcf3fa",
+    "news-bf45b5a8a6d64925",
+    "news-260209be4bbc3039"
   ],
   "recentItems": [
     {
@@ -740,6 +742,16 @@
       "date": "2026-12-21",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "A fight against measles is occurring in Bangladesh. The Borgen Project reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-260209be4bbc3039",
+      "title": "WHO, DGHS hold 3-day exercise to prepare for measles, polio outbreaks - The Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZVJpZXI5U2thSkJjUEhiUGwxV3BKb2xfZkFwOEhOUnNkb1oyRkNCLUhzZEhZS1gtWnVtUjNiQTM3Yi1OT0J1dDliMUNMOHlnMmUyc203TEJkNWdxdjgzdDBuZGo4YXhjSnB0dVpOSjZyQzVDeG9oRTZFNG82ci01OUZCUFFCSDdONl95ZFg2UTFDU0VuOHRKUmZuMTFRUW85VFBCQU0zbkxnOHdBOXdR?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News — measles vaccination Bangladesh",
+      "summary": "The WHO and DGHS held a three-day exercise to prepare for measles and polio outbreaks. The Business Standard reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -910,16 +922,6 @@
       "date": "2026-12-17",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Three people died with measles symptoms in Bangladesh as suspected cases increased by 845, bdnews24.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-bf39a326f72af876",
-      "title": "Bangladesh reports 3 more suspected measles deaths - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRExhX0V0YndxZGowQkRRRzM4UV9nRlRiRERqOFN4NmNHVWNrdWJFS0pkaUZmSE11ekM1cWpoQVNxT2tKSVptS2ZzQ3hYLVRSZy1iUk1NZUE4eERHQTBwbUFpZ3lkTThiZVlUc0RBTEtVZGdGRlBjeWpiSEgxRDJRT2xhZnpwa2dFQTFzNzdqVnVRZw?oc=5",
-      "date": "2026-12-17",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Bangladesh reports three more suspected measles deaths. New Age BD reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
