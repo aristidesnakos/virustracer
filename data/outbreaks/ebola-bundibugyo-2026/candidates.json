@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-24T14:35:54.850Z",
+  "lastExtracted": "2026-12-24T20:28:07.301Z",
   "candidates": [
     {
       "id": "news-7713a81e219e898b",
@@ -28,6 +28,20 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-12-24",
       "extractedAt": "2026-12-24T14:35:54.168Z"
+    },
+    {
+      "id": "news-f8694938d8ab940d",
+      "country": "Kenya",
+      "iso": "KE",
+      "flag": "🇰🇪",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Kenya ends Ebola outbreak according to Africa CDC.",
+      "sourceTitle": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response - Home – Africa CDC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUlEU1N5dDNIRHpKZDZ4eWdwVnRpUF9XTUtmVVgtVkVfNVhKY2ZCYjAzMGRzZ01ZZENxekk1eDhLR3EyWk5rRTdOZU1ZYmdkTEJJbGE5NkJPd25lRUtXZDFHR2NwWGJsSnB2RjRwcXVzeThkVHptdEpkdlBZSjBwb1NMNVhvV19lZjNhM05Fa05YeTBK?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-12-24",
+      "extractedAt": "2026-12-24T20:28:07.207Z"
     },
     {
       "id": "news-067fa76fc60d1ea6",
@@ -283,8 +297,6 @@
     }
   ],
   "checkedIds": [
-    "who-ecd34447b317e163",
-    "who-64c7c5ad21cacc31",
     "who-acb55c745b3f72e9",
     "who-f3d3ae8685f74eeb",
     "who-3f518e098c322eaf",
@@ -1282,6 +1294,8 @@
     "news-929f6cff40191c39",
     "news-9b78f35df34f74b9",
     "who-e33993b56e82fcdf",
-    "who-6f40ae2a0030822e"
+    "who-6f40ae2a0030822e",
+    "news-50291313cdeb4345",
+    "news-f8694938d8ab940d"
   ]
 }

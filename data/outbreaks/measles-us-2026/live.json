@@ -1,8 +1,6 @@
 {
-  "lastFetched": "2026-12-24T14:35:57.271Z",
+  "lastFetched": "2026-12-24T20:28:08.507Z",
   "processedIds": [
-    "news-d7bc8a3414dfd615",
-    "news-8b5d4d0846fb9602",
     "news-36bcfb1ab4945e3c",
     "news-b0ef2f9f232a91fb",
     "news-80a5c5d2fd578d39",
@@ -1000,7 +998,9 @@
     "news-cb99a3ce956c48f0",
     "news-4aa8fe7095851790",
     "news-e767bde5f3d49d7c",
-    "news-b54de987c906aa05"
+    "news-b54de987c906aa05",
+    "news-b42269d115f4140d",
+    "news-9558495738fe8d9f"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,16 @@
       "date": "2026-12-24",
       "source": "Google News — US measles cases",
       "summary": "US measles cases reached a 35-year high as the CDC released a new response plan, Midland Daily News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9558495738fe8d9f",
+      "title": "CDC unveils vague measles-tackling plan after US loses elimination status - Patient Safety Learning - the hub",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXlGdlJxaXB5TVNqQ2tXZldEcWxXbzBNb21xSnFDV2tZbE53MjlSdWJMQk1ySTRCX2RRQ29zeUROcy1OWUxaSE9JZ0EtX2MxOEp4RmZLS24xMlBOZXQ4am8wSTdiZ0YtQmR6VzM1bWdNQms0SnZWZkRmR0huQnVVV2Q4RlpZTVBscnNMODdwSDh0aXp4ZExwWlVhX29sSHVnV0Vld1R0N3QzV3ZmQXc?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC unveiled a vague measles-tackling plan after the US lost elimination status, the hub reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1190,16 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "The U.S. measles rate reached a 35-year high as the CDC issued a holiday travel warning, NBC Bay Area reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8125c6c942403741",
-      "title": "CDC details outbreak plan amid rising measles cases - KREM",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0lYd05aYmVOSldOUkRnVEk3XzBzMTgxM0xIb192OE5ncUxMb283cFZpdFF6X3k5ejJISHhOQV9WTXJ0a0k1UU1sTWVHWWVXTER6ak9MSXB6dXoxX0hqZlhtM0FSZFc1WDhfWWg2V010aWc0TUtFSHBYUEx0Z3NYUkg4YUFURzJYdl8tUmUwaktOQzVYOHVSQTVXb2k0QkRWOTJXbzN2R292ZERCN1RiUElkOXZ4T2NEb0RwSWcwYUFSZWFRdUpta1VqZw?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC detailed its outbreak plan as measles cases rose. KREM reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

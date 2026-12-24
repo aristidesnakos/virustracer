@@ -1,11 +1,6 @@
 {
-  "lastFetched": "2026-12-24T14:35:52.843Z",
+  "lastFetched": "2026-12-24T20:28:06.634Z",
   "processedIds": [
-    "news-3ebbd4e72425b837",
-    "news-24d8b4c7f7023bfd",
-    "news-d6cf493280f8e2d2",
-    "news-8a4978eb73c0a1e8",
-    "news-c7d8c86b2e0b8430",
     "news-5db034ee6b4e903c",
     "who-3fc42d303bfbb539",
     "who-a31148a18ea32b6f",
@@ -1000,7 +995,12 @@
     "news-929f6cff40191c39",
     "news-9b78f35df34f74b9",
     "who-e33993b56e82fcdf",
-    "who-6f40ae2a0030822e"
+    "who-6f40ae2a0030822e",
+    "who-c64ae77091a4a295",
+    "news-20e3978117e685bc",
+    "news-d2a2cfbb9f15a167",
+    "news-50291313cdeb4345",
+    "news-f8694938d8ab940d"
   ],
   "recentItems": [
     {
@@ -1030,6 +1030,16 @@
       "date": "2026-12-24",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Kenya declared the end of the Ebola Bundibugyo outbreak after 42 days. Antigua News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f8694938d8ab940d",
+      "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response - Home – Africa CDC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUlEU1N5dDNIRHpKZDZ4eWdwVnRpUF9XTUtmVVgtVkVfNVhKY2ZCYjAzMGRzZ01ZZENxekk1eDhLR3EyWk5rRTdOZU1ZYmdkTEJJbGE5NkJPd25lRUtXZDFHR2NwWGJsSnB2RjRwcXVzeThkVHptdEpkdlBZSjBwb1NMNVhvV19lZjNhM05Fa05YeTBK?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Kenya ended the Ebola outbreak, and the Africa CDC commended the response, Africa CDC reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1190,16 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — WHO DON",
       "summary": "Kenya's Health Ministry declared the Ebola outbreak over, DW.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-8573cf6cf3f339d9",
-      "title": "Kenya declares Ebola outbreak over as Congo's deadly epidemic continues - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1JsRmI4VzRMYTZxd1RYN3lFTjNsYUtfczdTMG1QNGJsLTBndzR1c2tfeWlPUG9NU0xMLWE3aDJ2T3FONmxQSnFiQzJUWkFYN0hPcktGbm5VQ0NNMW9QbUduWW1BNGNyLWtJRExYMFRkLWRYbHZ3SnM4WFdEaF9BaEdZenRWeFJjNmZjRkVSTFpLTE5oNG1sYlRJT21peWx5aGF2OEJn?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — WHO DON",
-      "summary": "The Ebola outbreak was declared over in Kenya while the deadly epidemic continued in Congo, USA Today reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
