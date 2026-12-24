@@ -1,15 +1,6 @@
 {
-  "lastFetched": "2026-12-23T20:27:44.819Z",
+  "lastFetched": "2026-12-24T08:45:33.389Z",
   "processedIds": [
-    "news-50291313cdeb4345",
-    "news-acc3f72450948b64",
-    "news-63ae5bbe63f85586",
-    "news-68b2b97999e34456",
-    "who-29e481ca6a46ac82",
-    "who-6f40ae2a0030822e",
-    "news-29e481ca6a46ac82",
-    "news-6ba3c73f7f3bda66",
-    "news-7b80494422e7c12d",
     "news-b5c3e0d2b27833ea",
     "news-4e7cf55b2ea9aed1",
     "news-3848b672acb04377",
@@ -1000,9 +991,38 @@
     "who-5f8a7ab1f5cffc32",
     "who-ea37e207a84b36b2",
     "who-1a0c71e7ee311a3a",
-    "who-7017d100aedfcaa4"
+    "who-7017d100aedfcaa4",
+    "news-0d35cd57f59e17d8",
+    "news-9bf8ce383b444617",
+    "who-c14c155da1e8317d",
+    "who-d4ec5063e571f2bf",
+    "news-b1a1b480e195abab",
+    "news-7713a81e219e898b",
+    "who-19d6804c5cf4e530",
+    "who-2141769afe0570e3",
+    "who-da40a7dbf0296d29"
   ],
   "recentItems": [
+    {
+      "id": "news-7713a81e219e898b",
+      "title": "Kenya Completes 42 Days Without New Ebola Cases: What WHO Says About Travel and Health - The Voice of Africa",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVQ0bFVfYzBnLXhGVGdNZDZ0OElvMTZvNENuMXk1dll4WWU1bWZIZk1MdzhpNmJaSjhhbEdobFVIU1hYYWdveUpmTThyNUpvSWtYNjVqa3VGSUltZk1NYXh1WGFUS1lpVmg3ajFRdlJYaGFzRTB3NWlySEE2X2hfUFBPM0dWR0hKR2paOWgxMDB3cE8tWWc?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Kenya completed 42 days without new Ebola cases, and the WHO commented on travel and health. The Voice of Africa reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "who-19d6804c5cf4e530",
+      "title": "DR Congo: Fighting threatens efforts to contain Ebola - Inquirer.net",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWc1QXJMVmJGMC1kYzRkMjJzYm1xYzdDU3RPWnFSMV9VZFp6MlRsdlJtX0FuUG5KY0RqZ3ZKVUI0T21ZeTI1S0tIbU1MRFRBOW5LV3pCSWNqTlpiVGRyTFBzZzY2Qy1vdGcwczBmcm1SUUcwSXkzZU5PeDRCTUJ4TEpJMzh4a2tSbFlDVE5YNXRBUW45MllVWdIBngFBVV95cUxPV04zanNpeFRacU9ERlIyRk1pdGtXN3EwS1JZUkpYR3NrR21EdDJBdThCeHZERTJ3WTQ5WGc0dXpkQVdsMWlaRXh6SHpQVWRkaXd0QXhUa1o0cG42encwY29sSGZiTFV0VC1IclBUbS1WcW52QWNiYy16UThtZmo4V0Z3TVpQVG9ZUjVnWXVUN3ktRE1TWHZaampwMnA3UQ?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — WHO DON",
+      "summary": "Fighting in DR Congo threatens efforts to contain the Ebola outbreak there, Inquirer.net reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-067fa76fc60d1ea6",
       "title": "Kenya Declares End to Bundibugyo Ebola Outbreak after 42 Days Without New Cases - Health Business",
@@ -1060,6 +1080,16 @@
       "date": "2026-12-23",
       "source": "Google News — Ebola death toll",
       "summary": "Kenya was declared Ebola-free after 42 days with no new infections, PBS reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b1a1b480e195abab",
+      "title": "Families grieving Ebola deaths in Congo wish for a little Christmas joy - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTB2RmxoX29TczhCSFdaenlWZ3BPOURpYjdNY1dqMW1zMzFPRHVzSkt5UXVnNWNMU2V6ZktrVVRIcXUzWS10b2VSQm1VNlJRb2xKZnpLdDYyNDh1NG1hdlpRa2FlWWh0Vnl4RXA0U1ZSMXo0SVFfb0RtWndTakV1cjdFaFVhVllxNWRmYW4xZGFEUDZ2Y3Znd1Zpd0ZIYTBmaVZqRGRrVEhXRVNPRTBn?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News — Ebola death toll",
+      "summary": "Families grieving Ebola deaths in Congo wish for a little Christmas joy, CTV News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1170,36 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — WHO DON",
       "summary": "Kenya declared itself free of Ebola after 42 days without new cases, BBC reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-545bb48dbe12f01a",
-      "title": "UNHCR Preparedness and Response: Ebola (Bundibugyo Virus Disease), June 2026 - June 2027 - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbE9DT0dzTnVZSzU5cVRZT2I3ZXFWTVFzZ0FFOGc0a0ZSWjU4WHBKZkdBeVZKb1BCUUhZamVWcHlDc1FINEotZjEwN0pvOFFzeGZmMmREdnMtV3VVSjI4dk5hWU9aQ082SDRjdW9MM24zeEZvbUZranl4NHNmX2N1a3FQRlRxVG1GeWhKOF9XTTdSS0JkcC1HMnhGMU9xZnplNS1yTUhYSE4zcXRHRWJ0RWt0SnhxVVZuazRTRnRROUtSQ2tFUnQ4Z3dnRElrRUxDYmFV?oc=5",
-      "date": "2026-12-22",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "UNHCR's preparedness and response to Bundibugyo Ebola virus disease covers June 2026 to June 2027. ReliefWeb reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-94618a65ffe30de9",
-      "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 21 Dec 2026 - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV01VNlh5UDI3OV9WRVpFd0E0a2l0enJxeVJ1cXJuazJEUjhZYUg1R1JQOFdxV0tVTXRyS2tvZVpSX0VMV0xQUUY3TkxKVnFFRUZFN2R5S0JsN0pmTmNLS2l0S19XVHpBVjhIam50Nm9RUWwwYzN5dmFzX1FLQlVDSWpkZjAxOW0zaWp4VUZjSmFlVmJVM0JpSHdzb1NoM2h1eUk0TldVX05hZ0hleVVtT21DY29ycnZ2WUFCclRfd180U01vYmc?oc=5",
-      "date": "2026-12-22",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "A situation update on the 2026 Ebola outbreak caused by the Bundibugyo virus was released on 21 Dec 2026. ReliefWeb reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c466073ff6112dbe",
-      "title": "Ebola Outbreak Nears 13,700 Cases as DRC Deaths Top 6800 - Contagion Live",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXBpZDUzS2FqRVI4OEdWZ3N3LVp5YzJnajFqQmdfLWQ5NnBuZ21sTlEwNzhpYmRDVWd4YTZWYWZ5eG9LWmpieUp6Y0xjeHhVVEhha3FrcjhBLXNHZnBGM1hyV1cyY05yNWNjb0Etd2lKVWQyMzdZQU93X1F4MnFfLXB0b3M5QncxV2ZGVThvQzY3aXN2?oc=5",
-      "date": "2026-12-22",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "An Ebola outbreak has nearly reached 13,700 cases, with over 6,800 deaths reported in the DRC. Contagion Live reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

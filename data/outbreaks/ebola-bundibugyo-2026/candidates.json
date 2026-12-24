@@ -1,6 +1,20 @@
 {
-  "lastExtracted": "2026-12-23T20:27:48.839Z",
+  "lastExtracted": "2026-12-24T08:45:34.025Z",
   "candidates": [
+    {
+      "id": "news-7713a81e219e898b",
+      "country": "Kenya",
+      "iso": "KE",
+      "flag": "🇰🇪",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Kenya has completed 42 days without new Ebola cases, according to WHO.",
+      "sourceTitle": "Kenya Completes 42 Days Without New Ebola Cases: What WHO Says About Travel and Health - The Voice of Africa",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVQ0bFVfYzBnLXhGVGdNZDZ0OElvMTZvNENuMXk1dll4WWU1bWZIZk1MdzhpNmJaSjhhbEdobFVIU1hYYWdveUpmTThyNUpvSWtYNjVqa3VGSUltZk1NYXh1WGFUS1lpVmg3ajFRdlJYaGFzRTB3NWlySEE2X2hfUFBPM0dWR0hKR2paOWgxMDB3cE8tWWc?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-12-24",
+      "extractedAt": "2026-12-24T08:45:34.024Z"
+    },
     {
       "id": "news-067fa76fc60d1ea6",
       "country": "Kenya",
@@ -255,9 +269,6 @@
     }
   ],
   "checkedIds": [
-    "news-963d63f61b67027b",
-    "news-dca22f1b9fc46113",
-    "news-f4a6a19611b140f8",
     "news-250eb8855f2aa687",
     "news-5ae54f47ed0cba50",
     "who-a8539ec0c459be30",
@@ -1254,6 +1265,9 @@
     "who-8573cf6cf3f339d9",
     "who-5f8a7ab1f5cffc32",
     "who-ea37e207a84b36b2",
-    "who-1a0c71e7ee311a3a"
+    "who-1a0c71e7ee311a3a",
+    "news-b1a1b480e195abab",
+    "news-7713a81e219e898b",
+    "who-19d6804c5cf4e530"
   ]
 }
