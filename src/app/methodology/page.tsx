@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 
 const STATUS_MEANING = {
   active: "Cases are still being reported and the outbreak has not been declared over.",
-  watch: "A signal worth following that has not yet been confirmed as an outbreak.",
+  watch: "Cases or a signal worth following, not yet shown to be a spreading outbreak.",
   waning: "Transmission has slowed sharply; authorities are counting down to declaring it over.",
   over: "Declared over by the health authorities. Kept as a permanent record.",
 } as const;

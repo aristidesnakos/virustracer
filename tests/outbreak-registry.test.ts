@@ -238,3 +238,20 @@ describe("data paths", () => {
     }
   });
 });
+
+describe("the MERS China watch record", () => {
+  const o = getOutbreak("mers-china-2026")!;
+
+  it("is hand-curated but not archived, and its news feed is fetched", () => {
+    expect(o.status).toBe("watch");
+    expect(isArchivedRecord(o)).toBe(false);
+    expect(selectOutbreaksWith("feed", [], () => {}).map((x: { slug: string }) => x.slug)).toContain(o.slug);
+    expect(selectOutbreaksWith("toll", [], () => {}).map((x: { slug: string }) => x.slug)).not.toContain(o.slug);
+  });
+
+  it("ends on the DON638 figures, matching its country table", () => {
+    expect(o.casesTimeline.at(-1)).toMatchObject({ confirmed: 3, deaths: 1 });
+    expect(o.monitoringData[0]).toMatchObject({ confirmed: 3, deaths: 1 });
+    expect(o.seoTitle.length).toBeLessThanOrEqual(60);
+  });
+});

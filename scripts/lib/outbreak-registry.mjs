@@ -37,8 +37,8 @@ const ECDC_THREATS = {
   source: "ECDC",
 };
 
-/** Statuses the scheduled workflow keeps fetching. `over` and `watch` are left alone. */
-export const AUTOMATED_STATUSES = ["active", "waning"];
+/** Statuses the scheduled workflow keeps fetching. `over` is left alone. */
+export const AUTOMATED_STATUSES = ["active", "waning", "watch"];
 
 export const OUTBREAKS = [
   {
@@ -280,6 +280,31 @@ export const OUTBREAKS = [
       extraction: {
         scope: `If — and only if — the article reports a SPECIFIC COUNTRY OTHER THAN THE UNITED STATES (which is already curated) with Candida auris cases LINKED TO US CASES IN 2026 (e.g. a patient transferred from a US hospital, or a cluster traced to a US facility), return JSON:`,
         exclusions: `If the article is only about the United States, OR does not mention a specific country, OR the cases have no stated link to the US (C. auris circulates in many countries on its own), OR it is research or a general explainer without reported cases, return:`,
+      },
+    },
+  },
+  {
+    // Under watch, figures curated by hand from WHO (src/data/outbreaks/mers-china-2026.ts):
+    // no `toll`, only a news feed.
+    slug: "mers-china-2026",
+    status: "watch",
+    disease: "MERS",
+    feed: {
+      sources: [
+        WHO_DON,
+        CIDRAP_ALL,
+        ECDC_THREATS,
+        { name: "Google News — MERS China", url: gnews("MERS China Urumqi"), source: "News" },
+        { name: "Google News — MERS-CoV", url: gnews("MERS-CoV cases"), source: "News" },
+      ],
+      // Bare "mers" is inside "farmers" and "summers", so it needs MERS context.
+      strongKeywords: ["mers-cov", "middle east respiratory syndrome"],
+      contextualKeywords: [{ term: "mers", needsOneOf: ["urumqi", "xinjiang", "coronavirus"] }],
+      // Used in the summary and extraction prompts.
+      subject: "MERS-CoV in 2026, including the cases reported from Urumqi, China",
+      extraction: {
+        scope: `If — and only if — the article reports a SPECIFIC COUNTRY OTHER THAN CHINA (which is already curated) with MERS cases, deaths or contacts LINKED TO THE 2026 URUMQI CASES, return JSON:`,
+        exclusions: `If the article is only about China, OR does not mention a specific country, OR the cases have no stated link to Urumqi (Saudi Arabia, Qatar and other countries report their own MERS cases), OR the country is merely on alert, return:`,
       },
     },
   },

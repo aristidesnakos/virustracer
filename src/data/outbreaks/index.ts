@@ -3,6 +3,7 @@ import { ebolaBundibugyo2026 } from "./ebola-bundibugyo-2026";
 import { hantavirusMvHondius2026 } from "./hantavirus-mv-hondius-2026";
 import { measlesBangladesh2026 } from "./measles-bangladesh-2026";
 import { measlesUs2026 } from "./measles-us-2026";
+import { mersChina2026 } from "./mers-china-2026";
 import { westNileGreece2026 } from "./west-nile-greece-2026";
 import type { OutbreakDefinition } from "./types";
 
@@ -19,6 +20,7 @@ const OUTBREAKS: readonly OutbreakDefinition[] = [
   hantavirusMvHondius2026,
   measlesBangladesh2026,
   measlesUs2026,
+  mersChina2026,
   westNileGreece2026,
 ];
 
@@ -43,7 +45,8 @@ export function getDefaultOutbreak(): OutbreakDefinition {
  * A closed, hand-kept record rather than a live dashboard: the outbreak is over or
  * its figures are curated by hand. Its page and home card show a "last verified"
  * date and nothing that looks live (no pulsing dot, no fetch times, no "latest" news).
+ * A hand-curated outbreak that is `watch` is not closed: its news is still fetched.
  */
 export function isArchivedRecord(o: Pick<OutbreakDefinition, "status" | "source">): boolean {
-  return o.status === "over" || o.source.kind === "manual";
+  return o.status === "over" || (o.source.kind === "manual" && o.status !== "watch");
 }
