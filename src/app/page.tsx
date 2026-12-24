@@ -108,9 +108,6 @@ export default function HomePage() {
           __html: JSON.stringify(homeJsonLd(ranked)).replace(/</g, "\\u003c"),
         }}
       />
-      <a href="#main" className="skip-link">
-        Skip to main content
-      </a>
 
       <div className="mx-auto w-full max-w-[1360px] px-[clamp(1rem,3vw,2.5rem)] pb-10">
         <DevFeedback name="Home.Header">

@@ -209,9 +209,6 @@ export default async function OutbreakPage({ params }: Props) {
         // "<" is escaped so no field value can close the script element.
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <a href="#main" className="skip-link">
-        Skip to main content
-      </a>
 
       <div className="mx-auto w-full max-w-[1360px] px-[clamp(1rem,3vw,2.5rem)] pb-10">
         {/* ── Masthead ───────────────────────────────────────────── */}
