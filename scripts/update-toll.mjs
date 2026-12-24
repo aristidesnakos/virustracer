@@ -3,7 +3,7 @@
  * Death-toll updater. Runs in GitHub Actions (plain `node` 22, no deps).
  *
  * Reads the headline numbers from the outbreak's source, sanity-checks them against
- * the last stored snapshot and appends to data/outbreaks/<slug>/toll.json. Three readers:
+ * the last stored snapshot and appends to data/outbreaks/<slug>/toll.json. Readers:
  *  - "wikipedia": the article's `{{Infobox outbreak}}` (which cites INSP DRC / WHO, ...)
  *  - "eody-report": the weekly report PDF of Greece's EODY, found via its RSS feed and
  *    read with `pdftotext -layout` (poppler-utils), parsed by scripts/lib/eody.mjs.
@@ -13,9 +13,11 @@
  *  - "cdc-nndss": CDC's weekly notifiable-disease table on data.cdc.gov (NNDSS Weekly
  *    Data), whose rows must add up (scripts/lib/nndss.mjs). One snapshot per MMWR week,
  *    dated by the Saturday ending it; every week after the newest stored one is read.
+ *  - "who-mers": the all-time global MERS total in WHO's monthly report (a PDF, read with
+ *    `pdftotext`) and Disease Outbreak News, less the previous year's (scripts/lib/who-mers.mjs).
  * Runs for every automated outbreak in scripts/lib/outbreak-registry.mjs, or:
  *   --outbreak=<slug>          just one
- *   --adapter=<wikipedia|eody-report|cdc-measles|cdc-nndss>  only outbreaks read that way
+ *   --adapter=<wikipedia|eody-report|cdc-measles|cdc-nndss|who-mers>  only outbreaks read that way
  *   --report=<pdf-url>         (eody-report, repeatable) read these reports instead of
  *                              the newest one in the feed: backfill or repair
  * For an eody-report outbreak it writes `season_over=true|false` to $GITHUB_OUTPUT
@@ -56,6 +58,7 @@ import {
   serializeNndssReading,
   snapshotFromNndssReading,
 } from "./lib/nndss.mjs";
+import { donText, isWhoUrl, monthlyReportLinks, parseMersTotal, snapshotFromTotal } from "./lib/who-mers.mjs";
 import { USER_AGENT, dataFile, selectOutbreaksWith, tollAdapter } from "./lib/outbreak-registry.mjs";
 
 const TIMEOUT_MS = 20_000;
@@ -298,12 +301,12 @@ async function fetchPdf(url) {
 }
 
 /** Text of a PDF via `pdftotext -layout` (poppler-utils), the layout Table 1 is parsed from. */
-function pdfToText(bytes) {
+function pdfToText(bytes, { layout = true } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "report-"));
   try {
     const file = join(dir, "report.pdf");
     writeFileSync(file, bytes);
-    const r = spawnSync("pdftotext", ["-layout", "-enc", "UTF-8", file, "-"], {
+    const r = spawnSync("pdftotext", [...(layout ? ["-layout"] : []), "-enc", "UTF-8", file, "-"], {
       encoding: "utf8",
       timeout: 60_000,
       maxBuffer: 20 * 1024 * 1024,
@@ -722,6 +725,128 @@ async function updateFromCdcNndss(outbreak) {
   console.log(`${tollLabel}: ${stored} week(s) stored, ${next.snapshots.length} snapshot(s), latest ${latest?.date ?? "none"}.`);
 }
 
+/** Fetch from a WHO host only; stops past PDF_MAX_BYTES. */
+async function fetchWho(url, accept) {
+  if (!isWhoUrl(url)) throw new Error(`refusing to fetch ${oneLine(url)}: not an https WHO URL`);
+  const res = await fetch(url, {
+    headers: { "User-Agent": USER_AGENT, Accept: accept },
+    signal: AbortSignal.timeout(TIMEOUT_MS * 2),
+  });
+  if (!isWhoUrl(res.url)) throw new Error(`${oneLine(url)} redirected off WHO to ${oneLine(res.url)}`);
+  if (!res.ok) throw new Error(`${oneLine(url)} responded HTTP ${res.status}`);
+  const chunks = [];
+  let size = 0;
+  for await (const chunk of res.body ?? []) {
+    size += chunk.length;
+    if (size > PDF_MAX_BYTES) throw new Error(`${oneLine(url)} is over the ${PDF_MAX_BYTES}-byte limit`);
+    chunks.push(chunk);
+  }
+  return Buffer.concat(chunks);
+}
+
+/**
+ * Read every WHO MERS document of the year that is not yet stored. A source that cannot
+ * be fetched is a warning and the other is still read. The country table on the site is
+ * kept by hand, so a changed total is announced for a person to follow up.
+ */
+async function updateFromWhoMers(outbreak) {
+  const { slug, toll } = outbreak;
+  const tollJson = dataFile(ROOT, slug, "toll");
+  const tollLabel = `data/outbreaks/${slug}/toll.json`;
+  const nowISO = new Date().toISOString();
+
+  let store;
+  try {
+    store = readStore(tollJson);
+  } catch (err) {
+    console.log(`::warning::Toll update for ${slug} skipped: ${err.message}`);
+    return;
+  }
+  const known = new Set(store.snapshots.map((s) => s.sourceUrl));
+  const before = store.snapshots.at(-1) ?? null;
+  const read = [];
+  let reached = 0;
+  const fail = (what, err) => console.log(`::warning::${slug}: could not read ${what}: ${oneLine(err instanceof Error ? err.message : err)}`);
+  const add = (total, url, text, extra = {}) => {
+    const snapshot = snapshotFromTotal(total, toll, url);
+    if (snapshot) read.push({ snapshot: { ...snapshot, ...extra }, text });
+    else if (Number(total.asOf.slice(0, 4)) > toll.year) {
+      console.log(`::notice::${slug}: WHO now reports totals to ${total.asOf}. toll.year and toll.baseline need a decision by hand.`);
+    }
+  };
+
+  try {
+    const items = JSON.parse((await fetchWho(toll.donUrl, "application/json")).toString("utf8")).value;
+    if (!Array.isArray(items)) throw new Error("the answer has no list of items");
+    reached++;
+    for (const item of items) {
+      if (!/\bMERS\b|Middle East respiratory/i.test(item.Title ?? "")) continue;
+      const url = `https://www.who.int/emergencies/disease-outbreak-news/item/${String(item.ItemDefaultUrl ?? "").replace(/^\//, "")}`;
+      if (known.has(url)) continue;
+      const text = donText(item);
+      const total = parseMersTotal(text);
+      if (total.ok) add(total, url, text);
+      else console.log(`${oneLine(url)}: ${total.reason}; not a reading.`);
+    }
+  } catch (err) {
+    fail("WHO Disease Outbreak News", err);
+  }
+
+  try {
+    const html = (await fetchWho(toll.reportsPageUrl, "text/html")).toString("utf8");
+    const links = monthlyReportLinks(html, toll.year);
+    if (links.length === 0) console.log(`::warning::${slug}: WHO EMRO's page lists no ${toll.year} monthly report; its layout may have changed.`);
+    else reached++;
+    for (const link of links.filter((l) => !known.has(l.url))) {
+      try {
+        const bytes = await fetchWho(link.url, "application/pdf");
+        if (bytes.subarray(0, 5).toString("latin1") !== "%PDF-") throw new Error("response is not a PDF");
+        const text = pdfToText(bytes, { layout: false });
+        const total = parseMersTotal(text);
+        if (!total.ok || total.asOf !== link.asOf) {
+          console.log(`::error::Could not read ${oneLine(link.url)}: ${total.ok ? `it runs to ${total.asOf}, its link says ${link.asOf}` : total.reason}. ${tollLabel} NOT updated from it.`);
+          continue;
+        }
+        add(total, link.url, text, { sourceSha256: sha256(bytes) });
+      } catch (err) {
+        fail(oneLine(link.url), err);
+      }
+    }
+  } catch (err) {
+    fail("WHO EMRO's MERS page", err);
+  }
+
+  if (reached === 0) return; // nothing was checked, so lastChecked stays as it was
+
+  let next = store;
+  for (const { snapshot, text } of read.sort((a, b) => a.snapshot.date.localeCompare(b.snapshot.date))) {
+    const prev = next.snapshots.filter((s) => s.date < snapshot.date).at(-1) ?? null;
+    const later = next.snapshots.find((s) => s.date > snapshot.date && (s.confirmed < snapshot.confirmed || s.deaths < snapshot.deaths));
+    const verdict = later
+      ? { ok: false, reason: `a later reading (${later.date}) has lower totals` }
+      : validateSnapshot(snapshot, prev, snapshot.date, { stalePrevDays: WEEKLY_STALE_PREV_DAYS });
+    if (!verdict.ok) {
+      console.log(`::warning::Reading to ${snapshot.date} for ${slug} rejected by sanity check: ${verdict.reason}. Needs manual review.`);
+      continue;
+    }
+    const raw = archiveReportText(ROOT, toll.rawPrefix, snapshot.date, text);
+    if (!raw.ok) console.log(`::warning::WHO text for ${snapshot.date} not archived: ${raw.reason}. Snapshot stored without rawPath.`);
+    const full = raw.ok ? { ...snapshot, rawPath: raw.rawPath, rawSha256: raw.rawSha256 } : snapshot;
+    next = applySnapshot(next, full, nowISO, { appendUnchanged: true });
+  }
+  next = { ...next, lastChecked: nowISO };
+  mkdirSync(dirname(tollJson), { recursive: true });
+  writeFileSync(tollJson, JSON.stringify(next, null, 2) + "\n");
+
+  const after = next.snapshots.at(-1) ?? null;
+  console.log(`${tollLabel}: ${next.snapshots.length} snapshot(s), latest ${after ? `${after.date} confirmed=${after.confirmed} deaths=${after.deaths}` : "none"}.`);
+  if (after && (after.confirmed !== before?.confirmed || after.deaths !== before?.deaths)) {
+    console.log(
+      `::warning::${slug}: WHO's ${toll.year} total is now ${after.confirmed} cases and ${after.deaths} deaths (${after.sourceUrl}). Check the country table and map in src/data/outbreaks/${slug}.ts.`,
+    );
+  }
+}
+
 function flagValues(name, argv = process.argv.slice(2)) {
   return argv.filter((a) => a.startsWith(`--${name}=`)).map((a) => a.slice(name.length + 3));
 }
@@ -732,7 +857,7 @@ async function main() {
   const reportUrls = flagValues("report");
   const outbreaks = selectOutbreaksWith("toll").filter((o) => !adapter || tollAdapter(o) === adapter);
   if (adapter && outbreaks.length === 0) {
-    console.log(`::warning::No automated outbreak is read with --adapter=${oneLine(adapter)} (wikipedia, eody-report, cdc-measles or cdc-nndss); nothing done.`);
+    console.log(`::warning::No automated outbreak is read with --adapter=${oneLine(adapter)} (wikipedia, eody-report, cdc-measles, cdc-nndss or who-mers); nothing done.`);
   }
   if (reportUrls.length && !(outbreaks.length === 1 && tollAdapter(outbreaks[0]) === "eody-report")) {
     console.log("::warning::--report needs --outbreak=<slug> naming one eody-report outbreak; nothing done.");
@@ -745,6 +870,7 @@ async function main() {
       if (adapterName === "eody-report") await updateFromEodyReport(outbreak, reportUrls);
       else if (adapterName === "cdc-measles") await updateFromCdcMeasles(outbreak);
       else if (adapterName === "cdc-nndss") await updateFromCdcNndss(outbreak);
+      else if (adapterName === "who-mers") await updateFromWhoMers(outbreak);
       else await updateFromWikipedia(outbreak);
     } catch (err) {
       // One outbreak failing must not stop the others.

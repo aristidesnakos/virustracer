@@ -119,7 +119,7 @@ describe("script registry stays in step with the site registry", () => {
       // The reader matches the declared source: a Wikipedia page or an official report
       // (EODY's weekly PDF, the CDC's measles page, or CDC's weekly NNDSS table).
       if (s.toll && o.source.kind === "wikipedia-infobox") expect(tollAdapter(s), s.slug).toBe("wikipedia");
-      if (s.toll && o.source.kind === "official-report") expect(["eody-report", "cdc-measles", "cdc-nndss"], s.slug).toContain(tollAdapter(s));
+      if (s.toll && o.source.kind === "official-report") expect(["eody-report", "cdc-measles", "cdc-nndss", "who-mers"], s.slug).toContain(tollAdapter(s));
     }
   });
 
@@ -236,5 +236,25 @@ describe("data paths", () => {
       expect(() => outbreakDataPath(bad, "toll"), bad).toThrow(/Invalid outbreak slug/);
       expect(() => dataFile("/repo", bad, "toll"), bad).toThrow(/Invalid outbreak slug/);
     }
+  });
+});
+
+describe("the MERS 2026 watch record", () => {
+  const o = getOutbreak("mers-2026")!;
+
+  it("is under watch, with automatic figures and news", () => {
+    expect(o.status).toBe("watch");
+    expect(isArchivedRecord(o)).toBe(false);
+    for (const key of ["feed", "toll"] as const) {
+      expect(selectOutbreaksWith(key, [], () => {}).map((x: { slug: string }) => x.slug)).toContain(o.slug);
+    }
+  });
+
+  it("has map markers that match its hand-kept country table", () => {
+    for (const k of ["confirmed", "deaths"] as const) {
+      const sum = (rows: ReadonlyArray<{ confirmed: number; deaths: number }>) => rows.reduce((n, r) => n + r[k], 0);
+      expect(sum(o.caseLocations)).toBe(sum(o.monitoringData));
+    }
+    expect(o.seoTitle.length).toBeLessThanOrEqual(60);
   });
 });

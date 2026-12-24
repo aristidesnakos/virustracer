@@ -114,6 +114,8 @@ export default async function OutbreakPage({ params }: Props) {
   const archived = isArchivedRecord(outbreak);
   const lastVerified = outbreak.summary.lastReviewed;
   const recordStart = [...outbreak.spreadStops.map((s) => s.date), ...timeline.map((p) => p.date)].sort()[0];
+  // Hand-entered figures: no daily readings, so no toll download and no "toll checked" time.
+  const manual = outbreak.source.kind === "manual";
   const dates = archived
     ? [
         { label: "Record covers", value: spanLabel(recordStart, latestDate(timeline)) },
@@ -121,12 +123,14 @@ export default async function OutbreakPage({ params }: Props) {
       ]
     : [
         { label: "Toll as of", value: shortDate(latestDate(timeline)) },
-        { label: "Last checked", value: shortDate(toll.lastChecked) },
+        manual
+          ? { label: "Last verified", value: shortDate(lastVerified) }
+          : { label: "Last checked", value: shortDate(toll.lastChecked) },
         { label: "News feed", value: shortDate(liveData.lastFetched) },
       ];
   // Only show the trend panel when there are snapshots to measure; for a curated
   // record it would only say "not enough data".
-  const showTrend = !archived || metrics.status === "ok";
+  const showTrend = !manual || metrics.status === "ok";
 
   const answer = answerSentence(latestFigures(timeline), outbreak);
   const others = listOutbreaks().filter((o) => o.slug !== slug);
@@ -184,7 +188,7 @@ export default async function OutbreakPage({ params }: Props) {
         "@id": `${pageUrl}#dataset`,
         name: outbreak.dataset.name,
         description: outbreak.dataset.description,
-        url: archived ? pageUrl : absoluteUrl("/data"),
+        url: manual ? pageUrl : absoluteUrl("/data"),
         keywords: [...outbreak.keywords],
         license: DATA_LICENSE,
         isAccessibleForFree: true,
@@ -193,7 +197,7 @@ export default async function OutbreakPage({ params }: Props) {
         spatialCoverage: [...outbreak.countries],
         ...(first && last ? { temporalCoverage: `${first}/${last}`, dateModified: last } : {}),
         // A hand-curated record has no daily readings, so its toll endpoint is not offered as a download.
-        ...(archived ? {} : { distribution }),
+        ...(manual ? {} : { distribution }),
       },
     ],
   };

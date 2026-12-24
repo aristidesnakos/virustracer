@@ -183,6 +183,11 @@ export interface OutbreakDefinition {
    */
   answerTemplate?: string;
   subtitle: string;
+  /**
+   * Closing sentence of the generated meta description, for a source that publishes on
+   * neither a daily nor a weekly schedule.
+   */
+  updateLine?: string;
   description: string;
   links: readonly OutbreakLink[];
   /** Short name used in generated text, e.g. "2026 Ebola outbreak". */

@@ -37,8 +37,8 @@ const ECDC_THREATS = {
   source: "ECDC",
 };
 
-/** Statuses the scheduled workflow keeps fetching. `over` and `watch` are left alone. */
-export const AUTOMATED_STATUSES = ["active", "waning"];
+/** Statuses the scheduled workflow keeps fetching. `over` is left alone. */
+export const AUTOMATED_STATUSES = ["active", "waning", "watch"];
 
 export const OUTBREAKS = [
   {
@@ -284,6 +284,43 @@ export const OUTBREAKS = [
     },
   },
   {
+    // Under watch. Headline figures are read from WHO; the country table and map in
+    // src/data/outbreaks/mers-2026.ts are kept by hand.
+    slug: "mers-2026",
+    status: "watch",
+    disease: "MERS",
+    toll: {
+      // scripts/lib/who-mers.mjs: the year's figure is WHO's all-time total minus `baseline`.
+      adapter: "who-mers",
+      year: 2026,
+      // All-time total at the end of 2025 (WHO DON 2025-DON591, as of 21 December 2025).
+      baseline: { cases: 2635, deaths: 964 },
+      donUrl: "https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDateAndTime%20desc&$top=100",
+      reportsPageUrl: "https://www.emro.who.int/health-topics/mers-cov/mers-outbreaks.html",
+      rawPrefix: "who-mers",
+      source: "WHO global MERS total, less the end-2025 total",
+    },
+    feed: {
+      sources: [
+        WHO_DON,
+        CIDRAP_ALL,
+        ECDC_THREATS,
+        { name: "Google News — MERS China", url: gnews("MERS China Urumqi"), source: "News" },
+        { name: "Google News — MERS-CoV", url: gnews("MERS-CoV cases"), source: "News" },
+        { name: "Google News — MERS Saudi Arabia", url: gnews("MERS coronavirus Saudi Arabia"), source: "News" },
+      ],
+      // Bare "mers" is inside "farmers" and "summers", so it needs MERS context.
+      strongKeywords: ["mers-cov", "middle east respiratory syndrome"],
+      contextualKeywords: [{ term: "mers", needsOneOf: ["urumqi", "xinjiang", "coronavirus", "camel", "saudi"] }],
+      // Used in the summary and extraction prompts.
+      subject: "MERS-CoV cases worldwide in 2026",
+      extraction: {
+        scope: `If — and only if — the article reports a SPECIFIC COUNTRY OTHER THAN SAUDI ARABIA, QATAR AND CHINA (which are already curated) with MERS cases, deaths or contacts IN 2026, return JSON:`,
+        exclusions: `If the article is only about Saudi Arabia, Qatar or China, OR does not mention a specific country, OR the cases are from before 2026 (e.g. South Korea in 2015 or France in 2025), OR the country is merely on alert, return:`,
+      },
+    },
+  },
+  {
     // Archived, hand-curated record (src/data/outbreaks/hantavirus-mv-hondius-2026.ts).
     // No `toll` and no `feed`: nothing here is fetched, and status "over" keeps it
     // out of the scheduled runs. Its live.json is a frozen news record.
@@ -297,8 +334,8 @@ export const OUTBREAKS = [
  * Which reader produces an outbreak's toll: "wikipedia" (the default, `toll.page`),
  * "eody-report" (EODY's weekly report PDF), "cdc-measles" (the CDC's national measles
  * page and its two data files) or "cdc-nndss" (CDC's weekly notifiable-disease table on
- * data.cdc.gov). Null when the outbreak has no toll.
- * @returns {"wikipedia" | "eody-report" | "cdc-measles" | "cdc-nndss" | null}
+ * data.cdc.gov) or "who-mers" (WHO's global MERS total). Null when the outbreak has no toll.
+ * @returns {"wikipedia" | "eody-report" | "cdc-measles" | "cdc-nndss" | "who-mers" | null}
  */
 export function tollAdapter(outbreak) {
   if (!outbreak?.toll) return null;

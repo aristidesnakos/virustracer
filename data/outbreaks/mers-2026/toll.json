@@ -1,0 +1,99 @@
+{
+  "lastChecked": "2026-12-24T13:08:53.533Z",
+  "snapshots": [
+    {
+      "date": "2026-03-31",
+      "confirmed": 1,
+      "suspected": null,
+      "deaths": 0,
+      "recovered": null,
+      "source": "WHO global MERS total, less the end-2025 total",
+      "sourceUrl": "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf",
+      "sourceSha256": "f4005df947f83a5dfcf98b51c9acdd88f31321f534516165c096338d4229c450",
+      "rawPath": "data/raw/report/who-mers-2026-03-31-d7c11fd0936b.txt",
+      "rawSha256": "d7c11fd0936b49d52cb6ec39d1323fcf53b9c3176b675e5ab32f3ec597d7c4c6"
+    },
+    {
+      "date": "2026-04-30",
+      "confirmed": 2,
+      "suspected": null,
+      "deaths": 1,
+      "recovered": null,
+      "source": "WHO global MERS total, less the end-2025 total",
+      "sourceUrl": "https://applications.emro.who.int/docs/WHOEMCSR873E-eng.pdf",
+      "sourceSha256": "ab95b1d86435d01292b8b314644b6b0ef2cab5c211870fca738c04edc78d338a",
+      "rawPath": "data/raw/report/who-mers-2026-04-30-57827dd5efcd.txt",
+      "rawSha256": "57827dd5efcddfb58711a0fbddb9f9f5758874d83e1da2b27ee6ade15aeb7e12"
+    },
+    {
+      "date": "2026-05-31",
+      "confirmed": 2,
+      "suspected": null,
+      "deaths": 1,
+      "recovered": null,
+      "source": "WHO global MERS total, less the end-2025 total",
+      "sourceUrl": "https://applications.emro.who.int/docs/WHOEMCSR874E-eng.pdf",
+      "sourceSha256": "23e7e2a37858594d1ecc485899243b7373d92f9c23e0f1e53ea020cac97b0151",
+      "rawPath": "data/raw/report/who-mers-2026-05-31-afb39484f2b2.txt",
+      "rawSha256": "afb39484f2b29da1169e01db81a430bf5d6b4461148ab16769d0f28dade72011"
+    },
+    {
+      "date": "2026-06-30",
+      "confirmed": 2,
+      "suspected": null,
+      "deaths": 1,
+      "recovered": null,
+      "source": "WHO global MERS total, less the end-2025 total",
+      "sourceUrl": "https://applications.emro.who.int/docs/WHOEMCSR882E-eng.pdf",
+      "sourceSha256": "d1c33c5c9ccac08055f95eaf5159340c2e064d33f60e6b81335bc487f934c3d0",
+      "rawPath": "data/raw/report/who-mers-2026-06-30-7d6a4c355dc7.txt",
+      "rawSha256": "7d6a4c355dc79f8611cecdadb5f2e5680d1b17a965f1a784e14540a35fb1c3c4"
+    },
+    {
+      "date": "2026-09-30",
+      "confirmed": 8,
+      "suspected": null,
+      "deaths": 1,
+      "recovered": null,
+      "source": "WHO global MERS total, less the end-2025 total",
+      "sourceUrl": "https://applications.emro.who.int/docs/WHOEMCSR890E-eng.pdf",
+      "sourceSha256": "73976ae8f680afbc6cccbf725150401642221b98e3326bb7712c4e80be9366df",
+      "rawPath": "data/raw/report/who-mers-2026-09-30-302b5f80efc1.txt",
+      "rawSha256": "302b5f80efc17388a7539869f4758e2d48ef28ce4846e02b46ba06d8792c25cd"
+    },
+    {
+      "date": "2026-10-05",
+      "confirmed": 8,
+      "suspected": null,
+      "deaths": 1,
+      "recovered": null,
+      "source": "WHO global MERS total, less the end-2025 total",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia",
+      "rawPath": "data/raw/report/who-mers-2026-10-05-f982c1c90e7e.txt",
+      "rawSha256": "f982c1c90e7e0f1cdb58aa4e65aede369888191e72b60b571a664ff065068c88"
+    },
+    {
+      "date": "2026-11-30",
+      "confirmed": 11,
+      "suspected": null,
+      "deaths": 2,
+      "recovered": null,
+      "source": "WHO global MERS total, less the end-2025 total",
+      "sourceUrl": "https://applications.emro.who.int/docs/WHOEMCSR891E-eng.pdf",
+      "sourceSha256": "f1729351738e5e65cec69b99e5ebdef1a813dca1112e9557b7f82f36ab9bb401",
+      "rawPath": "data/raw/report/who-mers-2026-11-30-4fc837501d5f.txt",
+      "rawSha256": "4fc837501d5f20be1c52781ff7c0d35cb14867a1740020c85511886a2a6e0a6c"
+    },
+    {
+      "date": "2026-12-20",
+      "confirmed": 14,
+      "suspected": null,
+      "deaths": 3,
+      "recovered": null,
+      "source": "WHO global MERS total, less the end-2025 total",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+      "rawPath": "data/raw/report/who-mers-2026-12-20-ea47ebb630f6.txt",
+      "rawSha256": "ea47ebb630f6f0b265006e02a80a69b94b3525bfa6b369a0781d85815de3e336"
+    }
+  ]
+}
