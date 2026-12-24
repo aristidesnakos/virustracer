@@ -28,7 +28,7 @@ export function attributionFor(outbreak: Pick<OutbreakDefinition, "slug" | "sour
   if (outbreak.source.kind === "official-report") {
     return (
       who +
-      `Figures come from ${outbreak.source.ref}, read automatically each week; ` +
+      `Figures come from ${outbreak.source.ref}, read automatically; ` +
       "every reading links to the report or page it was read from, and the text it was read from is archived with a SHA-256 checksum. " +
       tail
     );

@@ -59,6 +59,7 @@ export function describeFigures(
   label: {
     shortName: string;
     searchLabel?: string;
+    updateLine?: string;
     places: string;
     summary?: { deathsQualifier?: string; casesLabel?: string; deathsNotReported?: string };
   },
@@ -73,9 +74,9 @@ export function describeFigures(
   }
   const tail = options.archived
     ? "Archived record with map, timeline and sources."
-    : options.weekly
+    : label.updateLine ?? (options.weekly
       ? "Updated weekly, with map, trend and free data API."
-      : "Updated daily, with map, trend and free data API.";
+      : "Updated daily, with map, trend and free data API.");
   const lead = label.searchLabel ?? label.shortName;
   // The place in brackets, unless the lead already names it; a source without deaths says so.
   const notes = [

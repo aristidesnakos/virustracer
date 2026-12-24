@@ -119,7 +119,7 @@ describe("script registry stays in step with the site registry", () => {
       // The reader matches the declared source: a Wikipedia page or an official report
       // (EODY's weekly PDF, the CDC's measles page, or CDC's weekly NNDSS table).
       if (s.toll && o.source.kind === "wikipedia-infobox") expect(tollAdapter(s), s.slug).toBe("wikipedia");
-      if (s.toll && o.source.kind === "official-report") expect(["eody-report", "cdc-measles", "cdc-nndss"], s.slug).toContain(tollAdapter(s));
+      if (s.toll && o.source.kind === "official-report") expect(["eody-report", "cdc-measles", "cdc-nndss", "who-mers"], s.slug).toContain(tollAdapter(s));
     }
   });
 
@@ -242,21 +242,19 @@ describe("data paths", () => {
 describe("the MERS 2026 watch record", () => {
   const o = getOutbreak("mers-2026")!;
 
-  it("is hand-curated but not archived, and its news feed is fetched", () => {
+  it("is under watch, with automatic figures and news", () => {
     expect(o.status).toBe("watch");
     expect(isArchivedRecord(o)).toBe(false);
-    expect(selectOutbreaksWith("feed", [], () => {}).map((x: { slug: string }) => x.slug)).toContain(o.slug);
-    expect(selectOutbreaksWith("toll", [], () => {}).map((x: { slug: string }) => x.slug)).not.toContain(o.slug);
+    for (const key of ["feed", "toll"] as const) {
+      expect(selectOutbreaksWith(key, [], () => {}).map((x: { slug: string }) => x.slug)).toContain(o.slug);
+    }
   });
 
-  it("has a country table and map markers that sum to the last timeline row", () => {
-    const last = o.casesTimeline.at(-1)!;
-    for (const rows of [o.monitoringData, o.caseLocations]) {
-      expect(rows.reduce((n, r) => n + r.confirmed, 0)).toBe(last.confirmed);
-      expect(rows.reduce((n, r) => n + r.deaths, 0)).toBe(last.deaths);
+  it("has map markers that match its hand-kept country table", () => {
+    for (const k of ["confirmed", "deaths"] as const) {
+      const sum = (rows: ReadonlyArray<{ confirmed: number; deaths: number }>) => rows.reduce((n, r) => n + r[k], 0);
+      expect(sum(o.caseLocations)).toBe(sum(o.monitoringData));
     }
-    const dates = o.casesTimeline.map((p) => p.date);
-    expect([...dates].sort()).toEqual(dates);
     expect(o.seoTitle.length).toBeLessThanOrEqual(60);
   });
 });

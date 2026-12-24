@@ -55,6 +55,17 @@ jobs:
         # lastChecked. If data.cdc.gov refuses GitHub's runners, this logs a warning and exits 0.
         run: node scripts/update-toll.mjs --adapter=cdc-nndss
 
+      - name: Install pdftotext
+        # For WHO's monthly MERS report (a PDF). If this fails, the MERS step still reads
+        # WHO's Disease Outbreak News and warns about the report.
+        continue-on-error: true
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Update WHO MERS figures
+        # Checked twice a day; WHO publishes monthly, plus outbreak news when there is some.
+        # A changed total logs a warning to update the country table by hand.
+        run: node scripts/update-toll.mjs --adapter=who-mers
+
       - name: Update nursing-home data
         # Not an outbreak: CDC NHSN respiratory figures for nursing-home residents (data.cdc.gov
         # and www.cdc.gov) and CMS F880 infection-control citations (data.cms.gov). Metadata is

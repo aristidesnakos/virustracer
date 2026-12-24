@@ -12,6 +12,7 @@ import {
   verifyNndssRaw,
   verifyRaw,
   verifyReportRaw,
+  verifyWhoMersRaw,
 } from "../scripts/lib/raw.mjs";
 import { reportRawRelPath } from "../scripts/lib/eody.mjs";
 
@@ -224,6 +225,11 @@ describe("archived files in data/outbreaks/<slug>/toll.json", () => {
           // One NNDSS week's archived rows, named like an official report's text.
           expect(s.rawPath).toBe(reportRawRelPath(toll.rawPrefix, s.date, sha256(text)));
           expect({ slug, date: s.date, ...verifyNndssRaw(s, text) }).toEqual({ slug, date: s.date, ok: true });
+          continue;
+        }
+        if (toll?.adapter === "who-mers") {
+          expect(s.rawPath).toBe(reportRawRelPath(toll.rawPrefix, s.date, sha256(text)));
+          expect({ slug, date: s.date, ...verifyWhoMersRaw(s, text, toll.baseline) }).toEqual({ slug, date: s.date, ok: true });
           continue;
         }
         expect(s.rawPath).toBe(rawRelPath(s.revid));

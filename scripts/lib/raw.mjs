@@ -15,6 +15,7 @@ import { extractInfobox, parseInfobox, withoutIgnored } from "./toll.mjs";
 import { parseReportText, reportRawRelPath } from "./eody.mjs";
 import { parseCdcReading } from "./cdc.mjs";
 import { parseNndssReading } from "./nndss.mjs";
+import { parseMersTotal } from "./who-mers.mjs";
 
 export const RAW_DIR = "data/raw/infobox";
 
@@ -137,6 +138,27 @@ export function verifyNndssRaw(snapshot, rawText) {
     return { ok: false, reason: `screening: raw parses to ${screening.cumulative}, snapshot has ${snapshot.screening ?? null}` };
   }
   if (snapshot.deaths !== null) return { ok: false, reason: `deaths: NNDSS has none, snapshot has ${snapshot.deaths}` };
+  return { ok: true };
+}
+
+/**
+ * The same check for a WHO MERS document's archived text: the checksum matches, and the
+ * global total it states, less the year's baseline, gives the snapshot's date and figures.
+ * @param {{date: string, confirmed: number, deaths: number, rawSha256?: string}} snapshot
+ * @param {string} rawText
+ * @param {{cases: number, deaths: number}} baseline
+ * @returns {{ok: true} | {ok: false, reason: string}}
+ */
+export function verifyWhoMersRaw(snapshot, rawText, baseline) {
+  if (typeof rawText !== "string") return { ok: false, reason: "no raw text" };
+  if (snapshot.rawSha256 && sha256(rawText) !== snapshot.rawSha256) {
+    return { ok: false, reason: "sha256 of raw text does not match rawSha256" };
+  }
+  const total = parseMersTotal(rawText);
+  if (!total.ok) return { ok: false, reason: `raw text does not parse: ${total.reason}` };
+  if (total.asOf !== snapshot.date) return { ok: false, reason: `date: raw parses to ${total.asOf}, snapshot has ${snapshot.date}` };
+  if (total.cases - baseline.cases !== snapshot.confirmed) return { ok: false, reason: `confirmed: raw gives ${total.cases - baseline.cases}, snapshot has ${snapshot.confirmed}` };
+  if (total.deaths - baseline.deaths !== snapshot.deaths) return { ok: false, reason: `deaths: raw gives ${total.deaths - baseline.deaths}, snapshot has ${snapshot.deaths}` };
   return { ok: true };
 }
 

@@ -284,11 +284,22 @@ export const OUTBREAKS = [
     },
   },
   {
-    // Under watch, figures curated by hand from WHO (src/data/outbreaks/mers-2026.ts):
-    // no `toll`, only a news feed.
+    // Under watch. Headline figures are read from WHO; the country table and map in
+    // src/data/outbreaks/mers-2026.ts are kept by hand.
     slug: "mers-2026",
     status: "watch",
     disease: "MERS",
+    toll: {
+      // scripts/lib/who-mers.mjs: the year's figure is WHO's all-time total minus `baseline`.
+      adapter: "who-mers",
+      year: 2026,
+      // All-time total at the end of 2025 (WHO DON 2025-DON591, as of 21 December 2025).
+      baseline: { cases: 2635, deaths: 964 },
+      donUrl: "https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDateAndTime%20desc&$top=100",
+      reportsPageUrl: "https://www.emro.who.int/health-topics/mers-cov/mers-outbreaks.html",
+      rawPrefix: "who-mers",
+      source: "WHO global MERS total, less the end-2025 total",
+    },
     feed: {
       sources: [
         WHO_DON,
@@ -323,8 +334,8 @@ export const OUTBREAKS = [
  * Which reader produces an outbreak's toll: "wikipedia" (the default, `toll.page`),
  * "eody-report" (EODY's weekly report PDF), "cdc-measles" (the CDC's national measles
  * page and its two data files) or "cdc-nndss" (CDC's weekly notifiable-disease table on
- * data.cdc.gov). Null when the outbreak has no toll.
- * @returns {"wikipedia" | "eody-report" | "cdc-measles" | "cdc-nndss" | null}
+ * data.cdc.gov) or "who-mers" (WHO's global MERS total). Null when the outbreak has no toll.
+ * @returns {"wikipedia" | "eody-report" | "cdc-measles" | "cdc-nndss" | "who-mers" | null}
  */
 export function tollAdapter(outbreak) {
   if (!outbreak?.toll) return null;
