@@ -239,8 +239,8 @@ describe("data paths", () => {
   });
 });
 
-describe("the MERS China watch record", () => {
-  const o = getOutbreak("mers-china-2026")!;
+describe("the MERS 2026 watch record", () => {
+  const o = getOutbreak("mers-2026")!;
 
   it("is hand-curated but not archived, and its news feed is fetched", () => {
     expect(o.status).toBe("watch");
@@ -249,9 +249,14 @@ describe("the MERS China watch record", () => {
     expect(selectOutbreaksWith("toll", [], () => {}).map((x: { slug: string }) => x.slug)).not.toContain(o.slug);
   });
 
-  it("ends on the DON638 figures, matching its country table", () => {
-    expect(o.casesTimeline.at(-1)).toMatchObject({ confirmed: 3, deaths: 1 });
-    expect(o.monitoringData[0]).toMatchObject({ confirmed: 3, deaths: 1 });
+  it("has a country table and map markers that sum to the last timeline row", () => {
+    const last = o.casesTimeline.at(-1)!;
+    for (const rows of [o.monitoringData, o.caseLocations]) {
+      expect(rows.reduce((n, r) => n + r.confirmed, 0)).toBe(last.confirmed);
+      expect(rows.reduce((n, r) => n + r.deaths, 0)).toBe(last.deaths);
+    }
+    const dates = o.casesTimeline.map((p) => p.date);
+    expect([...dates].sort()).toEqual(dates);
     expect(o.seoTitle.length).toBeLessThanOrEqual(60);
   });
 });

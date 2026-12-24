@@ -3,7 +3,7 @@ import { ebolaBundibugyo2026 } from "./ebola-bundibugyo-2026";
 import { hantavirusMvHondius2026 } from "./hantavirus-mv-hondius-2026";
 import { measlesBangladesh2026 } from "./measles-bangladesh-2026";
 import { measlesUs2026 } from "./measles-us-2026";
-import { mersChina2026 } from "./mers-china-2026";
+import { mers2026 } from "./mers-2026";
 import { westNileGreece2026 } from "./west-nile-greece-2026";
 import type { OutbreakDefinition } from "./types";
 
@@ -20,7 +20,7 @@ const OUTBREAKS: readonly OutbreakDefinition[] = [
   hantavirusMvHondius2026,
   measlesBangladesh2026,
   measlesUs2026,
-  mersChina2026,
+  mers2026,
   westNileGreece2026,
 ];
 

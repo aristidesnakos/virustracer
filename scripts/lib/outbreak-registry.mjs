@@ -284,9 +284,9 @@ export const OUTBREAKS = [
     },
   },
   {
-    // Under watch, figures curated by hand from WHO (src/data/outbreaks/mers-china-2026.ts):
+    // Under watch, figures curated by hand from WHO (src/data/outbreaks/mers-2026.ts):
     // no `toll`, only a news feed.
-    slug: "mers-china-2026",
+    slug: "mers-2026",
     status: "watch",
     disease: "MERS",
     feed: {
@@ -296,15 +296,16 @@ export const OUTBREAKS = [
         ECDC_THREATS,
         { name: "Google News — MERS China", url: gnews("MERS China Urumqi"), source: "News" },
         { name: "Google News — MERS-CoV", url: gnews("MERS-CoV cases"), source: "News" },
+        { name: "Google News — MERS Saudi Arabia", url: gnews("MERS coronavirus Saudi Arabia"), source: "News" },
       ],
       // Bare "mers" is inside "farmers" and "summers", so it needs MERS context.
       strongKeywords: ["mers-cov", "middle east respiratory syndrome"],
-      contextualKeywords: [{ term: "mers", needsOneOf: ["urumqi", "xinjiang", "coronavirus"] }],
+      contextualKeywords: [{ term: "mers", needsOneOf: ["urumqi", "xinjiang", "coronavirus", "camel", "saudi"] }],
       // Used in the summary and extraction prompts.
-      subject: "MERS-CoV in 2026, including the cases reported from Urumqi, China",
+      subject: "MERS-CoV cases worldwide in 2026",
       extraction: {
-        scope: `If — and only if — the article reports a SPECIFIC COUNTRY OTHER THAN CHINA (which is already curated) with MERS cases, deaths or contacts LINKED TO THE 2026 URUMQI CASES, return JSON:`,
-        exclusions: `If the article is only about China, OR does not mention a specific country, OR the cases have no stated link to Urumqi (Saudi Arabia, Qatar and other countries report their own MERS cases), OR the country is merely on alert, return:`,
+        scope: `If — and only if — the article reports a SPECIFIC COUNTRY OTHER THAN SAUDI ARABIA, QATAR AND CHINA (which are already curated) with MERS cases, deaths or contacts IN 2026, return JSON:`,
+        exclusions: `If the article is only about Saudi Arabia, Qatar or China, OR does not mention a specific country, OR the cases are from before 2026 (e.g. South Korea in 2015 or France in 2025), OR the country is merely on alert, return:`,
       },
     },
   },

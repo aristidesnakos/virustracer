@@ -28,7 +28,7 @@ node scripts/update-nursing-homes.mjs [--dataset=respiratory|infection-control] 
 
 ## Architecture
 
-Single-page outbreak dashboard (Next.js 16 App Router, React 19, Tailwind v4, TypeScript). Tracks the 2026 Bundibugyo Ebola outbreak (DRC + Uganda), the 2026 Bangladesh measles outbreak, the 2026 measles outbreaks in the United States, Candida auris in the United States in 2026 and the 2026 West Nile virus season in Greece with automatically tracked tolls, the MERS cases reported from Urumqi, China (`watch`, figures curated by hand from WHO, news feed automatic), plus the archived 2026 MV Hondius hantavirus record.
+Single-page outbreak dashboard (Next.js 16 App Router, React 19, Tailwind v4, TypeScript). Tracks the 2026 Bundibugyo Ebola outbreak (DRC + Uganda), the 2026 Bangladesh measles outbreak, the 2026 measles outbreaks in the United States, Candida auris in the United States in 2026 and the 2026 West Nile virus season in Greece with automatically tracked tolls, MERS cases worldwide in 2026 (`watch`, figures curated by hand from WHO, news feed automatic), plus the archived 2026 MV Hondius hantavirus record.
 
 **Data flow — three layers:**
 
