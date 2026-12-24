@@ -1,6 +1,84 @@
 {
-  "lastRun": "2026-12-24T08:45:42.461Z",
+  "lastRun": "2026-12-24T14:36:12.653Z",
   "entries": {
+    "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO global MERS total, less the end-2025 total snapshot 2026-03-31: 1 confirmed, 0 deaths",
+      "publishedAt": "2026-03-31",
+      "source": "WHO global MERS total, less the end-2025 total",
+      "kind": "toll",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
+    "https://applications.emro.who.int/docs/WHOEMCSR873E-eng.pdf": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO global MERS total, less the end-2025 total snapshot 2026-04-30: 2 confirmed, 1 deaths",
+      "publishedAt": "2026-04-30",
+      "source": "WHO global MERS total, less the end-2025 total",
+      "kind": "toll",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
+    "https://applications.emro.who.int/docs/WHOEMCSR874E-eng.pdf": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO global MERS total, less the end-2025 total snapshot 2026-05-31: 2 confirmed, 1 deaths",
+      "publishedAt": "2026-05-31",
+      "source": "WHO global MERS total, less the end-2025 total",
+      "kind": "toll",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
+    "https://applications.emro.who.int/docs/WHOEMCSR882E-eng.pdf": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO global MERS total, less the end-2025 total snapshot 2026-06-30: 2 confirmed, 1 deaths",
+      "publishedAt": "2026-06-30",
+      "source": "WHO global MERS total, less the end-2025 total",
+      "kind": "toll",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
+    "https://applications.emro.who.int/docs/WHOEMCSR890E-eng.pdf": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO global MERS total, less the end-2025 total snapshot 2026-09-30: 8 confirmed, 1 deaths",
+      "publishedAt": "2026-09-30",
+      "source": "WHO global MERS total, less the end-2025 total",
+      "kind": "toll",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
+    "https://applications.emro.who.int/docs/WHOEMCSR891E-eng.pdf": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO global MERS total, less the end-2025 total snapshot 2026-11-30: 11 confirmed, 2 deaths",
+      "publishedAt": "2026-11-30",
+      "source": "WHO global MERS total, less the end-2025 total",
+      "kind": "toll",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf": {
       "archivedUrl": "https://web.archive.org/web/20261018201608/https://bangladesh.un.org/sites/default/files/2026-07/SitRep_ICCG_MeaslesOutbreak_25%20June26.pdf",
       "archivedAt": "2026-10-18T20:16:08Z",
@@ -3992,6 +4070,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdjhHS2JNeTFWb0ktLW9OOC1QajEzaFFZY2VGQ3FSZzdmbHlvNmk3SW5rbjlsR3YwTkNpczQxM044dzhPOTJxel9hRjJjWkVwa0lvelBmNElpRWFCMlNBcWczLXFZM3JyYjRRVF9VRGJkWWVxem5hZXo3aFE1dFVCUUpzNFQ3VmlJS1NnLXI1eGVrSHJXb2I5NXZKQk5VcWFfQkltQWZCYWplTWpCWEZsdVVJc1MtMjJhTldIRlJ5azYzUjFNSmtCRm1NbVl3U3VTYlE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Q&A: What is the MERS-Cov outbreak happening in China? - The London School of Hygiene & Tropical Medicine",
+      "publishedAt": "2026-12-22",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOakkwYTRRempSd2VlanRVQzRudWcwRE9XMWd0NW92THV5R2xXZm1VX2xfb1lzZnkyelBQUFBydVZWTWZNVmQ1UTA4UnNkOWJrWC00cW9tYlV2WE9vdHZDVmk3em40RDhVMjJWUl9ENFVKNFZqTFFmaVNPWkRkOV9ETlp5WUg1YjBnQk52ZG9fS01ScnJRSFRhYThScnF2U0dwYzliZXowQ0ZtZXJ0VHdXNG9BOUZEeUk0YldEazFQT2d5dThjbkNsaHRlMGhESDJIVEE?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -4029,6 +4120,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcFZCRTQ5VHB6aWlRbV9RVFNIVDgtX3NKOE5BRjVSclU1RWZtYUpTVk5mSmpkc1lGallEUW1Lbk0zMS1mN2Q1Qkw5SkU5SU15cEZ0Mk1yd0hRa20zRzFKbmlVVzlvWXY3UTVlcUdjbTJQUTZ2Z2tuU3c4R3JuaWFkd1FkSU54eGpqSHRpU1NLYWVhMUZacURIRTBia2IyS3YtSW9JcXluak44VFNrRDJ4Zk44bFh2UDZKMWRlVjBHRTRneDlmcF9RQkdsRFV6WE1MTUE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "A Rare Coronavirus That Causes MERS Has Killed One Person in China, and Its Source Remains Unknown - Discover Magazine",
+      "publishedAt": "2026-12-22",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQckctdVdNMnBjbXEzd2NXT201XzZNcHg5aVU4WmJ3ZzlCSmVkQzVtRjRqcnQxSXk3RUZSb0Z6QUhDMXF4SnQ5cTRXeWxqWUs2X0ZOQTFPMmtvTll2elJyQ1ZwU2VzNEZWMVJnVWV4RzBqVERWNEx4ZUdWTGYyVnd4RHFkRnl5YThLRFVZMWVNSGNQRXVwb0ZSNmNOTDFwc3NSdXFnVmhfREs3cjIwUlp1NkdXT0ZQSHRZODRYcHFyMkR4TnpnR1dPZnQ4WG5fYlFwRkE?oc=5": {
@@ -5227,6 +5331,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkRHRnBaRmwwaVh3VGVFYURHREYwbkZrblBDMGgyVVBBVlpqSUpHdHZLMkR5c3RaNHBXLVQyLXFnS19yRHFudTlBNDJjVTk5Tm9Qa21oRjlYQ1FhNW0wS0I2MXZIZ0lUdHZ3LU1seExUQVp4MlRSUjFsS0s2WXI2ZjQ4OVJNZmtiSmY5cmxhZFFuV0RwUWxUQW9UVl9ieVJRUk5qWW0xTGZYT1ZDakJsNVhZNFoxOWRPZzBBS1cxSVhJM0tYLXpCeTd1YUg2YzhzejJuRVZBWmtma19uNWFzUtIB5gFBVV95cUxPZ0lGendYeUJoMVlZcUhqX1ozOGdpeXNwbU5vWmZNSVRoc1hhLXdteGYwUG9fcEM3c1FyOEdVVkNTak9lR2ZoSkExTjY1NlNNT3VMY3FmUVhxblN4MTJhcnItZDJ0ajV4bVFCdkdoQUE0RnVpQVBOSy1tSFZVSlBPWFR2elE3OTJyRWhyRktadmk4anFtOXRwRXpWeXZ6NTdvczFRaE1VWk1WRXZhRDdQMnJkNERtSWJoc3lSNFRBX3JMSWl5TFYzdEk1SnEtLThTcmE5Z3BWZGdUdGZQS1lfRWNTQkFtdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "MERS coronavirus in China: 3 cases, 1 death; symptoms, transmission, fatality rate explained - Livemint",
+      "publishedAt": "2026-12-22",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYkNIRlVKVzlZQTFwdm84cHVqallXNkFQNkcxRmF6RG1EWUYwUExDOXpLMnAxSVJ4ZXNDUVRWVmZBajFwUi11dzRhVnh3ZGl6dTdrZjRKV3hHNEhmM3RtQnYyX2Y0a2QxZmhIczlnRHphVVlaNDBvLTFENlVlRkM2MXNaWHhhb25xbExEbjNsNHk0T1cxQWJvVXFwVFFiWmRuT3JPd1A1T3Z1aVNrU0JBbHdDQVZFOU5tc0FKalROWW94cnc4aUZFMFlLaU5sZENCU1dtZGNKQlpQU1RLR3VSY3hWYWc2WTVxeXJlNjNQMkRaaGJ5TFZZREJrUGt6TTZyLXU0T19YUVFzRmtQMThBVVJaZDFhRUtCZTRMblFjdy1uSUFYUFBEWjVCMnU0UkJyNWVOTWYxMno3NzhhWkptaTdZU2FwSGY2eTZiS2gzVjRxT3hLUTB2bE9zRFc1QlRF0gHmAkFVX3lxTFBUcUxpVkVpeDMxLUhPSXBkQzRBUUc1VUFnOUJXbEdCSDBFcUhLVGdPOTRBcjYwQjhWV3Q4MXBuR1RmSWVoeHF2N1FmZmNKMmVpX2xmcVFrMjJxRkxDTmFaclJ2UHhkUWtrakFDbjNmNkhVVGZRek5BZ28xMm5Pa2xXOHdHSXhyVXM0YWVFMDJJUThNMm5DX2wxek9rVngzMzcxWjduNkhCZDd1YjZCVDZYTzRPOVYyVVg0TTF1RE1vZ01iS3ZKb3ZLaTl2elVCU1dodEJXTldoOUMxTlAzQmZET0tqVTV4Snp3RzRPcGpFUjVGS3BnbjU2NUZzQUkyNWlUQVo2X3JRUWxmYXgwQkpwbkQ0SFFHZUs4QkxsRGdkM2dWZnU4N1NDQy1HV3dPbHNETTU1aGJ1QUZxRkxhOUoxWXNsVWljQmFYRmRMblBLYUI1SGtyVFIxX1k2eXJERnoxR1JXV1E?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -5708,6 +5825,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT2xScTZyZ29NeGhZZm9DSG53WDdBOUpSbWZaMjI5ckVKTk5obm5QY2V4UGs5OEtZS1BsLUU2eEVaZnRwWlN6U2J1WEpMME9Da2RLQllrY0U2akRhNW1CaHNiQzExMnlsRlJwT0tRZERnTmRrYi00dlFxWlZRVFo4c0Q3dUpjYkEtZDI2aGlSSW9GMXpxc0FBbjVKLVpNTlpXWFFJX0NJR0JFM3VFaEpodmtSQ18wV3llVXByeTloSTlyNTMzT3BJd2N6OWZ0NzBJWm5JQjBLUms2MXhxQW1fUndidVZ4QlXSAewBQVVfeXFMUFZDWElVMDFTd3JpVzYwSV95LXpTMFZnQmZoOTRPdktWQ0ctcVJYeDkwOXhyai1JVGxtNk5lekllTDhHemVZNjlTVG1kTjlzQkQ0eVNHVE0xRGhHaEVYcUNSUlRCMzNDV1dHbWdmZ04xSVVVQkdwV3lJa25PY2w1THNFLVVsQWVoUHlYNlp0Sms0T0ZXMG5ZYzB4NDJxbzNUU3BJWldaenIwaUFZN3JaekZ4VDhhOW5SbGkxSUN4dVRkaGd2MHZ3eENZVWlMeFBybXk5amUwMExnSGJxM2t5bmpHN19oT2VMZ3NVLXo?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "China notifies WHO about three cases of MERS-CoV infection, says WHO Director-General - ET HealthWorld",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZUlDOXhza3F6WVZoR3dKYkRLUzN2T2Fsa0x4STY5NXNzdzdWNHhuMUhpc3BZUkJfUGpqWU53VmpRTUxNVWpMc1ZNSnFIM1VjSEdyLWxCWXp2dElnNXctanpvMkJnRExqT3pBSV83TDV6VFU3SDF2dGppdXV6V094RWlBM04xVEFkVFZqQ0RfUkE1M3JTakc4OGNobjlLcjBXYmpwcENzMW1iakNZdDlXTGhydDV1YjVlSnAzZ3pKWWlXQjJWWGl2SXdKejBGZDJNTDNsbHFtb3R3RWpaaVZydHc2LTc4ZVE?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -5901,6 +6031,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRFl0dWtBaEsxMzR0RlNFS3NCT1JpaTFBNFVkYTFuOVpUdGNTV1BfS3htYUNuWXU5TnpkV1dFclcyNXJVWENoaDFuMDBZYnQ4cVBVZkNHLXlqRFNQcEpoWC1waVVVVkZONjVXMnY1MW5GNExXN0FldnY3OFNQZWlwZVJpN1A1c240MEN4NG9zQTJrYUd0eTBQOTVFY0xJQlhwX1FkZDhPYURwRnFjZG1QRWl6QUNDay1mSkpJX3RrbWhxWWJ4ZEw4YW9YZXV3ZmNLU0FFRDBQeVJEX0N0ZnoyZmd5amxvTkFIZkZn0gHwAUFVX3lxTE5mbnloOGRXdkRubVBReXdUaXVwS3VOVnRNQkJnOHE0akRlWEZoT3BsTUNGTTJWZHZ5NmNFZXhCRml6TG4wckZtd0VfbExuaDZURGoycDRRVGxibW91dlhSamMwMUIwY2VHb0xBemwwcENjMkxhNENySGFzRy1vMmFCREUtTnMwTk5tQVEyVzB6WEo3d2c4ODFUVTdIcXBBaTdwaG96WEFLS1JYU1FNZTVxWjRlbmJhTTh4bkY5dWlvMXR5dU5fWmktX09aX2I0WWZ1MEZ5RzVBcmExSWdRM3VrdjVKSElXcWdZWmpKazBqdg?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "'Stay Alert': India Tightens Airport Surveillance After MERS-CoV Outbreak In China - ETV Bharat",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGZGNlZkTG5tbTZhRjBLOEo4d19UOXdRVWlMM1FTcjRBOTR3YUp3WkxKcHp4TWxrSURmMDB5aUdOOTBLall1Mk9hNVFkaEQ5UHpHQl9HNUY0NzdTWXg1Y2R1RGRjMTI1V3psY2I0anRVNWg1OFBRcTgydS1PZnlDdmhiVGZMS3VQN2QzUGFvaGZVYWg1d2hkWGhUNFJZNkYwc25QUjRLRXFYZXAzaWFRcl9PcndGeXRHb3lUMEFCZFpRMlUxd3hQTGZ6NXFwcUEwNWpqTTMxanVpaUFhYTdCNEhmMng2WXdsbjlV?oc=5": {
@@ -7240,6 +7383,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FLU1DeWxtX2dRTktlQmtXVHU0cW42U1k0M0tWbWtqQllvcDRPZmxMSHFZTWNLZHNfWGc5dlc2NDUtSVhhdVRYdFhCZ0k5U28wQVHSAVdBVV95cUxOV0kyNzM2UVpoZHJ6N3NHS0trT1E5RWZyclFSaHJOOXpSeDZXWFpxcndPUlZfX1FzOG9rZ3Y0RnVmUkZFd3RYRm84eWp6RHVPLTFtWFV0dlE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "MERS-CoV cases in China: NCDC says no immediate risk to Armenia - Armenpress",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WN0JGSXdLX0RqUnFSN1dDYm1ySEYyMXFPM0puSWdqUW5Fbzk5VDBTN2tiM1A1alBVSU5GbFlsanBBVl9FQy01bWxBREdsSXl6Qmc?oc=5": {
@@ -11025,6 +11181,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE42a2FlR1NwVFppUFJ1c00wUVFDdWlhMmhWQW9yalQyZHJDVFV2X2hPZ2dtZU9uTXVETDFCZXJ4VHNnRTNzTExzM1RTaGNsaDllZm56YXhleUV3UG5LbnR6MjhydDd3b01HSlMyVDFyWGo5dTNlU21rRG9JT0pPNEE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "South Korea orders MERS health declarations for travellers from China's Xinjiang - 3News",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5icG1ST1RiSHNvQlhMUmh1dm1DWUdYcy1PYk91S1V3ZWlxWmUyb2pabkF1eGhTWVk2NFBXM0xodThndGJENVpnaC0ySzdYdi1DU1FuemFIM1dlY0c3VWN1WDB2R3NUVlRidl9LM3I5Rmh4eUZRSS1OdXZxbkJVTG8?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -11961,6 +12130,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNWpuYzZzNUNDMXZudi1HN3pZeURvY0t5N0dCcWRWamxSOUZPWGpKYnVlay1Ib0RfSnNpZWZPVG9SSmI2aElmYVQ5WjNZWHcyU2ZSNWU2UXY5Y1ljTHM2aWpNQTJHTjZIZ2o4cVFfWDZhcDJsdVJNZE00ald6U3NVQmxR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Kenya declares end of Ebola Bundibugyo outbreak after 42 days - Antigua News",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS1JyaFBGNTBwZklYbkpIRUZ1Y09NOTFTTzJQR2RhYnZDUE5oOEMyMU5Eb2VMd3lITFZNZWxzN3o2NEdLdXFaS2s3dXhtcVZHbXBMNWxsZ1EwYWxHbWtna2Q3YlJRamdlS3VPak5IcFk4aFpMLVFGYk1pMnZsak16MXVR?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -12050,6 +12232,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZV95Y00xRmZqRXN6OUpkdjQyTV9uUFo2UjZ3TTk0Y0J4aXJrTjB4R0ttaG4td25sc2ZfRWZiYjN3MEhQR2ZhOEd0LUExZkRVSGpnbjdVRURlQ3N3LXZ0VlhQbi1ZSGd5V3hOX2xIZ3AzeDNLT0lKQWlsXy1PQmx4VnFn?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Quoteboard: What they’re saying about the mysterious rash of MERS-coronavirus cases in China - Health Exec",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzZBLVBTdHAtV1RQOE9yTmJnX09hME43SVRvX3B4V1d0ZExvMElvYjFoRGc2WXBXdXduTjJXX3J5QnFzYUxjbDQybnZrdWdMRmxFQktVTGhOQ0d0a0xNVVZsUnlVbEVpNUtlVW5Sbks4cmdyRmY0ak9BZldDT29qLVdR?oc=5": {
@@ -13478,6 +13673,19 @@
       "title": "Armed Attack Kills Two Ebola Response Workers In DR Congo - The Whistler Newspaper",
       "publishedAt": "2026-12-06",
       "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2ZHYTdUTllxNUhHcTRhMl9POGFDY3gyNFB6N0FlQ01VWjdDNlREUExVXzNzOXI2M1NMY1hOV0tKVkpMSmNaQURuNHR1ZnNadzlCbkF6eTU2OHJ1UHVPMWVDUlcwWWdna0JhdkQwMmNlVFVlUlJDbkJ5Y2h4TzlzRk1RdFpxa3NN?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Kenya declares end of Ebola Bundibugyo outbreak - Johannesburg Sunday World",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
@@ -15263,6 +15471,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2dSVUhCUndSRGpaTHZqSEFCTTN3Z3Y4UEx0VXF6UUpIRzFfRVQ4eXpnU1N6WHR5MGtobDNHLUpHQ2hVVndGSTNKNGFsdE1Bc205WDNndFlJSlNqR0syRFNNOFNSZDFuSXBrWngyMjZNTHpPU1dfWDVRUFhsNF9ocENUbmV2SUhMVGZVMWpzTQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "EXPLAINER: What you need to know about MERS-CoV - ABS-CBN",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15653,6 +15874,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUktQaW5tY0NmemRmVDl5ajQxck9KM1AtRDhJb0IyN0otWDA4S2t3bFNYbmVWLXN3RnZ0eGVMaDlYT1A2YnF0bmxvbjFEczlzV1JubURTU0wyQTlPU0habUxiZ3gzcWhCb3oxbWtNQ1k0WXpZcW00TVFJbWRER29fam5VMUZ0dXVLUEFRU1BjLTY?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "No MERS-CoV cases reported in Viet Nam - en.baochinhphu.vn",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMF9uUG1jZHZZNEd3SXp3eWw1WmNOTDZPWWprT2xGV3BMRkFaczVXaTZoTXl5UHhnaGRveGFtbGVweFhWSlNmbG9CMmhTdVpVcnhpZ19rTEhVd0dpcndzOTE1a2RGejljZ0FmbUJqQUhIazE4SmFzdWtfTVR0Sk9iaS1MdTVRcVhRZ2k4QmhCSEU?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -15857,6 +16091,19 @@
       "title": "Pennsylvania tops 1,600 measles cases, with nearly 100 in the last week - Inquirer.com",
       "publishedAt": "2026-11-20",
       "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC’s measles plan gets cautious praise, but key questions remain - The Hill",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -18225,6 +18472,19 @@
       "source": "Google News — Bangladesh measles outbreak",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbERFVnZvWkFMcUtSdDR3QXAydDhZOWpOOXZib2VhRUVfNGtqbUNKa25WOE5QZ1NrcU5FMVhmYjhPbHNscFlOeGJIODVVc2pOc2h5N013aWF0QU83LVkyaVRvV295dlZ5dUxTNzBuYlVtd1R1MF9oZkZIbDd6TVctUi1DRXVaU0hVamJiamxrSVRXemZ0c1hJSzhn0gGaAUFVX3lxTFBydzdIME9CX3M4T0JUanhubEZjZmJuYUh1Qzg3SXVybm9DNWdBVVJacEVjeVRRVzhTZlN1RE9sRldGaGViWkpMNlpNS3FqcGt1dE9qTl9MQURFMm1jT2tNNE9abzA4ZVdhYk9oV3liVG1ONkxDekV6SXR6ejMxa1BVeTBnd3cyb3dqRmtNaUxsbWNISjRxRGxtYkE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Kazakhstan’s health ministry issues key warning over MERS-CoV - Qazinform",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMimgJBVV95cUxORkNUWmc3ZEdKYWxncTVCbVl3RHByWUFNWkVUUWVNVmluZmNBYXBKdHBjOGJmVVpMbGc0WURFRlJzV1lqVlFiNUJWVTJVUExRdmpiR3pDOFA1RGpQMGh1RmZHMDJvOTRrSnlnVWVRNVNuaUQ0c3VmdW5sVzlrQVI5YnVna2tnR3JfbEhETXlEMnI4YVpWLXpFZEI5cnhHS29EVnFNb2ZrUTd0ZWFmMjBfSS1ucWkzYXpKc1Vvbl8wY0gwZnhweUtJZU9xNUFxWllUNmpJaEp3X05WSGo3MW1rVWVzazFycE53TzhZWklxekFWWEZid0tWWFYwVGdjYWlQQ1daeWp1TnR3cFN3TVd5T2JaSFg0NVdBbGc?oc=5": {
@@ -22049,6 +22309,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipgJBVV95cUxNbmZSM2ZUbWc4cVNJdjBvZXdoaFdEOVg5eGRpS3NDVWRXWHIwV2xsRVIyam5pUWRSaXB6ang4anE1MVVJSVZiWHBud3V6amlsSGFlTTRBRnhlQWh4Rk10QlFYc01RN1FSbmMxWFg5clJsd0hPWlZNbEhQTXppbUd3OUNRMlRWeHVWbVNyd2pjRW5oUnFBNkFpMHZuUTdLUEJvN1p6WTAtektvVVJHMUM5cWVwY1RyWkpxcHVwWGM0MG93UEVWRzRCbHV3Y1pQdzJwV0VmOHVZa1JPSkFuT09lSy1iUEpydXJXVUxyNTJuUWpWU1Z4MFVDakZfa1ZpdHlpRm9SV2N4NmZXR05iMlNPcW5LRlB6SVFmOG9hVFdFcnh6N1hIa3c?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Camel COVID in China: How one MERS patient triggered South Korea's 2015 outbreak that rampaged through 17 hospitals, killing 38 - The Economic Times",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipgJBVV95cUxObHdPMUNIWTMtUFpwZm5vUDlpbzYtMmlGcnNLVDEyVnEyTW50QWliYXBGTDlrSUg4S0gyNnd0MTJxUms2bFQ2aTF5S3dGaEFKZ2FQYUV2MWY4OC1tRU1CQkpUSWpiZy04SGZSNHdPZGFPU1gtMUp1cTk1el83NElwUzh6Z3AtcnpGWVotTkh1MjduSmFwdU1uSEVncWFmMk1LQVJqb0hqWEREaGQwTWJ2VF9hN2tLZHVJMEdINlVMMG1FRndzNmlBelVYZkRwRkxNMk84Q0RMOVlHcnVNNVJSZk5RRkpBV1dmaEJYeTdLR2NPY3YyejBWVU4yVXVqc2pEWTkxcFFfVVFXNVVFTHRiYi01Z2QwVnplT3V3cHI1SjRHRzRIbWc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22242,6 +22515,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTi1mM0FsQVRGdUFWN2NrWVRRakxHLWNNOGFCbDZJSzl0T1ltUFJraWwzZFVIM29KcGI0ZVFQcThWcDJhVTM0dERFZllabUVGOWdTY291b0IwUkt2MjNTM0djNVRzb0M0SE1IMGt6UEw0b1VUSzZDalNtZlBIenJBUlpzUXk0RFlTVGt3SXJHOW9MeEhGb3RFZDFYbmtOVHNBbkp5NnNtNA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Middle East respiratory syndrome (MERS) - World Health Organization (WHO)",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU21zRU5ISXV3S3g2M1hXck1yQ3czRUlqUDVmVEdZeUpWSHlyTXJvQ2MxelJqMmhXRUN6Slp3Z1BMX29ZdGd2d1JxMzlIeHRwRGVfbWNpYmw5Q3pLN0lpZ1kzYW9ITXVCN0F5V19HelNvV3Q4TEQzZkh0eEIzbjFuS2NZcGtoeGdITHFPRkw4WEJ0V2pXb2U4eHV2NEtoUjcwVDZwZlRrdw?oc=5": {
@@ -22894,6 +23180,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalM4YlYtb0RKTDg1WThsMHZDRzRWVHFIVWRxdGR4RUI3SHFDQnM1cXZiODRmNy1ZaF9HUndXbHQwMEtJZUl1RHcxUDk5aUM4YlZ2TzlPdWZfWHQxM2xaRGVWU2duMzFDY1ZRdVQ2TFhNV3NaMWNudi00S3daX1N2MHdPS3RwaVR0dXNnX2NOVk5vYldfNzllSW1DaV9WUFF5OWJiRV9qcldfQQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "What We Know About Three MERS Cases in Urumqi With No Clear Source - Around Prague",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObm1vTkJLSmlPRHlhcW00WGRhRldyMXBNY1lud08zeS1xUDRoMDNmU0xiM08zVHJ4SHcyZk1sZFloa3B4bERPeF9RRDk4b3p4Vkprdkl3VmlYUnV6RjA2S2FWaWJsXzlvNUF6Mjh5NENOVm54TGtEa1BkT0FiTTZ0QndfNUJPeXdoZU9iTk1qTzVoZEJDNzhmeTdQVkRCdE1hdnBic09XSDZLdw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -23414,6 +23713,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEk2Q1d5aHZJalh0aUE0RHVuOFNVbXNFWUVJd2J6Zi1PTXBoOGpXeUtWS0NrVE1RZWFoS21MdnEyUnFLeEhCVjlyc2JseFBudmFncTBjVGRxckpOcTQ5MVU5WlQ5Y1FmTWJ3czVYc2RVVTVvNjBpMldLNHVTQVFBNXIxejQxYWNaUTRZWGQ2NW9OcTlrNVFEMGppMEZ0eWtyY0txS0JLWlhMYlHSAbABQVVfeXFMTnZscmpHclZHdEN1cmEzbXp3WERYa0dZbjJHYVN2RjcxSWFYY3BLT2Q2RFJXNGQxYXd4VE5qVXo5YTVHdnEtTGNZdkxhZEJxVVlrQWJETXJfdVZRTEt2bk84b0ZoblozTXc4amRGSjluRlQ4LTNJWHJGTlEzbjBqUWd0bkdhQVB3cDlqVzhZVkxyZTNQSTVka0psMVhudUxqRXE0QVcxREtWZ0hMUUhhX0s?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC unveils measles prevention plan as cases rise in southern Kentucky - FOX 56 News",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFZaWmRuaVJrV01iN2Z0NjR2d3VTUUo2MHRBSE4zTnU0M3h2RjRYNkxBc0w1TnZyMDRJUm9say1sZWFyd2puX1ZiQUdFOGJDcHI4S2ppeXVhR3hCX29sNnNscU1DU3FXNXY1UXlrUklWaVpxLWR4LWUycS11WEhpbWhzTjd4Qjk3ekVDMVFhdGZ2d29HV0syTW5Oczd5NDJ2a2FzZE5DMnBrOUk?oc=5": {
       "archivedUrl": "https://web.archive.org/web/20261208204538/https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate",
       "archivedAt": "2026-12-08T20:45:38Z",
@@ -23921,6 +24233,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxtdFNSZFFUSHgwWWlCa2ZHcGw1LXRvWmRqQm1lbjZFaWQxcFZCdUx5WkdJcUtiZFhzZmktT29WN1k1V2U1YTg3ajVIZzVSU2tTMW01ZVZaWFhOZ2kyZmc0SnkwSWU5N0FsZXVWbFVYZjNXNmxTWU9pRHdDbjFsc00zV3pzMmRFSFlLQ0VTaVZaMmpjSW5LZDZOaXlRZWljSWhsUFN1YzZrQ3lsUGc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "One dead as China reports first MERS coronavirus cases since 2015 - The Kenyan Diaspora Media",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdS1Nd3Z3ZW44dW4xMUthQ2NXaFI5LUhTNFgzZURlYlo5ZmNrb0RqOTNqTlBKbGx1VFd3dEgzSjIyWFJfeFdNZHZ0aDFzaVowN3Jkc1lPYUZCVXBkWGpaN0R5azNNVjN0MnlRLVVpNzVzRlRrTzZHRmtKMUR6THV6SlZKem01eTl6YnlfNndZdGpFaXpOempCcGdvdlZQUkxYM3FUVmlkdDRlbVpxUmc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -24062,6 +24387,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFhlUXVaNTRGVDlzMjdXb09WNGkxMGkyTzNKVUk3dmtDRVlJdi1XMlJZM1dFdHpNWU9uUHh3WktnNjREdGxQSVdRZW5Oa0x5NEpKOHctUHRjcGI5R2pxT1BteS1BbDdDTFZFZWdaeXVBX0d4ZF8zVWEwTDZlMzAyWVBhOUo3UTgzUlpxTHplZDYwTWh0NFAwVUNmcERPM0M2WC0xd1pmMkdCaUlfYkE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "MERS Coronavirus in China: 3 Cases and 1 Death - Respiratory Therapy",
+      "publishedAt": "2026-12-22",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVEJ1MmYyV3NDRUh5OExGdkFNVFh1eWVzckFQdmxYbGNGblFaLXJiMzFGU3hhUXJFNklxRkxVQjBPUGUyeURHaE5JTnJjOTdMZjlyQkJSX0wtLUxUUEVidVdxNXB4VWdiamZFekl5c3VBXzMyQ0Z5MlVHSHhCMFB2Q1NJZ0g5QmoyZDBEemdkS01Fbk9ydUwzUU1vdVdnb2ROUWdtSUlJTW1yVlRxRWc?oc=5": {
@@ -26157,6 +26495,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMitgJBVV95cUxOTFJEZTJubDM2TTdPSk5fOXhMYUlVRHJOUkhBTkd1ZklZZXJudzZMVXg4WTQ3U3ZJRVZ2VUVmS2h0SVBtYzBIenNhTmFtU21feWx0YnRwODNsTERfdmh6eHdBRHRGTlhqRVI5bWJuYTJjU0tleFpTQ01vOUxIdC1TZGZJV1BjYnBxeU1qR1hEeDZBRUI2WVRVbFo5RFREbElFTU56VklkVzh2ZEdfMUdVZ2VqSVVOenJ6cEpvc1QxdUlHSTIxeGZaV0tLQnQ4NjBfLUxpUlBQR2V4M1ZKMmJkRm1JaUlOZHloS3MwZUs5YTJDZWNidG9XQ09QOFJrcG9SckFDb19ZTjNZYmhVMEx2dW85SzZUVHlIczB0NHBrVnNyMmxiSFcza2JmM0JEcTAxWWY4TDdB?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC says it may take three to seven years to restore US measles elimination status - WSET",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMitgJBVV95cUxQOU5BRnVldVRoT085bXo2MlhiU0JzcEx2djI3ak1DckdLNVAtdzZtdHRzaTNoV3ZIa1ZJV2ZFckVtRE5JcjlqUWlWY3FzM1AwRWF6aFhkSHV1enF6WHpjTUp1azVYNDNTT3RQcG4xMkhoVy01Nk93RWR0Mm9aZVlEdzVjbmd2UEc3aDdkcjRFV250UHc0djVZaFlUOHVHOGZNaF92UTVIWDQ1NWtpai11YnF6MGJTQUk4Y2hPUTlOaWhLRjU4Y3o0LVlmb19hR0Y5Y2NhampzbldhaG4xSC12VVpJbGt5cHF6QkxDRG1rUDRJd0F5ZGlRaE0xcFpMS0p4WWdjUTJPenBtOUJBaDFYVXQ0aUtjOW1KQmg2NUw0NjRSNHcxUTE3WTJWNEVXYUl3R2VuOVF3?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -27691,6 +28042,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmQyY0taTjU4czFfY1lfbVVUMFZUSlBmVGlYcWt2LXBkQWI2bE5tS1ZBMUhQb3FaVFExTWs2bUltSktkVlRJZDFhcEY2Sjg0QnZELUVCUXNxRGd1MnhITHJ1ZGtGc2drVHcwclI2SnJzazN0WGpjLTNLT1lkWFkzY1JqbUFiZTh6YUxuc1F1RkhrTDlVbEJicUhEeHo4WFhQX05TNzRTbS1QWXlwaVExazB0cmMtWUJXUXhNMDFIOA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Tajikistan installs thermal scanners at borders amid MERS-CoV cases in neighboring China - AKIpress News Agency",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZWxwRHQ3VnZmcWVuX3dyVzZLUzVtVXRoWktqbzlFbFpQdDRIVzNsMS0tdndDOGRUNU5OU0pjQ3U1SlRUd2p2QUxIVk1GaTlLVEtlaFdRRElUc1BmazFMNnJKZnFpWE5VaDhvbEdZUk12SkVGQTJMbXExbFNwUmNZMHBETm9TcVZ5M3NfYzRhUTViNnFRUWtVMG8wdDA0c3hpQWc4UzBNcXJ3REhNa3FYUmVYdUJWZy1LZ2p3UTBxMA?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -28744,6 +29108,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQTRXelhOYTd3c200SmN2SkdWOFYyZm9CUFN4bndtVVRpbFI5QlN0OGJKZVNOUkkwOHBzX01DazVZN2c3Vm9TMjdxREtBa2s3c045WkJ0RUtoc2tuTEVzQkpva09RcU5vYVR6YndiNzhvcWJxeTdkUTNXanFVMFpRM1drbWw5M0pqVXpWWTNENXZwdHVyZjBQa01Cb0pwNDd0WDlBZ3FZaWZieUk2NDFzdE1SYV9qTnlTUnd0Yy1tRkd3NV84dE9B0gHMAUFVX3lxTE5Kc0hGUHB2SDNObUdrcjNuTmFHN0VvTXcteXN5VGxuamxZVWQzM0k2d3Y2NVVDNUdlRXV1cnNqVkZQNVNleG9meUJlNGxRRHJuZi1QMzV6cmhGMmdOT1lGNURjZWk0MW1vUmlHLWJCRnRPc3VQcVQxWG1VamtYNVdSOW1HSVZxY0pVdmh2NXlXU3ktZ09UQzFJVG55bHpEMWNhblF4NFFhSTFKVldwWkdwSUpfLU4tZXNBZjhaNkUxMEdZTkkyU29vMFJsQg?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "MERS coronavirus is back in China after 11 years: What makes it deadly? | 5 facts - The Statesman",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZmprX3FTTWVEaVRnYVhTMXJvV3ZaUUtLWFQwX1RBYzVzRzdVeHZwNlFheDhHbENKRG1ZMDl0WFN4RHVlTGlSVFQ0QS1Ka0cxb1J6dlozOEFjOFBxRXA2NGhvNGgxR1pReUFDS3U1N0VuNWZoMTcwOEN2Y0pNcW5tWlE1U3RCV3ZmYU5keWF1RV9FZWRoUUdrSzBFWHlVVFU5YkRtUnpHbDJ4TFdwa3FYY2xfY1BmaWJCbF9ENjRLTVRHMHZOZjlz0gHbAUFVX3lxTE9IMmlOQkpBWlkxRjh2a1RPODJEMzRTY1N2b3JIWUZkckEzak80ZUkzLVFZZnRLMGFleUhGWE5OSl94dkkzUnZSZWM3MGp6OXpwdFc3YWhMQm12OTUwUEZrenREbFJpQVBRdVFFNTdSdE5ZWEpZQnp6QjVNS0dwS2x0dk5Pdk5DZ3h2UWQ2MnBpcWVCbDZteXAxV1NUN3VoTVMzbnlNWmlPLUxvTUpMRWM4dm5rYnZPRXVGR3p6elJmbklZMHI0Ylk3d0E0NTE3OUJyRi01OURMNEF0UQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -28885,6 +29262,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYlFtZDR5V213MUpmNjJZcEVjNUVJSzdmOEUya1VzbHdMRy1QRk9VbkVVc09abHR1YTZ5aWlUV2xCOWNfbl9BLXBtX2otSU9CejBtVTB4M0x5ZWowZURjTE0zNThRV0tMeXhiTUN5VmoxOThVYnlnWkxTdG9oSXhpLTZoSlNwV1R5N3NNSEZuTjgzblYxRTUwbkVYdkRZaWE4dFdybG5GejhrRHI3Q05udXBqeHBNOEUwUnM1NWlFNkxWRURWZUs4T9IBzgFBVV95cUxPeVN0emtJVzlxcjBZRkxlWTJrb19TNy13dkh0dW1nM3BUMERMZnFpazBDYnExNS01bXZSNzZ1S0pvc0VUTDVDNzQ4blpZVlcyaFdWWnNnb0dienBoU2x5TmRoeHpQSnVRWUhhXzBjM1dqemluNnpUT01kOXI5VWRtNi0tcHkzLWVveE92WTZqelVWbmhKVDVieTJyc1JXU2JZS2NUOENEM2xuUDgxSlNySTF4bzNxMDJ2T3BWRFQwWlhnLVR4NVRiNzMxZzJlZw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "MERS without a camel trail: Urumqi's three cases pose a puzzle - The Times of India",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGRWZEZpRGdVNjkzRWs5VnNCMExnYXE2WmdHU21WUEJaeEVjWGVMZ0w3dFBLb3ZnY2dObzEybEtuOFFXZzltcUVKV2JSMElqY0dMX0cwb1lRN3pJYXdJRnRseDlMT1NzcHhGX1NLeVJmVm1SZjVSSm5iaWdZQmNrUHh3T1lOU1dIWmlqMm95QXA5c1FxMXZOYkFzM3B3Y2tzYXRoNVV4UkRkbUFCZWZoSUl4LXlpZV9KWkdjcnc2UHV6TzlzdHlwdQ?oc=5": {
@@ -29548,6 +29938,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkkyTFFZY3pYVEg5cWJwYVZNQ1VDY0FIXzM5T3pjWU1yTENOV1pJSWFIdU5BZ0ZVXy1GWlh5elZGZkxoNVpMbS11dnE4R0JiN2dzclppNFdvR3djM0RjWi1YT0VpaXgzNmQ5WmFfRjJ4WVNQbWcxMkhhSTJJMjJVUmw4clVxU3JHVXljUmFFRk52bklKdU1WZWRueHJpWER4RllfZXNRN2ZEN29wOVhGcVd5OE5QbllINnEwQXNkWS1QNjdDNFJXWHNwclM0Szg?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus - World Health Organization (WHO)",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWW5YTzFYQkUxdG9KU0VpME9uTTZtOHVVeVBlSHUtd3dSaXRNWDhxZWt2X3lEN19pcUpJSDNPU05FT19mSlNZNE1sWmk3V1VmNGZ1TkNkWVNDaGNCejNJTEZFSnptTC1qa3dGcERicXQyVnU0YnVrUW5BNmdYRDMxRXJIVVdqeUpRMWM4YmtCRC1JRkkwRlp2bk9WQmdJaTN6SW9MLXlrbGpNRy1qT1BPSWM3N3c4UHVuVlR0dEFrM1VzRVdJR0NVWWw1NzkyOG_SAdQBQVVfeXFMT0dnaFVGMHpCZ2xEcTNiQTVSSWdVU2RlTk41bWlYMzFxeXhLckI2VFh3RC04dF9KV19pbkhYVTlhOFZHVzUzUlNVQU02UGRZaXhPMkhoZ21qc0hrMjc1ZzE1QTgwOFNyalpRS0l4LVc4VVVDRzQtZGsySEtEV1BiVzkxQ05SRmxla0YtVEhRMW9NNTd0MnI0X3dNRjBabDlucm1vNzdreXlQNmo2TWI5WG9WMEhkby1lMVlEVXUxVFk3RFg4d240Yk5LNWhoR2FnWnlLN2k?oc=5": {
@@ -30416,6 +30819,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://www.who.int/emergencies/disease-outbreak-news/item": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "https://www.who.int/emergencies/disease-outbreak-news/item",
+      "publishedAt": null,
+      "source": "Curated (src/data/outbreaks/mers-2026.ts)",
+      "kind": "curated",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON598": {
       "archivedUrl": "https://web.archive.org/web/20261011220303/https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON598",
       "archivedAt": "2026-10-11T22:03:03Z",
@@ -30492,6 +30908,32 @@
       "source": "WHO Disease Outbreak News",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO global MERS total, less the end-2025 total snapshot 2026-12-20: 14 confirmed, 3 deaths",
+      "publishedAt": "2026-12-20",
+      "source": "WHO global MERS total, less the end-2025 total",
+      "kind": "toll",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
+    "https://www.who.int/emergencies/disease-outbreak-news/item/middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO global MERS total, less the end-2025 total snapshot 2026-10-05: 8 confirmed, 1 deaths",
+      "publishedAt": "2026-10-05",
+      "source": "WHO global MERS total, less the end-2025 total",
+      "kind": "toll",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://www.who.int/news-room/fact-sheets/detail/west-nile-virus": {
