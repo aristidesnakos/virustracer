@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-24T08:45:34.025Z",
+  "lastExtracted": "2026-12-24T14:35:54.850Z",
   "candidates": [
     {
       "id": "news-7713a81e219e898b",
@@ -14,6 +14,20 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-12-24",
       "extractedAt": "2026-12-24T08:45:34.024Z"
+    },
+    {
+      "id": "news-929f6cff40191c39",
+      "country": "Kenya",
+      "iso": "KE",
+      "flag": "🇰🇪",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Kenya declares end of Ebola Bundibugyo outbreak.",
+      "sourceTitle": "Kenya declares end of Ebola Bundibugyo outbreak - Johannesburg Sunday World",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2ZHYTdUTllxNUhHcTRhMl9POGFDY3gyNFB6N0FlQ01VWjdDNlREUExVXzNzOXI2M1NMY1hOV0tKVkpMSmNaQURuNHR1ZnNadzlCbkF6eTU2OHJ1UHVPMWVDUlcwWWdna0JhdkQwMmNlVFVlUlJDbkJ5Y2h4TzlzRk1RdFpxa3NN?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-12-24",
+      "extractedAt": "2026-12-24T14:35:54.168Z"
     },
     {
       "id": "news-067fa76fc60d1ea6",
@@ -269,14 +283,6 @@
     }
   ],
   "checkedIds": [
-    "news-250eb8855f2aa687",
-    "news-5ae54f47ed0cba50",
-    "who-a8539ec0c459be30",
-    "who-b9e6ae5e194f9bb2",
-    "who-a30a1e29f288a7cb",
-    "who-8de72dc465b9a876",
-    "who-9e2415d800c908bc",
-    "who-37f80d382bc0ef95",
     "who-ecd34447b317e163",
     "who-64c7c5ad21cacc31",
     "who-acb55c745b3f72e9",
@@ -1268,6 +1274,14 @@
     "who-1a0c71e7ee311a3a",
     "news-b1a1b480e195abab",
     "news-7713a81e219e898b",
-    "who-19d6804c5cf4e530"
+    "who-19d6804c5cf4e530",
+    "news-0966cdf2ceb40480",
+    "news-07cfddf29575fb58",
+    "news-41f8fd65c6ebf57d",
+    "news-acc3f72450948b64",
+    "news-929f6cff40191c39",
+    "news-9b78f35df34f74b9",
+    "who-e33993b56e82fcdf",
+    "who-6f40ae2a0030822e"
   ]
 }

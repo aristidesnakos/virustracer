@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T08:45:34.025Z",
+  "lastUpdated": "2026-12-24T14:35:54.169Z",
   "signals": [
     {
       "iso": "KE",
@@ -10,7 +10,7 @@
       "firstSourceTitle": "Kenya confirms first Ebola case as man dies in Nairobi after DRC return - Al Jazeera",
       "firstSourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWU4tT0ladzQycEs3clVzTmFvWG9NOGZ2cHNvU01WVzB5Y3o0aG9kMkxvZVVjdUlaLWRxbHVZLWNXRGk2ZXUyQS1sVndJQlQ4MkNUdnlLTmoySGJLbW5IeXZwSVNHZ1N4QmVLTGRLRGRqLXV0QWpESHlWOURnSFdWdzRwNUFHWTZ3czBjQk05NU9pMVlTQlhUMENCeFhjTGNwNjVHY29XaFdLTnpMNHFhUlJJWWZWV0HSAbwBQVVfeXFMT1pvZDRrM2RuOFRPV3kzOWc5YnpZN3JvRURsZ3kwemZkTDZYeXNUOHJLbWlhYU4yZVkyRTdXWnkyNHZrX1F6RjNLY21tMVhyU0YxaWR2Y3lxejVVUzNGdU51eEhmamktT3VJdXY0cnFUaTRtX0V2Vl9GcHhVc3NCUnB1WWdzSHpWYmxUd01lTHhtaVE4UzRmXzJ3d3NYejdXX1pWT2lhVnBYQ3pPRnNMa0lxaE1lejBLOTB2Wmg?oc=5",
       "firstSourceName": "Google News — Ebola death toll",
-      "mentions": 43,
+      "mentions": 44,
       "maxCasesMentioned": 9,
       "maxDeathsMentioned": 2,
       "seenIds": [
@@ -56,7 +56,8 @@
         "news-c14c155da1e8317d",
         "news-c64ae77091a4a295",
         "who-ea37e207a84b36b2",
-        "news-7713a81e219e898b"
+        "news-7713a81e219e898b",
+        "news-929f6cff40191c39"
       ]
     },
     {

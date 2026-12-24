@@ -1,13 +1,6 @@
 {
-  "lastFetched": "2026-12-24T08:45:36.182Z",
+  "lastFetched": "2026-12-24T14:35:57.271Z",
   "processedIds": [
-    "news-08b9c6b6b8524f95",
-    "news-b354a5364c45a605",
-    "news-ddd224b7e7bd340c",
-    "news-d364a691dfdb481f",
-    "news-2550273027925fe1",
-    "news-9ef3556da122e8f7",
-    "news-7734949fb2ae68ed",
     "news-d7bc8a3414dfd615",
     "news-8b5d4d0846fb9602",
     "news-36bcfb1ab4945e3c",
@@ -1000,7 +993,14 @@
     "news-024e55c700d32f90",
     "news-1b457fdf35f604ca",
     "news-f41ae9659af45978",
-    "news-51302bbbe2beb7dd"
+    "news-51302bbbe2beb7dd",
+    "news-0f7272708ccc0660",
+    "news-e125a2d9740291f3",
+    "news-f6bb5b5e4144c212",
+    "news-cb99a3ce956c48f0",
+    "news-4aa8fe7095851790",
+    "news-e767bde5f3d49d7c",
+    "news-b54de987c906aa05"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,26 @@
       "date": "2026-12-24",
       "source": "Google News — US measles cases",
       "summary": "US measles cases reached a 35-year high as the CDC released a new response plan, Midland Daily News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-cb99a3ce956c48f0",
+      "title": "CDC unveils measles prevention plan as cases rise in southern Kentucky - FOX 56 News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEk2Q1d5aHZJalh0aUE0RHVuOFNVbXNFWUVJd2J6Zi1PTXBoOGpXeUtWS0NrVE1RZWFoS21MdnEyUnFLeEhCVjlyc2JseFBudmFncTBjVGRxckpOcTQ5MVU5WlQ5Y1FmTWJ3czVYc2RVVTVvNjBpMldLNHVTQVFBNXIxejQxYWNaUTRZWGQ2NW9OcTlrNVFEMGppMEZ0eWtyY0txS0JLWlhMYlHSAbABQVVfeXFMTnZscmpHclZHdEN1cmEzbXp3WERYa0dZbjJHYVN2RjcxSWFYY3BLT2Q2RFJXNGQxYXd4VE5qVXo5YTVHdnEtTGNZdkxhZEJxVVlrQWJETXJfdVZRTEt2bk84b0ZoblozTXc4amRGSjluRlQ4LTNJWHJGTlEzbjBqUWd0bkdhQVB3cDlqVzhZVkxyZTNQSTVka0psMVhudUxqRXE0QVcxREtWZ0hMUUhhX0s?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC unveiled a measles prevention plan as cases rose in southern Kentucky. FOX 56 News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f6bb5b5e4144c212",
+      "title": "CDC’s measles plan gets cautious praise, but key questions remain - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC's measles plan received cautious praise, but key questions remain, The Hill reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1080,6 +1100,16 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "Measles cases surge nationwide as the CDC unveils a new response plan, San Angelo LIVE! reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-4aa8fe7095851790",
+      "title": "CDC says it may take three to seven years to restore US measles elimination status - WSET",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOTFJEZTJubDM2TTdPSk5fOXhMYUlVRHJOUkhBTkd1ZklZZXJudzZMVXg4WTQ3U3ZJRVZ2VUVmS2h0SVBtYzBIenNhTmFtU21feWx0YnRwODNsTERfdmh6eHdBRHRGTlhqRVI5bWJuYTJjU0tleFpTQ01vOUxIdC1TZGZJV1BjYnBxeU1qR1hEeDZBRUI2WVRVbFo5RFREbElFTU56VklkVzh2ZEdfMUdVZ2VqSVVOenJ6cEpvc1QxdUlHSTIxeGZaV0tLQnQ4NjBfLUxpUlBQR2V4M1ZKMmJkRm1JaUlOZHloS3MwZUs5YTJDZWNidG9XQ09QOFJrcG9SckFDb19ZTjNZYmhVMEx2dW85SzZUVHlIczB0NHBrVnNyMmxiSFcza2JmM0JEcTAxWWY4TDdB?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC stated it may take three to seven years to restore measles elimination status in the U.S. WSET reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1170,36 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "The CDC detailed its outbreak plan as measles cases rose. KREM reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9411fa094d47aead",
-      "title": "CDC Releases 5-Pillar Plan to Regain Measles Elimination Status - The American Journal of Managed Care",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0xVVlluZXZxTTdRMENMMlQ2YXlheElHVTV6ZGVJVi00aTRYNGlWdkp6aElHZk90SkZwc1BtWTE1QnhhWVRBRUR1S3p3NW41bFI1anlaMVRNMG02WTJLLTJkdWUtLWxFWGoxeVV4S0kzT2g3WlhiNEMybjFVMzZvSXFLWUI3LUkzeTBnaEVsN1pfbk0?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC released a five-pillar plan to regain measles elimination status. The American Journal of Managed Care reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9ad34f4b9609bd0e",
-      "title": "Pennsylvania measles cases top 2,000 as outbreak accelerates - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUVKV0t6Sk9iS25NOUFKY0lpSGY2RFp5enNvVE0yemVRaG9DWnZLalh6X1ZzOUEtM3h2TnRRampXY19oR0NQNFFDUTNyeWFpLXBFWExvVUc4M1lVZzNCMTZ3RVVvRWttckxDV2sxV2t1MFU5NEZ1YTVVNzJaRnZ0NEM4RkxPeGlCTFQ4Y2pFQlRQX1ZXQTBfdnNHcFNMcDdOMEFqd0llQzZzSkRpdnc?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles cases have exceeded 2,000 as the outbreak accelerates, Reuters reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9b0f90977d391e19",
-      "title": "CDC Unveils Plan to Restore U.S. Measles Elimination Status, but It Could Take Years - Solomon's Words for the Wise",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDR3aTRFd2tWZzBTYTYtSDVDYnlMSktTQVBLLUxVT2xFNXhYWVZFeU1wTVBnVk1lZGpNY1Fzc2ZEYWllVVEwZ0pMemdiTWthbHpWYW42Zkw2VVotTTFCaEhHUDhXbVFtaFlzNFRFVUFnSWxXM0dqUThzRnhDX0F2djhrNFdtMDBTZGtxZC1qcmxqbGRSVUpPQWRmeFpUUnFlR2R2X1ZTeXNrQzlFa3c?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC announced a plan to restore U.S. measles elimination status, though it may take years. Solomon's Words for the Wise reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

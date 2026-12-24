@@ -1,16 +1,6 @@
 {
-  "lastFetched": "2026-12-24T08:45:33.389Z",
+  "lastFetched": "2026-12-24T14:35:52.843Z",
   "processedIds": [
-    "news-b5c3e0d2b27833ea",
-    "news-4e7cf55b2ea9aed1",
-    "news-3848b672acb04377",
-    "news-aae541cf79fda3aa",
-    "news-20e3978117e685bc",
-    "news-d2a2cfbb9f15a167",
-    "news-044243884a624eff",
-    "news-313eb938a95c0825",
-    "news-e56a240a08dd8488",
-    "news-cd2c04db142389f4",
     "news-3ebbd4e72425b837",
     "news-24d8b4c7f7023bfd",
     "news-d6cf493280f8e2d2",
@@ -1000,7 +990,17 @@
     "news-7713a81e219e898b",
     "who-19d6804c5cf4e530",
     "who-2141769afe0570e3",
-    "who-da40a7dbf0296d29"
+    "who-da40a7dbf0296d29",
+    "news-29e481ca6a46ac82",
+    "news-7b80494422e7c12d",
+    "news-0966cdf2ceb40480",
+    "news-07cfddf29575fb58",
+    "news-41f8fd65c6ebf57d",
+    "news-acc3f72450948b64",
+    "news-929f6cff40191c39",
+    "news-9b78f35df34f74b9",
+    "who-e33993b56e82fcdf",
+    "who-6f40ae2a0030822e"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,26 @@
       "date": "2026-12-24",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Kenya completed 42 days without new Ebola cases, and the WHO commented on travel and health. The Voice of Africa reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-929f6cff40191c39",
+      "title": "Kenya declares end of Ebola Bundibugyo outbreak - Johannesburg Sunday World",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2ZHYTdUTllxNUhHcTRhMl9POGFDY3gyNFB6N0FlQ01VWjdDNlREUExVXzNzOXI2M1NMY1hOV0tKVkpMSmNaQURuNHR1ZnNadzlCbkF6eTU2OHJ1UHVPMWVDUlcwWWdna0JhdkQwMmNlVFVlUlJDbkJ5Y2h4TzlzRk1RdFpxa3NN?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Kenya declared the end of the Ebola Bundibugyo outbreak. Johannesburg Sunday World reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-9b78f35df34f74b9",
+      "title": "Kenya declares end of Ebola Bundibugyo outbreak after 42 days - Antigua News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNWpuYzZzNUNDMXZudi1HN3pZeURvY0t5N0dCcWRWamxSOUZPWGpKYnVlay1Ib0RfSnNpZWZPVG9SSmI2aElmYVQ5WjNZWHcyU2ZSNWU2UXY5Y1ljTHM2aWpNQTJHTjZIZ2o4cVFfWDZhcDJsdVJNZE00ald6U3NVQmxR?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Kenya declared the end of the Ebola Bundibugyo outbreak after 42 days. Antigua News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1180,26 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — WHO DON",
       "summary": "The Ebola outbreak was declared over in Kenya while the deadly epidemic continued in Congo, USA Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-b03902951534775b",
-      "title": "Kenya declares end to Ebola outbreak after 42 days with no new cases - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMU5TejNfcUdNS09ZcFdEa0tha2JSMlNpUlh3X3E3VW9sMndRZGlGNklicVdfR3pwdEtoWnpoVmlyQ1FVb0lHYjRSZlpPYmFjTWxtaUR6S3lNdVRBaWsxR0RxWVJJck1sT05iWFotMFNPYXFhSVB1TXZvTDE4d3ZLcThqaWw1b0MzY19NRUpnYWpadjlCMGprd29rTldPUXdMR3BQR2pUcDZ2WUVhZ2tTNzhCTQ?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — WHO DON",
-      "summary": "Kenya declared the end of its Ebola outbreak after 42 days with no new cases, NBC News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-ea37e207a84b36b2",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RFBKbl9TUmNEUGdvcGtIRndWVVhRczF1YXFRSklVN3JOTTVHQi0zQ2U3N1hxUTVwb25lb0FaZmZhVFZFMHlQRnl4RE9faGVFVFVrNEJ5RzE1bjA?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — WHO DON",
-      "summary": "Kenya declared itself free of Ebola after 42 days without new cases, BBC reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

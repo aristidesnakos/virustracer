@@ -1,0 +1,23 @@
+{
+  "lastUpdated": "2026-12-24T14:36:05.346Z",
+  "signals": [
+    {
+      "iso": "CN",
+      "country": "China",
+      "flag": "🇨🇳",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-24",
+      "firstSourceTitle": "MERS detected near Kazakhstan border: Three cases, one death in Urumqi - Kursiv Media",
+      "firstSourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWoyenlORFoyYzBYRlNINElCY1E3ZUNBVzVKYUNvMVpOdUtjY2VKWlQ5U3ZvRFZ2N05IMjhqTFQ3ckJQei1IRHpiSlNObFRVQnRpYUpnRVNudVgwOGI4OFgtQWlzeVZHUXA2c3BkUHduV3ZiMGFpQk5xbjh6T1NJRG45dHlkOTkzTkpSWWFqSk9WbXp0NWNUU2lJMkw2U1RlamxmQjZ0bVVBWnZVQmlmZHY3OE9PLUQt?oc=5",
+      "firstSourceName": "Google News — MERS China",
+      "mentions": 3,
+      "maxCasesMentioned": 3,
+      "maxDeathsMentioned": 1,
+      "seenIds": [
+        "news-c047bacc78b3995f",
+        "news-e9350c45cfdeb0d6",
+        "news-b69a7b67dc87f06d"
+      ]
+    }
+  ]
+}
