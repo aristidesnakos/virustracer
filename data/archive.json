@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-24T14:36:12.653Z",
+  "lastRun": "2026-12-24T20:28:17.879Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -3727,6 +3727,19 @@
       "lastAttempt": "2026-10-07T20:11:28.815Z",
       "title": "EODY weekly West Nile virus report snapshot 2026-09-24: 396 confirmed, 36 deaths",
       "publishedAt": "2026-09-24",
+      "source": "EODY weekly West Nile virus report",
+      "kind": "toll",
+      "outbreak": "west-nile-greece-2026",
+      "resolvedUrl": null
+    },
+    "https://eody.gov.gr/images/%CE%95%CE%B2%CE%B4_%CE%B5%CE%BA%CE%B8_%CE%99%CE%94%CE%9D_24_12_2026.pdf": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "EODY weekly West Nile virus report snapshot 2026-12-24: 465 confirmed, 61 deaths",
+      "publishedAt": "2026-12-24",
       "source": "EODY weekly West Nile virus report",
       "kind": "toll",
       "outbreak": "west-nile-greece-2026",
@@ -11272,6 +11285,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrVFdxOE11ZXpienF1bW5FcVRKQXVnay1ndlI0OG1lbmY0NGtDdTRnUHJjRDIwOTJsampIQ3lEeXloVVkzcUx2ZnlabngzYlFqMU80TE5weEpNZUZkdUkxeE5RUko3UEF4UDF2RmhPdXc1OXZBVnF0WmE4WjZQZXfSAYQBQVVfeXFMUG9TOVVtVDNZTUF4QjVGQXA0V1p1LTJMdzVnS0kyVWJENDhWMFBqWFpTTEp4WENMTDZxSnljRmFiLVlBVmtOM1JmazdGMEV0Vi1fOWpRU2pkUWpWSHNFZ0dtbFJ4TDh3YS1kd1RzNHA0ZXNEaVBsRWN0Nkd5RXFGckw0RE1X?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "UK GPs told to watch for MERS-CoV 'camel Covid' after China outbreak - Yorkshire Live",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS Saudi Arabia",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrbnhiZWt4OHMtMXpOMEwtMmxjYTVDQXdOOC1kTDhpS0FzLVFRTjVtNWlTQ1NsNHFJaklzSTk2aUVhZDh0aGlhOHhSWU1YNGRqZXBKeGJ0NzRnNzUyb0lwZ1lMSGFVRUFveVBnR2k5ckJ1dS1wU0EyX3lIRnBITmc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -11335,6 +11361,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vVS1yMjR4TktqS3RNODNDTzc0cTc4bVAzODBRQ3B4cWJmZ3ZobnFiUGhvM05RcVJ4bzFEenE2eEN1UklBcGhEUlpMeTBpVEQ0OWl3c2pxZTZTWGtNRW5jRzhWYlREZEtGU0RtSUVIakQzcHdiSWRSOVlOM3k?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Understanding the risks and proactively preventing MERS-CoV - Vietnam.vn",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS Saudi Arabia",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE41NjhfZHZ1TUxybGxMbHlyNjltSk5XaHBJbG9obm1ZUGEtc255Q0pyTlBwVXp1YXktTEVvZ1dOQWVpMTZRb0hoekdwaUlKV1V6ZXM4NGlOQ0VNcURKR3pwcVVjUUFXd3o0U2JQclFPR1ljMjBMUFJURlR1ZV8?oc=5": {
@@ -17224,6 +17263,19 @@
       "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUlEU1N5dDNIRHpKZDZ4eWdwVnRpUF9XTUtmVVgtVkVfNVhKY2ZCYjAzMGRzZ01ZZENxekk1eDhLR3EyWk5rRTdOZU1ZYmdkTEJJbGE5NkJPd25lRUtXZDFHR2NwWGJsSnB2RjRwcXVzeThkVHptdEpkdlBZSjBwb1NMNVhvV19lZjNhM05Fa05YeTBK?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response - Home – Africa CDC",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVHk4VnVLOGIxX3dicDc5RzM4R2tZb0xwd3hzSHpuejBNRGdzNmo0QW9ta1lvTzZOMTlhRUMyQTJPbUJjTkJzdjFlajZGcEV4TDBYcXY4dEtWNGF4Q0VvY1pETzNjRF9ubkpFb3F2Z3c4NG5Zd3U2UGRYQlo5R3VIYU9YV19KaTZWT1pITXJkd19hWWlEOFE?oc=5": {
@@ -24441,6 +24493,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXlGdlJxaXB5TVNqQ2tXZldEcWxXbzBNb21xSnFDV2tZbE53MjlSdWJMQk1ySTRCX2RRQ29zeUROcy1OWUxaSE9JZ0EtX2MxOEp4RmZLS24xMlBOZXQ4am8wSTdiZ0YtQmR6VzM1bWdNQms0SnZWZkRmR0huQnVVV2Q4RlpZTVBscnNMODdwSDh0aXp4ZExwWlVhX29sSHVnV0Vld1R0N3QzV3ZmQXc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC unveils vague measles-tackling plan after US loses elimination status - Patient Safety Learning - the hub",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQckhpUXNVWXJrVGVkeGZJYVh4aXN2VlV4UHR2SXJMS0V6WFlYVnBjRjNkRldNVDVzTVZiSkFoN3Jqdy01aEMyYWkxRFJSR2FQelg0UnFvcms2NzlIRnJvLWlsQnl1aVFkVXl2MGhRY09OYnNoZ0ZCUDN6cVplS0NhN3g4dHRUZ2JqRFU4QXRoMThiMU9xZC1NRWtOMExHWlJyUDlXUVVXZ0xRWkhsSmc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -27704,6 +27769,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWDQxejBlVWdXOGd3azJMM0RybTFkc0hGYmR0ZVVVZVYxYzBBemhyMjhRZ3FjaGJNMnlLMEtITy1hSGlGTnpBbEFVMFM1aTd6aWhjVkhYZ1Q2NzBBa3lxd2V5V1dlTDViQnZoUFgyem9vbm5qTUhLRk8tdENEQkNEeXRVdUppbGc3Nl9qZ1RWOGRzMUxmMHdyTUsyTk9mZmIzdVdfaEo4RHJidWJBMm9UaWNDSmJpdkdEQlZSeQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO investigates human cases of MERS in China: possible link to camels from Kazakhstan - Il Sole 24 ORE",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1VMcTBBb254SFRPVnVsVjNFM0lsU3dzT0ZSMnNfZm5UbWwtRnloNDZpTzlYU1JSa2Fmd1F6UHFFRkw5MnRQLUZ5ZENUQU5iVHA5cmtGdE81a1V1cVl6dzhXdVRuWUdoWkZ2MWhhcmV6eGpTeDB5b2J4V0gwcWFNa1h1czc4WUlzTC1lZUJUd21sYUdXS0hkc1hmZDhRaDYyMk5wdk9TbWplaUVmRlJuUmVsb3FmYkYxM0RiQg?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -29158,6 +29236,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEhZQVhZbWQyaVJuczAyd1VWTGJyUmFNUDNTZ3ppUndWX1M4aXg5dmgzMnhLY3hhZnJzT0w1VHFwRGVNVk05dEhiTTI0dWRsaVBKZjZPTEpGZjJTMGNGZWJDTm5jaEZTc1hab0N1NlR1M050T0FaaWZYZFVIUEx0aHFrOF9SQm9iNUlpWTI4d0NaWk1fSU9fTmptcmhZd05ONE1BUGdMVTYyLUtKTTJyUWlOYnI4ZU9nVkZXUm1VNDlua2NCQzhR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "China reports 3 MERS-CoV cases, including 1 death: What to know about the virus and how it spreads - KTALnews.com",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0JDQkhUWnlhRzZmTTVaNkY2ZURjZFRSOHpLMzJzQ2I4b0p4M1h5NnJ5Y05kYlF4YzlmMVBrNDQwZHA2NU1hdThkRXkwYVNsaUdaWHJOQ3lNWGNzX1Q0dHlENUFsQTRFc1VzenZoN081MzZhUWxFTm8zSFo5S0RYTkFveDlwTkFaRlBGLVQ0ZVFUTFJ6ald5RldxdlY4b3FwYWVqa1c2YXFoQ2VBMGxiVkp6SEJvWXMyMEFIX0YxenZWMTFUQlFr?oc=5": {
