@@ -1,9 +1,6 @@
 {
-  "lastFetched": "2026-12-24T20:28:06.634Z",
+  "lastFetched": "2026-12-25T08:43:22.433Z",
   "processedIds": [
-    "news-5db034ee6b4e903c",
-    "who-3fc42d303bfbb539",
-    "who-a31148a18ea32b6f",
     "news-26156b0b32d0c7ce",
     "news-3fc42d303bfbb539",
     "news-a31148a18ea32b6f",
@@ -1000,7 +997,10 @@
     "news-20e3978117e685bc",
     "news-d2a2cfbb9f15a167",
     "news-50291313cdeb4345",
-    "news-f8694938d8ab940d"
+    "news-f8694938d8ab940d",
+    "news-86efbec7cdf4a89d",
+    "news-4e780e753628c3cf",
+    "who-bd7406389b14d8d7"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,16 @@
       "date": "2026-12-24",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Kenya completed 42 days without new Ebola cases, and the WHO commented on travel and health. The Voice of Africa reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-86efbec7cdf4a89d",
+      "title": "Islamic State Branch Reportedly Kills 66 Including Three Ebola Workers in DRC as Attacks on Christians Surge - International Business Times UK",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVA0YTVMYnJENi1RTmFRNy1WT3FxTmJRMWVGSXlWUEdyWXRULWptZ0h5MHJNU2FFUEI0bU1JTHZLVk02UXFvVHg1cEhydlFGZkc3RzRKdGVPSl9QTnF1bjZSSG50alBHLTFRSlVSV1FxSFcybExzaHRxbnRlZGFRRUtLYXJxTHF3Uml5M0psWHEwam5lNHd1V2JHVTNaRmY2Vjl0NnR6WU9aOUVaMGtod0NPd1hhcHNyWkhvRWpJRFlaNzVsaEE?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Islamic State branch reportedly killed 66 people, including three Ebola workers, in the DRC amid attacks on Christians. International Business Times UK reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1070,6 +1080,16 @@
       "date": "2026-12-23",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Kenya declared itself Ebola-free after 42 days with no new infections.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-4e780e753628c3cf",
+      "title": "WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - /06/31 - WHO | Regional Office for Africa",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeUkxYnktLUtGcHhLVU1OeS1sVklhZ196Q3gyRi1LVGhBMjNfQ0lpUUlpdXZTVzZ6OWY1b2FCS1lSem1BZnR6Y0swY1BsQnR3TkVYRTRvN3JCVXlZQS1iVXRTTkV1Wm0wem9oYTJrOERUcm90aTJxZjhWV0VmdVZob1hFTUwzWG1EbGNNaExsZlphY0tKUGY2YkZVd1FLRzRkQUxBZFNndjBWYlYtcGpqeWRUMEZ0SlVIM3V5QjNKSk1UaDlxelptcWt2eXRzTjE0Mlk3WlVBMzZXT2c1Um5zdS1HQ0tQcVZ0dEE?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "The WHO Regional Office for Africa reported a situation on the Ebola virus disease outbreak in DRC, Kenya, and Nigeria.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1180,26 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Kenya declared the end of the Ebola outbreak after a 42-day countdown. WHBL News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-1a0c71e7ee311a3a",
-      "title": "Ongoing fighting in eastern DR Congo threatens efforts to contain the Ebola outbreak - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVjlCeUNEeXhxN3ZWRkFNQTdJSDlmRl9uUENhZk40czJjWjhpRDlVUXhpMTNKOHdlS2tWY0NYeVZPZ0lEcENaalpKdFhoZmpGcTFCclBodkJhTHU3SWpOUmRVNlM0WENVNTNZMHdzeDVpcXNSbVBZTVRwWjc2LXNjdVlZRDQ3VmxtZEZGMXhn0gGOAUFVX3lxTE5mVHl4alN6enR1dFBnbS1id1hqWXMwOGpvYjBRZEFUVk9UMnd2Z3FkSl9VeEFrOC14dlZtN3lYLVM2M2VhWnJob0JCQ09telZYUnVBUklTaXl2SjFkN2xKSktJN0Qta29sX3NjZUJNQzNUNjJVdXdXUmtpS0IxdHBTQ3YxRVU4cG41TTNjeXc?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — WHO DON",
-      "summary": "Ongoing fighting in eastern DR Congo threatens efforts to contain the Ebola outbreak, DW.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-5f8a7ab1f5cffc32",
-      "title": "Kenya: Ebola outbreak over, says Health Ministry - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0dTWmt6YjUtbXRHUVpKekMtMm55NEpQN09lQkhSM0VCbXpjQ1Y3VU5uSUNkcDh6VHNINWhOT2dFQ0M5ZXNvOWtyVVVXM0d0WFZHRDd5YnNRTGV2RUhheE1rTlRyWnZRRHRFZ1ctOXRmOEYyMlFhSVFzcDFDR0xiX0xvdFRUQdIBhgFBVV95cUxOcExiMVdjSWllY1hiRGExeklBUWU1NjZaSDcwQ3R2Vno3UHZDS2lIaGVHSEM5X0kxX1JoSUE5VWlfaHdLaUtfaEJaOXEyRGZYZ0pXaEF6UkNqVDlKRDE2TTFnRGJJdUo1cEtkODlXODYwZkdWZ1FrUjJPZmlTdk5YUEZ0azBBZw?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — WHO DON",
-      "summary": "Kenya's Health Ministry declared the Ebola outbreak over, DW.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

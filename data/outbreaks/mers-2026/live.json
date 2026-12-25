@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-24T20:28:11.864Z",
+  "lastFetched": "2026-12-25T08:43:29.911Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -135,9 +135,59 @@
     "news-5343d2ccdb701945",
     "news-af8fa6597ba84258",
     "news-2b120191455b9d95",
-    "news-711a15e4e341a712"
+    "news-711a15e4e341a712",
+    "news-0839ecb1de6d2526",
+    "news-5aceb87ac95a2d1f",
+    "news-e8240b9017659e21",
+    "news-b121a0d44188db09",
+    "news-6a70dd21ccbf1dc6",
+    "news-e0a15ddfe5b72c35",
+    "news-df59145ef6c92ea1",
+    "news-42bee427a916f2ae",
+    "news-3a74204319db7a12",
+    "news-9853eb23b6b0ab5c"
   ],
   "recentItems": [
+    {
+      "id": "news-6a70dd21ccbf1dc6",
+      "title": "WHO Reviews MERS Cases In China After Genetic Link To Kazakhstan Camels Emerges - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1lidkxiT1VnX3pMWlNMdERMb0JsUmdOczhEWVZpSDZTZ1BpUTB3ajVWckpsVHRnWVl0SmtNNzZGM3QxR0E3Z0NQU2g3WEFObzFuMXhHMGNBVVRDdE5QdTRDNF9YQUJxLW43UUNyVGc5eXN3U1ZWZm1WZ3ZhTTBfbUJ1T1pFSERVd0kybzB6WXN4ZHM4NTBySHlyeUpFaXJZbmFxNkR4bDBaVWZZY24zcEtBbm82SzQ?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "The WHO reviewed MERS cases in China after a genetic link to Kazakhstan camels emerged. NDTV reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-df59145ef6c92ea1",
+      "title": "WHO: China’s first MERS cases since 2015; camel link probed after 99.87pc similarity - Malay Mail",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWV2VDZqN0U4NmNNSGJhVndsZC03TW1IOHBqcDlOaFZ5TlJzT0I0bEIyZEI4OTM5MW1KNU5aRDhQZDVTaXpHUVBZX2x1c01HV3luYmxHOFBQcU83TWlJRi02eFl5UG83VnptUTVDOVlLWGxLV1hDOGZUSVNiazFtTVVyQlNGdDhGMVZuVzdKS3BpUWQ0VVlpSTg1S25KMVNHNnFha01fSmtWRFloQUY2dzRoVlMwM3hoQVA2bndxV20xT0UzaXptTEk2UEkxaTlL0gHWAUFVX3lxTE95ampxdUVVTW9zaS1wbHVhc2VtYUEwYWZfY2Y4S0VlaWZSaXFHak5ZTFZwaHlUdm5lUElzZE52dERUb183aXpoMi0zTnh6cmdSNmdiQks1LUVEeW1rUUU3ZDBxT1JKTDdKREZaTHk1RFp0Z2lLZHprckZHQVBRTldNNC1hSk1GekNUMndnaU5RV0UyQ0lYVVoyMmxEXzZ0R19sTFp4YXNESWNLX0xhYUJQZVRseEFIVllFOGR1MnR4S1F3SGJyVzRpYklxQjNiSjQ4aXFMSUE?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "China's first MERS cases since 2015 have a camel link probed after 99.87 percent similarity, Malay Mail reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e0a15ddfe5b72c35",
+      "title": "WHO probes possible camel link after China reports first MERS cases in 11 years - The Vibes",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVpQNmpWY2lpUGxpSTdmX3k3eW5QUTJ1OEw0UG9ELU9iaFpPUllNVDFvV2doVXlZSFAwTFpPVlYyb1h0ZGpGLTlEakF6ZkxXamJQX3lMZ2xNenNKYVN1dm00QUw0dk1DT0ZzcEd2NEFuRG1MOEtxcHlnN05GY3BuejVKU3hZY3c1cUlsaTZQc2JuTFdMd2o5MTJlbEFkVE9XQjkwaUhpbVhoWFQzTlM5Q3IwX2pZemhlVUtEbnU3YWxzNUdD?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "The WHO is investigating a possible camel link after China reported its first MERS cases in 11 years. The Vibes reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e8240b9017659e21",
+      "title": "China Shares MERS Lab Findings as Source of Urumqi Cases Remains Unknown: 12 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOelJsTkd2UlF2eXE4dlhpcEh0Y2FPT1YzYm9lSEdmYXNrWFZTN0xmVW9hUjRhSS14UU52aUVYMHVVQTBWTHhkM3R3Smd1OVB3OUtfcS0zY3E3NFJnMTUyaUIwaTZUWTVqODlvbEhxTEdfU1ltYWR0NmxPTjZSQXNma1F2NHRCMnBoUDJRbDMzOWxfVHZFUkRzdXU0ZFE1WHpfTHVjeUM1c3hGX0x0RE5la3FLbVN3V3FxRkxSbDA3NnM5bEtpbFJzNVRMTFpHM0V2V1A1QlRlLWN2ZzVaa1Jj?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS China",
+      "summary": "China shared MERS lab findings while the source of Urumqi cases remains unknown, with 12 outlets compared. NewsCord reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-06bbce61c3c564e3",
       "title": "No MERS-CoV cases reported in Viet Nam - en.baochinhphu.vn",
@@ -155,6 +205,16 @@
       "date": "2026-12-24",
       "source": "Google News — MERS-CoV",
       "summary": "Tajikistan installs thermal scanners at its borders due to MERS-CoV cases in neighboring China, AKIpress News Agency reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-3a74204319db7a12",
+      "title": "Tajikistan strengthens border sanitary controls following detection of MERS coronavirus in China - Daryo",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS0JBR3VPNWV3WkxBUnpVVHF6M0VidmFWZUJ6RWc4NWNzemZRS3FENUhObFR6YXFQal81VndtTzExb2QzY0syeFZWYWpkOTJGX283c1NjYWFIUXNYREhRdndVNjU1LVl2QnhZWTY0T2hCWTVSRWRXeHk4dk4wRVdEZmxoejdXMU5reHlhRFc4NUFGVGJ4dGxtZFNwMmU5Unctbzl5dGhDb3RhUnc2RkpOczRmY2xwcXdmWlVQN1cxTUoxeDh5Z0FB?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — MERS Saudi Arabia",
+      "summary": "Tajikistan strengthened border sanitary controls after MERS coronavirus was detected in China. Daryo reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -285,56 +345,6 @@
       "date": "2026-12-23",
       "source": "Google News — MERS-CoV",
       "summary": "Cases of MERS-coronavirus in China have prompted discussion about the mysterious rash. Health Exec reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9d30226cd0aaa098",
-      "title": "MERS without a camel trail: Urumqi's three cases pose a puzzle - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYlFtZDR5V213MUpmNjJZcEVjNUVJSzdmOEUya1VzbHdMRy1QRk9VbkVVc09abHR1YTZ5aWlUV2xCOWNfbl9BLXBtX2otSU9CejBtVTB4M0x5ZWowZURjTE0zNThRV0tMeXhiTUN5VmoxOThVYnlnWkxTdG9oSXhpLTZoSlNwV1R5N3NNSEZuTjgzblYxRTUwbkVYdkRZaWE4dFdybG5GejhrRHI3Q05udXBqeHBNOEUwUnM1NWlFNkxWRURWZUs4T9IBzgFBVV95cUxPeVN0emtJVzlxcjBZRkxlWTJrb19TNy13dkh0dW1nM3BUMERMZnFpazBDYnExNS01bXZSNzZ1S0pvc0VUTDVDNzQ4blpZVlcyaFdWWnNnb0dienBoU2x5TmRoeHpQSnVRWUhhXzBjM1dqemluNnpUT01kOXI5VWRtNi0tcHkzLWVveE92WTZqelVWbmhKVDVieTJyc1JXU2JZS2NUOENEM2xuUDgxSlNySTF4bzNxMDJ2T3BWRFQwWlhnLVR4NVRiNzMxZzJlZw?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS China",
-      "summary": "Three MERS cases in Urumqi with no known camel exposure pose a puzzle for investigators. The Times of India reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-bad1128bdf83b51b",
-      "title": "China notifies WHO about three cases of MERS-CoV infection, says WHO Director-General - ET HealthWorld",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT2xScTZyZ29NeGhZZm9DSG53WDdBOUpSbWZaMjI5ckVKTk5obm5QY2V4UGs5OEtZS1BsLUU2eEVaZnRwWlN6U2J1WEpMME9Da2RLQllrY0U2akRhNW1CaHNiQzExMnlsRlJwT0tRZERnTmRrYi00dlFxWlZRVFo4c0Q3dUpjYkEtZDI2aGlSSW9GMXpxc0FBbjVKLVpNTlpXWFFJX0NJR0JFM3VFaEpodmtSQ18wV3llVXByeTloSTlyNTMzT3BJd2N6OWZ0NzBJWm5JQjBLUms2MXhxQW1fUndidVZ4QlXSAewBQVVfeXFMUFZDWElVMDFTd3JpVzYwSV95LXpTMFZnQmZoOTRPdktWQ0ctcVJYeDkwOXhyai1JVGxtNk5lekllTDhHemVZNjlTVG1kTjlzQkQ0eVNHVE0xRGhHaEVYcUNSUlRCMzNDV1dHbWdmZ04xSVVVQkdwV3lJa25PY2w1THNFLVVsQWVoUHlYNlp0Sms0T0ZXMG5ZYzB4NDJxbzNUU3BJWldaenIwaUFZN3JaekZ4VDhhOW5SbGkxSUN4dVRkaGd2MHZ3eENZVWlMeFBybXk5amUwMExnSGJxM2t5bmpHN19oT2VMZ3NVLXo?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS-CoV",
-      "summary": "China notified WHO about three MERS-CoV infection cases, the WHO Director-General said, ET HealthWorld reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c097e5e0847b3fc3",
-      "title": "South Korea orders MERS health declarations for travellers from China's Xinjiang - 3News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42a2FlR1NwVFppUFJ1c00wUVFDdWlhMmhWQW9yalQyZHJDVFV2X2hPZ2dtZU9uTXVETDFCZXJ4VHNnRTNzTExzM1RTaGNsaDllZm56YXhleUV3UG5LbnR6MjhydDd3b01HSlMyVDFyWGo5dTNlU21rRG9JT0pPNEE?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS China",
-      "summary": "South Korea orders MERS health declarations for travellers from China's Xinjiang, 3News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d9c9f26caa1a544b",
-      "title": "MERS-CoV cases in China: NCDC says no immediate risk to Armenia - Armenpress",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FLU1DeWxtX2dRTktlQmtXVHU0cW42U1k0M0tWbWtqQllvcDRPZmxMSHFZTWNLZHNfWGc5dlc2NDUtSVhhdVRYdFhCZ0k5U28wQVHSAVdBVV95cUxOV0kyNzM2UVpoZHJ6N3NHS0trT1E5RWZyclFSaHJOOXpSeDZXWFpxcndPUlZfX1FzOG9rZ3Y0RnVmUkZFd3RYRm84eWp6RHVPLTFtWFV0dlE?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS-CoV",
-      "summary": "The NCDC reported MERS-CoV cases in China, stating there is no immediate risk to Armenia, Armenpress reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f9cf0385cafca54c",
-      "title": "Camel COVID in China: How one MERS patient triggered South Korea's 2015 outbreak that rampaged through 17 hospitals, killing 38 - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNbmZSM2ZUbWc4cVNJdjBvZXdoaFdEOVg5eGRpS3NDVWRXWHIwV2xsRVIyam5pUWRSaXB6ang4anE1MVVJSVZiWHBud3V6amlsSGFlTTRBRnhlQWh4Rk10QlFYc01RN1FSbmMxWFg5clJsd0hPWlZNbEhQTXppbUd3OUNRMlRWeHVWbVNyd2pjRW5oUnFBNkFpMHZuUTdLUEJvN1p6WTAtektvVVJHMUM5cWVwY1RyWkpxcHVwWGM0MG93UEVWRzRCbHV3Y1pQdzJwV0VmOHVZa1JPSkFuT09lSy1iUEpydXJXVUxyNTJuUWpWU1Z4MFVDakZfa1ZpdHlpRm9SV2N4NmZXR05iMlNPcW5LRlB6SVFmOG9hVFdFcnh6N1hIa3c?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS China",
-      "summary": "South Korea's 2015 MERS outbreak that rampaged through 17 hospitals, killing 38, was triggered by one patient linked to camel COVID in China. The Economic Times reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

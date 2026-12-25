@@ -1,13 +1,6 @@
 {
-  "lastFetched": "2026-12-24T20:28:08.507Z",
+  "lastFetched": "2026-12-25T08:43:26.218Z",
   "processedIds": [
-    "news-36bcfb1ab4945e3c",
-    "news-b0ef2f9f232a91fb",
-    "news-80a5c5d2fd578d39",
-    "news-6a6717988239ab0d",
-    "news-0a1c5bdbc1c05d06",
-    "news-46e363283d0c29e3",
-    "news-088bb4e009252ddd",
     "news-c1079862b5314c76",
     "news-f479385539b577ed",
     "news-c1c8b401bac6a139",
@@ -1000,9 +993,26 @@
     "news-e767bde5f3d49d7c",
     "news-b54de987c906aa05",
     "news-b42269d115f4140d",
-    "news-9558495738fe8d9f"
+    "news-9558495738fe8d9f",
+    "news-2e232b07d787036e",
+    "news-18cb70c1fbdcdebc",
+    "news-c7e070bd83f43c5e",
+    "news-3aacf7c21258cb39",
+    "news-fd118501b3345172",
+    "news-d5a2125b7256ea5b",
+    "news-4c8f4b6f03339579"
   ],
   "recentItems": [
+    {
+      "id": "news-18cb70c1fbdcdebc",
+      "title": "CDC Unveils Five-Pillar Plan to Regain U.S. Measles Elimination Status as Cases Surpass 9,000 - OpGov.News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkhicFhiWDVid1dLTG5DZTlYVzhfa1dFeVc5U2xpT0h1ZWlwZzkwdWNkVUI2ZUJ6YmFEWjBFTHlXcjlGblVGT2tSMWNYWDV5OThBcDZLSnhQb19DLVExX09DZEZLOEdsZEc2ZnM2ZEpRRVRucnI3ajV6bmczV21LSlBIblp6V1VVYWVTRkE5MDByQTlvYTJEY1R4N0UyVzd6N0dlcWMtT1lBdUhZT3hZM3JDTVR1QlRwVHBmNg?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC announced a five-pillar plan to regain U.S. measles elimination status as cases exceeded 9,000. OpGov.News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-038df651999c3371",
       "title": "US measles cases hit 35-year high as CDC releases new response plan - Midland Daily News",
@@ -1020,6 +1030,16 @@
       "date": "2026-12-24",
       "source": "Google News — US measles cases",
       "summary": "The CDC unveiled a vague measles-tackling plan after the US lost elimination status, the hub reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c7e070bd83f43c5e",
+      "title": "The CDC's measles plan is a start. Now it needs funding and teeth. - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC's measles plan is a start but requires funding and enforcement measures, CIDRAP reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1090,6 +1110,16 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "The United States lost its measles elimination status, and the CDC plans to regain it. Rural Radio Network reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-3aacf7c21258cb39",
+      "title": "CDC plans to regain measles elimination status for U.S. - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUs1WXJ3dmpvdDdvV0tJby0xRi03cHFOeHdXU0xoaGdmT1VKcmt3TWZKUGxoeTIydHFuczVKQUd1VFc4WWVlZ3lYS1AyQnFBY0Zid3RrcHRGb2lOZ3ZYdEx4M1RTU0JGb3BsUmpOTWkxaHk4UGxBblpnR0Y4QjdwWlhaWWtMYVhNdDZNT0RQdGNkQ1U5QlVDaQ?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC plans to regain measles elimination status for the U.S., CBS News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1170,36 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "RFK Jr's CDC says measles elimination could take seven years after 9,210 cases and 22 deaths across US. International Business Times UK reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-639f5be1f3653096",
-      "title": "CDC Launches Measles Elimination Plan - Contagion Live",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wNVh2bktUYVQxMlJ0a193d3JKTFR2ekRVczcwcDVCejlINGoyVWRUMHRvT0pBLXZBbS1tcHdycUx2YkRYMkI0M0xoS19DckxYeExZNTIxQ2pIYnpJSW1fZTFVeTZ4dGhHeDBOcXB2bnNvcVpPTU5sR2tralo?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC launches a measles elimination plan. Contagion Live reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6c3fd43398c5fb7c",
-      "title": "CDC Plans to Bolster Dx, Genomic Surveillance to Help Re-eliminate Measles in the US - GenomeWeb",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1o4MFB1czM3ckFXNmdkUGJtZHBhZ2llaDg1aEJ6dmRVUXNMT2xuMnZIdTlhVGtuUDlEbGhuRnhsd1BjeFZRdlluWmJyWXJRMnhRWVBXVktKNFBKYW84dnB0Qm50WjE5elVBSDNabkdZZ2FWUDM4Sy1hVkhKXzlMTloyblhvME93Q3lkTnRjODFST3lEbE1fZnNEcGJtOURHRzlJ?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC plans to bolster diagnostic and genomic surveillance to help re-eliminate measles in the US. GenomeWeb reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-781dddb4abc3f3d6",
-      "title": "U.S. measles rate hits 35-year high as CDC issues holiday travel warning - NBC Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdG5Sb2hmc2J2SHd5T3FTUFJqNGFFV1RUWURXLWVrXzFhMzlmR0dwZ3RzS3Z6c3prNXlyS2c1LUZoaVlaTXJzWTU3TEZzeHljM2JlaFRObFNDRHNpQVFaNXM3S1dfWVNMRV9NVmRZWTZaVmJwSmwwRHVESkRpZnZhVG9uS01HYTR6dTVNZWphNlZOUkhkVURndllaVFo1U3hBTGhaMjZ4VWhmQdIBsgFBVV95cUxPRGRRMmwybVl0RDU5eGRnZmxuNFE1MGVEbFBKbFlKMlJ2eDNnRG90emlrM0VRcDhLTGF3a2RCZDE5ZkYxcmw1eWZJbFV1MHNOMmdBNXN1dTdrOUhXOVZsM2FRQzJ1aXlsNkluTGU4RllqeS1hZ05XeV9yMU1LTVE2V041SWlmS25laXNpa2oyYjQ5bk0xdEVkVWF4ejR1TF9neUdsWnJ5RnIwbXl5OS1Bekh3?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The U.S. measles rate reached a 35-year high as the CDC issued a holiday travel warning, NBC Bay Area reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
