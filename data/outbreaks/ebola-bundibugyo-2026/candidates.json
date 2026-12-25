@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-25T08:43:23.901Z",
+  "lastExtracted": "2026-12-25T20:27:31.189Z",
   "candidates": [
     {
       "id": "news-7713a81e219e898b",
@@ -126,6 +126,20 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-12-23",
       "extractedAt": "2026-12-23T20:27:46.757Z"
+    },
+    {
+      "id": "news-ea37e207a84b36b2",
+      "country": "Kenya",
+      "iso": "KE",
+      "flag": "🇰🇪",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Kenya declares itself free of Ebola after 42 days with no new cases.",
+      "sourceTitle": "Kenya declares itself free of Ebola after 42 days with no new cases - BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RFBKbl9TUmNEUGdvcGtIRndWVVhRczF1YXFRSklVN3JOTTVHQi0zQ2U3N1hxUTVwb25lb0FaZmZhVFZFMHlQRnl4RE9faGVFVFVrNEJ5RzE1bjA?oc=5",
+      "sourceName": "Google News — Bundibugyo outbreak",
+      "date": "2026-12-23",
+      "extractedAt": "2026-12-25T20:27:30.186Z"
     },
     {
       "id": "news-f327c854b62e5a7a",
@@ -297,9 +311,6 @@
     }
   ],
   "checkedIds": [
-    "who-895d101b900ecd04",
-    "who-19e217a2b541f5da",
-    "who-b94742fcffcaf7a5",
     "who-1b407e0666041adf",
     "cidrap-b223e73b7f1d5584",
     "ecdc-70331fe88fbc58a6",
@@ -1296,6 +1307,9 @@
     "news-f8694938d8ab940d",
     "news-86efbec7cdf4a89d",
     "news-4e780e753628c3cf",
-    "who-bd7406389b14d8d7"
+    "who-bd7406389b14d8d7",
+    "news-8fca51b1b49e7809",
+    "news-ea37e207a84b36b2",
+    "who-a31148a18ea32b6f"
   ]
 }

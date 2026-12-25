@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-25T08:43:29.911Z",
+  "lastFetched": "2026-12-25T20:27:37.361Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -145,9 +145,32 @@
     "news-df59145ef6c92ea1",
     "news-42bee427a916f2ae",
     "news-3a74204319db7a12",
-    "news-9853eb23b6b0ab5c"
+    "news-9853eb23b6b0ab5c",
+    "news-ee395a7046338ec3",
+    "news-7055699171c37b60",
+    "news-f11aeaa8fb697a49",
+    "news-78513983f63f0465",
+    "news-2843deef13aaf979",
+    "news-abc7fe808fcbdff9",
+    "news-f4200745bb49f43d",
+    "news-4bbcdcafc1595176",
+    "news-e6674949ba9790a2",
+    "news-9833d349cbac9a6f",
+    "news-8a79dbfe45a98b3b",
+    "news-77738610aba2f676",
+    "news-f40b10db968e060a"
   ],
   "recentItems": [
+    {
+      "id": "news-2843deef13aaf979",
+      "title": "WHO probes camel link to China MERS cases - Egyptian Gazette",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzktSnppeDZJVFY4NlY2cTF3QlFjdHo5eXZTaW4xY0ZqSzB1R1FQRlVQQWlWR2x1aTdDVFZoYTVwUk1Yc3hVRTJQc1c1NGplYlh6QTFJMTZ3cmpDT3o0Y1l5ZUo4R0w4UWMwbU1tSHUtSGJDeTR0eFBlbWhpUHpQMUxZTWpMdVZIa094VmEteE5iNjdLc0RV?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "WHO is investigating a possible camel link to MERS cases in China, Egyptian Gazette reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-6a70dd21ccbf1dc6",
       "title": "WHO Reviews MERS Cases In China After Genetic Link To Kazakhstan Camels Emerges - NDTV",
@@ -155,6 +178,26 @@
       "date": "2026-12-25",
       "source": "Google News — MERS-CoV",
       "summary": "The WHO reviewed MERS cases in China after a genetic link to Kazakhstan camels emerged. NDTV reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-78513983f63f0465",
+      "title": "WHO Reviews MERS-CoV Cases and Virus Evolution in China - Voice of Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CMWJqY2NLajNra0x0NU8wYkR1OENGdW1OTGxnemQzWjZTYm5TWElWSDhOQVRSYUgteDJ4d20zc2JNcWt1ak5XNllhNi00YUZPM1dDRzlhcTJ2VVhjbFZ0QVJxRUVYb3hSWUdzQUxPZ2trZko1OEo3Sm1lajc?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "The WHO reviewed MERS-CoV cases and virus evolution in China. Voice of Healthcare reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-abc7fe808fcbdff9",
+      "title": "WHO investigates three MERS cases in China, raises surveillance concerns over camel-to-human transmission - EnviroNews Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQWZvSURZUzNzY2Vsal8zTllsUlVXb2dVajU4Umd4TjJmNjFXbjZUb1N4ZWlVd1UxMmRlc1lFV04yZ08wOTdlaDNkVW1zUHhnakp1RlFtSzBLdkQ1bXRaS1lEVHE0UHlrOUtBZUswaDd5ZjZDTE1BRmtVSmRlRHB2ci1IeUx4MzVTQnFaU1VldGM5WGJObFFwYnBmb1V5cGsyblh0cEhiNWZpSUNodVhYMWFNN0hReERWZWlyY2g4XzQ1T0RaQ0VYdWkzSk8zZmk3dXFtelRB?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "The WHO is investigating three MERS cases in China and raising concerns about camel-to-human transmission surveillance. EnviroNews Nigeria reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -185,6 +228,26 @@
       "date": "2026-12-25",
       "source": "Google News — MERS China",
       "summary": "China shared MERS lab findings while the source of Urumqi cases remains unknown, with 12 outlets compared. NewsCord reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f11aeaa8fb697a49",
+      "title": "Middle East Respiratory Syndrome (MERS), China - Home – Africa CDC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHhkNGRZTk5tV18tZTRnSzZWRWFhRXNHMkFHUkhoNFJDLTVnZDUyTWl1UW14Yy00QVE4VHd2QkFqYjhSdzF6WTVvb3FJNV9rVDEwVDRXRUhCU2t1NWRoSy1vYnhhclE2SFBoUFlPMlctSjBvTjltdjFuOGdQSEZqSQ?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "China reported home cases of Middle East Respiratory Syndrome (MERS). Africa CDC reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-f4200745bb49f43d",
+      "title": "The WHO urges the sharing of genomic data of MERS-CoV after three cases detected in China - Demócrata",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTd6aktmbnlfYlhxa1hwVGpBeHJEbkg2UnVvNV93RUR2Z2hyeEl4WElERWxOazcwZ0VJNTcxYWQwZ3ZlX2gyUi11S0UxME9JQ2FLbmVJcHRJOE5IQTA3TWplLWRCR1U5NE9sZDJqRUlLeUd6b0xjS05XUVlyOGpES1JpRTBSZUFxbFk4VW81MkU0YTljcElDd3JVTUxJWmlIZHZwZGNJb0N6RlpyQWt3MzJIdmd2RXFiQ083X0kzRjQ2cFXSAcgBQVVfeXFMUG5wZF8tUXk0OW55YmFtcHpJNjV3cnZsMFlpRFNRUlhDMm9hQTMteXAyX00zdnpkMVptclVlRG5Ea2RzOWdiQmFVaUp5dXAwVW5zcWFOV0h4YkctM3lTNEVpOFl3STlFc1RJSXpJN2U5M0JZSFZDVktwMUw3dHNGb1JFb0hNeGVWX002WDZ1RHJTcXZSRjQyLVRTbk1tamlMbGtuRk5NTGxlVEJvWXJQUGlFWHUwN3QxSlA1TFpJbEZINWc3dVNqdEY?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "The WHO urges sharing MERS-CoV genomic data after three cases were detected in China. Demócrata reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -239,6 +302,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-7055699171c37b60",
+      "title": "Three confirmed MERS cases in Urumqi, China... 99.87% match with camel virus - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RM2QybjJXQjh5eS11OGgtMVV3QVNmcWlTeVBGSGU5anhZV281cXFTMVh5bXNQUFpJTmxYTENfRG9GSERMdThVUEVVUE1qNFNsQ29udlJ4bmpNUWxLU3VXdzZB?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — MERS China",
+      "summary": "Three confirmed MERS cases in Urumqi, China show a 99.87% match with a camel virus, 재경일보 reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-75d179e953282b03",
       "title": "One dead as China reports first MERS coronavirus cases since 2015 - The Kenyan Diaspora Media",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxtdFNSZFFUSHgwWWlCa2ZHcGw1LXRvWmRqQm1lbjZFaWQxcFZCdUx5WkdJcUtiZFhzZmktT29WN1k1V2U1YTg3ajVIZzVSU2tTMW01ZVZaWFhOZ2kyZmc0SnkwSWU5N0FsZXVWbFVYZjNXNmxTWU9pRHdDbjFsc00zV3pzMmRFSFlLQ0VTaVZaMmpjSW5LZDZOaXlRZWljSWhsUFN1YzZrQ3lsUGc?oc=5",
@@ -285,66 +358,6 @@
       "date": "2026-12-24",
       "source": "Google News — MERS-CoV",
       "summary": "MERS coronavirus has returned to China after 11 years, and five facts explain what makes it deadly. The Statesman reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e9350c45cfdeb0d6",
-      "title": "What We Know About Three MERS Cases in Urumqi With No Clear Source - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalM4YlYtb0RKTDg1WThsMHZDRzRWVHFIVWRxdGR4RUI3SHFDQnM1cXZiODRmNy1ZaF9HUndXbHQwMEtJZUl1RHcxUDk5aUM4YlZ2TzlPdWZfWHQxM2xaRGVWU2duMzFDY1ZRdVQ2TFhNV3NaMWNudi00S3daX1N2MHdPS3RwaVR0dXNnX2NOVk5vYldfNzllSW1DaV9WUFF5OWJiRV9qcldfQQ?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS China",
-      "summary": "Three MERS cases in Urumqi have no clear source, based on current knowledge. Around Prague reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-12410e336de92ad9",
-      "title": "Kazakhstan’s health ministry issues key warning over MERS-CoV - Qazinform",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbERFVnZvWkFMcUtSdDR3QXAydDhZOWpOOXZib2VhRUVfNGtqbUNKa25WOE5QZ1NrcU5FMVhmYjhPbHNscFlOeGJIODVVc2pOc2h5N013aWF0QU83LVkyaVRvV295dlZ5dUxTNzBuYlVtd1R1MF9oZkZIbDd6TVctUi1DRXVaU0hVamJiamxrSVRXemZ0c1hJSzhn0gGaAUFVX3lxTFBydzdIME9CX3M4T0JUanhubEZjZmJuYUh1Qzg3SXVybm9DNWdBVVJacEVjeVRRVzhTZlN1RE9sRldGaGViWkpMNlpNS3FqcGt1dE9qTl9MQURFMm1jT2tNNE9abzA4ZVdhYk9oV3liVG1ONkxDekV6SXR6ejMxa1BVeTBnd3cyb3dqRmtNaUxsbWNISjRxRGxtYkE?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS-CoV",
-      "summary": "Kazakhstan’s health ministry issued a warning over MERS-CoV. Qazinform reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-176b1b1e56f8e0e4",
-      "title": "China reports 3 MERS-CoV cases, including 1 death: What to know about the virus and how it spreads - KTALnews.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEhZQVhZbWQyaVJuczAyd1VWTGJyUmFNUDNTZ3ppUndWX1M4aXg5dmgzMnhLY3hhZnJzT0w1VHFwRGVNVk05dEhiTTI0dWRsaVBKZjZPTEpGZjJTMGNGZWJDTm5jaEZTc1hab0N1NlR1M050T0FaaWZYZFVIUEx0aHFrOF9SQm9iNUlpWTI4d0NaWk1fSU9fTmptcmhZd05ONE1BUGdMVTYyLUtKTTJyUWlOYnI4ZU9nVkZXUm1VNDlua2NCQzhR?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS-CoV",
-      "summary": "China reported 3 MERS-CoV cases, including 1 death. KTALnews.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6c28318b92cccb5c",
-      "title": "Understanding the risks and proactively preventing MERS-CoV - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vVS1yMjR4TktqS3RNODNDTzc0cTc4bVAzODBRQ3B4cWJmZ3ZobnFiUGhvM05RcVJ4bzFEenE2eEN1UklBcGhEUlpMeTBpVEQ0OWl3c2pxZTZTWGtNRW5jRzhWYlREZEtGU0RtSUVIakQzcHdiSWRSOVlOM3k?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS Saudi Arabia",
-      "summary": "Proactive prevention and understanding of risks are needed due to MERS-CoV cases. Vietnam.vn reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-829861d18cac713e",
-      "title": "UK GPs told to watch for MERS-CoV 'camel Covid' after China outbreak - Yorkshire Live",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrVFdxOE11ZXpienF1bW5FcVRKQXVnay1ndlI0OG1lbmY0NGtDdTRnUHJjRDIwOTJsampIQ3lEeXloVVkzcUx2ZnlabngzYlFqMU80TE5weEpNZUZkdUkxeE5RUko3UEF4UDF2RmhPdXc1OXZBVnF0WmE4WjZQZXfSAYQBQVVfeXFMUG9TOVVtVDNZTUF4QjVGQXA0V1p1LTJMdzVnS0kyVWJENDhWMFBqWFpTTEp4WENMTDZxSnljRmFiLVlBVmtOM1JmazdGMEV0Vi1fOWpRU2pkUWpWSHNFZ0dtbFJ4TDh3YS1kd1RzNHA0ZXNEaVBsRWN0Nkd5RXFGckw0RE1X?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS Saudi Arabia",
-      "summary": "UK GPs are advised to monitor for MERS-CoV, dubbed 'camel Covid', following an outbreak in China, Yorkshire Live reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-87dd742186064369",
-      "title": "Quoteboard: What they’re saying about the mysterious rash of MERS-coronavirus cases in China - Health Exec",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZV95Y00xRmZqRXN6OUpkdjQyTV9uUFo2UjZ3TTk0Y0J4aXJrTjB4R0ttaG4td25sc2ZfRWZiYjN3MEhQR2ZhOEd0LUExZkRVSGpnbjdVRURlQ3N3LXZ0VlhQbi1ZSGd5V3hOX2xIZ3AzeDNLT0lKQWlsXy1PQmx4VnFn?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — MERS-CoV",
-      "summary": "Cases of MERS-coronavirus in China have prompted discussion about the mysterious rash. Health Exec reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

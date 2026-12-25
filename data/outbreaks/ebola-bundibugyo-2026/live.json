@@ -1,9 +1,6 @@
 {
-  "lastFetched": "2026-12-25T08:43:22.433Z",
+  "lastFetched": "2026-12-25T20:27:29.618Z",
   "processedIds": [
-    "news-26156b0b32d0c7ce",
-    "news-3fc42d303bfbb539",
-    "news-a31148a18ea32b6f",
     "news-73b283085e449b56",
     "who-42c260d74ed2b89a",
     "news-dae1b4e262790b0c",
@@ -1000,9 +997,22 @@
     "news-f8694938d8ab940d",
     "news-86efbec7cdf4a89d",
     "news-4e780e753628c3cf",
-    "who-bd7406389b14d8d7"
+    "who-bd7406389b14d8d7",
+    "news-8fca51b1b49e7809",
+    "news-ea37e207a84b36b2",
+    "who-a31148a18ea32b6f"
   ],
   "recentItems": [
+    {
+      "id": "news-8fca51b1b49e7809",
+      "title": "Africa CDC urges continued Ebola vigilance after 6,959 deaths - People Daily",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTDZaZjFaVm92SDQwcE9rQzJrb3otY3lPcUFBZUY5SDMtUWFfS0xMRk9nX1pVTmVWb1ZEelRDbTNIaWk0OFczbWpiUkd5ZW55RVFvRi1aQ2RkTVdUZmZMM2tkVTg2OWZWNkFPN1lLSnN3bWprckpwUW1PODQ2TWRLSU1JdHNRdllhM1lVR1NxWFp2d3Vyd1hwaw?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Africa CDC urged continued Ebola vigilance after 6,959 deaths, People Daily reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-7713a81e219e898b",
       "title": "Kenya Completes 42 Days Without New Ebola Cases: What WHO Says About Travel and Health - The Voice of Africa",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Kenya declared itself free of the Bundibugyo Ebola strain, according to what is known about the outbreak, BBC reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f327c854b62e5a7a",
-      "title": "Kenya declares end of Ebola outbreak after 42-day countdown - WHBL News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnozRXZrWVlZd3BJNlBnVFI2aGh1TjJFd2JZNm9vc0RWdThNTFRkZ2xITl9FaWFYbWpXU3NDc2ppY3R5LXp0TFZHRHNlWmRlby0yRHRqMi0xNG5xM3NEczRZcW5XN2xSX0IwNWhRMTNGUEg4dE1zNGxNcVpQNVo2MTBscmNTeHFFOTNOQ3JMWTZNQQ?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Kenya declared the end of the Ebola outbreak after a 42-day countdown. WHBL News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
