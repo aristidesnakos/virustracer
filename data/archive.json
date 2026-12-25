@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-25T08:43:33.410Z",
+  "lastRun": "2026-12-25T20:27:42.074Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -4629,6 +4629,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQWZvSURZUzNzY2Vsal8zTllsUlVXb2dVajU4Umd4TjJmNjFXbjZUb1N4ZWlVd1UxMmRlc1lFV04yZ08wOTdlaDNkVW1zUHhnakp1RlFtSzBLdkQ1bXRaS1lEVHE0UHlrOUtBZUswaDd5ZjZDTE1BRmtVSmRlRHB2ci1IeUx4MzVTQnFaU1VldGM5WGJObFFwYnBmb1V5cGsyblh0cEhiNWZpSUNodVhYMWFNN0hReERWZWlyY2g4XzQ1T0RaQ0VYdWkzSk8zZmk3dXFtelRB?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO investigates three MERS cases in China, raises surveillance concerns over camel-to-human transmission - EnviroNews Nigeria",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZEE3WFZxekdtRTN0RHhpOWpZQ2VRanJlV2daMGRtb2Vtc0hlQ3N3QkVPS1hvOFVLNmx2ZG53cG5YUV9fb1Joa0puNHNIajdJalljZjZHZTN5QXcxRmMybmJmRnpYMS1NMlBCX0VELWRJaDU0b3E5WHhzXzNIV0JWZHRZUDNSaVR6cFRya0Z0RkN1bGlzQURNSWRnWDNPZDhiVTVkQnVFamdFbFRxZ0FPOHhxY0lQSDY3WG85aXM1N2I4aEJ4SmZHUnhoWGszM1M1R0s1TTR30gHeAUFVX3lxTE5BZGNhdXhhMmVZY1E5Ry0ybEJjaU1lRTVXaW9mZzZjMGhicWFsX0M3SDlqVGNKZktLVnF2SVNqOEsyTm9kTUNVMEpHd29ER3FwcVpUOWRwTDZKWUZVODZPTHA1MFBqdTJaaEpaZExDQmxmMnpZYy11ck4wS29BNXRzS3BFTV9MSm03UWFhTzJaS21HZ01Yb3JYbWcwNVp0VThPZ0txX3pyR1plR2JsSUVGVmFYYlVOUTZERkVFbkJXSlg3cmhONmRuS2RVRXBTeDFqazJ3eFd4di1vNmpYdw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -7216,6 +7229,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiX1BkZXdyNXIwTG44U3VnUkQtc2JYM0hDMlY4bVVJTzZ2V1lGTm1ZSGFzamM4TGppUWk5b203bTgwNXNxUC0yS0FVV2hVemc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "2 die with measles symptoms in Bangladesh, 158 hospitalised with dengue - bdnews24.com",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqc2VvY0FyLU4xVlVZUWp3TW55MDZkTVZRSGhWWDRRS2lMX1VkVUprNDJ4VWhMN1ViTm8waFNHUmhxb3hzMU0xRTVJRkVZWE0?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8735,6 +8761,19 @@
       "source": "Google News — Bangladesh measles outbreak",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RM2QybjJXQjh5eS11OGgtMVV3QVNmcWlTeVBGSGU5anhZV281cXFTMVh5bXNQUFpJTmxYTENfRG9GSERMdThVUEVVUE1qNFNsQ29udlJ4bmpNUWxLU3VXdzZB?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Three confirmed MERS cases in Urumqi, China... 99.87% match with camel virus - 재경일보",
+      "publishedAt": "2026-12-24",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hUkhjalNaV19DYkNjaTZReVFjbXhlT0RCMW9wTXlGQjZuSGQ1TENZWDducnRsVDdmWGJYeE5LNVZLRDlaWmtjX3F1YVZtdXZuQVFoZFB2WnNndUNBbF8xa2FB?oc=5": {
@@ -11545,6 +11584,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CMWJqY2NLajNra0x0NU8wYkR1OENGdW1OTGxnemQzWjZTYm5TWElWSDhOQVRSYUgteDJ4d20zc2JNcWt1ak5XNllhNi00YUZPM1dDRzlhcTJ2VVhjbFZ0QVJxRUVYb3hSWUdzQUxPZ2trZko1OEo3Sm1lajc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO Reviews MERS-CoV Cases and Virus Evolution in China - Voice of Healthcare",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ESVJFNHFXbzRINmFEU3VYSFdBQ1NHQWNTaUZIYjhtdk1oeTBsOUNWZW05VXQwcThqNVN2dzZmd2syOHFJX3RrTEJWdVljeWVPMDl2NmhQejRqTkxweS1Cak1mbXd3OWQ2dFM4bFhvcFU0VWRrVktsNHctOTQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -12089,6 +12141,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHhkNGRZTk5tV18tZTRnSzZWRWFhRXNHMkFHUkhoNFJDLTVnZDUyTWl1UW14Yy00QVE4VHd2QkFqYjhSdzF6WTVvb3FJNV9rVDEwVDRXRUhCU2t1NWRoSy1vYnhhclE2SFBoUFlPMlctSjBvTjltdjFuOGdQSEZqSQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Middle East Respiratory Syndrome (MERS), China - Home – Africa CDC",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbkVpZHRCSThHVXEzcS1tZkRlMmRsWV9qZmhQNFdDbmJXcDB6b0g4eFEwcVFSRW5hUzZ2bHJXbHNrdWhGXzQ3by1jelZIaV9YaHZHRy1VVnZXZFlDdGlNZ1pkYThicjNpZ0ZXaWhsd0VhVk5nU01tOTE3U2RaYk5JSNIBhgFBVV95cUxOTTdjZTNjZlFBdjNPMnRzeUxIVHFHZHo4R1B6UnpDS2pfemlBOTRyVDgwWUVhekN5c21VbGNwbndnVTFSRFRwVnpWZERaZ2tWdC11YmNuejZVQmhrbjdMdngwZC1tdkRuWTY0ZjRiY3lYNFJwWExCM3Y5SVhpby1yc0QzYjI5dw?oc=5": {
@@ -16472,6 +16537,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnhZT3gyOXhhUVJLSXdXRDJ2bDc0VkYxZlB6VFBKejB2WGwzd2Q0d2tzUU9wR0JUcEZhanpxX3pUTTFBR1dPQ3Y1YmdOWmtsMWJyd0RzM0dWX1Q0Z3I0YVhPQWhaak1OSU1Yb2k5cTBPVTQxNGc1cmFYNW0wbVB3a1RtOUowMlNrVGd0UnB0WEpvdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh's measles toll climbs to 1,489 as epidemic nears 10 months - MLQ.ai",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUDJzbENYTzJad0JuQXJDRmtYX0NONDdzVUNSS3VULWdMcHB4NXIzd3h2d082TzBJbVN6SDJPRlVIYjJ3NTdEWEc3Mm5ybXRYNVNYTlZjWldudHRSUVBYeUxuRWp2N3Y3bU13WDZkTkpHVTZuQm51eC12Ri0yMkRESlJQczJIci00bWlqWThUUE9Pbk1ibE15YUJMNWt0QUpmSjktUnJ3U2dYMjl5aHpPWkp4by1NdHdLQkUyd3hSZHc5dTl1VzZzbnp3TmZ2SWpldDhjMUhoTXFsYjFHRF9ia3kzNklsdmZrMUJ3a0ROZWZfOHVYQmhMbEx6RHFON1Uwd0lNTTVmQ19kOTNNWjF5WXB3?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -17447,6 +17525,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGxOY091VTloRWlubHBtaHhwNHM4X0l6S1BVbVlacUUwRmxFOURRUTN3MU5ZVXhubV8zSkhpR0F0MmVaenY0Mm9iUHpvaWRNbGJ2THBsMVU2MDdpVy03Q2F5Smc4TFRyS2ZOMkRqZXBUekZDNGQ1MmIzYmVZWWs4ZU1CbWdEQjNMa3JlTGlyanIwWTAtNGc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Five more die with measles symptoms in Bangladesh - The Financial Express",
+      "publishedAt": "2026-12-23",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTFFZ3VTZ0h6TFhMSU5abUhpTkI1Ti16RXJWU1p1S1BwZ1hpOTlybXFDVzV5eXNESGxDT0d4cGw3bTRYZjdzYUdIX2MtdkxWX0tGVElwSnJmZlZ1eUtrdEFuamNyQzRMVy1QSTd1cFNYaHJjN1p0X1FVMXF6WTQ5TWU2SU0xVThUbHRVQTVYRkdvbHNXdkE?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -17783,6 +17874,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzktSnppeDZJVFY4NlY2cTF3QlFjdHo5eXZTaW4xY0ZqSzB1R1FQRlVQQWlWR2x1aTdDVFZoYTVwUk1Yc3hVRTJQc1c1NGplYlh6QTFJMTZ3cmpDT3o0Y1l5ZUo4R0w4UWMwbU1tSHUtSGJDeTR0eFBlbWhpUHpQMUxZTWpMdVZIa094VmEteE5iNjdLc0RV?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO probes camel link to China MERS cases - Egyptian Gazette",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOEduUllLdElZOUhLdGtGMTNzeWVtbVFLclF4WWRGMDJwcWZ5dkhGT2RKUG5QdVFDVVFzRGZQNVE2WlpibTBVS3I3T3pyLVR2cmJxTFBkZ2tiYjVqWFNzekl4MldZTTZZc2VIU213LWxkSllHeFJMZzVLclFqRE5nM3U2a0ZaNFlHa3FxVURkcnNxLU9ZZGdB?oc=5": {
@@ -18303,6 +18407,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTDZaZjFaVm92SDQwcE9rQzJrb3otY3lPcUFBZUY5SDMtUWFfS0xMRk9nX1pVTmVWb1ZEelRDbTNIaWk0OFczbWpiUkd5ZW55RVFvRi1aQ2RkTVdUZmZMM2tkVTg2OWZWNkFPN1lLSnN3bWprckpwUW1PODQ2TWRLSU1JdHNRdllhM1lVR1NxWFp2d3Vyd1hwaw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Africa CDC urges continued Ebola vigilance after 6,959 deaths - People Daily",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTk5CWS1tUHJvYWxjbXBLcXhqbnJGYTVaMENvb1dWcHNGOGlMSmgzMXVGTXBjWVdBVW9kUnRhc084QVhJc0MyaHFkME9DTWZUdU44SWYtdWl6UVg5N2pLNlJ1bXZtOXc0YmQ0UG9jbDNqSnRjMy1IVm9rMEpUTHhwa1ZqbFhKU0lUY0hwdDZiaWRzMV96QmppUw?oc=5": {
@@ -21306,6 +21423,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRk5oQ3VtdnR4TkZIS1RzWWcwaVdBVkJNa3FZTXA4UzQ1WldKUFllXzdYMUIzMy1uUzJjbG5YbnZYQUljSmZJMkpsRVNyNWZ1Wk1Dai1WQ2N4aFZZNHBXZ3kwYVNleG5FUFRUcThkNUJzMmxIVWw2ZmlfZThZano5ODBwQmJnVjVEX0RobE5nb2pDa1FJSHpXUk13WWlYclFMZUZ0TtIBqgFBVV95cUxOTXRFQ1VfTy1YTnJKRm9TM2x1UkZsdDJ0SFdkanRWQzF1UF9ncTBCYlRKRVVXdjdDUXpvRjJ0OHVmMUpsWU9fWWpmbUFFRFh3ZTRtT1VIWlM0NXVPYjRORnZxNXNOV1drb296M2c3UFBNUVJWaEhmMmlyYThEaTVsVzB1Q0JaSld0N2d2MWNEeWZIaVFQbzNIYWxZbWhUYVBDMHRaRVd5WWVFZw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles outbreak: Death toll reaches 1,495 as two die in 24 hours - Dhaka Tribune",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanllMTVBSlI5Xy1fRjdESFJHalluSkc0MFc1VFo1c3JGLUg4WkxSTWo0QUE1dTQxTDZIRVVpZVR3Y1dhV3FNZ1lMR3JwMVoweDBkcGxEWTJmajNVcThZd195WTNCcmxTNWFobUNKSzdDTXZsZmI4dE5hYmZLRTZNeUNiZ1JmY1Z3N2NfRTNDR3p1VlFGWnlHSlY3LTVuM1BEMUdKa9IBqgFBVV95cUxNZlNYaXRscTRoZmRfaFZPLVpUVGEtbW9yZF95Vl9ZTHpCNGF1TmNxWE1fLVNMdVRaTHRyUmU1X0ZFSHpPRGpoTzViZHVtb0JoWGtNOVFwb2J4VmtHbFBJX1dMcGFvOUVRS2hjeHkxa2tXSUN3VW5HTDRTc2FyOUkyTU82dmM3cXBSM0lUbkk2Ml8yQUlSNGp2YnEybkNsOS16NW9RNnJDTnRhQQ?oc=5": {
@@ -28846,6 +28976,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTd6aktmbnlfYlhxa1hwVGpBeHJEbkg2UnVvNV93RUR2Z2hyeEl4WElERWxOazcwZ0VJNTcxYWQwZ3ZlX2gyUi11S0UxME9JQ2FLbmVJcHRJOE5IQTA3TWplLWRCR1U5NE9sZDJqRUlLeUd6b0xjS05XUVlyOGpES1JpRTBSZUFxbFk4VW81MkU0YTljcElDd3JVTUxJWmlIZHZwZGNJb0N6RlpyQWt3MzJIdmd2RXFiQ083X0kzRjQ2cFXSAcgBQVVfeXFMUG5wZF8tUXk0OW55YmFtcHpJNjV3cnZsMFlpRFNRUlhDMm9hQTMteXAyX00zdnpkMVptclVlRG5Ea2RzOWdiQmFVaUp5dXAwVW5zcWFOV0h4YkctM3lTNEVpOFl3STlFc1RJSXpJN2U5M0JZSFZDVktwMUw3dHNGb1JFb0hNeGVWX002WDZ1RHJTcXZSRjQyLVRTbk1tamlMbGtuRk5NTGxlVEJvWXJQUGlFWHUwN3QxSlA1TFpJbEZINWc3dVNqdEY?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "The WHO urges the sharing of genomic data of MERS-CoV after three cases detected in China - Demócrata",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMm45bnVJaURCMld1eXVkR2JVenNibDFDRjJ5Y043dGFad3lEejZnWXBtbUl0bjZvVFc4ajN3Rjd0aUNpUFRCZnhnM2VHZUthczI0UXhwM3N6VHNrc0NTdTFNRXBLZ1M5SjhvQ2NKNkxPd2VIN2lVd0pKa2JSM2hMbXFsQXgydkZKOHE3cUgxU2dmLVE1cXVic1lPc1ZoVFhHa1ZBZkpPT0ZtRllLZlp4Q3A2NHpIZGN5VHR3cVd6TUd3aGs?oc=5": {
