@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-25T20:27:42.074Z",
+  "lastRun": "2026-12-26T08:31:59.057Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -10009,6 +10009,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1EUjc1UXNLWURMamtMbVVBRTV5SmJDM2hLVzlBZnc1QnhFSnBHNElnTmFjeFA0T0hIMUhXTzlWZnFiVnhodDhkZ185Y2k5WFducndIR3gwb1E0YTZCQUxiaEhialNZMGRRaUJtM1pQUXBOZw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Opinion | The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks - The New York Times",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1UYVMwQ1VPbDZjQ3Q1YTZuOHFFTEtQRUROczc1MVV1aTJZU0VLVXd4eVlWem1VYkhjSmlXRWhkckVoLU16UTVELUltdWl3SnRKVmJRekFPZWFDUHNRSDZWcU1XNmdLalYwUVkyUGdQZ1dLZw?oc=5": {
@@ -24428,6 +24441,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSU84TWdieUtoaFNPXzJUT3AzOGI2dEtmWnpWVnhCZkc4STRma08tenpMd3VzSFZGWUJ5aEh3VnZ2dVhGMW9aVlFTaXhjY25ZSDc4bUJEaU44VzZDeHZLX3M5UDRMbDhBNnhrZXZGQTZZOXNPM0N2OHNmMDhib25TWVlzbU8zd2pBME9iZjJOVzZqQ0VndF9tY1NLeDJlcGd0MEd4OXh0VGVNVnJmQVE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Three MERS-CoV cases in China: New challenges in cross-border disease surveillance. - Vietnam.vn",
+      "publishedAt": "2026-12-26",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3R1ZGlZR21vZmxtTmlrM2x1YlVxMEg1UklBZjdPZDlxNUJwRXJocDZvQ1haSld6Nm9iYU9HeGNfbVh6Tm1fTFQ1YjFtMXV6NE9TNW5lZEw0cUZzRE5VSnBEZzBNZTZoaDNQQ0RtSF9ZYjZBSWNDbXdJTUdKcjg2VmJueFVVTXliaVczSzF2aEJkZHVsOXVsM3Y1OUp4eFRNaDJpMnF2LXA5bzd2VnfSAbMBQVVfeXFMTzV2R0l3TkwzdVM0N1Z0RDJENWJKZ2x1bXBFRGV3aTNmSG9DSXJaNDJoOUZNLU52VXlWX2VhTFZEVHdERlRpbzZZRjQtMHo0Z1QtVVBFMm9adEl6aGxTMkpUWEVqNGRpNi1QWGZZVEd3N0lkQWdXYl9VSGMwVkNJQWdBSEo2VFFaTVN2N1Back1JcGhTZTZpdDVYTC1Xc24weU9Fa20yVEZtbUpjellXOEswUUk?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -30068,6 +30094,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaWdUZ3NHb0FSY0ViVXktM0oxQzRkazVseGVqajFQOE5hZ25Md2I0cjlWTERPMnVDOUM3QlFmR0o5Y0VxUldQXzREMks2OGdZeFdCUkNHOVNuNk94dlVETG1YaUlCN2VuRzRFNEFUb25iQjNqVUVLOXFZTEJNVDJNbXJ6RG9mdG1FaHFFSHZrUC1PaXZkaF9ObVc3bU9WY2dtN21YVDZHVDdhOGR5TUwtMldyM21KYVdZSG8xOHkxSVBPMTMtYVl1Vk5WZWk?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Kenya Declares Bundibugyo Ebola Outbreak Over After 42 Days Without New Cases: 17 outlets compared - NewsCord",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQjlsandZYkZ3ZEN6NjBXZDBtaXVzcjJrcW52NldDcXNqa0UzZVlVNWk5RXVYaEpxcHFoMlNnWDhDVXZsM1JBa2NmYnkxMWh3aEY3UFZmQjRSSVB4SFNrb3hiUkRyN1htWEloTTI1b2F6enFTaG1TVjU1VHdrN2pvVHJBQVI1WGEzOXdxakllOHVoVHBjenZDMGtidE5uZXg4NXlPTVdRUkxqdG9TSHJ3U3ZlT2wxV0pjQlRBNVVqNUtGQy1UaVdoQUtmMS0?oc=5": {
