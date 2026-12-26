@@ -1,10 +1,6 @@
 {
-  "lastFetched": "2026-12-25T20:27:29.618Z",
+  "lastFetched": "2026-12-26T08:31:50.390Z",
   "processedIds": [
-    "news-73b283085e449b56",
-    "who-42c260d74ed2b89a",
-    "news-dae1b4e262790b0c",
-    "news-990c48772fee806d",
     "who-998129a44fc7c7e4",
     "who-0d2aa5e7a3bad705",
     "news-a6631b1d93fb9de7",
@@ -1000,9 +996,23 @@
     "who-bd7406389b14d8d7",
     "news-8fca51b1b49e7809",
     "news-ea37e207a84b36b2",
-    "who-a31148a18ea32b6f"
+    "who-a31148a18ea32b6f",
+    "news-27d4614ab5515556",
+    "news-f09d9c575643df3b",
+    "news-66e2dfc89b0141ca",
+    "news-b1b151c46a8227f5"
   ],
   "recentItems": [
+    {
+      "id": "news-66e2dfc89b0141ca",
+      "title": "Kenya Declares Bundibugyo Ebola Outbreak Over After 42 Days Without New Cases: 17 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaWdUZ3NHb0FSY0ViVXktM0oxQzRkazVseGVqajFQOE5hZ25Md2I0cjlWTERPMnVDOUM3QlFmR0o5Y0VxUldQXzREMks2OGdZeFdCUkNHOVNuNk94dlVETG1YaUlCN2VuRzRFNEFUb25iQjNqVUVLOXFZTEJNVDJNbXJ6RG9mdG1FaHFFSHZrUC1PaXZkaF9ObVc3bU9WY2dtN21YVDZHVDdhOGR5TUwtMldyM21KYVdZSG8xOHkxSVBPMTMtYVl1Vk5WZWk?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "Kenya declared the Bundibugyo Ebola outbreak over after 42 days without new cases. NewsCord reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-8fca51b1b49e7809",
       "title": "Africa CDC urges continued Ebola vigilance after 6,959 deaths - People Daily",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — Bundibugyo outbreak",
       "summary": "Kenya formally declared the end of the Ebola Bundibugyo outbreak. Outbreak News Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c64ae77091a4a295",
-      "title": "Ebola in Kenya: Wetin we know as di East African declare kontri free of Bundibugyo strain - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14R3hRcWd1SjFtbFZFMjFxYWVHaVlPc0g4R2RfNzF0RERjX2E0ZTE3dTBQcXdITWpYS3hBOXhJVUtMY0tOWVFabXRoSW5wc2RIa3V6dXl2aUo0aktKc0HSAWNBVV95cUxQSE1GNDIybHppZElwRXZaUVRteGw2eDVzVXI1dWV0NWxwWnZsc19MMVRTeGZJbVRMNW4xSTROTWNRZy1UQXBVbDZpbG83UjVkZ0tpR1VOOFJSRlp1MVR1NGVLdFk?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — Bundibugyo outbreak",
-      "summary": "Kenya declared itself free of the Bundibugyo Ebola strain, according to what is known about the outbreak, BBC reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

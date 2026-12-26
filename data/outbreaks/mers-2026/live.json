@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-25T20:27:37.361Z",
+  "lastFetched": "2026-12-26T08:31:55.803Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -158,9 +158,24 @@
     "news-9833d349cbac9a6f",
     "news-8a79dbfe45a98b3b",
     "news-77738610aba2f676",
-    "news-f40b10db968e060a"
+    "news-f40b10db968e060a",
+    "news-b68f5bc258dc1f95",
+    "news-3bdedbfdda205499",
+    "news-9df7e34471fdc75d",
+    "news-b8fdb829c60525f8",
+    "news-5e9cc46ce5a6e4b7"
   ],
   "recentItems": [
+    {
+      "id": "news-3bdedbfdda205499",
+      "title": "Three MERS-CoV cases in China: New challenges in cross-border disease surveillance. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSU84TWdieUtoaFNPXzJUT3AzOGI2dEtmWnpWVnhCZkc4STRma08tenpMd3VzSFZGWUJ5aEh3VnZ2dVhGMW9aVlFTaXhjY25ZSDc4bUJEaU44VzZDeHZLX3M5UDRMbDhBNnhrZXZGQTZZOXNPM0N2OHNmMDhib25TWVlzbU8zd2pBME9iZjJOVzZqQ0VndF9tY1NLeDJlcGd0MEd4OXh0VGVNVnJmQVE?oc=5",
+      "date": "2026-12-26",
+      "source": "Google News — MERS-CoV",
+      "summary": "Three MERS-CoV cases in China present new challenges in cross-border disease surveillance, Vietnam.vn reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-2843deef13aaf979",
       "title": "WHO probes camel link to China MERS cases - Egyptian Gazette",
@@ -348,16 +363,6 @@
       "date": "2026-12-24",
       "source": "Google News — MERS-CoV",
       "summary": "India tightened airport surveillance after a MERS-CoV outbreak in China, urging people to stay alert. ETV Bharat reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c047bacc78b3995f",
-      "title": "MERS coronavirus is back in China after 11 years: What makes it deadly? | 5 facts - The Statesman",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQTRXelhOYTd3c200SmN2SkdWOFYyZm9CUFN4bndtVVRpbFI5QlN0OGJKZVNOUkkwOHBzX01DazVZN2c3Vm9TMjdxREtBa2s3c045WkJ0RUtoc2tuTEVzQkpva09RcU5vYVR6YndiNzhvcWJxeTdkUTNXanFVMFpRM1drbWw5M0pqVXpWWTNENXZwdHVyZjBQa01Cb0pwNDd0WDlBZ3FZaWZieUk2NDFzdE1SYV9qTnlTUnd0Yy1tRkd3NV84dE9B0gHMAUFVX3lxTE5Kc0hGUHB2SDNObUdrcjNuTmFHN0VvTXcteXN5VGxuamxZVWQzM0k2d3Y2NVVDNUdlRXV1cnNqVkZQNVNleG9meUJlNGxRRHJuZi1QMzV6cmhGMmdOT1lGNURjZWk0MW1vUmlHLWJCRnRPc3VQcVQxWG1VamtYNVdSOW1HSVZxY0pVdmh2NXlXU3ktZ09UQzFJVG55bHpEMWNhblF4NFFhSTFKVldwWkdwSUpfLU4tZXNBZjhaNkUxMEdZTkkyU29vMFJsQg?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "MERS coronavirus has returned to China after 11 years, and five facts explain what makes it deadly. The Statesman reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

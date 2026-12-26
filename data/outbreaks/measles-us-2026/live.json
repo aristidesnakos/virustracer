@@ -1,10 +1,6 @@
 {
-  "lastFetched": "2026-12-25T20:27:34.602Z",
+  "lastFetched": "2026-12-26T08:31:52.393Z",
   "processedIds": [
-    "news-6d4ab00227ad2c36",
-    "news-273dd3860663649a",
-    "news-666025446b3302d5",
-    "news-f885f58c793507fc",
     "news-2833bc874c8e89a5",
     "news-760c5ab5756fe85d",
     "news-1f0b4919f297c5c2",
@@ -1000,9 +996,23 @@
     "news-7125acbb5e08398b",
     "news-b0ef2f9f232a91fb",
     "news-5d12004ac0728393",
-    "news-8155a2d5b537bedc"
+    "news-8155a2d5b537bedc",
+    "news-f47442f337e4b344",
+    "news-e614c6f533d09750",
+    "news-141924297b2e80df",
+    "news-028a7b134dae8342"
   ],
   "recentItems": [
+    {
+      "id": "news-141924297b2e80df",
+      "title": "Opinion | The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EUjc1UXNLWURMamtMbVVBRTV5SmJDM2hLVzlBZnc1QnhFSnBHNElnTmFjeFA0T0hIMUhXTzlWZnFiVnhodDhkZ185Y2k5WFducndIR3gwb1E0YTZCQUxiaEhialNZMGRRaUJtM1pQUXBOZw?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The loss of herd immunity and trust fuels measles outbreaks, The New York Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-18cb70c1fbdcdebc",
       "title": "CDC Unveils Five-Pillar Plan to Regain U.S. Measles Elimination Status as Cases Surpass 9,000 - OpGov.News",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "The CDC released a measles-response plan that is short on specifics. Lakeland PBS reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6194c8f82da4d62f",
-      "title": "RFK Jr's CDC Says Measles Elimination Could Take Seven Years After 9,210 Cases and 22 Deaths Across US - International Business Times UK",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWhCZWRBYU1kdkh1enEzRlhiZ3VKaDRNSVJTcGlVN0VENWExM2pZUlZCOWFPS2g5VE5ta1RnV0haWVEwZjlwbk1QOEQwT3RQRFZMTk1kb0daR0RtTkpYenFXMTNYOTBKTDBzS3hkVkZza2NaeTdDRU9iM0Y1VlJubTFsMFJmN1Fz?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "RFK Jr's CDC says measles elimination could take seven years after 9,210 cases and 22 deaths across US. International Business Times UK reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
