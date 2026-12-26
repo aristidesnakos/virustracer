@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-26T08:31:51.264Z",
+  "lastExtracted": "2026-12-26T20:20:45.574Z",
   "candidates": [
     {
       "id": "news-7713a81e219e898b",
@@ -154,6 +154,20 @@
       "sourceName": "Google News — Bundibugyo outbreak",
       "date": "2026-12-23",
       "extractedAt": "2026-12-23T08:43:37.763Z"
+    },
+    {
+      "id": "who-c37aba71c0921235",
+      "country": "Kenya",
+      "iso": "KE",
+      "flag": "🇰🇪",
+      "casesMentioned": null,
+      "deathsMentioned": null,
+      "context": "Kenya declares end of Ebola outbreak after 42-day countdown.",
+      "sourceTitle": "Kenya declares end of Ebola outbreak after 42-day countdown - CBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xNW9lOVpjRUV3ekM3S0ZBUi0xSVRjcF9QN1pjVktjNnZFbm1kYmZwRkZKYTEzSTdCQlpyU1lNQ0FTcnJKRlJkOTFPRl94dzRnUnpleFVrWHJRb25lVlhUZzFudVVfM1VpN3hsVnpfNTNCQkI5?oc=5",
+      "sourceName": "Google News — WHO DON",
+      "date": "2026-12-23",
+      "extractedAt": "2026-12-26T20:20:45.408Z"
     },
     {
       "id": "who-ea37e207a84b36b2",
@@ -311,24 +325,6 @@
     }
   ],
   "checkedIds": [
-    "ecdc-8299411697ccc7a1",
-    "news-4fa3d25194e3a80b",
-    "news-2522d38926894d07",
-    "news-e79c15bd61bc7c9a",
-    "news-1ff046996f132e74",
-    "news-45d93a3beed87e80",
-    "news-80cd60f145e42af6",
-    "news-3854b311d482b8de",
-    "news-ded2f5d9c3745d4d",
-    "news-2bb33271947c4463",
-    "news-23b063129ade94bd",
-    "who-5b30ebef17be9538",
-    "news-35dbeaf51ccf93fe",
-    "news-daf6e5b737043083",
-    "news-d5381ce92d5c9a2b",
-    "news-4943feae8ae6f734",
-    "news-72a733f55f06fb8f",
-    "who-ea4bb4917d7e4ea1",
     "who-bd1fd8c41a7bafb5",
     "cidrap-18e4c226f1925f3b",
     "news-b34d22c65058a8c2",
@@ -1310,6 +1306,24 @@
     "news-27d4614ab5515556",
     "news-f09d9c575643df3b",
     "news-66e2dfc89b0141ca",
-    "news-b1b151c46a8227f5"
+    "news-b1b151c46a8227f5",
+    "news-db03ef4ae51859b7",
+    "news-751972519620678a",
+    "news-e59329fb9e849709",
+    "news-29456f633c94679a",
+    "news-d7fdb37b199c5e7d",
+    "news-d37ae508a6805ab5",
+    "news-9cd108833be8fd42",
+    "news-97a0409bb7b40267",
+    "news-df9ead2e9e9c9c8e",
+    "news-2bf71da7620e3be5",
+    "news-bcb6358854845350",
+    "news-41a929fd596d4ff3",
+    "news-2551d5bcf968e4b2",
+    "news-c490efc1bb6d992b",
+    "news-37763274c14bd216",
+    "news-cdb23e6f7fee9a9f",
+    "who-c37aba71c0921235",
+    "who-5fd116cca96c1f52"
   ]
 }

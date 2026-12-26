@@ -1,10 +1,6 @@
 {
-  "lastFetched": "2026-12-26T08:31:52.393Z",
+  "lastFetched": "2026-12-26T20:20:48.261Z",
   "processedIds": [
-    "news-2833bc874c8e89a5",
-    "news-760c5ab5756fe85d",
-    "news-1f0b4919f297c5c2",
-    "news-67368792bc8ec3ed",
     "news-b85fbb47b0db1271",
     "news-b6095d784d6c8159",
     "news-1ca0202d9a57029a",
@@ -1000,9 +996,23 @@
     "news-f47442f337e4b344",
     "news-e614c6f533d09750",
     "news-141924297b2e80df",
-    "news-028a7b134dae8342"
+    "news-028a7b134dae8342",
+    "news-1fe576aacec02fa4",
+    "news-2747b8d3200695e8",
+    "news-9c6c402292781350",
+    "news-8462112ce03802f5"
   ],
   "recentItems": [
+    {
+      "id": "news-2747b8d3200695e8",
+      "title": "CDC Unveils Plan to Regain US Measles Elimination Status, Warns Recovery Could Take Three to Seven Years - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnlUcV9LSTM0dUM0VGlCeHdCY3BDS3g1NWZLWURqSGVNUWZudmNXV1dUcWtGYmgzZGZDWmItWGZHTFZETkE5SFhMdnBKUXJxNlozQ2ZzX244b3lTa2R5LVhIbkNDWS1VeDZVVm9wNHQtRzFrQ3lXSGtFMmNwNW1GYl9mVF9HNnJmRl9WR29R?oc=5",
+      "date": "2026-12-26",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC announced a plan to regain measles elimination status for the US, warning recovery could take three to seven years. International Business Times Australia reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-141924297b2e80df",
       "title": "Opinion | The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks - The New York Times",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "The CDC outlined its strategy to restore the United States' measles elimination status. Respiratory Therapy reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-60b7181a71471521",
-      "title": "CDC Releases a Measles-Response Plan, but It’s Short on Specifics - Lakeland PBS",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0dPbTRsOTFNRFFSdUZ5VXkwMy03ZTRPdWtSa25fWGhIRUpWN3NfZ3psNVV0ZHFQT0dYZXZqNWRqSjVhTDdhSmpEdFdHa29aempQdmE3R0o1TzFnZlBOMmlPS0daemstTVI1TGYtQVZ3UHA1ck90VmUyOW03UklyNGFOQkpLa0M1?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC released a measles-response plan that is short on specifics. Lakeland PBS reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
