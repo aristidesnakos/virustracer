@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-27T08:32:58.643Z",
+  "lastFetched": "2026-12-27T20:21:10.037Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -167,9 +167,22 @@
     "news-d701441b7ed44246",
     "news-e635eb5c5c7392fc",
     "news-9f07270d7da45d4f",
-    "news-c7c2040cdff33905"
+    "news-c7c2040cdff33905",
+    "news-c6f7a2ad1d5d4e88",
+    "news-9ef13cb9c9706e47",
+    "news-8ac558cd087e106c"
   ],
   "recentItems": [
+    {
+      "id": "news-c6f7a2ad1d5d4e88",
+      "title": "MERS Coronavirus Surfaces in China, WHO Probes Possible Central Asian Connection - Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZXlON1VlcGxQUVAzMUh4aWdYQU5ORXFKb0FKdGdBcE8tN3pmMTJEOG1haUE5SVQ3a0ZKaUJmb2VrNktsV2NoY2wxZTQ5SDBQNWVzZktNakN5Y0x0UGlsQVFNT0h1Skw1S3lBd21wZHZ3dFBldFFBVlhXUXdKa0p0ZTlEYmtIdm03T0VoZDZuT3pXTnJsSXhrajJWWWs2T0xxWk1HbEVoN24?oc=5",
+      "date": "2026-12-27",
+      "source": "Google News — MERS China",
+      "summary": "The MERS coronavirus emerged in China, and the WHO is investigating a potential link to Central Asia. Goa Chronicle reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-3bdedbfdda205499",
       "title": "Three MERS-CoV cases in China: New challenges in cross-border disease surveillance. - Vietnam.vn",
@@ -357,16 +370,6 @@
       "date": "2026-12-24",
       "source": "Google News — MERS-CoV",
       "summary": "WHO investigates human MERS cases in China, with a possible link to camels from Kazakhstan. Il Sole 24 ORE reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a9dafc41e9df4ed8",
-      "title": "Middle East respiratory syndrome (MERS) - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTi1mM0FsQVRGdUFWN2NrWVRRakxHLWNNOGFCbDZJSzl0T1ltUFJraWwzZFVIM29KcGI0ZVFQcThWcDJhVTM0dERFZllabUVGOWdTY291b0IwUkt2MjNTM0djNVRzb0M0SE1IMGt6UEw0b1VUSzZDalNtZlBIenJBUlpzUXk0RFlTVGt3SXJHOW9MeEhGb3RFZDFYbmtOVHNBbkp5NnNtNA?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "Global MERS-CoV cases have been reported worldwide, with details on the situation provided by the World Health Organization (WHO).",
       "summaryFallback": false,
       "summaryVersion": 2
     }

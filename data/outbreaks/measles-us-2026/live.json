@@ -1,8 +1,6 @@
 {
-  "lastFetched": "2026-12-27T08:32:56.099Z",
+  "lastFetched": "2026-12-27T20:21:07.196Z",
   "processedIds": [
-    "news-e612a235804b19da",
-    "news-a58d4701df542e7a",
     "news-5136fb48f597d7ad",
     "news-e833146b14cecc55",
     "news-02792d27eb20ed8f",
@@ -1000,9 +998,21 @@
     "news-5b143198c395eaa0",
     "news-a4a0cfc55e932005",
     "news-bb10935f2de6ea92",
-    "news-31a35ce86f1464a6"
+    "news-31a35ce86f1464a6",
+    "news-fdd519a82306513d",
+    "news-26312a8e0b8712e1"
   ],
   "recentItems": [
+    {
+      "id": "news-26312a8e0b8712e1",
+      "title": "Retired doctor warns of disaster in Wisconsin measles surge | Opinion - Milwaukee Journal Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3hKU3d6WmhGbGMycWZ0OG10Z0Z4UFF1OVlSR0RieVJsQjFuaTVvai0zNzBBTFlublB6WE00Q0dXeGtrUnJlZG9tTzdDcVZ0ZmQ0bXM1NV9VQmdVZEVVV2dKMzBsUGdqNGxGOU9yQ1U4WkdNVFIwSFFCQ3ZSREhaSFgtQjdZdVplRU43MHBNQy1SRzdld1dEdk1EX2I0c2ZsOW9La0VxcWQxVWh3TnlIc2tueVkyRTN0?oc=5",
+      "date": "2026-12-27",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A retired doctor warned of a disaster due to the Wisconsin measles surge. Milwaukee Journal Sentinel reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-2747b8d3200695e8",
       "title": "CDC Unveils Plan to Regain US Measles Elimination Status, Warns Recovery Could Take Three to Seven Years - International Business Times Australia",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "The CDC announced a plan to regain measles elimination status in the U.S., NPR reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-506ed19eb022cafe",
-      "title": "CDC Unveils Plan to Restore U.S. Measles Elimination Status as Cases Hit 35-Year High - Law Commentary",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDg5YU56SDhwN3VmekhhbWV0TzI2Q0t6RmFidGdIdXBrY3d3Y1BvcXV0TkM0VVB6dkszYkNlaG9YdXhlWnljTXdvclZFZmVFd0ZXLUdZMml3c3FzWlM3QWRXN19XZk4tdTF4eHpVSEk3UTM5amQzV25IM2djTzFXYTVjV3piWGhMRGN6QjB3?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC unveiled a plan to restore U.S. measles elimination status as cases hit a 35-year high. Law Commentary reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
