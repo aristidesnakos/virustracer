@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-26T20:20:53.982Z",
+  "lastRun": "2026-12-27T08:33:00.896Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -3446,6 +3446,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://en.wikipedia.org/w/index.php?oldid=1393509582": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Wikipedia toll snapshot 2026-12-27: 14032 confirmed, 7070 deaths",
+      "publishedAt": "2026-12-27T08:28:39Z",
+      "source": "Wikipedia",
+      "kind": "toll",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://en.wikipedia.org/wiki/2026_Bangladesh_measles_outbreak": {
       "archivedUrl": "https://web.archive.org/web/20261017202025/https://en.wikipedia.org/wiki/2026_Bangladesh_measles_outbreak",
       "archivedAt": "2026-10-17T20:20:25Z",
@@ -5838,6 +5851,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOUppUDRVZmItSlo0dzI1ajBhNlA3VV80M3pLdWEtNjRaZEZudm9nYzhiVnNfSld0Mi1xbjNJeFUzeExqNTRsNVJSSngwNFVGVDFlRFdJeEpvRm9ZNW9Mcl80eW9PbEk0UUZCb0xKVVJESHpmQWF0LUpiOWpvQkd0dXNHZC11U2MxQV9JS2g1NHMtM09Xd3BucWpSX2Y2cmN4c1JyN1BIQmJhRjBLSEZlN2xSb3FjZmNRcEplUHFyTkx6bFlja25ISGVwZV9CN0plclAzLWtuU0x2RzlzTW1tSjRLMUtZQdIB5gFBVV95cUxNQzFLcmFBZUF2c1BtZFRRQUZSM3BpSmpBUWI2Vm5qQkhnVklQMXpmbG1ESF9WX3F4TS1zbHJBZGoxVDBBMGdzVmNnTTJUbjlyN29aYUhvNmVtajVvV0pXRDgtbUZabXVCanJISlBVQWVBVVVJeHZyc3R4VWg3ZTcxenBtUVF2T092YV9uc055T0g5Q2djYzFQbUc2U3NWekNyMC1OMTRKOEJnN2ZfNGt0azdYUUNjZjYyLW9pc1Z4WWpYUlAweWI0VE1SbEZ2YlBaOENLeG9vcmdKTzNVS2YxTkp6dVFrdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "The WHO launches an international appeal after detecting three cases of MERS-CoV in China - MARCA",
+      "publishedAt": "2026-12-26",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQnd6SzFrNnBsYTJWWE16M2x5cnJrT1pHbW9nVkdndHFSSUxxYzJWNjkwNHgwaHJCN08xWGxQRkFaZ21NOUxFX2tSc1pmbEdfX3BZNGRUUzNIQzVSbzNFRmJvalFqQVhxZ19OcHVhdjVjeldCdmNjTUVfblhlY2FLR0w5TG5YXzlVSmZsMk14T01tNUNIQmlBS0tnejZodGo0MHkyc2xDeWtRR0hidGV3dC16ZW5VMnJ1dTJXX1B5VXVGUFNRb3RrRFU3QXh1MllFbjBvVUc1YnQtOXRwS3I3Mk4tQ1VrQQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -6512,6 +6538,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9JTkpaVlQzMV9MQnFPNjQyc0ZMQ0NGSXE1N1pRUTlUNUo1Z1Vfb2hmZjA4U2JnQUlVVVp5eXBSd0dzSUk?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "DRC's worst Ebola outbreak kills more than 7,000 - SunOnline International",
+      "publishedAt": "2026-12-27",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OWDk3UVJ1aXl2M0NzR3k4UjZpd0FxOWhwMGdIcmJ6d19WQjhSWGczTlJtWXVQTldqRlJSUk9UNlQ2RnZ4c1BxTzB6UQ?oc=5": {
@@ -9283,6 +9322,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydkR5RXpSYmo1alFWbUNmb2NGNldYMWh0QmJZT2lYTFFVZThXTGxNblFHb01WRDl5R3ZRQUZONEItQmZ3bEtSMUVtSVNCOUhFUEc3R2hBbV84c0xOR1ZBV0xFdFo3TU9i?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "DR Congo Ebola deaths pass 7,000 as reports differ on toll - 5050 Markets",
+      "publishedAt": "2026-12-27",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IdFFGY2NYWl9CbnlyeWxQbVB3eWp2a1hJTXJINlFFY2ExT2hlSFppaktFTFpXZXRKRF9pM0k4NkcycXhFczNqNlRoSkpVQmQyNEVFeW9OSmJTdnhTV3JTaXdFNnVET05P?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -11021,6 +11073,19 @@
       "title": "Understanding pregnancy’s role in Ebola - Gavi, the Vaccine Alliance",
       "publishedAt": "2026-12-18",
       "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1Uk1Mc0xNQ0wybW1mUzRJamtjQVVfLVhPLUxScnRmT2czUWhESERreFNCRmlObXRmZTlDcXBHU1M4STFrOVp3VnhKb2I1QkU5WGRac0Q3eVVSUkluVFJkaUhGTG1jT2ZaR1pzMzhRdFNpeUhaSlQ3cw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola death toll in DR Congo tops 7,000 - Medical Xpress",
+      "publishedAt": "2026-12-26",
+      "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
@@ -16355,6 +16420,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEFLNk15em0wR1ZoLXJfSEs2NlJuTjdmYUVDSkVBSmJfaTY2RnlHUVZ3YVJZS2wyYjN5VVhPM0dyTGVlVm9hazdkRTF4cW1ZS3pGQ1V3ek1WWExYanBVZ010SHVJUDU0UWZzYjl0d25ITVRlM0xxV3NsSEFmcEVjMUwya2MyQ25hVFE4VGRYQV9vZw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "DR Congo's Ebola death toll tops 7,000 - 巴士的報",
+      "publishedAt": "2026-12-26",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE8zcWkzWGNIZEZiQjdTWDJrajJKUmR4ZlFNaVczTnhJUmtiR1ZuS1hWZ0Q2a3gyMnVtTkFxRENrSUNVRkJxb0lHdW1naktsVlVlMWd2ekx0SE83VldVVVBERlE5RUt5SnktT0Y1ZTU2dzQxRHJ2SEQ4QkhidWtOTlc2dE9veURNanRqWHNvOTlPZw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -16613,6 +16691,19 @@
       "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekVWUkFoR19vYlpJT1d1QmtiSDhKQWNZUGtlUTBEWUlFazB5WjN4QjRVQms4elVtLWlzQjBEMWk2SFF6UjZwN3JtbG9Ga29NQ0xVeHlDc3NZdzZTVVZ5RlNReVZiZlA3SDZKeUpQZzVvdWJzSm5WaXFSZWJOUVM2TTVqdGp6WTdsb3FQXzVfeUNkdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola outbreak death toll tops 7 000 - Channel Africa",
+      "publishedAt": "2026-12-27",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUlDYnRySlVqOWg3eWtFOG9UMnB0RG40UHNIcVg3OC1hYW9aT0VuRTV5WnItZEY3d1VxMWhibmNleUpHZ0c0d09iRUdOX2hjajJYWE54aFVWWkJYYVpVbWhJdHhheWlnbGgyTFFxMUFNR3RwZW1RRlQ4ZEtCeFJITkQ2Vy1sU2pTcHF1T3RJSFhCUQ?oc=5": {
@@ -21074,6 +21165,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR25LbW1WY2JwVFV0a3dkeFR5VE5xclZET0V1QkR5bDNoRUFZRmNGX1lmSkprQWlJVndWLTZHbFdvRXZLM3Rkd1hqUFlrVUlJT18zTEt3cGJFR2lINU55MmJNelRILUZManEwRUtZNmRuOUtoNHgyemxTZTF2V2JGVmFQVjY2enlXU0lnTjZLYXp6SHpHTjRBTlJZSmtuTDRnNVHSAacBQVVfeXFMUDhQWXVvbUZoUEVYVklRd1ZDMlBLYUVpeHhtZWJlX1RMRHFISDctR0NtcEg1b2YxbDlhMkI1UERGVm5ia1VGTk5Ld2xaV1Z3SGNBMU9GRV90c0kwN0gwSVRxbkJtZGNhNjVIak1BYkRTMm1XalhKUVhrNTNEazYtUUxtZTZEakxyUkRGaEYya3BaVkVEdFA0czA5R0h2SVctWHk2a1BUUms?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC announces new measles strategy, local doctor warns of virus - WKBN.com",
+      "publishedAt": "2026-12-26",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2o5ZGxPZHFUWWtob2lwcG5Za1VCSEU1X1R4ZG5iMTBZVWxoY215dGRkaHFLQ0hkMEVTd3BGdFNFUS11NVFianBhM3pMZGt3NUVXWFpZLWJKV3lsTEZPSVdWS3ZpSk9OUkNZamx5WS1sU1BxcmVjTWZtY3M1NDVtdnQ2MGVSRnNZdTJXWFJEb28tQmttMUdaVmZnRXdxTW4ydEE?oc=5": {
       "archivedUrl": "https://web.archive.org/web/20261124085437/https://ua.news/en/dovkolo-svitu/u-pensilvaniyi-pidtverdili-deviatu-smert-poviazanu-z-korom-the-hill",
       "archivedAt": "2026-11-24T08:54:37Z",
@@ -21137,6 +21241,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXdhVmxzMDVkUjVNMFloMHNxWXc3Ukd0TlY1ZUYyNF9ZcUM5a19aNFNSdDJYN1dFNHZiUnhyVTB1cGUwTGxOQ292RTJPb2QzMkhPSTlHSlNxb2ZHaXhPUVBwaXREam5HUmJ2MVJ2LVB0SVRSTEZSX1BoQjREZWVCSmVBSE9Rdk9GSmJOS1I3WGxlN3ZoZXR5UzRuMWdnTFdUeFE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola outbreak death toll in Congo surpasses 7,000 - Qatar Tribune",
+      "publishedAt": "2026-12-27",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiogJBVV95cUxOUXhNYThFMkl4cWVZblF2d0xFaTF1T1BnYzRaeHB2YkdaWUt6alFUU0dzUi1RaEstaXI1eTc2bFJ5Tm41RThJYXc2Y1JUOFRyODV1Yjg1TkljR2FWa2FzOFBiQVZUZXRrNFQ1VVhsMEVXYUxJdUJSeXQxOWdxY0dhUG9ZOGtjTHJKU0p1cWVDRnIwc2RSWDJCYUJ3bk03MXF2RWxwdk5YdnZUWlN4NDZRMHlITjdYaEQwQ09fZHhCNHhrQTUyODNyWDd2RVoyREY4UHdsa25vUDYyanBjdHlpRmpmUEFrbXJTOUdhTnVCbm9PNmI1bjkxV0ZDdkNMSzE3N1FsUUpZMmtzNEozS2lJd0duTjlta2YwdzVteEZrOHhLZw?oc=5": {
@@ -24306,6 +24423,19 @@
       "lastAttempt": "2026-12-04T20:41:21.605Z",
       "title": "Ebola death toll in DR Congo rises to 6,162 as confirmed cases exceed 12,000 - Qazinform",
       "publishedAt": "2026-12-04",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanBfWWlKT0hqWkNQRXpsaEZCSmZSbUlGQnVsWUdJRlU4WUpEOGZiWmx1U1JXanhHVDA3OU40bUwxYjN0QXZHWTVBQUx1SU96anlPVlZ5QlhqSl9QZDRnM0lZVllBN2ptOEdzZ0t3eVZ1NjV3WVBEOUlTUUpLZEFFN2t2RG1OdnlkdDU1aE5uLS0yVUVtNUpUSVZfV2FDOWpSOFY0SlgzZmhuYnVZ0gGyAUFVX3lxTE15SWYxS1Q4TTZnYl80Qzd6YUhfSFltWDdoVUlrQ0VTU2VJSXpiZmNtbzNIUjFUTlc2MjBGaWUwZGJGNTBFbTlySV84YjRiX25uakFyWDNlYVRVZTJzR0pEN25WZ1BCeklCOWtsZl9fbE9zb0xBVlJGMmRNLVVKeW1xLW5GbHlLdVVEMXR1RW1ERDhMdzZqOTRRcm5ZUnVXQmJhNEwwQzFXcFkwUlVUTXd3aHc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response - ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-26",
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
@@ -27613,6 +27743,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0ptTjBxMEN6X2s0a3JDWWVIdl8yaE90VGY0dVZpcW1GbHVfVVU0dTdEM0NmYlJpYW5McGMweXVGS0dueHBReTJKMGl1Q2ZfZDlZUW1uNC1GRTlNVjgxN1J6VGpHSm1JQXlrYUJWNWpyWGZHazdwV1JVbUpzeGFTWGxsR3dzd0dMck4zR2xuTWZBUVRSai1vUmdqMUw2OXJ6cGVtNnVkeDVNSVdkdEJLTTIyOVExQlRyX2c?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola Outbreak Kills 7,021 People In DR Congo: 100 outlets compared - NewsCord",
+      "publishedAt": "2026-12-26",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGs0ZDFTNXlESEVTQWNyUmo0MXd6TVdYZmJfZ09Jd0pIVGctOHJmQS1LLVBFVFF2ZHFTaXR1emdfRkJQU1BOQ19lbjFwSFl0ZHZLQVVDUzZkcThTNGhKUkQ1RW1SOGhJWDk3N2pkSFA4Y0ZIcTBNdDZ2NlV3VzExclQ4d3VmOUg5R29femc0d3pvSWRMNTZ2dk9VSzZqMDV3UldvUTd5cDAxb2pNdVd2XzdvOVF0WTJ2NVE?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -27689,6 +27832,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLURya1VDM1hoUldDR2p4QS1oVUZuZm5XYTF1Y3hSbFVvNFdrVDU4U3hSTDJhSGM2bnp4WC1OWlNSZ2lYMm8xMzhiZ2VjY2lFTFlEUW5JVU9tY3IycFhfdk5OTnk4WDZGaF9FMmI5U3YyLWNsX0h3UnhsSkF6eXF2SWxIel9xS0VHTEdPZm5veXVaTWdHbGFtYk9tZFR4N2FSM0kwa1huZVM4bTlkVlpSVUJRMzVGN3llenc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Death toll in DR Congo’s Ebola outbreak surpasses 7,000 - The Irish News",
+      "publishedAt": "2026-12-26",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNE5fNmV4VjgtWFoteDRqQzFZU1cyU09pUHRILVdhdXFtNm9UT0JYa01lOWpNcXhzbEp5VXZheThpY2tRUkVCTVV1UnA4ZFR1cEZ0amJGWGs5SmFBbnFCQjV0VWtKTXZRN2FBY1R2T0hIblpRY0x5MEVOZ2pJT3BxTXZpS3ZVNWl1UmIybnNnYjk0SFIyb3hoV0VaN2hIdXc5MGRWb0kyRkVXUVpwczlJRzlKZ0wzS01YZnc?oc=5": {
