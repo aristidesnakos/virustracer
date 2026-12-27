@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-26T20:20:51.340Z",
+  "lastFetched": "2026-12-27T08:32:58.643Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -165,7 +165,9 @@
     "news-b8fdb829c60525f8",
     "news-5e9cc46ce5a6e4b7",
     "news-d701441b7ed44246",
-    "news-e635eb5c5c7392fc"
+    "news-e635eb5c5c7392fc",
+    "news-9f07270d7da45d4f",
+    "news-c7c2040cdff33905"
   ],
   "recentItems": [
     {
@@ -175,6 +177,16 @@
       "date": "2026-12-26",
       "source": "Google News — MERS-CoV",
       "summary": "Three MERS-CoV cases in China present new challenges in cross-border disease surveillance, Vietnam.vn reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c7c2040cdff33905",
+      "title": "The WHO launches an international appeal after detecting three cases of MERS-CoV in China - MARCA",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOUppUDRVZmItSlo0dzI1ajBhNlA3VV80M3pLdWEtNjRaZEZudm9nYzhiVnNfSld0Mi1xbjNJeFUzeExqNTRsNVJSSngwNFVGVDFlRFdJeEpvRm9ZNW9Mcl80eW9PbEk0UUZCb0xKVVJESHpmQWF0LUpiOWpvQkd0dXNHZC11U2MxQV9JS2g1NHMtM09Xd3BucWpSX2Y2cmN4c1JyN1BIQmJhRjBLSEZlN2xSb3FjZmNRcEplUHFyTkx6bFlja25ISGVwZV9CN0plclAzLWtuU0x2RzlzTW1tSjRLMUtZQdIB5gFBVV95cUxNQzFLcmFBZUF2c1BtZFRRQUZSM3BpSmpBUWI2Vm5qQkhnVklQMXpmbG1ESF9WX3F4TS1zbHJBZGoxVDBBMGdzVmNnTTJUbjlyN29aYUhvNmVtajVvV0pXRDgtbUZabXVCanJISlBVQWVBVVVJeHZyc3R4VWg3ZTcxenBtUVF2T092YV9uc055T0g5Q2djYzFQbUc2U3NWekNyMC1OMTRKOEJnN2ZfNGt0azdYUUNjZjYyLW9pc1Z4WWpYUlAweWI0VE1SbEZ2YlBaOENLeG9vcmdKTzNVS2YxTkp6dVFrdw?oc=5",
+      "date": "2026-12-26",
+      "source": "Google News — MERS-CoV",
+      "summary": "The WHO launched an international appeal after detecting three MERS-CoV cases in China, MARCA reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -355,16 +367,6 @@
       "date": "2026-12-24",
       "source": "Google News — MERS-CoV",
       "summary": "Global MERS-CoV cases have been reported worldwide, with details on the situation provided by the World Health Organization (WHO).",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-af29e082cc6200f8",
-      "title": "'Stay Alert': India Tightens Airport Surveillance After MERS-CoV Outbreak In China - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRFl0dWtBaEsxMzR0RlNFS3NCT1JpaTFBNFVkYTFuOVpUdGNTV1BfS3htYUNuWXU5TnpkV1dFclcyNXJVWENoaDFuMDBZYnQ4cVBVZkNHLXlqRFNQcEpoWC1waVVVVkZONjVXMnY1MW5GNExXN0FldnY3OFNQZWlwZVJpN1A1c240MEN4NG9zQTJrYUd0eTBQOTVFY0xJQlhwX1FkZDhPYURwRnFjZG1QRWl6QUNDay1mSkpJX3RrbWhxWWJ4ZEw4YW9YZXV3ZmNLU0FFRDBQeVJEX0N0ZnoyZmd5amxvTkFIZkZn0gHwAUFVX3lxTE5mbnloOGRXdkRubVBReXdUaXVwS3VOVnRNQkJnOHE0akRlWEZoT3BsTUNGTTJWZHZ5NmNFZXhCRml6TG4wckZtd0VfbExuaDZURGoycDRRVGxibW91dlhSamMwMUIwY2VHb0xBemwwcENjMkxhNENySGFzRy1vMmFCREUtTnMwTk5tQVEyVzB6WEo3d2c4ODFUVTdIcXBBaTdwaG96WEFLS1JYU1FNZTVxWjRlbmJhTTh4bkY5dWlvMXR5dU5fWmktX09aX2I0WWZ1MEZ5RzVBcmExSWdRM3VrdjVKSElXcWdZWmpKazBqdg?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "India tightened airport surveillance after a MERS-CoV outbreak in China, urging people to stay alert. ETV Bharat reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

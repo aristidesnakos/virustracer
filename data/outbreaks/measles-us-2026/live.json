@@ -1,10 +1,6 @@
 {
-  "lastFetched": "2026-12-26T20:20:48.261Z",
+  "lastFetched": "2026-12-27T08:32:56.099Z",
   "processedIds": [
-    "news-b85fbb47b0db1271",
-    "news-b6095d784d6c8159",
-    "news-1ca0202d9a57029a",
-    "news-53668a08b1f256a9",
     "news-e612a235804b19da",
     "news-a58d4701df542e7a",
     "news-5136fb48f597d7ad",
@@ -1000,7 +996,11 @@
     "news-1fe576aacec02fa4",
     "news-2747b8d3200695e8",
     "news-9c6c402292781350",
-    "news-8462112ce03802f5"
+    "news-8462112ce03802f5",
+    "news-5b143198c395eaa0",
+    "news-a4a0cfc55e932005",
+    "news-bb10935f2de6ea92",
+    "news-31a35ce86f1464a6"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,16 @@
       "date": "2026-12-26",
       "source": "Google News — US measles cases",
       "summary": "The CDC announced a plan to regain measles elimination status for the US, warning recovery could take three to seven years. International Business Times Australia reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5b143198c395eaa0",
+      "title": "CDC announces new measles strategy, local doctor warns of virus - WKBN.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR25LbW1WY2JwVFV0a3dkeFR5VE5xclZET0V1QkR5bDNoRUFZRmNGX1lmSkprQWlJVndWLTZHbFdvRXZLM3Rkd1hqUFlrVUlJT18zTEt3cGJFR2lINU55MmJNelRILUZManEwRUtZNmRuOUtoNHgyemxTZTF2V2JGVmFQVjY2enlXU0lnTjZLYXp6SHpHTjRBTlJZSmtuTDRnNVHSAacBQVVfeXFMUDhQWXVvbUZoUEVYVklRd1ZDMlBLYUVpeHhtZWJlX1RMRHFISDctR0NtcEg1b2YxbDlhMkI1UERGVm5ia1VGTk5Ld2xaV1Z3SGNBMU9GRV90c0kwN0gwSVRxbkJtZGNhNjVIak1BYkRTMm1XalhKUVhrNTNEazYtUUxtZTZEakxyUkRGaEYya3BaVkVEdFA0czA5R0h2SVctWHk2a1BUUms?oc=5",
+      "date": "2026-12-26",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC announced a new measles strategy, while a local doctor warned about the virus, WKBN.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1190,16 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "The CDC unveiled a plan to restore U.S. measles elimination status as cases hit a 35-year high. Law Commentary reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-51fb5d10d0d558d4",
-      "title": "CDC’s Plan to Regain US Measles Elimination Status - Respiratory Therapy",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMjQyWjg1Y3JOZTZid3Q2WU5Tb3lCMUd1RGxGQWlZa3UxajZtUzhtRmxXNlNTM2VHTEp6SUFnYi0wSWpkT3djeDJRc0ViSmplVno5VUdfM0w1VFBFUmtrTjNlaUVhbzU3akJtWFAyWkVWV05QMEVJelp3NVg0cEFQUllPLUZRbnBRMHctM3FnRUdiUGJnOFpFWENQV2txamh0WjFSdEdDUWtQNWJrbTFNbXdkSE5mbl9adXZRSzF6ckFjbTJscjR6NGVZM2laemJzYjhCQw?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC outlined its strategy to restore the United States' measles elimination status. Respiratory Therapy reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
