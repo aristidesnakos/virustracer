@@ -1,10 +1,6 @@
 {
-  "lastFetched": "2026-12-28T08:52:02.362Z",
+  "lastFetched": "2026-12-28T20:28:19.921Z",
   "processedIds": [
-    "news-79b94b860f89f9fd",
-    "who-bba9fc72a0a60753",
-    "who-fbeaf2945206adc1",
-    "who-9dbf487687c9d07e",
     "who-b2de7ceb8e598806",
     "who-f9ecfa92f908f216",
     "who-e168b4b77af217c4",
@@ -1000,7 +996,11 @@
     "news-75577063c11ed633",
     "who-819f4450ec810497",
     "who-a1e0b62572abff6e",
-    "who-911b8df7c8192ad5"
+    "who-911b8df7c8192ad5",
+    "news-c8903523375798d1",
+    "news-956fd0a759f5bf01",
+    "who-8befa052c233cbbc",
+    "who-94c14d5c364da877"
   ],
   "recentItems": [
     {
@@ -1030,6 +1030,16 @@
       "date": "2026-12-28",
       "source": "Google News — Ebola death toll",
       "summary": "Ebola cases in DR Congo exceed 14,000, with the death toll surpassing 7,000. AzerNews reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c8903523375798d1",
+      "title": "Congo Ebola Outbreak Death Toll Surpasses 7,000, Government Figures Show - Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTl1M3o5RnVhYWxpS1cyb3V1WTY1dHlVSXE2THdINWF5STFmT0g1cEU2dlJfZDZ5MFBXeERPcW01Qy12cXB0UkJ0Y3RWOUxtRVpPRFREclI2UDBWR0xCSzg5cUR5VWhkY1Y2LVdzcm9maWI0akdmWGJJWl96c25GRjlDN2RKekphRDNIYV8yRnFoekNfcWlyZ0xSUzM1SllULVE?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Ebola outbreak death toll in Congo has surpassed 7,000, according to government figures, Mena FN reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1190,16 +1200,6 @@
       "date": "2026-12-27",
       "source": "Google News — Ebola death toll",
       "summary": "Congo Ebola cases have exceeded 14,000, according to government data.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "who-1e5b6c25b6a14f92",
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says - NPR",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGttZFNrN1IzMkZsMEtBeFZqY0J3c2dSNzRMMHhLOHdnRG5VZlhkdktzYURBTVBjQlJYT1UtZ3Y3YkJZdlZERC1wdDNXSVJSTk9BWDN4LUR6M2N5VWpJa2FwbjFSc3dqemM3ZEtBR1N0bEhzczc4dkJPY1poWXRFSmZIb1pBV1pFeUNtLTE5UVo5V1ZOa3diOWRQVEJDY291QVJ5bDlNQ0hfSjlVc29B?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — WHO DON",
-      "summary": "The number of confirmed Ebola cases in Congo exceeds 14,000, the government said, NPR reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

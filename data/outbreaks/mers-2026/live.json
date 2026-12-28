@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-28T08:52:10.741Z",
+  "lastFetched": "2026-12-28T20:28:27.622Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -173,9 +173,44 @@
     "news-8ac558cd087e106c",
     "news-bdaba1163e92cb0f",
     "news-2fe59757a0edf9a1",
-    "news-c09b4849a456a293"
+    "news-c09b4849a456a293",
+    "news-c91396fcb16cad63",
+    "news-11be145bc63c6850",
+    "news-a56d601cccb6e10c",
+    "news-c45a41007a97ccf2",
+    "news-d7cfb86bd9ca2481"
   ],
   "recentItems": [
+    {
+      "id": "news-11be145bc63c6850",
+      "title": "Moroccan health official urges distinction between COVID-19 and MERS-CoV amid reports of cases in China - HESPRESS English - Morocco News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdm5KRmR6bWRTNnh1X0pkSS04VHN4S3ZZcjRSTlNicTdSVUpKaUNzemo5NE5nZThlMkNwWjBVWnRWMklCSzNKMGM4cklPTFJpX0RubjFldTg2eXVSSjNCcTJKRG5XdzBrTWtKTW5vNEpVU0RzdV9jdXNsd09NX01TeVNZNkhBVU04bGtLTVhXWmZRUndqM1FXbExtNUM4XzBvQkdvYUlUQ05rSFE0emktSEtXWmNFdGJzQUNaNEFuZlV4SDcxbkZleS1pRWxiQlpmcU5SUXN3?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — MERS-CoV",
+      "summary": "A Moroccan health official urged distinguishing COVID-19 from MERS-CoV amid reports of cases in China. Morocco News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-a56d601cccb6e10c",
+      "title": "Is MERS-CoV A Global Health Threat? Outbreak Risks, Transmission, Symptoms And Prevention Tips - Netmeds",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ2x3TjZMbmxxbnl4anR5NTZ1bk5MZ2ppRjFUVHF2NGVjR2pGX2ZzQXVHUXowbUJ6UHdMSE5IckVMTXN4bnVrNWRIXzFOYnk4UEduRWo1RnFZbEJtcWxFbEdRSnlSQ3dRZlFSWkpMTWZ3NU1jblpXZFhKR19DcGdEMHFHaXR5VlpaNFR1MzZITGVYSjZ0eWQxaWhkemNZMXgtMlZiQnJSUVlCanhMVkloLW5TNnFwTXVUSy1JaG5RLW5iMTlSdmFoX1kyZE5CM1BZMHFZ?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — MERS-CoV",
+      "summary": "MERS-CoV poses a global health threat with risks of outbreak, transmission, symptoms, and prevention tips. Netmeds reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c91396fcb16cad63",
+      "title": "Coronavirus in China: What We Know About the Three MERS Cases in Urumqi - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVjkyZFVpRll5M2dHSlBIRGF6dUtXX0dIYTZRVHdfaV9tam9MVHFlUmdveUZzb2lMZzdQOHVTVi1vbHJsU1RCaDZrWVVReERkSC1nQmhpLV9nYWExR0FSTmxTOGpPaDBBZGg5WnpMUU94bmZWNzlPU3Y3OEZ6SmlBSGw2Wlowd1V4LXpwM1dVLS1QTEEyX3hOelNXUk93RnJKSmhEUHlLc2hYd0VaTUNF?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — MERS China",
+      "summary": "Three MERS cases were reported in Urumqi, China. Around Prague reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-bdaba1163e92cb0f",
       "title": "Three lab-confirmed MERS-CoV cases reported in Urumqi, China, according to Grok - Digg",
@@ -257,6 +292,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-c45a41007a97ccf2",
+      "title": "Two countries, two coronaviruses: Italy records over 4,500 COVID cases, MERS resurfaces in China as 2026 draws to close - WION",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYTlaN045N2tsaXFIcW5qQ2RPaE1ycVNFRW1Jd0p6dTZ5bkxMNmNFZF9ocW5sTkcyMG5LcGJSMDJWbUlKQ2ZLdlp0cHBBYjNPcUZHQkxIakRUbnQ0OERqeHpIbnhWS0o1bE9pU2pjQTdsa1NTOXFiRWllXzhuNkhSQm1ZZXlVRnkwd0x4WF9aZ3BOelA0X3lCN1ZibE0yN1Nic1VVNERxWC1DUG9ZSGtkMGZVN2RGUHk0ekVBbGxqNFdWaWw0eVdIa3RQZnc3NXowRUYySXMxempZRVFuUEhhTXNFaGkxclNocldkMzdrVFRMd9IB9wFBVV95cUxQSkJFeW5tU28wYnBuaVdmczA4bkpqSDM4TVlmMGVPcThqY0NoVlNVWGVnN3RjVVMxUXprSzhZd3ZKQXJPX3BRSUNBb2FCblR0bmZ0dENMYktOT1BTdGpUVUphYmJQamc4eXdFVjJkTldITEE5SFhjTVZ3T3VicUpJVmZmVkpoYVcxMXZ0Nkl3NFlpanVUcWVCUV8ydmJuTGpoSTdBR3lKTVMzckt6NFROUk03RUVoZ3FkLWFDT2x6cC1nVHM0emZ0bzF2Znpzc2kyT2tpWTFhRGtmenVlNU9rYVFFSFVhOWlaZGdneHZqd0RaZlVHMjVj?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS-CoV",
+      "summary": "Italy recorded over 4,500 COVID cases as MERS resurfaced in China in two countries with two coronaviruses late in 2026. WION reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-df59145ef6c92ea1",
       "title": "WHO: China’s first MERS cases since 2015; camel link probed after 99.87pc similarity - Malay Mail",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWV2VDZqN0U4NmNNSGJhVndsZC03TW1IOHBqcDlOaFZ5TlJzT0I0bEIyZEI4OTM5MW1KNU5aRDhQZDVTaXpHUVBZX2x1c01HV3luYmxHOFBQcU83TWlJRi02eFl5UG83VnptUTVDOVlLWGxLV1hDOGZUSVNiazFtTVVyQlNGdDhGMVZuVzdKS3BpUWQ0VVlpSTg1S25KMVNHNnFha01fSmtWRFloQUY2dzRoVlMwM3hoQVA2bndxV20xT0UzaXptTEk2UEkxaTlL0gHWAUFVX3lxTE95ampxdUVVTW9zaS1wbHVhc2VtYUEwYWZfY2Y4S0VlaWZSaXFHak5ZTFZwaHlUdm5lUElzZE52dERUb183aXpoMi0zTnh6cmdSNmdiQks1LUVEeW1rUUU3ZDBxT1JKTDdKREZaTHk1RFp0Z2lLZHprckZHQVBRTldNNC1hSk1GekNUMndnaU5RV0UyQ0lYVVoyMmxEXzZ0R19sTFp4YXNESWNLX0xhYUJQZVRseEFIVllFOGR1MnR4S1F3SGJyVzRpYklxQjNiSjQ4aXFMSUE?oc=5",
@@ -333,46 +378,6 @@
       "date": "2026-12-24",
       "source": "Google News — MERS Saudi Arabia",
       "summary": "Tajikistan strengthened border sanitary controls after MERS coronavirus was detected in China. Daryo reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-3ad719b8ddbe01ba",
-      "title": "EXPLAINER: What you need to know about MERS-CoV - ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2dSVUhCUndSRGpaTHZqSEFCTTN3Z3Y4UEx0VXF6UUpIRzFfRVQ4eXpnU1N6WHR5MGtobDNHLUpHQ2hVVndGSTNKNGFsdE1Bc205WDNndFlJSlNqR0syRFNNOFNSZDFuSXBrWngyMjZNTHpPU1dfWDVRUFhsNF9ocENUbmV2SUhMVGZVMWpzTQ?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "MERS-CoV is a viral illness with a high fatality rate, transmitted from camels to humans with limited human-to-human spread.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5f35119263bc2d18",
-      "title": "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkkyTFFZY3pYVEg5cWJwYVZNQ1VDY0FIXzM5T3pjWU1yTENOV1pJSWFIdU5BZ0ZVXy1GWlh5elZGZkxoNVpMbS11dnE4R0JiN2dzclppNFdvR3djM0RjWi1YT0VpaXgzNmQ5WmFfRjJ4WVNQbWcxMkhhSTJJMjJVUmw4clVxU3JHVXljUmFFRk52bklKdU1WZWRueHJpWER4RllfZXNRN2ZEN29wOVhGcVd5OE5QbllINnEwQXNkWS1QNjdDNFJXWHNwclM0Szg?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "The WHO Technical Advisory Group on Virus Evolution issued a statement on MERS-Coronavirus, World Health Organization (WHO) reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-7055699171c37b60",
-      "title": "Three confirmed MERS cases in Urumqi, China... 99.87% match with camel virus - 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RM2QybjJXQjh5eS11OGgtMVV3QVNmcWlTeVBGSGU5anhZV281cXFTMVh5bXNQUFpJTmxYTENfRG9GSERMdThVUEVVUE1qNFNsQ29udlJ4bmpNUWxLU3VXdzZB?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS China",
-      "summary": "Three confirmed MERS cases in Urumqi, China show a 99.87% match with a camel virus, 재경일보 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-75d179e953282b03",
-      "title": "One dead as China reports first MERS coronavirus cases since 2015 - The Kenyan Diaspora Media",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxtdFNSZFFUSHgwWWlCa2ZHcGw1LXRvWmRqQm1lbjZFaWQxcFZCdUx5WkdJcUtiZFhzZmktT29WN1k1V2U1YTg3ajVIZzVSU2tTMW01ZVZaWFhOZ2kyZmc0SnkwSWU5N0FsZXVWbFVYZjNXNmxTWU9pRHdDbjFsc00zV3pzMmRFSFlLQ0VTaVZaMmpjSW5LZDZOaXlRZWljSWhsUFN1YzZrQ3lsUGc?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "China reported its first MERS coronavirus cases since 2015, with one death. The Kenyan Diaspora Media reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

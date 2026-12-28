@@ -1,13 +1,6 @@
 {
-  "lastFetched": "2026-12-28T08:52:09.101Z",
+  "lastFetched": "2026-12-28T20:28:24.857Z",
   "processedIds": [
-    "news-5136fb48f597d7ad",
-    "news-e833146b14cecc55",
-    "news-02792d27eb20ed8f",
-    "news-aa2cf97382120eb9",
-    "news-23946d308748982b",
-    "news-7b48576575d80e33",
-    "news-583788d6f8b8d3fd",
     "news-18999f7510af9621",
     "news-a350489d7850054d",
     "news-33e58c0ea696392e",
@@ -1000,9 +993,56 @@
     "news-bb10935f2de6ea92",
     "news-31a35ce86f1464a6",
     "news-fdd519a82306513d",
-    "news-26312a8e0b8712e1"
+    "news-26312a8e0b8712e1",
+    "news-bb29fd8eaac89ddc",
+    "news-d6d9e9c8a16c1ce3",
+    "news-b1c4ee23ea293897",
+    "news-8b4a3de37da945b7",
+    "news-5dae2b5a6f081a1b",
+    "news-72dab28f28678e0f",
+    "news-b052e74baacdd5da"
   ],
   "recentItems": [
+    {
+      "id": "news-5dae2b5a6f081a1b",
+      "title": "Ohio measles outbreak hits 631 cases, spreads to Adams County - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1NDdVdxNHR0MElKQ1RMRUgyUl9Ob2tidS1NYXVZWTlXNWNRaTBCdnBQUlJWRTZiVHdEbExHc2FjWnZvZXU5dG1uSFU0TDc2WWo1OUpRTHFGa1RKa3NIaVd2TUtzazBUQTlHUGpNbkFDQVd1bEhKcC1EdGtDUnZsbGxjRVg2MENzY3RaVm5fOXRDQm4yNzJmNVVnWEE5Q3J6RnVIcjhWckd0S1RBaEtQRXpmVlhkMkVCOXc?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — measles outbreak United States",
+      "summary": "An Ohio measles outbreak reached 631 cases and spread to Adams County, The Columbus Dispatch reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-72dab28f28678e0f",
+      "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZUFlVjZGdVk4d3hObzNydzMzS3lxQzdPTWRoVW1LdzhQa3RRbGstUXRuSlJ3dVVRNk9aUGFQeDBCZ29jcE9zWHE0SzZPOEZ4VUp4RjZVYVJBcEhhTmNvZWJHcWxjOUUwa1JTaU43R3RNbWMtTnJRVngzdFdPZl9FSEE4NE9tRnc2Zk5uZldzVWxhdm5Ub1FGb2wyNDDSAaIBQVVfeXFMTTVkTUZGUE45YXJXdVZSd0EyWl84VTFwZTB1RW5pRU81YkFRUVlDaFFUTXlXSWZzUEU2dzcxWEFZay1URjNYUkw1a1JPWkFRT2lPNVROemJvcUhWbjc4bXgyY281M0pkc3dTY2hHbTdWdFFicm5DZGlvV21GQnRLbmxNQllXYkROSVhwWmxmNzZKU3Q2aHBhRGNsZzdEUUdFVkFn?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The hidden economic cost of the U.S. measles resurgence is discussed in an op-ed, CNBC reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-8b4a3de37da945b7",
+      "title": "Pennsylvania measles cases rise to 2,040 this year, state health department says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmhUWGJEWlFBWmRRdHlZdlF3Vm15UDZFMGdUVjdBOFA1dU53dk5idVpEWFhoTkhmbVNXaWdlbnp1LUs2NnE1TFp5b0dpY2lpZHpra1lMVDBDRkJNeXpnUFhLZmVoUW9QYnlKRnNqbWJrak9xdFY4MjhWdllreXUzSkcwZ0V1MHVxVXMxb1M1WWVhTUtXdHp1Y0FZSHN0N0hQVkZmV0lFM3E3Z09ocjlLdjBVUzdXQkU3UF9hWGJoeTJDdERHUlQ0?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania measles cases have risen to 2,040 this year, the state health department said, Reuters reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b052e74baacdd5da",
+      "title": "Wayne County is first in Ohio to surpass 100 measles cases in 2026 - Akron Beacon Journal",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEdQWEtXLURLZFdwTFpPSDJWYlFoTW01YnNWVlp3Mm56ZzVyb2dKT3NpWnB5bXZWal94Vm1fMThCdTZyV1U4cERDbHNJcTU1SGZ5TWdOXzBjdEMzYjBhTkZhdUU0MVhYMHh1ZmN5NklXSWFRdE5weFJYakxUZ1R0SVd0OXhaNDIxR0dOS2xtSWlUWVBEOXMyUDJqNVB4UElIUGpMUTRaODBBZmN3NENPcUdFNTlSTURiYmpnTHNOa1hOYkVSc2c?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Wayne County became the first in Ohio to exceed 100 measles cases in 2026, Akron Beacon Journal reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-26312a8e0b8712e1",
       "title": "Retired doctor warns of disaster in Wisconsin measles surge | Opinion - Milwaukee Journal Sentinel",
@@ -1070,6 +1110,16 @@
       "date": "2026-12-24",
       "source": "Google News — US measles cases",
       "summary": "The CDC unveiled a vague measles-tackling plan after the US lost elimination status, the hub reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b1c4ee23ea293897",
+      "title": "CDC Releases Plan to Regain U.S. Measles Elimination Status - POZ",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVXFFeWhPOVJ3bFdYSEVoXzFqQjVRSVV5UHBlYVFCdm1TYUk1SWFWVjBPbkpzbzdwLWFFWDV3aHc1VmFNb01oZFJ2WGhZQ2NaTzRjM0FmOVN6RU9IbV8xWmdLMzVFalB0MEVYUkUtQ3dUa3NVZVJkWnJ3R3pmaHlSY2NHWlpBZG9mOVE?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC released a plan to regain U.S. measles elimination status. POZ reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1150,56 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — US measles cases",
       "summary": "The United States lost its measles elimination status, and the CDC plans to regain it. Rural Radio Network reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-3aacf7c21258cb39",
-      "title": "CDC plans to regain measles elimination status for U.S. - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUs1WXJ3dmpvdDdvV0tJby0xRi03cHFOeHdXU0xoaGdmT1VKcmt3TWZKUGxoeTIydHFuczVKQUd1VFc4WWVlZ3lYS1AyQnFBY0Zid3RrcHRGb2lOZ3ZYdEx4M1RTU0JGb3BsUmpOTWkxaHk4UGxBblpnR0Y4QjdwWlhaWWtMYVhNdDZNT0RQdGNkQ1U5QlVDaQ?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC plans to regain measles elimination status for the U.S., CBS News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-3d94412a5d45ceb5",
-      "title": "Over a month after US loses measles-free status, CDC releases plan to regain it - WUSA9",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWHFxY09OY0pPVzc5cTNoNmN0aW5wSkd4bDc2dTc2TXBCYVRSMzNCVVZqWDJicl9WcTRManVsNFlCNmU1YTcydUpveGxiNG9vbnEtSmRmZnVHejFRNm5oRUpGdlhwV3ZkLUZ5NUx5aW16Qy0wdElRV1MtX1VGT2V1dTRvd29VcHJBa3RRVkhsV1VONC02aTNQMGNWc3dtUVc3OHN5d3N4QVBLckFjZDFZMkt5Tzg5cTREcldCaHBlcUJNRWlvaG9adWQ5TkRkSVFVZ0Z2WXBmbnBEa1ZxU2s1OEtyd2liVVN3RnNPLWpR?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "Over a month after the US lost its measles-free status, the CDC released a plan to regain it, WUSA9 reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-46f937ce3bd4533d",
-      "title": "Measles Cases Surge Nationwide as CDC Unveils New Response Plan - San Angelo LIVE!",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1ZSZ1ZnZDgyWW8zdG02SF92MHd1bEpxMjJWQzluTmtOT0ZtV1V2aGlOdXMzdmNxQzA2TWNEYnIzVE10TnFnUmFEZ0wxdk91QllLZGExV2dkV2U1b2FzeDgwbWtyZ2g0TG5nMGtYLTdjdy16MVlpREMySlJJaGhObExTT3Z5MW9UMDFaYUo2WUpGYldpTkU4c3ptaHB2NHdGZnBpYVdELVFhdTJDZkE?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "Measles cases surge nationwide as the CDC unveils a new response plan, San Angelo LIVE! reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4aa8fe7095851790",
-      "title": "CDC says it may take three to seven years to restore US measles elimination status - WSET",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOTFJEZTJubDM2TTdPSk5fOXhMYUlVRHJOUkhBTkd1ZklZZXJudzZMVXg4WTQ3U3ZJRVZ2VUVmS2h0SVBtYzBIenNhTmFtU21feWx0YnRwODNsTERfdmh6eHdBRHRGTlhqRVI5bWJuYTJjU0tleFpTQ01vOUxIdC1TZGZJV1BjYnBxeU1qR1hEeDZBRUI2WVRVbFo5RFREbElFTU56VklkVzh2ZEdfMUdVZ2VqSVVOenJ6cEpvc1QxdUlHSTIxeGZaV0tLQnQ4NjBfLUxpUlBQR2V4M1ZKMmJkRm1JaUlOZHloS3MwZUs5YTJDZWNidG9XQ09QOFJrcG9SckFDb19ZTjNZYmhVMEx2dW85SzZUVHlIczB0NHBrVnNyMmxiSFcza2JmM0JEcTAxWWY4TDdB?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC stated it may take three to seven years to restore measles elimination status in the U.S. WSET reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-4b1791fd069828d1",
-      "title": "CDC unveils plan to regain measles eliminations status in the U.S. - NPR",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmR0WjY0UFk0N1ZQMUZ1bW1tcUdzZnRBSkNxNkhaVGZhZlNQWFFZTEhUMm9QMEVZTlpwRUdmX0ktWDRCanhXQ3o1cFFGMXE2ejZkd21BQmtlMUwxc3pEVUFTZTk2Wlo2WWlWc1lrS2g2b0dPOGI0LThleldNVVU5VGRfUWU0ZE9RUzZQT3hKUENSWTlFRDlaU0tQU2pIcFdZcFphaWxERWs5Nm53YUww?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC announced a plan to regain measles elimination status in the U.S., NPR reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
