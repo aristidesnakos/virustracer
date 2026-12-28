@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-27T20:21:10.037Z",
+  "lastFetched": "2026-12-28T08:52:10.741Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -170,9 +170,22 @@
     "news-c7c2040cdff33905",
     "news-c6f7a2ad1d5d4e88",
     "news-9ef13cb9c9706e47",
-    "news-8ac558cd087e106c"
+    "news-8ac558cd087e106c",
+    "news-bdaba1163e92cb0f",
+    "news-2fe59757a0edf9a1",
+    "news-c09b4849a456a293"
   ],
   "recentItems": [
+    {
+      "id": "news-bdaba1163e92cb0f",
+      "title": "Three lab-confirmed MERS-CoV cases reported in Urumqi, China, according to Grok - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0SG5UTFJiQVF2N0cxLUJhX2RqRTkyYWRLa2RLUFJIbXEySlUwSVJQOFNTdGFBS2JwcFI0R1Vkc1N2VkRVdEJPcw?oc=5",
+      "date": "2026-12-27",
+      "source": "Google News — MERS China",
+      "summary": "Three lab-confirmed MERS-CoV cases were reported in Urumqi, China, according to Grok. Digg reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-c6f7a2ad1d5d4e88",
       "title": "MERS Coronavirus Surfaces in China, WHO Probes Possible Central Asian Connection - Goa Chronicle",
@@ -360,16 +373,6 @@
       "date": "2026-12-24",
       "source": "Google News — MERS-CoV",
       "summary": "China reported its first MERS coronavirus cases since 2015, with one death. The Kenyan Diaspora Media reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a51b26109c3d7bd0",
-      "title": "WHO investigates human cases of MERS in China: possible link to camels from Kazakhstan - Il Sole 24 ORE",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWDQxejBlVWdXOGd3azJMM0RybTFkc0hGYmR0ZVVVZVYxYzBBemhyMjhRZ3FjaGJNMnlLMEtITy1hSGlGTnpBbEFVMFM1aTd6aWhjVkhYZ1Q2NzBBa3lxd2V5V1dlTDViQnZoUFgyem9vbm5qTUhLRk8tdENEQkNEeXRVdUppbGc3Nl9qZ1RWOGRzMUxmMHdyTUsyTk9mZmIzdVdfaEo4RHJidWJBMm9UaWNDSmJpdkdEQlZSeQ?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "WHO investigates human MERS cases in China, with a possible link to camels from Kazakhstan. Il Sole 24 ORE reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
