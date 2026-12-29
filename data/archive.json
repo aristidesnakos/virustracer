@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-29T08:43:34.732Z",
+  "lastRun": "2026-12-29T20:32:43.800Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -5032,6 +5032,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZTZlUDZ6M09ySHFGR3JyREJnT3VtRHFoSENTcnRtNTB4SGpoUDNFSzRkbTQyUGQtTF9NYmdUYU9jSnZKS1FSSXI3ekJRYUg5QlVRU3Y4eG9VdkpienhucFU1UlZnZnFfM3VwUnlJdXlIYUxjQUJYNGJLdTNQX2RKYTZyUFg5cHlXYmdrdExVbmVLSl9fbHRMVk5wX3ZGZ3pZbTRtSnJfcG5ZT2MyLVNGTnBlcTVoeXFXZkItQUNvcElnVlEtc2FEeElTckZFcjhIalQ5WjM2bVAxZGs?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola, Nipah, MERS & another Covid variant: Multiple viral outbreaks that hit nations in 2026 - Deccan Herald",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — WHO DON",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQnpnQksyMmlHV3VyT0lIOEpHaVBTSXlPM0tqNUcxNHAxb2U1N2VZUHNGdk4wNk5oSTg1NXV6MVhOdncwQXJaNVJsLUZMaGc1LURzLVY4NFBLeFEzLTM4R1NCSHVuUnY5bmI5dUdCM1Bvb0NPRnFIdUZQaFdJaTVhVmhGSlZDeTY3VHlzNE9KR1Z1MWM1MnBYcURCMDA5Z0Y0UVlSQ253NnFKbk81VUdja29ja3pLdWdYbG8zTDAxVm16eHRvNzVWT0hPZUxYeHc2S2JaTHRORERTZWM?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -6930,6 +6943,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1td2o5Z25JYTJzTXVBUUNzSC1MclhRbFkwMGVRcTRqZTRGdkdBQXBaVS1HLVNoOFpac1kxVUp1WG9tUHJVVlJRcjJZRTV1cDA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "3 more die with measles symptoms, death toll hits 1,503 in Bangladesh - bdnews24.com",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zOXB4S3pLa0U4UktCaC1zQjJEM1l0LUZKRXpvZkdnWVlDLTVzazQzWmJIVWtPc3VEVjVoZERZX3FuNjQxcFVwOUFzSFplbzA?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8254,6 +8280,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5TzRRNW9jdGZSYkNZV0pNVlRCZFkzZ3BMRHRDdU1weHNaNTZybUtLcUJYRGhMWEVWU3ZDR3JpZjBjSW8xcHVFMHBZekdyMzdmMTR1MVRwejVRV0k?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Measles Death Toll Hits 1,503 as 3 More Die | DGHS - https://www.businesstimes-bd.com/",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIYnBuMjRvT1BkMENUbExiUF9QaWZLcUlPQUJsRjI4UkJuVFd4M3JOdEhDdThsS1owZFlSclU4YmplWlU0c1JranBkV1BNRWRhTXowQWRkLTRQNE0?oc=5": {
@@ -12481,6 +12520,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxONnZHc1FIRUhIUlQ0Smd0WGlhTEdfbHA5TDJwYUFONjVFRUd2cTJKZGpTT1N4UTNtckNTeGU0UkJQbHJFRDd5WmVGdlRJWU1iZzZ5czdkYUh1SmxVZDRCcDNBeFNCUGhkcUg4aEJUR05DRkpPQ2k4QUFITEhqOVVCejZnX0ZHVHdRcnV0Q2tpZlpJcU43aVhmQTg4bDZBTlVHQTFtTG1lcHhHQzIwQTBVdGZ4ZkYzaU5JUnhiUmY5UmpsWHNGbEdacDB5ZE4wU25GN1FyeGttWmdzenloVXRpR3BaaDBkRkZSUWQtTlY3T29iWlJkM0p1YXkzYUt3S05o0gGGAkFVX3lxTE1zZll6X0NDU3FFaUZkcjY3UG0zWURzS0pvYUxTdzZPVU5TaHlTY3BSUXVmLTljY01VVmVDeFQ0ZlMtUHFBQ0t5VUZqVTROQnRvbWhwWmx4MXluM2ZxZlhZQmcxNlEyYV84ZkxFV2hCUXFrYXBrU3NabW5MaFJqZERkUEtiaFluWnc0cFBNQ1h6eVRXVjZUc3JTa0JhWjBRLUs0d0VmNTlIOVpYSG5qeGQ3MWRUTVJjWjdUU1dYamVYM3AtaERyZFJQc1dHOUhXOW9IZTFwZmFZNzJWR0F6YTlUaHVWZS1mZVBLTTRfQ1NlbFIxTFRva2M2bUdZQ0V6Um9hems0Tnc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Ebola Outbreak In Congo: Over 7,000 Deaths As Cases Cross 14,000; WHO Warns Conflict Is Hampering Containme - News18",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWElxaGZoZ3FsOGYtUExOZ1VzT0JkWkJKckFGUzY1YmFaY3A4U01xUXF3bUhoLUpDOEtDM3NlekxZdHlWT1pLQ25weVRBLUlJQ0dOUUtma2pUMWRkS3FraVZydV8zUnI4RS1sUkkyRzAzMm9pdjZ2c1p3THRuaGlrMHJkNHFscF8xYnlPd2t1RmthWEZJclRaa1VpQ0JUSmVmYjJ1aUFSSGdQR0xZbzlhZmVNVV9pMVRuR0gtMktWUUdEamlLb3RmdzJBb3N6Qy1CdzFwc25RenBKU3ZZTzZ4V3pzdVJmOWlncmNDcm03S1AydmpGaDNGaU1jMUdhWEFj0gGGAkFVX3lxTFBId2RQblJpZTZRU1JxSWZ6cXRTc21PUkJfbmhyM2V6cVZMMlR3dGJqdDNMU3ZHVURSMnpqRUJHRFlWWU1wc1VOUW9YSGpEWVhnb2tDRS1UM0dONklYWUFsb0tNN2RiZ1Z3aUJJcGNBbXkxZHI5VFc4QXdhY1REbGU2VFZlX1d4OTdWUVEzb3NhSGhwdktBUFlpRm9IMWVXbnpYV1R4WldYd3I0eDRlN2pIRS16MUx0aUtBRkdqSWNna210WlJIRV9nUmhnQ2wyTmZmWVBSSXR6OWJXclVqR2pOTjRsRmNHaDVHaG1qMWcxc0dsTjFwMDN2blhZQjBOZVYtYlE1Y2c?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -14453,6 +14505,19 @@
       "title": "CDC unveils plan to regain U.S. measles elimination status - The San Joaquin Valley Sun",
       "publishedAt": "2026-12-23",
       "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2lFbHZULTdtdU81WDJmUTJQSUNZVEk0dG1FYWJmaTJLVVotZVdzMWJjWlFrRG90YVlxaWVYMFFBcjhrd2wxRUpMaGVFZGVFdkl1RGtvSk5UY0p4MmdnOEFCeTNIdHZiYV9kb0FjYWUtUjIwbkxtQ0d2cldhU05ET1pjMnpiTTlt?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "New York measles cases rise to 511 this year, state health department says - Yahoo",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -17447,6 +17512,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFVfMVdOdlJKM0NyWXhVQ1hFdWdmbVM0elp6TTA4RGdmbVJzVkowRHFZNDI5d2UycnpMVEt0QUY1UnYxY2loTV9KdDJvOXdXYmVtVXJTYjNOQm5HU1lZcFI4Tmt5NDdPdWRSbFIxUFVQWlhpVDNDbk40X3FfaDJBVk1qWnEtMGlRdnk3dDZTUFVjdkZ5?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people - WV News",
+      "publishedAt": "2026-12-27",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmhUWGd0dC1DeUVuSkpOamdRbE1PU3IzbkREOFZobjMtWGkwT3Z3Yl9RVFZ3eGcyWnA3M2ZLZTh3X2tZUDBQMFU2VXlFT3NPOEZiRHNYdjNVN1lXdmIzT2ZwbGU5a3g5RksyTzhqY2RSZmVzd3UyQ3lkTzZkVXZ4Ri1rUWJoOXJKZktrZG04QWQ2TXYt?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -18030,6 +18108,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXNBUjFsQVFFX0tfSVpaS2otY0h3UTItaVFSMjJoX0I4SjVxdFhUc1ZZRmczVWVfcUNhS0gtM0RTU29EQ3ZQRHpvdXdldktLWmdGSkdhQTc4b3VlLVlWdklHTjFEOGdOVkFVVW16NDY2S2RVMk5MVFV5SDdQQ3AySW1sRzc4ZVJPWXU5bF9qSmd4VzlFNXc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles deaths cross 1500 as 3 more die in 24 hours - Bangladesh Post",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — Bangladesh measles deaths",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGxOY091VTloRWlubHBtaHhwNHM4X0l6S1BVbVlacUUwRmxFOURRUTN3MU5ZVXhubV8zSkhpR0F0MmVaenY0Mm9iUHpvaWRNbGJ2THBsMVU2MDdpVy03Q2F5Smc4TFRyS2ZOMkRqZXBUekZDNGQ1MmIzYmVZWWs4ZU1CbWdEQjNMa3JlTGlyanIwWTAtNGc?oc=5": {
@@ -20175,6 +20266,19 @@
       "source": "Google News — measles outbreak United States",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlZDNWtxOTV4dVR2d19KdzNGbEptWnlHT0JWNnFMczhOWDAzS2dveFUyQmwyakkxWWc1Vk5kcExFZDFKMmR5b21tVmRPMGZfenVlR2FqRUpNN1NBVlJrZGFyR1pFWno1dnhzTm9lTHFCcU1yRjF5R1ZPTnBsNUJnQjR0QUc0cC1Wc1JUTFRxbGVlZVkyT3JlMXRWMGdrUQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Congo says Ebola outbreak death toll tops 7,000 - Daily Nation",
+      "publishedAt": "2026-12-27",
+      "source": "Google News — Ebola death toll",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVd3aWN2SDJUMVR1TFRveDJ3YkNiMUJiZW5qaW1ZOFVZdUJMbF96YXFwVEtGcU1EOFdScF8yaG9EZUtJSzh6S3RzVWUtd1hENkV5cW1HcDRPVEU5anFFTko0OFA5QzgxRmR6bXdYSHlJdVFEdTNsYklGVnBiWEVBa1B2NGhaWnl1eDFmOURCZXRwTTl5UGQ2OHZVRTlyUQ?oc=5": {
@@ -22790,6 +22894,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTmYxR0F2NDFKNmprM3hoZHZfWnBEWFdBdnFpU1VPMjVmcmlONlZvVVVRVzBtbVRFbm1ZWHpmTzhaLWdTSEF1M3JiWm1McEYtMTJfNWRTbnI2eHpvel9zeWFBOGJsOGg4VnlOQ3A2NWxUSko5Njd3alZGbU1jNFl2ZFFQTUhyTkh5M21QQU9pOFZrTkxsTDFOcHZRN1VzbU9fQjFsTDZ3?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC reports 23rd measles-related death in 2026 - Honolulu Star-Advertiser",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0pEN3E5d3pkMC02NGZIalM4cEd5SFRVdldsSGVwRkl0RjFtbnd4dnYwUldmaUdhazdPZldfSkhLQ0oxb0RraERHbThlWEFtSTNlanhBNlQ2Nlh6Rm5XbG11S0RsSjh6S09TcmNseF80T2xQZkRvTFpMTDNTNkdVVnFxRV9ESGFqNUtIV3pKQjV1aGJlTFlMSzJqVEdIcEFRMzFjd3Bn?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -22983,6 +23100,19 @@
       "source": "Google News — Bangladesh measles outbreak",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2NGdElRRnJTZFdEeWRCeGdrb0phWV9BZ0dWdkVQbk9XR2NUd2x1WU1PQTFiWjR3OHRkZVRwdTZNR3h0RVBBSE9hYnQ1WDNCMEtXUFhyYlRyenp3Vzh3emxJcHh3TlA4VS04X1ZTUHpfX0x1eDFyV1piRTlUX0JSQ2V6Q1dHS2xpdW0yMnBSMS01Mlg4cnBlNDFFM0YwLXNYRnlrS0ZR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC Plan to Regain Measles Elimination Status Leaves Payment Questions - DocWireNews",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGl0Y0p1ZHIyQ01mRUJkcDVVU0xESXFyRzhROWRqclhpd1plR2hJY0pQVmV6Z1R6Zlczd19Qd0lnaHJ6NUp1d2JpajRMUGNRVDdzdVo2d2Z1NnlDRnIwMGtQLXFKZVpwTVR1V0haZU91S0t2X2ZnY2Jpby1BbmVVaUxXcDhvSThlb01qQmFKN0V3QWYwT3VYblFoSUI0dzh5RmpHUkt30gGrAUFVX3lxTE1Ta2ZSc21TUkM5SlRyZ2tQVmdWYkxINWF4LUk0QnNoY29MRlA5NVFmSjVGVzgxNUpJem9vS1Axa1A3Rml3amJsVi1tOHp6SEFIdHJVVE9va1dqRENWVzVwa3FDXzVkclJqai1GSnNDUEYxSU5pVzAyak5UVjJkYUhiMzRJbjU2ek9qNlVESzRZZDRKZmU4U3Q1bkVWcThNOG4tYjRJU0NZclh4VQ?oc=5": {
@@ -23700,6 +23830,19 @@
       "outbreak": "mers-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0xUajNhdllwVDhFa0ZENk0xNVFwSUV5VVhPejAtVDRIR1NacjNrV28tMDhSbzBtMGlhbjVUd0c2NjhtZ1o0aUd0MGNBVHlVWS1WRHRpVEF6TlRtWTczcnpsXzFSRnpBRHJhNkZ1bkdyWlJHRm9wZm9FbWJsQ0FqWGZyTVY1alhDX2pTOG1pRTBBN2VTWnN0RVEwYTlWZUFIcjRLM0poY20?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "10,160: Number of measles cases surge as CDC unveils new plan to reverse the tide - CT Insider",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWlnbDlXYWNVVUJxazR6NFg2RTRCb24xX2FiOEkxbE5NNVp4YUdSdzhRWWZPVlZIcmNabjlCQnJ6bDcyQWlkaGxINHNZUFl4RVlFUDhlb2pRajBzMmE1Wk9ZSXd3VndvV2ZYRTdULTFVejRHcVRkbWFXdFpnUndxN3R2eVV1MzBIMDdaR21XUGtzMWFSdHZ4YzVNMVh0azFIUnVqaHJOLUs?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -23711,6 +23854,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWNtVF9qTVQwSnM5a3dGblgyX2JLTlFTUEZWU0FjZjFTdzJ4MUowNVJ2VzktdU9xQkpBVjQ1UUVzTVNxRVpQWUF4Y2FZNkt4VEtsaUsyWjJsSXRnQW95MThoMHhadkh4TnlxQ0F6dDlCZjhLWEYtSk1EY2JJUGREZjNjT3FKZlJRTlRZUUY5WWd5V0ZKcWVacGJ1ME83Q2tqN2ZXYWdHOTI?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US CDC reports 23rd measles-related death in 2026 By Reuters - Investing.com",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMm14XzVtTnlnY1dnUnhxdXFSRkI5YWl1T0ptZS1yTU83YS1wVEVRSkE2SmJYQ1hCYU1wTHRYLTVRSC1ta3VJX2JpQ3pneWM2dkVKUjgxU3FRMUlFbmg3UHU0ajdQSjcwV0lBcGxtQ0tjeW9JTTF5eG9IaGZqdlhuY3NxU0VnRndRdllqWnhsLTg3RnczQW9zckxlMFFmM2NMZzd3M3d6MzfSAa4BQVVfeXFMTVo3Ul9GSkJQbHVvWmMxMm0yUG9sQmhPaWhaemFYVVFlVkZEYk1EbXFXUHp6d3lqdFdYaVRDRy1IRHlnR2RBZU5WSlpoaWxhWlBxeVk3WlNReXlfUUxzU1BnM1otY2l3Vmc4dFY5cnZmX0hWMDc4dzNJZlV4TmpWcjZEQVAteEdld2JtWVM0T3ZWUTNpRXdGejdOM3RKdTc0LUxBSHduSGxPMXc4VWtR?oc=5": {
@@ -24751,6 +24907,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQazNERkhQUTJMWXQ4YzZkaXM3RGQ5cHA0N21NWWlXN0Y3QnI2bUNNQllwdHdGajhlaWZ6dzZuQi1odGFqX0Y4MHBXOWdSWGZCSTRhZEM2eG01RVJBTVhMUHR0MEJGZnMyYm13SXJEb2UtVmdBd1lWQ3JBY1N4bUJURy04MFFtaW1IQVZpeGpFYWtUOTVQendCaXIxNlRoUHlsVTNsNlZGcVZ3MFU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Hantavirus a textbook case, but DRC conflict thwarts Ebola response - BioWorld News",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — Bundibugyo outbreak",
+      "kind": "news",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdWRGX3ZqdjNyWTFhSVRCUGc5QlNrQ1JSSldtSGVsaGc4WERIeUlEVGpnNHoyOFJKQlBrNHZRQnlNdWdhaUJySzFKOGYzZnVYTC1XQ1puUjg3eW9PbF8wY0xjZ0s0QjNFNHlLVk10MHNFZUdiQmFRenRNSnJvTFNYOHNMY3FwWFp5cFVvQWRxeHc2QXU0cXFpMjRvMzVjcktiZzYzVkIzV0oyaUk?oc=5": {
@@ -27951,6 +28120,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdi0teVhFaUNidkVkVjAyZC1xeUhmZC1UX3Fxb3RIVGFOS2M2bGFMLWlfZGpuUFVSdlZPVi11YWczdEpCWmVEWFJpNVVrMW1SdW0tNDhLQzZXZUZMQzF2MHlRVnZna1dYRV9kVnJHXzZ5cWhUTHVNaGZCcDE3amRvZTZtWWtqNVkzNnVqYkszQzZqdzVPR0J2aGdoU2lKREk4M19oVERiY1Fvcl9PYzl2cjh6dTNxZnJN?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US CDC reports 23rd measles-related death in 2026 - Reuters",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQThNT3JoclFLaUhleHBRRWtBSjdlVG5GRG4tRFVkWXRwSXQtVWlQUldGSmY1bVRqR2Y0MG5FejhXRWtQX2tVdndmX3dCZFV0NzBJQS1ZY3VEZXctQ2tCc2RXYmU1dG11VXBaenB0WkpZTG84OTd6VDRpQ2FyakxTQkl5aDVMVGdHeHU1ZDljVEdGWDYtWlN3OHBrR1hXaWNCdDIwanBETXRiM3FHUk1odVZ6cUVyUkY5?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -28770,6 +28952,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHB4ZmtrS1FCWnBxVzZkRndkc0hSUmstTnF4VVVjbXhVaTVFQmRQcTd6N1NOc1RDVUpaZXBYbkRXd0FNeTROMUJPSWxZOE1xRU81UEFxN2hfcC1CbTFVZmJSck5YamdhQnd5dVhwYm1kYzVyb3VQRkxoZzM1OFhZN2FjQV9XZktqR19LRVJaRDE3TTZvTEhORFF0WU5uRU50RFpuWk1hZi1kNk9KUGFCeGNjNjVVUzU1Mm45bA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania measles cases reach 2,040 as outbreak spreads to 47 counties - www.razonysaber.com",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxObVZmalFHbWtDU01zUnJ3NWZWSGFIQWRqQkFYYzhYSzR4VUpVNHY4YXdNTGNiSFpCUW9Tem9rTVVrYml4QmFqUVpCakZPYmxXaGJsX20tV2h2SVZqaTA5ekpoV3JUU3ZiMnRBOTFzallaWUMyQ3FDVVd6Q2JLeV81cmphTmRtbTRjRUctajRvY3l0b29KX00yRUgzcFNYUjF5QXI2SDF3bS1HNHlwMklSYWUtRFRfZEtsZE1Oeg?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -28924,6 +29119,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXZTaExGbnA3WWFKcGMzNTRBOS02Y2hZTUNoVG14WVpUV2RfaXNBd2poTWFPX2dISWIwOTBFZHJkTzZsM2hWRTI0NTNqQjMwclFra3hQVmFxQjhrVmMzSUhzXzlad0o2MDJtSkpBZV9uMTBMb2ZHMUtXdlhWTlBYTzVYTW1LRGlTUEFKVTJzdmtPdW13dkdYTFhQeUtrSEgzQ0pzeXV1RWFFV2hUN1dFVVQ0YmxXX0czNTlUXw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "MERS coronavirus: Tajikistan tightens border controls. How serious is the threat? - Азия-Плюс",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMivAJBVV95cUxON3gxUXdUUURnRXBmcVdMX1BVb3EzUTJmdm9zMndzSVFlbnNRZEo0bU1ETFdQcmdzM2dOMGNUaFlFeTcyY2NOS05oNUJuQTc5NGtidnRKR0NLSWt5M2Z3VEQ0c2EzM25NNjhRdjlJeVNOVjlJV0R0a1l6dGRJQ185bGlQYWMzVnFwVDdKNk1hRVJieW81d3lmazBydVBwM1p1dm1KMG0wUThGZExoZmtKMkVoZEE2ZEpzNENaekxqU0paR0g4WHlQWDVVaE9Pa3hzdTdqYVg2YVh0aUV5V3kwVzhSTGZ0NTUyLV8yUk5VclU0MUZXLUZTaXY5M1IzRi1WOEp2WlpycEoyRjk1b2UtMDNFZUdLYkpqTTJEbVhWS3V2SlRTVnNSZmg0cXlDQzRHWEJ5WG5BaFpIY3k4?oc=5": {
@@ -30263,6 +30471,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVc4OVdfU0dOOGhxTVZraG9vWDVDOHp3VHEtdzNrVjdHTGpvNTdVM0FFTzFYTThieURsX0ZNMjI0UUl3bnJnOUlaaUREZTZqdk0ydVYtRnE2M1U0bkFVWUlGUUVzVEhUc05DbGlMYWtkdzV0WTNVMkhCYk9LVTNFRkxzOW8zYkltRGRCaXRpY09NQl9CbW02X2VaU3dwYmVlUE1TX041cWoycHpNdGRnTi1BZVRuTnF1aVlHS3dnNlVObU9uUlE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Clarion County Records 27 Measles Cases as Pennsylvania Total Tops 2,000 - exploreClarion",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMExJZVdZQlRBTGZxSWVMVWF6cXdaQWt3V0Z4SnBYai1GN3dTYXRLaHo3VjVaSEg2ZkszUE1taDM2bUhUSEZSYkZ5LU9JaGFQbXZsSHhWanJiSVJBNG95OWRtX05hVTBkMWl0WkNjcHlxdFNmdklPN09MQ3pUV1NJaGpvNlpBSXlOcHEzYTl0eTdmcWljcHZXUE03S05qSnhqMjRpOUhrNHNxcUpoNzZfYThzQVVGU2xqNmVxdHBxV0hrbVFWU0HSAcsBQVVfeXFMTTlLZ1lTb1lmQW5tU0dkU3VRZWprN2xsRHJwUS15N2M5VGFET0kxMlMxZkpkTk5kbkpPS3lUaFZackNBTzBsaXdIaFRCNzdxX2s4dWR6V1FRdVZjemw1M2EwV0QxNTVtQXNXbDdvZjZQSUJVMlliWWxEZ2lzUDQzYTY5UDFMQ2lMUUVXUFRkYXQydXJGcDI0VHpkZ2J3UEs3cE8zTExRNUJxSmZpOVd5MmhwZTJ0Mm5QVlJDSkxOMVpxM1hBbDIzYnZaVUE?oc=5": {
