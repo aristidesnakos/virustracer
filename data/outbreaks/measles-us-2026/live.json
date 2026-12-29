@@ -1,16 +1,6 @@
 {
-  "lastFetched": "2026-12-29T08:43:29.942Z",
+  "lastFetched": "2026-12-29T20:32:36.292Z",
   "processedIds": [
-    "news-90d0dccbd654cf0c",
-    "news-d280aa336731d6d1",
-    "news-7909a061b7e152a3",
-    "news-aa30632c967bfc8d",
-    "news-28255d743c859164",
-    "news-14a134e32cd3740c",
-    "news-0fbbf5687b385b15",
-    "news-ca0cf6a5776b622a",
-    "news-df600171876282e5",
-    "news-6937076dfedffd18",
     "news-46c97ad9dd060a77",
     "news-f2a4ee532372a504",
     "news-6b195ab4a40a0f17",
@@ -1000,9 +990,59 @@
     "news-e833146b14cecc55",
     "news-02792d27eb20ed8f",
     "news-88ca281bb5f28b61",
-    "news-dae56e01c23163cc"
+    "news-dae56e01c23163cc",
+    "news-cd446146f313ef4a",
+    "news-62227ecbf7593150",
+    "news-38b1c0c2ad4018d5",
+    "news-bb06bd49d12b8cd5",
+    "news-2573a13f404dced5",
+    "news-a98770b6b64c260a",
+    "news-4e5a9a678a09cc2f",
+    "news-445743575386f940",
+    "news-b92409a1b7a52bfe",
+    "news-386a464a4a38dacc"
   ],
   "recentItems": [
+    {
+      "id": "news-2573a13f404dced5",
+      "title": "CDC Plan to Regain Measles Elimination Status Leaves Payment Questions - DocWireNews",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2NGdElRRnJTZFdEeWRCeGdrb0phWV9BZ0dWdkVQbk9XR2NUd2x1WU1PQTFiWjR3OHRkZVRwdTZNR3h0RVBBSE9hYnQ1WDNCMEtXUFhyYlRyenp3Vzh3emxJcHh3TlA4VS04X1ZTUHpfX0x1eDFyV1piRTlUX0JSQ2V6Q1dHS2xpdW0yMnBSMS01Mlg4cnBlNDFFM0YwLXNYRnlrS0ZR?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC plan to regain measles elimination status leaves payment questions unanswered, DocWireNews reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-386a464a4a38dacc",
+      "title": "New York measles cases rise to 511 this year, state health department says - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2lFbHZULTdtdU81WDJmUTJQSUNZVEk0dG1FYWJmaTJLVVotZVdzMWJjWlFrRG90YVlxaWVYMFFBcjhrd2wxRUpMaGVFZGVFdkl1RGtvSk5UY0p4MmdnOEFCeTNIdHZiYV9kb0FjYWUtUjIwbkxtQ0d2cldhU05ET1pjMnpiTTlt?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — measles outbreak United States",
+      "summary": "New York measles cases have risen to 511 this year, according to the state health department, Yahoo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-38b1c0c2ad4018d5",
+      "title": "US CDC reports 23rd measles-related death in 2026 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdi0teVhFaUNidkVkVjAyZC1xeUhmZC1UX3Fxb3RIVGFOS2M2bGFMLWlfZGpuUFVSdlZPVi11YWczdEpCWmVEWFJpNVVrMW1SdW0tNDhLQzZXZUZMQzF2MHlRVnZna1dYRV9kVnJHXzZ5cWhUTHVNaGZCcDE3amRvZTZtWWtqNVkzNnVqYkszQzZqdzVPR0J2aGdoU2lKREk4M19oVERiY1Fvcl9PYzl2cjh6dTNxZnJN?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "summary": "The US CDC reports the 23rd measles-related death in 2026, Reuters reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-445743575386f940",
+      "title": "Clarion County Records 27 Measles Cases as Pennsylvania Total Tops 2,000 - exploreClarion",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVc4OVdfU0dOOGhxTVZraG9vWDVDOHp3VHEtdzNrVjdHTGpvNTdVM0FFTzFYTThieURsX0ZNMjI0UUl3bnJnOUlaaUREZTZqdk0ydVYtRnE2M1U0bkFVWUlGUUVzVEhUc05DbGlMYWtkdzV0WTNVMkhCYk9LVTNFRkxzOW8zYkltRGRCaXRpY09NQl9CbW02X2VaU3dwYmVlUE1TX041cWoycHpNdGRnTi1BZVRuTnF1aVlHS3dnNlVObU9uUlE?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Clarion County recorded 27 measles cases as Pennsylvania’s total exceeded 2,000, exploreClarion reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-59ffd8df7d71c3bc",
       "title": "Pennsylvania measles outbreak update as of December 28 - Outbreak News Today",
@@ -1014,12 +1054,52 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-62227ecbf7593150",
+      "title": "Pennsylvania measles cases reach 2,040 as outbreak spreads to 47 counties - www.razonysaber.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHB4ZmtrS1FCWnBxVzZkRndkc0hSUmstTnF4VVVjbXhVaTVFQmRQcTd6N1NOc1RDVUpaZXBYbkRXd0FNeTROMUJPSWxZOE1xRU81UEFxN2hfcC1CbTFVZmJSck5YamdhQnd5dVhwYm1kYzVyb3VQRkxoZzM1OFhZN2FjQV9XZktqR19LRVJaRDE3TTZvTEhORFF0WU5uRU50RFpuWk1hZi1kNk9KUGFCeGNjNjVVUzU1Mm45bA?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "summary": "Pennsylvania measles cases reached 2,040 as the outbreak spread to 47 counties. www.razonysaber.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-7e9a3ef7cbce60d2",
       "title": "Officials confirm seven more measles cases last week; CDC unveils plan to regain elimination status - Northern Kentucky Tribune",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjNFM3RZRmROTzk3akdRM2h6QUU5bnc5X21WRWRNdXZxc3JOYlNqbGkzZlU2a2NIS1R4VTJFd2dQUzRyTUZ1c3oxdlpGc3dkTHRTUGhfOGtXZEFoVWoydW82UUpBUWZjb1FFanVXVzJFemhST1hVM1VoUnZ6QWxKdFlWd0M5ZUxpU3RoT1RIWkZMX2k1b0NzTkFtQkxFOTVWNjdpVHp6ZE12ZEttLTVFX09LSDVFRUlVYk13X1NORkszQlU2T24tVW9n?oc=5",
       "date": "2026-12-29",
       "source": "Google News — US measles cases",
       "summary": "Officials confirmed seven more measles cases last week, and the CDC unveiled a plan to regain elimination status, Northern Kentucky Tribune reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-a98770b6b64c260a",
+      "title": "US CDC reports 23rd measles-related death in 2026 By Reuters - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWNtVF9qTVQwSnM5a3dGblgyX2JLTlFTUEZWU0FjZjFTdzJ4MUowNVJ2VzktdU9xQkpBVjQ1UUVzTVNxRVpQWUF4Y2FZNkt4VEtsaUsyWjJsSXRnQW95MThoMHhadkh4TnlxQ0F6dDlCZjhLWEYtSk1EY2JJUGREZjNjT3FKZlJRTlRZUUY5WWd5V0ZKcWVacGJ1ME83Q2tqN2ZXYWdHOTI?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "summary": "The US CDC reported the 23rd measles-related death in 2026. Investing.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b92409a1b7a52bfe",
+      "title": "CDC reports 23rd measles-related death in 2026 - Honolulu Star-Advertiser",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTmYxR0F2NDFKNmprM3hoZHZfWnBEWFdBdnFpU1VPMjVmcmlONlZvVVVRVzBtbVRFbm1ZWHpmTzhaLWdTSEF1M3JiWm1McEYtMTJfNWRTbnI2eHpvel9zeWFBOGJsOGg4VnlOQ3A2NWxUSko5Njd3alZGbU1jNFl2ZFFQTUhyTkh5M21QQU9pOFZrTkxsTDFOcHZRN1VzbU9fQjFsTDZ3?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — measles outbreak United States",
+      "summary": "The CDC reported the 23rd measles-related death in 2026.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-bb06bd49d12b8cd5",
+      "title": "10,160: Number of measles cases surge as CDC unveils new plan to reverse the tide - CT Insider",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0xUajNhdllwVDhFa0ZENk0xNVFwSUV5VVhPejAtVDRIR1NacjNrV28tMDhSbzBtMGlhbjVUd0c2NjhtZ1o0aUd0MGNBVHlVWS1WRHRpVEF6TlRtWTczcnpsXzFSRnpBRHJhNkZ1bkdyWlJHRm9wZm9FbWJsQ0FqWGZyTVY1alhDX2pTOG1pRTBBN2VTWnN0RVEwYTlWZUFIcjRLM0poY20?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC unveiled a new plan to reverse the surge in measles cases, with the number reaching 10,160. CT Insider reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1120,86 +1200,6 @@
       "date": "2026-12-25",
       "source": "Google News — US measles cases",
       "summary": "The CDC announced a five-pillar plan to regain U.S. measles elimination status as cases exceeded 9,000. OpGov.News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-038df651999c3371",
-      "title": "US measles cases hit 35-year high as CDC releases new response plan - Midland Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkhoWjhQRWJDcV9MUk1ibzVRVUVMekhmV1FNbTktbzFqbzhBNnBjNExlWDAwSXE3dHhDQTZ6cHAtR1BKZFNHd2pYUm5TMV9IWmNqN3ZiTFRybHBxX1BqUU5hV3Q3TG5WZXp4blRLcFFlMWpmaldvZjBQZmN4bFZiY2tScGpCaVZ1?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — US measles cases",
-      "summary": "US measles cases reached a 35-year high as the CDC released a new response plan, Midland Daily News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9558495738fe8d9f",
-      "title": "CDC unveils vague measles-tackling plan after US loses elimination status - Patient Safety Learning - the hub",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXlGdlJxaXB5TVNqQ2tXZldEcWxXbzBNb21xSnFDV2tZbE53MjlSdWJMQk1ySTRCX2RRQ29zeUROcy1OWUxaSE9JZ0EtX2MxOEp4RmZLS24xMlBOZXQ4am8wSTdiZ0YtQmR6VzM1bWdNQms0SnZWZkRmR0huQnVVV2Q4RlpZTVBscnNMODdwSDh0aXp4ZExwWlVhX29sSHVnV0Vld1R0N3QzV3ZmQXc?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC unveiled a vague measles-tackling plan after the US lost elimination status, the hub reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b1c4ee23ea293897",
-      "title": "CDC Releases Plan to Regain U.S. Measles Elimination Status - POZ",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVXFFeWhPOVJ3bFdYSEVoXzFqQjVRSVV5UHBlYVFCdm1TYUk1SWFWVjBPbkpzbzdwLWFFWDV3aHc1VmFNb01oZFJ2WGhZQ2NaTzRjM0FmOVN6RU9IbV8xWmdLMzVFalB0MEVYUkUtQ3dUa3NVZVJkWnJ3R3pmaHlSY2NHWlpBZG9mOVE?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC released a plan to regain U.S. measles elimination status. POZ reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c7e070bd83f43c5e",
-      "title": "The CDC's measles plan is a start. Now it needs funding and teeth. - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC's measles plan is a start but requires funding and enforcement measures, CIDRAP reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-cb99a3ce956c48f0",
-      "title": "CDC unveils measles prevention plan as cases rise in southern Kentucky - FOX 56 News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEk2Q1d5aHZJalh0aUE0RHVuOFNVbXNFWUVJd2J6Zi1PTXBoOGpXeUtWS0NrVE1RZWFoS21MdnEyUnFLeEhCVjlyc2JseFBudmFncTBjVGRxckpOcTQ5MVU5WlQ5Y1FmTWJ3czVYc2RVVTVvNjBpMldLNHVTQVFBNXIxejQxYWNaUTRZWGQ2NW9OcTlrNVFEMGppMEZ0eWtyY0txS0JLWlhMYlHSAbABQVVfeXFMTnZscmpHclZHdEN1cmEzbXp3WERYa0dZbjJHYVN2RjcxSWFYY3BLT2Q2RFJXNGQxYXd4VE5qVXo5YTVHdnEtTGNZdkxhZEJxVVlrQWJETXJfdVZRTEt2bk84b0ZoblozTXc4amRGSjluRlQ4LTNJWHJGTlEzbjBqUWd0bkdhQVB3cDlqVzhZVkxyZTNQSTVka0psMVhudUxqRXE0QVcxREtWZ0hMUUhhX0s?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC unveiled a measles prevention plan as cases rose in southern Kentucky. FOX 56 News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f6bb5b5e4144c212",
-      "title": "CDC’s measles plan gets cautious praise, but key questions remain - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC's measles plan received cautious praise, but key questions remain, The Hill reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-024e55c700d32f90",
-      "title": "CDC unveils measles response plan as cases surge, but experts say key details are missing - AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaHYwTFRoaVVRMVJNdWJHSGtWMHk4dFluSzV4OS1nRFU4bm1TSGkydGpEZVk0Ry1uWXp2YkZoVk9zeGplUGE4OEZLcVFmcTByUURmZTMtWUl4ZG1ZNTRST25iYk1NNU1VVVFMZGVzTV9tTUFZUHM3TkQtd3BrRXh3YU82UQ?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC unveiled a measles response plan as cases surged, but experts said key details are missing. AOL.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-14b21d73667deca7",
-      "title": "Pennsylvania’s measles outbreak surpasses 2,000 confirmed cases - Inquirer.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmYxWnUxUHEzeHNRRU1XTGRGM1c3MDJ2RjkwMk81TTNscjMzNFYyWHEwU1p5WEVrbzFZamt1dVBISmFBTnlwbFByRF94b0I0T09jQmxyV0pSV3RKbGFiT0VfN09Pcmw3X1FvU2JwMlNnNVVIUzM0LVNuWGRQVEk1bzlFWnlyaWQtLWRDa29RZDU5QUVjZkJJakdB?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania's measles outbreak has exceeded 2,000 confirmed cases, Inquirer.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

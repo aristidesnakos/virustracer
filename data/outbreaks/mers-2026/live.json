@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-29T08:43:32.597Z",
+  "lastFetched": "2026-12-29T20:32:39.820Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -180,9 +180,27 @@
     "news-c45a41007a97ccf2",
     "news-d7cfb86bd9ca2481",
     "news-d957a488257ca3fc",
-    "news-feeb04cbd83dd53a"
+    "news-feeb04cbd83dd53a",
+    "news-84705b89f8da2af4",
+    "news-6544f6173f8e44a1",
+    "news-1d6bc60ebbdc8a92",
+    "news-0b6271be4ed78637",
+    "news-c4a6d89e8846bcf1",
+    "news-5d5df7e399a9df74",
+    "news-5ac2fdee22754825",
+    "news-42fcbb239ac0d18c"
   ],
   "recentItems": [
+    {
+      "id": "news-1d6bc60ebbdc8a92",
+      "title": "MERS coronavirus: Tajikistan tightens border controls. How serious is the threat? - Азия-Плюс",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXZTaExGbnA3WWFKcGMzNTRBOS02Y2hZTUNoVG14WVpUV2RfaXNBd2poTWFPX2dISWIwOTBFZHJkTzZsM2hWRTI0NTNqQjMwclFra3hQVmFxQjhrVmMzSUhzXzlad0o2MDJtSkpBZV9uMTBMb2ZHMUtXdlhWTlBYTzVYTW1LRGlTUEFKVTJzdmtPdW13dkdYTFhQeUtrSEgzQ0pzeXV1RWFFV2hUN1dFVVQ0YmxXX0czNTlUXw?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — MERS-CoV",
+      "summary": "Tajikistan tightened border controls due to MERS coronavirus, raising questions about the threat's seriousness.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-11be145bc63c6850",
       "title": "Moroccan health official urges distinction between COVID-19 and MERS-CoV amid reports of cases in China - HESPRESS English - Morocco News",
@@ -370,16 +388,6 @@
       "date": "2026-12-24",
       "source": "Google News — MERS-CoV",
       "summary": "Tajikistan installs thermal scanners at its borders due to MERS-CoV cases in neighboring China, AKIpress News Agency reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-3a74204319db7a12",
-      "title": "Tajikistan strengthens border sanitary controls following detection of MERS coronavirus in China - Daryo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS0JBR3VPNWV3WkxBUnpVVHF6M0VidmFWZUJ6RWc4NWNzemZRS3FENUhObFR6YXFQal81VndtTzExb2QzY0syeFZWYWpkOTJGX283c1NjYWFIUXNYREhRdndVNjU1LVl2QnhZWTY0T2hCWTVSRWRXeHk4dk4wRVdEZmxoejdXMU5reHlhRFc4NUFGVGJ4dGxtZFNwMmU5Unctbzl5dGhDb3RhUnc2RkpOczRmY2xwcXdmWlVQN1cxTUoxeDh5Z0FB?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS Saudi Arabia",
-      "summary": "Tajikistan strengthened border sanitary controls after MERS coronavirus was detected in China. Daryo reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
