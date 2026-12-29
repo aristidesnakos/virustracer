@@ -1,16 +1,6 @@
 {
-  "lastFetched": "2026-12-28T20:28:24.857Z",
+  "lastFetched": "2026-12-29T08:43:29.942Z",
   "processedIds": [
-    "news-18999f7510af9621",
-    "news-a350489d7850054d",
-    "news-33e58c0ea696392e",
-    "news-87a587250f6d139d",
-    "news-a4ce164e285dfefe",
-    "news-2ad21ba785f316c2",
-    "news-28834b0f803f8bc7",
-    "news-818ef2708449582b",
-    "news-6f4d3db2077525a8",
-    "news-257a396d9567012f",
     "news-90d0dccbd654cf0c",
     "news-d280aa336731d6d1",
     "news-7909a061b7e152a3",
@@ -1000,9 +990,39 @@
     "news-8b4a3de37da945b7",
     "news-5dae2b5a6f081a1b",
     "news-72dab28f28678e0f",
-    "news-b052e74baacdd5da"
+    "news-b052e74baacdd5da",
+    "news-e401ac6a7b7f72d4",
+    "news-7e9a3ef7cbce60d2",
+    "news-995f7a83fb85d7ea",
+    "news-59ffd8df7d71c3bc",
+    "news-6dcd929434c9508f",
+    "news-d32c2b4e26625f90",
+    "news-e833146b14cecc55",
+    "news-02792d27eb20ed8f",
+    "news-88ca281bb5f28b61",
+    "news-dae56e01c23163cc"
   ],
   "recentItems": [
+    {
+      "id": "news-59ffd8df7d71c3bc",
+      "title": "Pennsylvania measles outbreak update as of December 28 - Outbreak News Today",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnZSWWU5R3dSelFNTHRSZ0xjeWgtcmlYVm1WeFp0YkFnUUFMZ3h5XzY2VVMtUmJfLWJDbk93bjRpaHpJWUl5cVdRQzZGRDJmelVjeWpBaVdnR2RiT0pfUXphOWZoOENucnl2RzU3VEluQjRWcllPUmd0QlNwbm15UUwxaw?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "As of December 28, a measles outbreak update was provided for Pennsylvania. Outbreak News Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7e9a3ef7cbce60d2",
+      "title": "Officials confirm seven more measles cases last week; CDC unveils plan to regain elimination status - Northern Kentucky Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjNFM3RZRmROTzk3akdRM2h6QUU5bnc5X21WRWRNdXZxc3JOYlNqbGkzZlU2a2NIS1R4VTJFd2dQUzRyTUZ1c3oxdlpGc3dkTHRTUGhfOGtXZEFoVWoydW82UUpBUWZjb1FFanVXVzJFemhST1hVM1VoUnZ6QWxKdFlWd0M5ZUxpU3RoT1RIWkZMX2k1b0NzTkFtQkxFOTVWNjdpVHp6ZE12ZEttLTVFX09LSDVFRUlVYk13X1NORkszQlU2T24tVW9n?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "summary": "Officials confirmed seven more measles cases last week, and the CDC unveiled a plan to regain elimination status, Northern Kentucky Tribune reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-5dae2b5a6f081a1b",
       "title": "Ohio measles outbreak hits 631 cases, spreads to Adams County - The Columbus Dispatch",
@@ -1010,6 +1030,16 @@
       "date": "2026-12-28",
       "source": "Google News — measles outbreak United States",
       "summary": "An Ohio measles outbreak reached 631 cases and spread to Adams County, The Columbus Dispatch reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-6dcd929434c9508f",
+      "title": "Pennsylvania Measles Cases Climb to 2,040 Across 47 Counties - Erie News Now",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUTdnOFViNFd6aTNWVDBUSndaV2VuTGE1bURZSzlEWlE0eTZ2UzdKWElkbWZ1VHlzeDlYTjVEaGNsbFRLM0g5UElXN18yQnFaUEFfNWY3cGpJalZmZl9EODFFMDV1LWlabHBuSmh6QXNKdlR1TmlaekhGQ3RQMS01cWFIOXAtZm1vYlVha3FveXF0N2FvUWltdkJucG9JQVd1aXRsbXV4emN4SFZ5RGtESmNCR01nNHU2bXhqN2FMdDRXbndMZFVYb0ZyWHVESmpzVWJzWlhncHZPTlU?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Pennsylvania measles cases have risen to 2,040 across 47 counties, Erie News Now reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1170,36 +1200,6 @@
       "date": "2026-12-23",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "Pennsylvania's measles outbreak has exceeded 2,000 confirmed cases, Inquirer.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1b457fdf35f604ca",
-      "title": "Pennsylvania measles cases surpass 2,000 ahead of new year - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGZGNlZkTG5tbTZhRjBLOEo4d19UOXdRVWlMM1FTcjRBOTR3YUp3WkxKcHp4TWxrSURmMDB5aUdOOTBLall1Mk9hNVFkaEQ5UHpHQl9HNUY0NzdTWXg1Y2R1RGRjMTI1V3psY2I0anRVNWg1OFBRcTgydS1PZnlDdmhiVGZMS3VQN2QzUGFvaGZVYWg1d2hkWGhUNFJZNkYwc25QUjRLRXFYZXAzaWFRcl9PcndGeXRHb3lUMEFCZFpRMlUxd3hQTGZ6NXFwcUEwNWpqTTMxanVpaUFhYTdCNEhmMng2WXdsbjlV?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Measles cases in Pennsylvania have exceeded 2,000 before the new year, USA Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-26a45458c17aa5c9",
-      "title": "CDC Unveils Plan To Win Back US Measles Elimination Status - U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVhGUzVfaUVrS0xrQjVYZ0Z0TFRXWWNpUEFDNzl1dDlJWWlDNUJuUEZ2RG9Gd1JwRFZOUHhLTkFhX01xUVVCT3BKQjNJMS1ROFp5NVlublJOS0Q1N2tnelh0N0xIUVhXYmt1aVEzeXJ5OXZJVi1mWW9nQkhacWhjNUg3clBHTmhydGFJYy1zVFdTTEVUNU16SDdvLWpqOHFMUHlKNV81bXFYbFhXQmNGZVRNdXFpY0M1alE?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC announced a plan to regain the U.S. measles elimination status. U.S. News & World Report reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-39af067b620eda64",
-      "title": "The US lost its measles elimination status. Here’s how the CDC plans to regain it - Rural Radio Network",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNHFsNTl1REFHUDZzNjE1UFkza1loaGlYam1kYTRXM0VRY1NYRWtvUGxwWFhpWGpSTFN0TUJmSjR2VnhPaGxMb1JYMlhvbzhQaHZESE0zRkJwbDN4XzRJalR6QnY3VGhkZHYxMXFKM213d1V1QUwyTnFLNjRpWE13dFZDakhVdEZYZkFSVmFfQklxNUdKdWtjUDE0X2ltbG04Y0tDVFJMUU1GdDVSQTJXYnZjSnBmTVlKVmtUYzFBdE5Eam9GODRfM3ln?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News — US measles cases",
-      "summary": "The United States lost its measles elimination status, and the CDC plans to regain it. Rural Radio Network reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
