@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-28T20:28:31.547Z",
+  "lastRun": "2026-12-29T08:43:34.732Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -5082,6 +5082,19 @@
       "source": "Google News — WHO DON",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUTdnOFViNFd6aTNWVDBUSndaV2VuTGE1bURZSzlEWlE0eTZ2UzdKWElkbWZ1VHlzeDlYTjVEaGNsbFRLM0g5UElXN18yQnFaUEFfNWY3cGpJalZmZl9EODFFMDV1LWlabHBuSmh6QXNKdlR1TmlaekhGQ3RQMS01cWFIOXAtZm1vYlVha3FveXF0N2FvUWltdkJucG9JQVd1aXRsbXV4emN4SFZ5RGtESmNCR01nNHU2bXhqN2FMdDRXbndMZFVYb0ZyWHVESmpzVWJzWlhncHZPTlU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania Measles Cases Climb to 2,040 Across 47 Counties - Erie News Now",
+      "publishedAt": "2026-12-28",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVHdGWmFzaUVUdDZ2R3cyZHdpODI0d1lwaXVTSXlWcmRpeVZCbVF0Znh0ZGRadDlTNmlkSW1vX1p0WXFEZUxQOWNIclFxenFvbnpJZkRhWV9kb2xQellIODk2cmZHbzh0QVotV2RlWjFaVkRZRzNzdWJEY2x6aE8xYkFjZE9QLXh2ZjJkU1BNNV9lRmpocGFWcGxoSlR2XzdLdXpYaUtVVUxQU1FfMkpCQU1sNDhQVGxEWEZsRndtOGxnb0Z3cWpMV3RzenRyR081bjdpb2VVOV93Vk0?oc=5": {
@@ -13127,6 +13140,19 @@
       "title": "CDC Reports Sharp Rise in US Measles Cases and Deaths as Toll Hits 22 in Worst Outbreak Since the Early 1990s - International Business Times Australia",
       "publishedAt": "2026-12-21",
       "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnZSWWU5R3dSelFNTHRSZ0xjeWgtcmlYVm1WeFp0YkFnUUFMZ3h5XzY2VVMtUmJfLWJDbk93bjRpaHpJWUl5cVdRQzZGRDJmelVjeWpBaVdnR2RiT0pfUXphOWZoOENucnl2RzU3VEluQjRWcllPUmd0QlNwbm15UUwxaw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania measles outbreak update as of December 28 - Outbreak News Today",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
@@ -30741,6 +30767,19 @@
       "lastAttempt": null,
       "title": "Measles Death Gap Widens as Pennsylvania and New York Confirm Seven Deaths, but the CDC Counts Only Three - inkl",
       "publishedAt": "2026-11-06",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjNFM3RZRmROTzk3akdRM2h6QUU5bnc5X21WRWRNdXZxc3JOYlNqbGkzZlU2a2NIS1R4VTJFd2dQUzRyTUZ1c3oxdlpGc3dkTHRTUGhfOGtXZEFoVWoydW82UUpBUWZjb1FFanVXVzJFemhST1hVM1VoUnZ6QWxKdFlWd0M5ZUxpU3RoT1RIWkZMX2k1b0NzTkFtQkxFOTVWNjdpVHp6ZE12ZEttLTVFX09LSDVFRUlVYk13X1NORkszQlU2T24tVW9n?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Officials confirm seven more measles cases last week; CDC unveils plan to regain elimination status - Northern Kentucky Tribune",
+      "publishedAt": "2026-12-29",
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
