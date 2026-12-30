@@ -1,17 +1,6 @@
 {
-  "lastFetched": "2026-12-29T20:32:36.292Z",
+  "lastFetched": "2026-12-30T08:44:17.779Z",
   "processedIds": [
-    "news-46c97ad9dd060a77",
-    "news-f2a4ee532372a504",
-    "news-6b195ab4a40a0f17",
-    "news-85e379686d388232",
-    "news-4ee1edc50e316263",
-    "news-fe8da5cba22c93f4",
-    "news-ad7fd01f2fdcaab3",
-    "news-45200c2d92e2abe7",
-    "news-5787cee5f205b8a0",
-    "news-0efc45bc3aedef90",
-    "news-b7bb5b54bb8a4acc",
     "news-4c399394f125b4c6",
     "news-51b5271eb9be48aa",
     "news-d4eeaf45166a7dc5",
@@ -1000,9 +989,40 @@
     "news-4e5a9a678a09cc2f",
     "news-445743575386f940",
     "news-b92409a1b7a52bfe",
-    "news-386a464a4a38dacc"
+    "news-386a464a4a38dacc",
+    "news-e4e715347b7244fd",
+    "news-4fa2627de9518f06",
+    "news-cfd75d35f747f0c4",
+    "news-60abbbde1c1b6c5a",
+    "news-ddebf6888259eb45",
+    "news-e0dd5a78be381eda",
+    "news-12a81f7eeed8c568",
+    "news-3f3162d026a44fc5",
+    "news-a9aa1013b02d90a6",
+    "news-aa4f07b69fad413d",
+    "news-66fd701e6511c71e"
   ],
   "recentItems": [
+    {
+      "id": "news-4fa2627de9518f06",
+      "title": "US measles cases hit 35-year high, approaching 10,000, CDC reports - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlAzNTE2SGU4TTNJU2hwa0dwV0ZCNkV1SU00Q2VlbEVpU3IxYlhmaHlvdl9keEhpUjBHNHMxU3ZVZEd5Q1pucVMyZVNIQkh2REtTem0yc0JWb19qcUIxVk5oNk1qbExqd1ZoNmN6UFduOWVGUWZnZ1JpMkljWVdyNDZXbmpUeDNtNmtxZlJKZEMyaWpoT3FjSw?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "summary": "US measles cases reached a 35-year high, approaching 10,000, the CDC reports. The Jerusalem Post reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-a9aa1013b02d90a6",
+      "title": "New York Measles Cases Rise to 511 in 2026 - Voice of Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzc3RjQ20wSWx1VDhHNDh5NEpZUXpiUWZ6T2EwWVl2LTJRbFhpeFBPN0dqWXhUTU0wU3Npd0tPMTQ4Y0dLVWlXWG5KbjFOWFVBcnMzcW1BblVFVHkybjlWeXhad0t5NGoyWk80VTg1V25YcnM4aWdrNkJCaw?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Measles cases in New York increased to 511 in 2026. Voice of Healthcare reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-2573a13f404dced5",
       "title": "CDC Plan to Regain Measles Elimination Status Leaves Payment Questions - DocWireNews",
@@ -1054,12 +1074,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-60abbbde1c1b6c5a",
+      "title": "US measles cases reach 9,934 in 2026 with 23 deaths, CDC says - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZDRISXAyQzd4Z2pLbEhlcnZ0d19RWkpHajFTOGlMd3ptdWN1THlHZnRFcEt3Vm5GcnZfazBtdzVuZVhVdTRZdmtTUGlnSzZSSEhlNXF3TUozQnh4ZmEtMkRQVE04NzZCZ1dYOTZJWmlVbktCajZOdEtZVzN6RVl0c21OR3l1TDg?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "summary": "US measles cases reached 9,934 with 23 deaths in 2026, CDC says.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-62227ecbf7593150",
       "title": "Pennsylvania measles cases reach 2,040 as outbreak spreads to 47 counties - www.razonysaber.com",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHB4ZmtrS1FCWnBxVzZkRndkc0hSUmstTnF4VVVjbXhVaTVFQmRQcTd6N1NOc1RDVUpaZXBYbkRXd0FNeTROMUJPSWxZOE1xRU81UEFxN2hfcC1CbTFVZmJSck5YamdhQnd5dVhwYm1kYzVyb3VQRkxoZzM1OFhZN2FjQV9XZktqR19LRVJaRDE3TTZvTEhORFF0WU5uRU50RFpuWk1hZi1kNk9KUGFCeGNjNjVVUzU1Mm45bA?oc=5",
       "date": "2026-12-29",
       "source": "Google News — US measles cases",
       "summary": "Pennsylvania measles cases reached 2,040 as the outbreak spread to 47 counties. www.razonysaber.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-66fd701e6511c71e",
+      "title": "U.S. Measles Cases Near 10,000 in 2026, Highest in More Than Three Decades - dukagjini.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVnRMa093dktBMnZvaGZUX3JlaFhmazZ5MFpPamNXd3ROZHpDaTFtb0R2UUtWemRXVHFodEIwUWh5V3Q5OXU2dmo1R3pfbUNKUXVSS0t3ZjVXdVUzZTRGbkNzWTlHMmpTa0UyOTA0MA?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Measles cases in the U.S. in 2026 approached 10,000, the highest count in over thirty years, dukagjini.com reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1084,6 +1124,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-aa4f07b69fad413d",
+      "title": "Wisconsin's measles outbreak continues to surge; more than 3,000 cases now reported this year - MPR News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGlVMmlhZHBMX2RQekNhemZpNmdreWU5c3RhN1hmaVBlWlY0NVRtWFJZWXZodFowVGQ5N2lNcEllYjJES05pNFNNcWRKNDk4ZHBxMVhzdGxWblFIT05JRXFsMnRZekVnTDJNdVNncXM5MU1GdVpTb2g4VzRUdmxXcUlZbUpBTV9sQUJCSlRoMGtTV1lvRE5ucHd1VF9LYTVyU2VyWWo3ODhPVjNUMnBHNEdGeUR4bFJvUGZSVk0wYzE?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Wisconsin's measles outbreak continues to surge, with over 3,000 cases reported this year, MPR News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-b92409a1b7a52bfe",
       "title": "CDC reports 23rd measles-related death in 2026 - Honolulu Star-Advertiser",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTmYxR0F2NDFKNmprM3hoZHZfWnBEWFdBdnFpU1VPMjVmcmlONlZvVVVRVzBtbVRFbm1ZWHpmTzhaLWdTSEF1M3JiWm1McEYtMTJfNWRTbnI2eHpvel9zeWFBOGJsOGg4VnlOQ3A2NWxUSko5Njd3alZGbU1jNFl2ZFFQTUhyTkh5M21QQU9pOFZrTkxsTDFOcHZRN1VzbU9fQjFsTDZ3?oc=5",
@@ -1100,6 +1150,26 @@
       "date": "2026-12-29",
       "source": "Google News — US measles cases",
       "summary": "The CDC unveiled a new plan to reverse the surge in measles cases, with the number reaching 10,160. CT Insider reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-ddebf6888259eb45",
+      "title": "US measles total nears 10,000 cases - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5odnNyei1rNEFXTGdkclFpalc1dTVjdGRscnJ3SmpmXzdpMkhlc24yMHlMaTU1YlBUZlpIZ1Y2dE5neUlJNUxfa3I3VjNBUENLWnBsYWRITmRhWjZLOVZ0SjAyelFURHVlU1F4Vm1pV3hOVTR0dkp1Qw?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — US measles cases",
+      "summary": "The total number of measles cases in the United States is approaching 10,000, CIDRAP reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e0dd5a78be381eda",
+      "title": "Wisconsin measles cases top 3,000 - Outbreak News Today",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aSkRyLUg5RXNiZ2JVRFhSQWhIQUtLVl91TUsxNGZuUjE5UEF1WXlOcFFMa1I0S25Hb1dPM2lPeU01cWcxaTVOalpITlJ5eGdtQjZDN25iODlxenZoU3dLNmFQZ0NMSjZLQ3IzY3cteVB1SXg0LXpPZTlYMTdEQQ?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Wisconsin measles cases have surpassed 3,000. Outbreak News Today reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1130,76 +1200,6 @@
       "date": "2026-12-28",
       "source": "Google News — measles outbreak United States",
       "summary": "The hidden economic cost of the U.S. measles resurgence is discussed in an op-ed, CNBC reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8b4a3de37da945b7",
-      "title": "Pennsylvania measles cases rise to 2,040 this year, state health department says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmhUWGJEWlFBWmRRdHlZdlF3Vm15UDZFMGdUVjdBOFA1dU53dk5idVpEWFhoTkhmbVNXaWdlbnp1LUs2NnE1TFp5b0dpY2lpZHpra1lMVDBDRkJNeXpnUFhLZmVoUW9QYnlKRnNqbWJrak9xdFY4MjhWdllreXUzSkcwZ0V1MHVxVXMxb1M1WWVhTUtXdHp1Y0FZSHN0N0hQVkZmV0lFM3E3Z09ocjlLdjBVUzdXQkU3UF9hWGJoeTJDdERHUlQ0?oc=5",
-      "date": "2026-12-28",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles cases have risen to 2,040 this year, the state health department said, Reuters reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b052e74baacdd5da",
-      "title": "Wayne County is first in Ohio to surpass 100 measles cases in 2026 - Akron Beacon Journal",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEdQWEtXLURLZFdwTFpPSDJWYlFoTW01YnNWVlp3Mm56ZzVyb2dKT3NpWnB5bXZWal94Vm1fMThCdTZyV1U4cERDbHNJcTU1SGZ5TWdOXzBjdEMzYjBhTkZhdUU0MVhYMHh1ZmN5NklXSWFRdE5weFJYakxUZ1R0SVd0OXhaNDIxR0dOS2xtSWlUWVBEOXMyUDJqNVB4UElIUGpMUTRaODBBZmN3NENPcUdFNTlSTURiYmpnTHNOa1hOYkVSc2c?oc=5",
-      "date": "2026-12-28",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Wayne County became the first in Ohio to exceed 100 measles cases in 2026, Akron Beacon Journal reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-26312a8e0b8712e1",
-      "title": "Retired doctor warns of disaster in Wisconsin measles surge | Opinion - Milwaukee Journal Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3hKU3d6WmhGbGMycWZ0OG10Z0Z4UFF1OVlSR0RieVJsQjFuaTVvai0zNzBBTFlublB6WE00Q0dXeGtrUnJlZG9tTzdDcVZ0ZmQ0bXM1NV9VQmdVZEVVV2dKMzBsUGdqNGxGOU9yQ1U4WkdNVFIwSFFCQ3ZSREhaSFgtQjdZdVplRU43MHBNQy1SRzdld1dEdk1EX2I0c2ZsOW9La0VxcWQxVWh3TnlIc2tueVkyRTN0?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — measles outbreak United States",
-      "summary": "A retired doctor warned of a disaster due to the Wisconsin measles surge. Milwaukee Journal Sentinel reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2747b8d3200695e8",
-      "title": "CDC Unveils Plan to Regain US Measles Elimination Status, Warns Recovery Could Take Three to Seven Years - International Business Times Australia",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnlUcV9LSTM0dUM0VGlCeHdCY3BDS3g1NWZLWURqSGVNUWZudmNXV1dUcWtGYmgzZGZDWmItWGZHTFZETkE5SFhMdnBKUXJxNlozQ2ZzX244b3lTa2R5LVhIbkNDWS1VeDZVVm9wNHQtRzFrQ3lXSGtFMmNwNW1GYl9mVF9HNnJmRl9WR29R?oc=5",
-      "date": "2026-12-26",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC announced a plan to regain measles elimination status for the US, warning recovery could take three to seven years. International Business Times Australia reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5b143198c395eaa0",
-      "title": "CDC announces new measles strategy, local doctor warns of virus - WKBN.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR25LbW1WY2JwVFV0a3dkeFR5VE5xclZET0V1QkR5bDNoRUFZRmNGX1lmSkprQWlJVndWLTZHbFdvRXZLM3Rkd1hqUFlrVUlJT18zTEt3cGJFR2lINU55MmJNelRILUZManEwRUtZNmRuOUtoNHgyemxTZTF2V2JGVmFQVjY2enlXU0lnTjZLYXp6SHpHTjRBTlJZSmtuTDRnNVHSAacBQVVfeXFMUDhQWXVvbUZoUEVYVklRd1ZDMlBLYUVpeHhtZWJlX1RMRHFISDctR0NtcEg1b2YxbDlhMkI1UERGVm5ia1VGTk5Ld2xaV1Z3SGNBMU9GRV90c0kwN0gwSVRxbkJtZGNhNjVIak1BYkRTMm1XalhKUVhrNTNEazYtUUxtZTZEakxyUkRGaEYya3BaVkVEdFA0czA5R0h2SVctWHk2a1BUUms?oc=5",
-      "date": "2026-12-26",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC announced a new measles strategy, while a local doctor warned about the virus, WKBN.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-141924297b2e80df",
-      "title": "Opinion | The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EUjc1UXNLWURMamtMbVVBRTV5SmJDM2hLVzlBZnc1QnhFSnBHNElnTmFjeFA0T0hIMUhXTzlWZnFiVnhodDhkZ185Y2k5WFducndIR3gwb1E0YTZCQUxiaEhialNZMGRRaUJtM1pQUXBOZw?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — measles outbreak United States",
-      "summary": "The loss of herd immunity and trust fuels measles outbreaks, The New York Times reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-18cb70c1fbdcdebc",
-      "title": "CDC Unveils Five-Pillar Plan to Regain U.S. Measles Elimination Status as Cases Surpass 9,000 - OpGov.News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkhicFhiWDVid1dLTG5DZTlYVzhfa1dFeVc5U2xpT0h1ZWlwZzkwdWNkVUI2ZUJ6YmFEWjBFTHlXcjlGblVGT2tSMWNYWDV5OThBcDZLSnhQb19DLVExX09DZEZLOEdsZEc2ZnM2ZEpRRVRucnI3ajV6bmczV21LSlBIblp6V1VVYWVTRkE5MDByQTlvYTJEY1R4N0UyVzd6N0dlcWMtT1lBdUhZT3hZM3JDTVR1QlRwVHBmNg?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC announced a five-pillar plan to regain U.S. measles elimination status as cases exceeded 9,000. OpGov.News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

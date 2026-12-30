@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-29T20:32:34.012Z",
+  "lastFetched": "2026-12-30T08:44:16.005Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -749,9 +749,33 @@
     "news-c6254e5dd0bf254b",
     "news-9755afdc74c2e1a9",
     "news-8a6657cbdce9dfba",
-    "news-5cc913127afe9bf8"
+    "news-5cc913127afe9bf8",
+    "news-e1c015954df62fc4",
+    "news-355b0d388b69f162",
+    "news-a2fd42eafe82c461",
+    "news-39d31489b53f8718"
   ],
   "recentItems": [
+    {
+      "id": "news-a2fd42eafe82c461",
+      "title": "Bangladesh ends 2026 with measles deaths continuing to tick up - bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1T1VOX3JnbEVxekVFbFF1WTRJZy10X0lGZkt3cGVFX3VmTmNwZnI3czY0YW92Y3F3YXlKV1pHbmR1M0VUNWZJdEVtcF8wWXc?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Bangladesh ended 2026 with measles deaths continuing to rise, bdnews24.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-39d31489b53f8718",
+      "title": "Confirmed, suspected measles deaths surpass 1,500 in Bangladesh this year - The Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZnZZY1AwUF9zbnpwUFBPdmxDN1psRWpEMnJ2RWFITGp0Vkl2WUJUSmhYWVg3NXBTS2w2UFQ5UGNUZmJXUHQ0X1ItdUdaN0w1R3VIZkJnSVZkRzQ3cE8yaEZQNmpVd1dqNGktQnlLYy1qRlpEaEhaSWtDWWZBYVd2RDhTNmNFM0ZpUnhET3hWWGJIQTB2Y19fbHlybmVjbTZoaHhHZTVSYzF6by1xMlEtQUR3OGZzdV9pS3lwa3FyYjVqZnFpNlctdw?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News — Bangladesh measles deaths",
+      "summary": "Measles deaths, both confirmed and suspected, have surpassed 1,500 in Bangladesh this year. The Daily Star reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-8a6657cbdce9dfba",
       "title": "Measles deaths cross 1500 as 3 more die in 24 hours - Bangladesh Post",
@@ -929,26 +953,6 @@
       "date": "2026-12-21",
       "source": "Google News — measles vaccination Bangladesh",
       "summary": "The WHO and DGHS held a three-day exercise to prepare for measles and polio outbreaks. The Business Standard reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-49491dd335b28c0a",
-      "title": "Bangladesh is fighting hard to quell a nine-month-old measles epidemic - Gavi, the Vaccine Alliance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWdKTFpvWlcxZDg4NUh0b2M3TjE1TUNqcjdnSmpkUGdTMzRDZnNOSTFndVEtMTZtaXRQWE95WTVBVjFjOVlzb1BNSUlyTHlITmNhbmswUzhaZnpGZDcyWXREdkNHOU9sREIwQ3JfRkZnbUZCaUtZVWsxY2wweEdFVzRHZzBVVE5jUERzQzZVMWtNTUpFUVBZeWVUUng?oc=5",
-      "date": "2026-12-21",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "Bangladesh is fighting hard to quell a nine-month-old measles epidemic, Gavi, the Vaccine Alliance reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-93656ad8624a3453",
-      "title": "6 more children die with measles-like symptoms - United News of Bangladesh",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUG1hemk3bDdXR1EwR0pRSktYblI5NlRTamx5M3FESmlqNVlETWptZ19zMGtzSmV6TDFlNm0zT0JkQWNydDlha0hBQnZKWHlUU25mNHR1OW0tNUM0UzJiQzlYSzhoY0JLN2JSNWRWUm5nZDFUTTk0TFc3cU1TQjBxd21RWktQT2swSzBtQ2piYUo1dVdFanBr?oc=5",
-      "date": "2026-12-21",
-      "source": "Google News — Bangladesh measles deaths",
-      "summary": "Six more children died with measles-like symptoms, United News of Bangladesh reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

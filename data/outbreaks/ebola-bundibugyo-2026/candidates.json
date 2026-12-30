@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-29T20:32:32.773Z",
+  "lastExtracted": "2026-12-30T08:44:14.814Z",
   "candidates": [
     {
       "id": "news-7713a81e219e898b",
@@ -266,47 +266,9 @@
       "sourceName": "Google News — WHO DON",
       "date": "2026-12-06",
       "extractedAt": "2026-12-07T09:19:11.952Z"
-    },
-    {
-      "id": "news-16c28fe4eaba9c22",
-      "country": "Uganda",
-      "iso": "UG",
-      "flag": "🇺🇬",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "Trials for Bundibugyo Ebola virus vaccine commence in Entebbe.",
-      "sourceTitle": "Trials for Bundibugyo Ebola virus vaccine commence in Entebbe - Daily Monitor",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWpDRXpQLUpnWWVXM0hjSjZpSWhzWC1sc2ZhRk1CQVZZRzhQbkFGU05MbmF3anFpY3JFU0Y4T1ZEbnN5LWplQ19RRk1EUVZ5ZkZ4LUlFd1N4c0NDVW1rT2dvdUctYkhXZDBpU0ZfMG81VGhGRGtWaldiSE9BQWlJTzNCTUd4OFh5bUs4cDVVNFJtaWo3Z3E3OEVaSWlWbmtSbmQ4YzBCTWREYlByQmNGZUc4OEtvZXM?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-30",
-      "extractedAt": "2026-12-01T21:49:02.847Z"
-    },
-    {
-      "id": "news-d4379a5d71e2e0cf",
-      "country": "Uganda",
-      "iso": "UG",
-      "flag": "🇺🇬",
-      "casesMentioned": null,
-      "deathsMentioned": null,
-      "context": "Uganda launches Africa's first trial of an mRNA Ebola vaccine targeting the Bundibugyo strain.",
-      "sourceTitle": "Uganda Launches Africa's First Trial of mRNA Ebola Vaccine Targeting Bundibugyo Strain - Nilepost",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMmxNX1FHTmdRLWg4TzM2Tm4yb04wN2h2ZkZyZzdGaXdsU0Vqa28wOGptb3diQnQtUElpVWNXemxXbVFCNWM5SGtwMGR1Rkd0WjFodTBDVzVhVG4yN3Y3Ri1qRmlnM1RNbTVQTkdtVGNNanRwZGEyblU0ZE1CanVuSzdsT1VuU24zOHE1RWtlRXl3cmowTmhZYkYzb0NYNExjUUl3eno4WGJ5REtiS25YOXZwRm5fcHpZQkdFa3duT0U5QdIBygFBVV95cUxQTVNHRmJZNkhfeXdkVTJHcXI0dG9HV2ItSHpWNmRTRDk0UUh2Q3lac3FlSUhpMXRpUUF5eXFWSzI2QVdMc2Jqc0o1SnJLWklCVURvQVJDWFo3M2tMVUtmUWZ0MDdLUmxTLUlVUGZxRnVwVG1RUzBlNlpfaGdFSU8xRU9tUXRoUWdKSktvemc0QnMxOERpTmlWZzdXZGxVTFhONzFHMFlTdjduSEFhaFFiZEJuQ08ybEJRQWcyOG1FaGlsMTQxVUR1U2R3?oc=5",
-      "sourceName": "Google News — Bundibugyo outbreak",
-      "date": "2026-11-30",
-      "extractedAt": "2026-12-01T21:49:03.107Z"
     }
   ],
   "checkedIds": [
-    "who-7d07429f3056180c",
-    "who-1a0fb5e0d6d45971",
-    "who-33740e4c0e8dc8f2",
-    "who-df9d6514121356c9",
-    "news-bcce506c836f1667",
-    "news-d48c17f3cf182f0c",
-    "news-64dd09fff5e36faa",
-    "news-a40cfbca090faa88",
-    "news-3d7b48d6757190c2",
-    "news-d8af001afd902099",
     "news-37d785a7f33f9f40",
     "news-666ad36f0a87ddf5",
     "news-955859485d01ae97",
@@ -1296,6 +1258,16 @@
     "news-bf8dcaebbccc5fef",
     "news-e3276cf7518d6fb3",
     "news-f8726064588d1bc4",
-    "who-f77c4bd3abe1c65c"
+    "who-f77c4bd3abe1c65c",
+    "news-b880e86187352c20",
+    "news-48984f757e7cb3d4",
+    "news-86cb2623b88ee9ea",
+    "news-58b083e28fad0e01",
+    "news-f0cdda9d54401bf8",
+    "news-5552f870349b2761",
+    "news-c3d316f859b3f2df",
+    "news-a8c3a51c202fadf8",
+    "news-15a3c97d237a565f",
+    "who-651dfdc54bc28051"
   ]
 }

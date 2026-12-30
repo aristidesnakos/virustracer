@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-29T20:32:39.820Z",
+  "lastFetched": "2026-12-30T08:44:20.365Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -188,7 +188,10 @@
     "news-c4a6d89e8846bcf1",
     "news-5d5df7e399a9df74",
     "news-5ac2fdee22754825",
-    "news-42fcbb239ac0d18c"
+    "news-42fcbb239ac0d18c",
+    "news-b84b8352fdf88916",
+    "news-c16ccd8fbd36acc4",
+    "news-d3d2409906336374"
   ],
   "recentItems": [
     {
@@ -312,6 +315,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-b84b8352fdf88916",
+      "title": "Proactive measures to prevent MERS-CoV - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82YVJXLU9UV2tNZXFuUTVTZUJ2TUZuemFLQl9XWUpUb3F5dHdCTjVRN1NwVlFGWS1mWUhVQVlGMEotODFZVnZMZnpfODIwcXF4NThZbFFYLUNBdDBCUGVtYVRySjE?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS Saudi Arabia",
+      "summary": "Proactive measures are being taken to prevent MERS-CoV, Vietnam.vn reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-c45a41007a97ccf2",
       "title": "Two countries, two coronaviruses: Italy records over 4,500 COVID cases, MERS resurfaces in China as 2026 draws to close - WION",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYTlaN045N2tsaXFIcW5qQ2RPaE1ycVNFRW1Jd0p6dTZ5bkxMNmNFZF9ocW5sTkcyMG5LcGJSMDJWbUlKQ2ZLdlp0cHBBYjNPcUZHQkxIakRUbnQ0OERqeHpIbnhWS0o1bE9pU2pjQTdsa1NTOXFiRWllXzhuNkhSQm1ZZXlVRnkwd0x4WF9aZ3BOelA0X3lCN1ZibE0yN1Nic1VVNERxWC1DUG9ZSGtkMGZVN2RGUHk0ekVBbGxqNFdWaWw0eVdIa3RQZnc3NXowRUYySXMxempZRVFuUEhhTXNFaGkxclNocldkMzdrVFRMd9IB9wFBVV95cUxQSkJFeW5tU28wYnBuaVdmczA4bkpqSDM4TVlmMGVPcThqY0NoVlNVWGVnN3RjVVMxUXprSzhZd3ZKQXJPX3BRSUNBb2FCblR0bmZ0dENMYktOT1BTdGpUVUphYmJQamc4eXdFVjJkTldITEE5SFhjTVZ3T3VicUpJVmZmVkpoYVcxMXZ0Nkl3NFlpanVUcWVCUV8ydmJuTGpoSTdBR3lKTVMzckt6NFROUk03RUVoZ3FkLWFDT2x6cC1nVHM0emZ0bzF2Znpzc2kyT2tpWTFhRGtmenVlNU9rYVFFSFVhOWlaZGdneHZqd0RaZlVHMjVj?oc=5",
@@ -378,16 +391,6 @@
       "date": "2026-12-24",
       "source": "Google News — MERS-CoV",
       "summary": "No MERS-CoV cases were reported in Viet Nam, en.baochinhphu.vn reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-207799bc35d3c2bf",
-      "title": "Tajikistan installs thermal scanners at borders amid MERS-CoV cases in neighboring China - AKIpress News Agency",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmQyY0taTjU4czFfY1lfbVVUMFZUSlBmVGlYcWt2LXBkQWI2bE5tS1ZBMUhQb3FaVFExTWs2bUltSktkVlRJZDFhcEY2Sjg0QnZELUVCUXNxRGd1MnhITHJ1ZGtGc2drVHcwclI2SnJzazN0WGpjLTNLT1lkWFkzY1JqbUFiZTh6YUxuc1F1RkhrTDlVbEJicUhEeHo4WFhQX05TNzRTbS1QWXlwaVExazB0cmMtWUJXUXhNMDFIOA?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "Tajikistan installs thermal scanners at its borders due to MERS-CoV cases in neighboring China, AKIpress News Agency reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
