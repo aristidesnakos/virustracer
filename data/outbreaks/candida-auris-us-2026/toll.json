@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-30T08:43:55.375Z",
+  "lastChecked": "2026-12-30T20:31:25.805Z",
   "snapshots": [
     {
       "date": "2026-01-10",
@@ -672,6 +672,20 @@
       "sourceUrl": "https://data.cdc.gov/resource/x9gk-5huc.json?%24where=label+in+%28%27Candida+auris%2C+clinical%27%2C+%27Candida+auris%2C+screening%27%29+AND+year+%3D+%272026%27+AND+week+%3D+%2750%27&%24order=label%2C+sort_order",
       "rawPath": "data/raw/report/cdc-nndss-auris-2026-12-19-18d1e2e87fd1.txt",
       "rawSha256": "18d1e2e87fd1061d47fdc5eba947732fd4b87280a79fc6389965f2b12a22cfc8"
+    },
+    {
+      "date": "2026-12-26",
+      "confirmed": 8031,
+      "suspected": null,
+      "deaths": null,
+      "recovered": null,
+      "screening": 8862,
+      "mmwrYear": 2026,
+      "mmwrWeek": 51,
+      "source": "CDC NNDSS weekly table (Candida auris, clinical)",
+      "sourceUrl": "https://data.cdc.gov/resource/x9gk-5huc.json?%24where=label+in+%28%27Candida+auris%2C+clinical%27%2C+%27Candida+auris%2C+screening%27%29+AND+year+%3D+%272026%27+AND+week+%3D+%2751%27&%24order=label%2C+sort_order",
+      "rawPath": "data/raw/report/cdc-nndss-auris-2026-12-26-aa85c8b6d7df.txt",
+      "rawSha256": "aa85c8b6d7dfc596181380250733e2d052f5fe14dd6029933ef2772ad573449f"
     }
   ]
 }

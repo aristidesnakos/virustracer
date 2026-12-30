@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-30T08:44:16.005Z",
+  "lastFetched": "2026-12-30T20:31:42.311Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -753,9 +753,21 @@
     "news-e1c015954df62fc4",
     "news-355b0d388b69f162",
     "news-a2fd42eafe82c461",
-    "news-39d31489b53f8718"
+    "news-39d31489b53f8718",
+    "news-ea6f078bed3a58a8",
+    "news-7cdba3da40a35908"
   ],
   "recentItems": [
+    {
+      "id": "news-7cdba3da40a35908",
+      "title": "Bangladesh Health Crisis: Measles Outbreak, Fake Medicines & Rising Healthcare Costs - Health and Me",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYlhRWGExNlVEbXhXM3NHNDZTSlloeU1KbHlNOUpldm1zSUU4a0Y4U0d1Z0RQUWxLU3FSSlMwc19ObUFlZTRMaTBjcGxSQTN4aU9UOG9sSEtBdk5fMGo3dmkwejQ5dG0xdks2QTNOM2hGVUhYWXJFSzZJSFJha0Z5U3NaenVYZm5rMHZMUDVTMlJZZzEwTHU1UE1RWlFlR1hoU2RwOWs2bVNQQU5sMlh1TkNpemdNdTZTQklXZzNYd0NCWmVkcHpFSGRPZ9IB0AFBVV95cUxOUW1lZjMwbE5Cbk1YaXFLbV94WkdHWFNnQllNTVAwN2ltSG9zUVpsNUpOX0FWak9yZjZKdldkb2JqUWhKZXctb2ttNl9VSGxZMUs2TmRpZDJtRG5WUG4zQVVnZHBjOTdzT2dHQU1ERjJmM2pOOW9Yanp4Zmx6QXNSVkN5NG5MaXdUYVplSEVZLVBjNG9TM1VvZFBGMEgyQzFPX0VhaWZBYkdYanhZei1NTkN6TzBxcDZkajA2UzhCMlpCTWtKZFZLMllidjJJMVcw?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "A measles outbreak, fake medicines, and rising healthcare costs are causing a health crisis in Bangladesh. Health and Me reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-a2fd42eafe82c461",
       "title": "Bangladesh ends 2026 with measles deaths continuing to tick up - bdnews24.com",
@@ -943,16 +955,6 @@
       "date": "2026-12-21",
       "source": "Google News — Bangladesh measles outbreak",
       "summary": "A fight against measles is occurring in Bangladesh. The Borgen Project reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-260209be4bbc3039",
-      "title": "WHO, DGHS hold 3-day exercise to prepare for measles, polio outbreaks - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZVJpZXI5U2thSkJjUEhiUGwxV3BKb2xfZkFwOEhOUnNkb1oyRkNCLUhzZEhZS1gtWnVtUjNiQTM3Yi1OT0J1dDliMUNMOHlnMmUyc203TEJkNWdxdjgzdDBuZGo4YXhjSnB0dVpOSjZyQzVDeG9oRTZFNG82ci01OUZCUFFCSDdONl95ZFg2UTFDU0VuOHRKUmZuMTFRUW85VFBCQU0zbkxnOHdBOXdR?oc=5",
-      "date": "2026-12-21",
-      "source": "Google News — measles vaccination Bangladesh",
-      "summary": "The WHO and DGHS held a three-day exercise to prepare for measles and polio outbreaks. The Business Standard reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
