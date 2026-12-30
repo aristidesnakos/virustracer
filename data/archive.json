@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30T08:44:22.808Z",
+  "lastRun": "2026-12-30T20:31:54.357Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -3459,6 +3459,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://en.wikipedia.org/w/index.php?oldid=1394070247": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Wikipedia toll snapshot 2026-12-30: 14226 confirmed, 7188 deaths",
+      "publishedAt": "2026-12-30T14:20:22Z",
+      "source": "Wikipedia",
+      "kind": "toll",
+      "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
     "https://en.wikipedia.org/wiki/2026_Bangladesh_measles_outbreak": {
       "archivedUrl": "https://web.archive.org/web/20261017202025/https://en.wikipedia.org/wiki/2026_Bangladesh_measles_outbreak",
       "archivedAt": "2026-10-17T20:20:25Z",
@@ -5745,6 +5758,19 @@
       "source": "Google News — Hantavirus",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON1MzZkZhaDJpdUJwZmJPdW53T01Cdi1VWnlBWGh6UjFOMW15MC1EVW9pMXZvbmRGc1c4TWVkd29zcXc1cVdEc3BhUGxTRnRPVzg1eWJXMHNvOWtBaEpFRnNOcFI5MWRBeG13ZThOUnlzQkp1Tks4VzdYU013Y2ZIZ0VGcE42SWtaSXZ6VHJZUHFRNkN4V0pWYjRHX2tyNExDbXpCRHZ0YTZQOXFrQ192WnVTR0Nyd1hFQmlvM014UTU1X09OV3pmWlU3SGpYbDR3SThqb3h0RWlmTmtUeWhwbnZyOFI?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania Department of Health Provides Statewide Update on Measles Outbreak as Cases Reach 2,040 in 47 Counties - Beaver County Radio",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYmVsZ2tIX25XMUxycnhZMmx4ckdtV292NWxVYmJROG5OSGVfOXV5b1MyNnBZQVJQbHNuVWVUMFkxanU0S2ZENlI3OUt3aHY1Q1RWSGlxak44enp5Nlh0NXlfOFpHem9lUnk1aEVJMnhkR2g1OERSSEdxcTl1YnJFVjFvRUM4WGxqbE5mbFh5VngteHhvMTMxOEJzQmMweVFtTVJIM0lpRjRrelI1cFdyaE1zUTF1dDdoVW5BUVA3czhtUkVXOElwMUhxdGJoTGhVWFFiUHE4QXkzZUtQVjlmWEhtVDM?oc=5": {
@@ -9361,6 +9387,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxb285SU5xUkdwelU1VXZRcUhFSmh6YUJnUmQteHJaX2xJT2k1QlN1Rk43S05IYkR0ZVZ4OXc2NUM0Y1hmSWE0bEd4LThJUUJTV0dhanRsRTB4VkxiemtGMmZMbVRId9IBa0FVX3lxTE0wc2dSMmEwbDVya29idmdKSldFeXo0VHJFTGF5TTVSLVdsaVRYeXF2Z0F3Y3o4OFM0ME9OSk52SmQyZ2k0cHBoak9rSnVqTFdWREpBTnBLVFVGbVN1U0tsM3VsczJsUjh2Y2ZZ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles cases near 10,000 nationwide, CDC outlines new plan - FOX 10 Phoenix",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0aGNibXZPQ3VFZ1lLaFNXSmMyM18zOVl2MWwzYUM3SE12QXlpb1N1dHpTVi1OVFdaQlpuZjlCT2dYUFRzcGF2X3RXMGVtN2dQUi0xczY1RTFFeUp3dW15SkM4MkhoUQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -11714,6 +11753,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zOTd3cjJhV0NKdTNfX2hDNV9ISjV0WFFfNE1IWFA2NU5FazZTMUo5SERiNTZGajJuQnFUTEhqLXloeFE5c2JqX29zOThzQ1VvWC1IdHJoc0RFdmFHQlNEdXpPY25GRk12WEFScVlBMjhJVlRLRmhjSlFOOXRSNFE?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "United States measles tally nears 10,000 cases - Outbreak News Today",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UcG1JUXRUQWlVekdzZEtFb2hoSDZweTlqQk5lUHB4U0Z5bnc2Unh0eTAwLUFwT2UtT05vMno2ak1DUnVLN25ZbFI5X183MHBfQ0JuMHhBRFVtZ1U4ZTYtUjYxU0hiMWZHOEdNRUtlLTZHQW5CQkE1eF9ZRExEUFE?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -12271,6 +12323,19 @@
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ENGV2UURzZ3Z2SzZVcHhjbGpTTWp6M1pyR0hMcXJBeTJ1VEZHTlkyRHJUUkZPcVhhZ2Rrakw1QkE0Ylc4MXZReE1adFE5eG5IYjM2MEs0VTUtbjhaY3hmOFhweVVPSFJYQjhkOFNvbU1Kd1dSZVhEU1pRaUplZw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Can The US Eliminate Measles Again? Inside The CDC's New Plan - Blavity News",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IZ3lzelZvUnM4QmRYZ1ZDSlBVODVKTW5BMFUwWHNzVVRTMWMwczlNVDk2RnpHMkZVbzBXMHBLMnlMMXJFdGgzTDdScXRJeVgxcFl1RGQ4X1p5Y1ZNSUxFY0UyaURGRkhzelhjajNQUGhXLUlKUTBYb19XbnBZZw?oc=5": {
@@ -12908,6 +12973,19 @@
       "source": "Google News — Hantavirus",
       "kind": "news",
       "outbreak": "hantavirus-mv-hondius-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEhzRWE4V05RRTlRM3VWTlpYZ1o5aFQwem02aElRSmFDNElNQlNkRlZtVWMtVGNtZUItYjZLa3FTUjFESmxnZ09BYTRWN25yZDVNbV9YTmZyajAzc0dXcV9pY2RrSTh3UnhHbmxRczgwNUJXVy14bFdmTFJmTmkwUlItdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "U.S. measles cases near 10,000 as vaccination rates lag - The San Joaquin Valley Sun",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSktfZ0NITnVUNmJLSFhlelR1b2tzRkR6MVBPd2xGNHY1RE1SekJYaXNJcHM4LXBsR1dIR2JmQ0JqLWtNWUdyUmdpUHl0dTVMeFhlUGw2ZGdkTXh6N1BXTE9ZWklialowOUlWNUNjT2ZZRTgwQXNnRE5PcWYwTXI2LWs0Zw?oc=5": {
@@ -18838,6 +18916,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNblBlV0FtNTJ0d2dfNU15aGdydkljNHlPd3NRUGVwM1pyN19OV3hGa0c1MXR2a0QtR2hnYTd0cnpxODQ3RFVaMnhnbWR3NEQyaFZkTnFCSmIyMVdjWGdqcTVLR3Q5N1hVU0FnQ2Z1U2twR0xjNWZNWkg2VmVzT3J1UVNaSF95eDk3ZGFlZzdYNHdYRVdQTF96Xw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Measles cases reach 2,068 in 47 Pennsylvania counties - The River Reporter",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEVfS29lUGlNVHYtSzVPMU85UE5YNWwybE9hSXNJM2lmMXFST3hHMW50SVVMUmRtYkNYbFczb2s0Z29JV0ZCOUpBcjhQRW92UkFDY2dwZ3poXzVDU2pUbHdtMkx2cWZVSmtKOEc3N28zM0NIWm5nWTlxVXJicWVtN1BrVVVGZjhOcXRsQ25JVzA5bUlHbGxoSw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -20749,6 +20840,19 @@
       "outbreak": "hantavirus-mv-hondius-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZVV5VG9OVXI1b3B1RDlWa3V5OWxpQzZrVDFVVUhHMmFFWkhrVFd6WTN0MWtiWnF6WVJPODFEYk9NWVA2UlJXdzY5VTZGRmhmaC1sczl4bUxXbHU4c05HM1NKTzEwTlQ5UXpCaEtESHlCQ0tTQ0loeThKeVI1WnFJWDFmbjEzb0VodW5Hekk3X3lMYTVQcUlXaVoxSzFDcjg?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US measles surge: Cases climb toward 10,000 this year - OregonLive.com",
+      "publishedAt": "2026-12-29",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNczlfNDZSOGxWZXhabjV2MEpKV3ZDT3JFTVNBQ2JaTnh0WTkxY3lyRUl6X2k3X1hrelFpRXJkN2lyVVdSVHhERmtKbGVDWXltZEUwQzE5aWNVdTRTYmN5eDNBY1FzOWRJaWR6N2lZQWgxOTJGVUotN2lyRG5qWlJqbmdrY0dhOWlRUWRscE9tZUIybEtVN0RxTWI2bXhZNjg?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -21303,6 +21407,19 @@
       "lastAttempt": null,
       "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos",
       "publishedAt": "2026-12-11",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2ZEZzZPdk1Ca3FmWUczZUtDckltWXZzYVc5N1FkdHJsOUhNb2J0MGphd2ctZU9zR3dwZGwyQlVSYUtTa0d6R2xWdkJWb2JqRlVucWVkSEQ5SFNGcGZMZ2hJWlhzM3ZfMFp6Tl8xMHNrQWNNX2wzWW55ZEROOUVhQmZvbVJGWUppZHJhSkNGT1JLazVQb1R2Wkxjd3NUZ0lY?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC reports more than 9,900 measles cases in US this year - FOX Carolina News",
+      "publishedAt": "2026-12-30",
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
@@ -29069,6 +29186,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkg4RWlOVTRrbk03Uk95Rm1zWmppbFROZGVLdDlTWmphOGFnTVl6RHZHMThiUHVlOEVWY2pEQlZ1R2t1M0dBcWZUU1pveE1ESzFta0xLTFQ0TGxlMkExRHREQkZjeDhpeE5wRFBjOTN0WHc5eVpvcFFRSlduVXZ5TkFOdEFod29ObmlNd1ZVMzNIcWJUQVh1dmhoYUFLdHhtSjJUb1d0SkdtbHI5S1lzR2RKYXZDcEs3RFo1ag?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US Measles Death Toll Rises To 23 In 2026, Cases Near 10,000: CDC - Health and Me",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTmN1cWdMbnQ5Nm5saXlHdVRabE1ncE5zVmFHakhlWEhEUmhSSmRvWVNDY0ZvUE1XN0ljVjFFN1o3V2VFNmJGR3E1TFJSVkx1Wi1JY2xnVXJXUTFCSHczdGdpRVJTd2d6bXVOTHR2SkYxck1EV3kwdkJqakVLWmRsZUVXTEdHN3REWTZ6b3BRUEprYzNCXzllb1JyMmVUb04yMjlNMXZCTXZDb0NDQ3lPTEtRbXJtMVR2enFEQw?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -29831,6 +29961,19 @@
       "lastAttempt": null,
       "title": "Pennsylvania, Wisconsin Each Report New Measles-Associated Deaths - Infectious Disease Special Edition",
       "publishedAt": "2026-11-14",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXVjZ3JsalZ1RlhyNThTYzdNQ01PcHlFYTItTndMRVZVU2hvbXFIMkJoa19MX21xdUlZdUVqV1UxSzBnVGlLT01rbEloaV9JcHlRb0VsQnhPcGlTQjNwaHhwUzhuUGtjQnNueHZ0emMzVTBhdlB2NGRsdjBVd0RnaE9FN2dSRE1tWlozTDE2Q3owNzJ5THBQeVAtLU1WNDVUazQ0NjdYVFZJUGRuem9XX0wwTklSQlQtVVkzczFpTU0?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Pennsylvania measles cases hit 2,040 with 11 deaths this year - NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-29",
       "source": "Google News — Pennsylvania measles outbreak",
       "kind": "news",
       "outbreak": "measles-us-2026",
@@ -31238,6 +31381,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYlhRWGExNlVEbXhXM3NHNDZTSlloeU1KbHlNOUpldm1zSUU4a0Y4U0d1Z0RQUWxLU3FSSlMwc19ObUFlZTRMaTBjcGxSQTN4aU9UOG9sSEtBdk5fMGo3dmkwejQ5dG0xdks2QTNOM2hGVUhYWXJFSzZJSFJha0Z5U3NaenVYZm5rMHZMUDVTMlJZZzEwTHU1UE1RWlFlR1hoU2RwOWs2bVNQQU5sMlh1TkNpemdNdTZTQklXZzNYd0NCWmVkcHpFSGRPZ9IB0AFBVV95cUxOUW1lZjMwbE5Cbk1YaXFLbV94WkdHWFNnQllNTVAwN2ltSG9zUVpsNUpOX0FWak9yZjZKdldkb2JqUWhKZXctb2ttNl9VSGxZMUs2TmRpZDJtRG5WUG4zQVVnZHBjOTdzT2dHQU1ERjJmM2pOOW9Yanp4Zmx6QXNSVkN5NG5MaXdUYVplSEVZLVBjNG9TM1VvZFBGMEgyQzFPX0VhaWZBYkdYanhZei1NTkN6TzBxcDZkajA2UzhCMlpCTWtKZFZLMllidjJJMVcw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Health Crisis: Measles Outbreak, Fake Medicines & Rising Healthcare Costs - Health and Me",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbVNtWXVEV1B4a3JieGNPOTM5VjU4bFF2Z3ZQSkwwYmpZMEpZOWI5NnVUQ0FUVnFFNkc0c1UwOXc4TERyaWJ4N2VMdHBjVHpPTWtaT0V5XzhCb2pNdnhpR0JnYVRSZ1p3Q2FzWkJaNjVlcmxzRHNkNjByMUt1S09paU5sWTZiWUp6ZjZOTHJjQVUzb3lMOUlLcG1DRk10NzlfZllQUnpEOHpTdjJ1VXptWU42b1I0b19xNXhYYkZuX3d6bFVyNlhIelhfcw?oc=5": {
