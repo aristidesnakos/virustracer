@@ -1,15 +1,6 @@
 {
-  "lastFetched": "2026-12-30T20:31:43.764Z",
+  "lastFetched": "2026-12-31T08:43:04.487Z",
   "processedIds": [
-    "news-95d578db1cd38804",
-    "news-4cc2c7f6540570a2",
-    "news-9472eaeca74abc21",
-    "news-daf0a38552857f04",
-    "news-0c83a5b996497ab5",
-    "news-14454f38b016fb78",
-    "news-d54cb682d1c93414",
-    "news-23d36494d493d057",
-    "news-a609f50ab335320a",
     "news-0ac5e4d9a8c6237b",
     "news-8b97ec02f1cb7943",
     "news-0c562e2d5e522048",
@@ -1000,9 +991,48 @@
     "news-5bc9e029b44e7773",
     "news-5dfb0f7804aba3fc",
     "news-96fdd6f541c12a9b",
-    "news-c2d01ffe59f588c3"
+    "news-c2d01ffe59f588c3",
+    "news-10bdc2b21631ad0a",
+    "news-82a9a96cbd2132a7",
+    "news-b4f37ea931880c0f",
+    "news-d54337a96ad1b3d3",
+    "news-d434e93801641d90",
+    "news-5eeafd45a36a0cf4",
+    "news-30cf94b082929de9",
+    "news-55995f87d5465bc9",
+    "news-bd116889a6a56383"
   ],
   "recentItems": [
+    {
+      "id": "news-10bdc2b21631ad0a",
+      "title": "Nearly 10,000 US measles cases in 2026: The willful abandonment of public health - World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95S2taa1NjRE1tX0wtRERaZ3lJOExQdUhXTFY2TGFYLXQtSXB5NXI3Wk1rR2JiSDRVNVlvOEtNOGtsOTdITlpjcWFESlhJRHNWNVYxemFjdGpzM181M0F6MjdQLTE5N3J2?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — US measles cases",
+      "summary": "Nearly 10,000 US measles cases in 2026 resulted from the willful abandonment of public health, World Socialist Web Site reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-b4f37ea931880c0f",
+      "title": "CDC reports nearly 10,000 US measles cases as death toll reaches 23 - The News International",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdThYRHJsVFp3QTl5REh6T0hKaFlTTEMyTkc2RnEyaHZZa2RYb2ZMWVNfaFhLSmpVSlZKVE03TkFZYW1ocU5kdE5fUVg4ZkZvQ0U5NzhsM1Z0bW9WRjdhczM1VGppdkQ0Zlg2SDlQd3llczZrV0t1dGxsa214d2E0bXg2alNad3JZQlp4NTBqZlZydkZGOWhmbDhrRVAwaVFRZjBDUVhWQ2ZObTNF0gGoAUFVX3lxTFAyOHFRLUViZ3RqUlVWV19WeXh5eEs4LVBkWVdsOWdqQmhKVjJ6MDJDbFhCYmo2OF9lbnRibF9PWjVIMHE4R1YwM0g5MW1ocW5idFVWazk2ZWV1VlVrazVXbWwteFNiOHJGay1pXy03QXBmTDNBbVlmSi1UcE9wYk1fS3AzWUh4RURsSDBsZlJuTjZoTU1NZFRLQ0w1ZDRUMDZtMThVYlI2RA?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC reports nearly 10,000 US measles cases as the death toll reaches 23. The News International reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-30cf94b082929de9",
+      "title": "US Measles Cases Approach 10,000 as Health Officials Report 23 Deaths - St. Lucia News Now",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHRwSDZQQW5lbUpUWEhMZ2Z6VTlndEF3cnJsVVhMdzRUTER6Ul91NEZiX1pzeW04WFJENFVOc0ZLME9BVHJXTGl3RkEwNVRGYnFDTmlUNWtfeW92aUVER1N3TF9WNkVBWnl3cGo1dm5pSWFSVnRUOTVtZ2ZoZDZPbFQtOU1nY3luTjhMNENHMHZ0emVXaVpJNUxfNEI?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "summary": "Measles cases in the US neared 10,000 while health officials reported 23 deaths. St. Lucia News Now reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-4fa2627de9518f06",
       "title": "US measles cases hit 35-year high, approaching 10,000, CDC reports - The Jerusalem Post",
@@ -1024,12 +1054,32 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-55995f87d5465bc9",
+      "title": "Lawrence County reports first cases of measles in Pennsylvania outbreak - WPXI",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHdVMTZkZHVfeDdUVkdXRWJ0Y1ZfMDRVWG03UzdCWWxIaTExWXB6ZWl1c2xPNkJBX19feE44elVEQ2Z5c3RhS3BVZGRHRkplV0Q2U0puMllHVHFobEJPSXkwcW1OM0Y3TVRBNmdKZFl0QV9WblFhQXpDTDd1YnM3VnQ3T2dpY1l1TlRHX1ZGQ18zanlTSV9WMi1WcVdEMjBxUzVXbnF6MHE4OHd0VzRMSW9nSUx2ZHM4X0IyN1Y4THo5dUHSAdcBQVVfeXFMUDUzMjd6NXkzaWp4dHZpajAtTnBYOWhjUk0yYXhNUGFnUGp0N3hJRjNQbmxGUXFpNDhLRm5IbmJ2aFpib3dGSWllX240cmlJQXVKeF9tazVhVklnWDlFOTNlT0h3MUctYnp3VllOODFQemI1V0dDUTBYMnlzZTFOSGtEMXZkQzdvenI1ZkpYYTJ1VkhqWjktQl80eEZzZ3ZMV0tuS2MteXNqcWpRWW5QeFQtcDdSak5YdF9CMUxkcV9HTHo2U3JpMmswOGJJaEhJbTNCMGNOWlU?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "summary": "Lawrence County reported the first cases of measles in the Pennsylvania outbreak, WPXI reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-5bc9e029b44e7773",
       "title": "United States measles tally nears 10,000 cases - Outbreak News Today",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zOTd3cjJhV0NKdTNfX2hDNV9ISjV0WFFfNE1IWFA2NU5FazZTMUo5SERiNTZGajJuQnFUTEhqLXloeFE5c2JqX29zOThzQ1VvWC1IdHJoc0RFdmFHQlNEdXpPY25GRk12WEFScVlBMjhJVlRLRmhjSlFOOXRSNFE?oc=5",
       "date": "2026-12-30",
       "source": "Google News — measles outbreak United States",
       "summary": "The United States measles case count is approaching 10,000. Outbreak News Today reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5eeafd45a36a0cf4",
+      "title": "US measles death toll rises to 23 amid worst outbreak in 35 years - Sharjah24",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yMndRQUVVc0l4b29xY2d4RVNfRzJTSUh4MlNnTE8yWG5OTUtKSEZYWXJ1ckpBam1WOXUwYXVaNENnYTdFdF82QzJMR0hwZFRXeHYzb1BjX3YwWFdw?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "summary": "The US measles death toll has risen to 23 during the worst outbreak in 35 years, Sharjah24 reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1050,6 +1100,16 @@
       "date": "2026-12-30",
       "source": "Google News — Pennsylvania measles outbreak",
       "summary": "The Pennsylvania Department of Health provided a statewide update on the measles outbreak as cases reached 2,040 in 47 counties. Beaver County Radio reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-82a9a96cbd2132a7",
+      "title": "U.S. measles cases near 10,000 for 2026, CDC says - upi",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVW1iRkFvNWV2d2tpSWtKNUN0dldkVm9RbFM3dTFSa0sxai1FZGdHbVhtYm9GV2wwZld5TzlnTG15c18wQzNzbmdVdHRqS2c0S1QtZDlwZ2N4SUxudmVqbHJUQ2ZZd1JVOFF3VmFKQmw5UHJUellqeXo2VmQ4V2NBekNKVi1YeTBUQTVfbkFubldtY1k5d1dXUGdR0gGfAUFVX3lxTFBiM3NBdENFRUlEQVhEMzdlbldwMFUxYlVLZ3RPeU55cTRiTzlTUExuRE40akJXMUVTVXFBX3hSWF9MNS15MmdiQVFJdGZBYTFDa3lrNGcyUVJNU0Y3UjY0Tmt4UWk3Z0d5LWdKcU9fcHU5UjlhdTU0Z1l0UHVrT3dmR2NIaUV1WXEzUHo0Qzd6VmdvS2tobmtwYTR5cTFsWQ?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "summary": "U.S. measles cases for 2026 are approaching 10,000, according to the CDC, upi reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1104,6 +1164,26 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-d434e93801641d90",
+      "title": "U.S. records nearly 10,000 measles cases in 2026 - سانا",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54ZWJEaVBFaUozN1ZRYzR6bE8tWElwRVpqMkN6amxYa1NhRkd1Tm9KcEJMMUVkcnJaeWZDVkRRSG9HOWpXUHlmdmpR?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "summary": "The United States recorded nearly 10,000 measles cases in 2026, سانا reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-d54337a96ad1b3d3",
+      "title": "Can The U.S. Eliminate Measles Again? Inside The CDC’s New Plan - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVdLRVhrbmZaQmw3M29rRkxva1JndlVlQXJwNVBNQlV4enNwZkpqN3RuWVNhWXVIR0NqTmRQVFJpaE9nMEpnSUJyd1k4YjRpRDIzMVJaeXdfYXU5V1phM19RdnJwaXZiLVNpLTFiZFJxNG9sM0Rwd29LYkR1WUthbGxMUC1PbWNfZEp0cXdXcw?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC’s new plan aims to answer whether the U.S. can eliminate measles again, Yahoo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-2573a13f404dced5",
       "title": "CDC Plan to Regain Measles Elimination Status Leaves Payment Questions - DocWireNews",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2NGdElRRnJTZFdEeWRCeGdrb0phWV9BZ0dWdkVQbk9XR2NUd2x1WU1PQTFiWjR3OHRkZVRwdTZNR3h0RVBBSE9hYnQ1WDNCMEtXUFhyYlRyenp3Vzh3emxJcHh3TlA4VS04X1ZTUHpfX0x1eDFyV1piRTlUX0JSQ2V6Q1dHS2xpdW0yMnBSMS01Mlg4cnBlNDFFM0YwLXNYRnlrS0ZR?oc=5",
@@ -1120,86 +1200,6 @@
       "date": "2026-12-29",
       "source": "Google News — measles outbreak United States",
       "summary": "New York measles cases have risen to 511 this year, according to the state health department, Yahoo reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-38b1c0c2ad4018d5",
-      "title": "US CDC reports 23rd measles-related death in 2026 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdi0teVhFaUNidkVkVjAyZC1xeUhmZC1UX3Fxb3RIVGFOS2M2bGFMLWlfZGpuUFVSdlZPVi11YWczdEpCWmVEWFJpNVVrMW1SdW0tNDhLQzZXZUZMQzF2MHlRVnZna1dYRV9kVnJHXzZ5cWhUTHVNaGZCcDE3amRvZTZtWWtqNVkzNnVqYkszQzZqdzVPR0J2aGdoU2lKREk4M19oVERiY1Fvcl9PYzl2cjh6dTNxZnJN?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — US measles cases",
-      "summary": "The US CDC reports the 23rd measles-related death in 2026, Reuters reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-445743575386f940",
-      "title": "Clarion County Records 27 Measles Cases as Pennsylvania Total Tops 2,000 - exploreClarion",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVc4OVdfU0dOOGhxTVZraG9vWDVDOHp3VHEtdzNrVjdHTGpvNTdVM0FFTzFYTThieURsX0ZNMjI0UUl3bnJnOUlaaUREZTZqdk0ydVYtRnE2M1U0bkFVWUlGUUVzVEhUc05DbGlMYWtkdzV0WTNVMkhCYk9LVTNFRkxzOW8zYkltRGRCaXRpY09NQl9CbW02X2VaU3dwYmVlUE1TX041cWoycHpNdGRnTi1BZVRuTnF1aVlHS3dnNlVObU9uUlE?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Clarion County recorded 27 measles cases as Pennsylvania’s total exceeded 2,000, exploreClarion reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-59ffd8df7d71c3bc",
-      "title": "Pennsylvania measles outbreak update as of December 28 - Outbreak News Today",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnZSWWU5R3dSelFNTHRSZ0xjeWgtcmlYVm1WeFp0YkFnUUFMZ3h5XzY2VVMtUmJfLWJDbk93bjRpaHpJWUl5cVdRQzZGRDJmelVjeWpBaVdnR2RiT0pfUXphOWZoOENucnl2RzU3VEluQjRWcllPUmd0QlNwbm15UUwxaw?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "As of December 28, a measles outbreak update was provided for Pennsylvania. Outbreak News Today reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-5dfb0f7804aba3fc",
-      "title": "US measles surge: Cases climb toward 10,000 this year - OregonLive.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZVV5VG9OVXI1b3B1RDlWa3V5OWxpQzZrVDFVVUhHMmFFWkhrVFd6WTN0MWtiWnF6WVJPODFEYk9NWVA2UlJXdzY5VTZGRmhmaC1sczl4bUxXbHU4c05HM1NKTzEwTlQ5UXpCaEtESHlCQ0tTQ0loeThKeVI1WnFJWDFmbjEzb0VodW5Hekk3X3lMYTVQcUlXaVoxSzFDcjg?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Measles cases in the United States are surging toward 10,000 this year, OregonLive.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-60abbbde1c1b6c5a",
-      "title": "US measles cases reach 9,934 in 2026 with 23 deaths, CDC says - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZDRISXAyQzd4Z2pLbEhlcnZ0d19RWkpHajFTOGlMd3ptdWN1THlHZnRFcEt3Vm5GcnZfazBtdzVuZVhVdTRZdmtTUGlnSzZSSEhlNXF3TUozQnh4ZmEtMkRQVE04NzZCZ1dYOTZJWmlVbktCajZOdEtZVzN6RVl0c21OR3l1TDg?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — US measles cases",
-      "summary": "US measles cases reached 9,934 with 23 deaths in 2026, CDC says.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-62227ecbf7593150",
-      "title": "Pennsylvania measles cases reach 2,040 as outbreak spreads to 47 counties - www.razonysaber.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHB4ZmtrS1FCWnBxVzZkRndkc0hSUmstTnF4VVVjbXhVaTVFQmRQcTd6N1NOc1RDVUpaZXBYbkRXd0FNeTROMUJPSWxZOE1xRU81UEFxN2hfcC1CbTFVZmJSck5YamdhQnd5dVhwYm1kYzVyb3VQRkxoZzM1OFhZN2FjQV9XZktqR19LRVJaRDE3TTZvTEhORFF0WU5uRU50RFpuWk1hZi1kNk9KUGFCeGNjNjVVUzU1Mm45bA?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — US measles cases",
-      "summary": "Pennsylvania measles cases reached 2,040 as the outbreak spread to 47 counties. www.razonysaber.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-66fd701e6511c71e",
-      "title": "U.S. Measles Cases Near 10,000 in 2026, Highest in More Than Three Decades - dukagjini.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVnRMa093dktBMnZvaGZUX3JlaFhmazZ5MFpPamNXd3ROZHpDaTFtb0R2UUtWemRXVHFodEIwUWh5V3Q5OXU2dmo1R3pfbUNKUXVSS0t3ZjVXdVUzZTRGbkNzWTlHMmpTa0UyOTA0MA?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Measles cases in the U.S. in 2026 approached 10,000, the highest count in over thirty years, dukagjini.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-766582becbc02f83",
-      "title": "Pennsylvania measles cases hit 2,040 with 11 deaths this year - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXVjZ3JsalZ1RlhyNThTYzdNQ01PcHlFYTItTndMRVZVU2hvbXFIMkJoa19MX21xdUlZdUVqV1UxSzBnVGlLT01rbEloaV9JcHlRb0VsQnhPcGlTQjNwaHhwUzhuUGtjQnNueHZ0emMzVTBhdlB2NGRsdjBVd0RnaE9FN2dSRE1tWlozTDE2Q3owNzJ5THBQeVAtLU1WNDVUazQ0NjdYVFZJUGRuem9XX0wwTklSQlQtVVkzczFpTU0?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Pennsylvania measles cases reached 2,040 with 11 deaths this year. NewsBreak: Local News & Alerts reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

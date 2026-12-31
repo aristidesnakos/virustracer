@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-30T20:31:42.311Z",
+  "lastFetched": "2026-12-31T08:43:02.710Z",
   "processedIds": [
     "news-69f14a619ccfbd47",
     "news-6ddff53007b5ec5f",
@@ -755,9 +755,20 @@
     "news-a2fd42eafe82c461",
     "news-39d31489b53f8718",
     "news-ea6f078bed3a58a8",
-    "news-7cdba3da40a35908"
+    "news-7cdba3da40a35908",
+    "news-4baf98c5f3eb8ae8"
   ],
   "recentItems": [
+    {
+      "id": "news-4baf98c5f3eb8ae8",
+      "title": "Bangladesh Measles Outbreak Claims 2 More Lives, Deaths Cross 1500 - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFlnc0hJakcwNGFxU1FFaFpFMVJ0blRuZ0lZQ0ZGbF9oLUVrSTNRejZsWE1FNUxoTVRodGdpTkJ0MFZCaHlwSHFsR0o2ME1nWThtbm1OOE5Id1JGRTk0alo4cTM0cXVtb2JlakRKN0ZJYS1jRjVuOW9oc1A1N3dEVEJkS3B3cVZoTUNKX3E5WEhhV3F2amJWNTJqRzU2NXR5cFE1aQ?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — Bangladesh measles outbreak",
+      "summary": "Bangladesh's measles outbreak has claimed two more lives, with total deaths exceeding 1,500, NDTV reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-7cdba3da40a35908",
       "title": "Bangladesh Health Crisis: Measles Outbreak, Fake Medicines & Rising Healthcare Costs - Health and Me",
@@ -945,16 +956,6 @@
       "date": "2026-12-22",
       "source": "Google News — Bangladesh measles deaths",
       "summary": "Bangladesh recorded four additional deaths with measles symptoms, bdnews24.com reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-23a4f891f31a82be",
-      "title": "The Fight Against Measles in Bangladesh - The Borgen Project",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ySi1GNVlTejFOaVk4YVYxQUZUVUIzUmZsNURKbGF4TkVuQnRFSExjRGtLcXpHYXpQRkpiSUVCQzMtdFhpSGJfYWMyVm94eTlWNUVXYnpzRU1HZl82?oc=5",
-      "date": "2026-12-21",
-      "source": "Google News — Bangladesh measles outbreak",
-      "summary": "A fight against measles is occurring in Bangladesh. The Borgen Project reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-30T20:31:51.252Z",
+  "lastFetched": "2026-12-31T08:43:08.800Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -194,9 +194,30 @@
     "news-d3d2409906336374",
     "news-2ae0b8c6dd6d354f",
     "news-dadfd548e443f249",
-    "news-b7112b5e997ebdb6"
+    "news-b7112b5e997ebdb6",
+    "news-1e916fc15b5b9cde",
+    "news-2c1538c51bfdaa5d",
+    "news-1c8edcbebe3e7e9d",
+    "news-28da9b877d51444d",
+    "news-48e5d4d7c15d1e2e",
+    "news-ce7bc61b19778f41",
+    "news-f2e4cf95038d8c56",
+    "news-5ca6cf490aa55bbe",
+    "news-9d7e71a172aeaecd",
+    "news-01257318a0001769",
+    "news-d3e010916ce4a828"
   ],
   "recentItems": [
+    {
+      "id": "news-1c8edcbebe3e7e9d",
+      "title": "MERS-CoV alert in China raises concern after three cases and one death - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaUIyXzZCVy16OUVNa0czaHI5bzhXR01TNlR4Q1A0dE1obHhnVHhHWEpZNmN5UUd2OWtuUm9jNHVLUzB5eVEwUnhUaHE3LUtSUWNSd090OFlUT3hQTGczd0Z2cnJNQ19C?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — MERS-CoV",
+      "summary": "A MERS-CoV alert in China raised concern following three cases and one death, International Business Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-1d6bc60ebbdc8a92",
       "title": "MERS coronavirus: Tajikistan tightens border controls. How serious is the threat? - Азия-Плюс",
@@ -288,6 +309,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-2c1538c51bfdaa5d",
+      "title": "WHO: MERS virus from China case is 99.87% identical to Kazakhstan camel sequence - astig.ph",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWZ4NXB6SGlfb1hDa0p6VktOc1pubDA5cENjZzVtdVVHT1BwLTcwSGl5UnoyT3NvTVR3QzJUSWFWd1BGNnlrcVh3LVk0MEJRMTlhc001QkRlMlFTSms2dDdKYUE4Y09RRnBaOXlLXzZ0ZEJyZGtCYm9LYkhWMnd2bg?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News — MERS China",
+      "summary": "The World Health Organization reported a MERS virus case from China is 99.87% identical to a Kazakhstan camel sequence, astig.ph reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-6a70dd21ccbf1dc6",
       "title": "WHO Reviews MERS Cases In China After Genetic Link To Kazakhstan Camels Emerges - NDTV",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1lidkxiT1VnX3pMWlNMdERMb0JsUmdOczhEWVZpSDZTZ1BpUTB3ajVWckpsVHRnWVl0SmtNNzZGM3QxR0E3Z0NQU2g3WEFObzFuMXhHMGNBVVRDdE5QdTRDNF9YQUJxLW43UUNyVGc5eXN3U1ZWZm1WZ3ZhTTBfbUJ1T1pFSERVd0kybzB6WXN4ZHM4NTBySHlyeUpFaXJZbmFxNkR4bDBaVWZZY24zcEtBbm82SzQ?oc=5",
@@ -374,26 +405,6 @@
       "date": "2026-12-25",
       "source": "Google News — MERS-CoV",
       "summary": "China reported home cases of Middle East Respiratory Syndrome (MERS). Africa CDC reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f4200745bb49f43d",
-      "title": "The WHO urges the sharing of genomic data of MERS-CoV after three cases detected in China - Demócrata",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTd6aktmbnlfYlhxa1hwVGpBeHJEbkg2UnVvNV93RUR2Z2hyeEl4WElERWxOazcwZ0VJNTcxYWQwZ3ZlX2gyUi11S0UxME9JQ2FLbmVJcHRJOE5IQTA3TWplLWRCR1U5NE9sZDJqRUlLeUd6b0xjS05XUVlyOGpES1JpRTBSZUFxbFk4VW81MkU0YTljcElDd3JVTUxJWmlIZHZwZGNJb0N6RlpyQWt3MzJIdmd2RXFiQ083X0kzRjQ2cFXSAcgBQVVfeXFMUG5wZF8tUXk0OW55YmFtcHpJNjV3cnZsMFlpRFNRUlhDMm9hQTMteXAyX00zdnpkMVptclVlRG5Ea2RzOWdiQmFVaUp5dXAwVW5zcWFOV0h4YkctM3lTNEVpOFl3STlFc1RJSXpJN2U5M0JZSFZDVktwMUw3dHNGb1JFb0hNeGVWX002WDZ1RHJTcXZSRjQyLVRTbk1tamlMbGtuRk5NTGxlVEJvWXJQUGlFWHUwN3QxSlA1TFpJbEZINWc3dVNqdEY?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS-CoV",
-      "summary": "The WHO urges sharing MERS-CoV genomic data after three cases were detected in China. Demócrata reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-06bbce61c3c564e3",
-      "title": "No MERS-CoV cases reported in Viet Nam - en.baochinhphu.vn",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUktQaW5tY0NmemRmVDl5ajQxck9KM1AtRDhJb0IyN0otWDA4S2t3bFNYbmVWLXN3RnZ0eGVMaDlYT1A2YnF0bmxvbjFEczlzV1JubURTU0wyQTlPU0habUxiZ3gzcWhCb3oxbWtNQ1k0WXpZcW00TVFJbWRER29fam5VMUZ0dXVLUEFRU1BjLTY?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News — MERS-CoV",
-      "summary": "No MERS-CoV cases were reported in Viet Nam, en.baochinhphu.vn reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
