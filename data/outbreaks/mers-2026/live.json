@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-31T08:43:08.800Z",
+  "lastFetched": "2026-12-31T20:28:51.438Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -205,7 +205,12 @@
     "news-5ca6cf490aa55bbe",
     "news-9d7e71a172aeaecd",
     "news-01257318a0001769",
-    "news-d3e010916ce4a828"
+    "news-d3e010916ce4a828",
+    "news-6320f70536e2896e",
+    "news-7ff2436246798f31",
+    "news-3b4cfd6daea85744",
+    "news-fd75e8ea5db58059",
+    "news-0937925e08e916ce"
   ],
   "recentItems": [
     {
@@ -215,6 +220,36 @@
       "date": "2026-12-31",
       "source": "Google News — MERS-CoV",
       "summary": "A MERS-CoV alert in China raised concern following three cases and one death, International Business Times reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-3b4cfd6daea85744",
+      "title": "WHO: Updated Middle East respiratory syndrome (MERS) - China (Dec 31st) - 1 Asymptomatic Contact With Antibodies - Avian Flu Diary",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUpnd0tURzNUV1dYMGhYaWN6OUJLYUJUWUZrTHI1dU04ZUZoNlppVjI3TFZid1lPZWoyT0ZzMFQzVU53U3loeEZiMUVQSmg4XzFxY3pvQ0YtYm9GNThsc083NEpJY2xUMXB2U2xXamY1NVhnZElBcTRQelFZV2NDLTAxWmdldw?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — MERS-CoV",
+      "summary": "The WHO updated its MERS report on asymptomatic contacts with antibodies in China. Avian Flu Diary reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-6320f70536e2896e",
+      "title": "Central Asian states step up screening after fatal MERS-CoV case in China - Eurasianet",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS0YwX0Q2VVdoNl9pMnRtOWZnZ2J3d0dmMFFSM2l2Z2VXQjlxdkM0ajhTSmR4d1J1SlVwVjR6dk1CTzNQZ001TDZzS01wb0hQQ2lpcm9RY0FramxtWXpuYWxRTU91M0dnWmllRTVpUUxVMHFYR2xBREpIWU84NU1JUkMweFU3Tjc4bnZVQkY5Tmd3azVDQUdKUkJnbVc?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — MERS China",
+      "summary": "Central Asian states have increased screening following a fatal MERS-CoV case in China, Eurasianet reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-7ff2436246798f31",
+      "title": "China Finds Signs of Possible MERS Coronavirus Spread Between People - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdml2cHVPcl9LUE9HQUh2WVk1X3RnNDJ5dllTNFVUZmhZbjdDQ1QtVHA2b3otSXBSTHNOZ3A2clh2SnZxQWxFQVhDZ1NPcnZBVEFGbjctZUJ2VDZzemJXVlVyeDBTdzQ2enNXd0xDcU5BdzBidW16RXJ6NnpLbW9VVGNzQVVwbDFMa3RmWDFGTG5OWEhOSzhEWk5senJhUzJ1aFdZOHE0dDNsUmlNblVBbGpCS1Y5WlBZV21R?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — MERS-CoV",
+      "summary": "China found signs of possible MERS coronavirus spread between people, Bloomberg reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -375,36 +410,6 @@
       "date": "2026-12-25",
       "source": "Google News — MERS-CoV",
       "summary": "China's first MERS cases since 2015 have a camel link probed after 99.87 percent similarity, Malay Mail reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e0a15ddfe5b72c35",
-      "title": "WHO probes possible camel link after China reports first MERS cases in 11 years - The Vibes",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVpQNmpWY2lpUGxpSTdmX3k3eW5QUTJ1OEw0UG9ELU9iaFpPUllNVDFvV2doVXlZSFAwTFpPVlYyb1h0ZGpGLTlEakF6ZkxXamJQX3lMZ2xNenNKYVN1dm00QUw0dk1DT0ZzcEd2NEFuRG1MOEtxcHlnN05GY3BuejVKU3hZY3c1cUlsaTZQc2JuTFdMd2o5MTJlbEFkVE9XQjkwaUhpbVhoWFQzTlM5Q3IwX2pZemhlVUtEbnU3YWxzNUdD?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS-CoV",
-      "summary": "The WHO is investigating a possible camel link after China reported its first MERS cases in 11 years. The Vibes reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-e8240b9017659e21",
-      "title": "China Shares MERS Lab Findings as Source of Urumqi Cases Remains Unknown: 12 outlets compared - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOelJsTkd2UlF2eXE4dlhpcEh0Y2FPT1YzYm9lSEdmYXNrWFZTN0xmVW9hUjRhSS14UU52aUVYMHVVQTBWTHhkM3R3Smd1OVB3OUtfcS0zY3E3NFJnMTUyaUIwaTZUWTVqODlvbEhxTEdfU1ltYWR0NmxPTjZSQXNma1F2NHRCMnBoUDJRbDMzOWxfVHZFUkRzdXU0ZFE1WHpfTHVjeUM1c3hGX0x0RE5la3FLbVN3V3FxRkxSbDA3NnM5bEtpbFJzNVRMTFpHM0V2V1A1QlRlLWN2ZzVaa1Jj?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS China",
-      "summary": "China shared MERS lab findings while the source of Urumqi cases remains unknown, with 12 outlets compared. NewsCord reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-f11aeaa8fb697a49",
-      "title": "Middle East Respiratory Syndrome (MERS), China - Home – Africa CDC",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHhkNGRZTk5tV18tZTRnSzZWRWFhRXNHMkFHUkhoNFJDLTVnZDUyTWl1UW14Yy00QVE4VHd2QkFqYjhSdzF6WTVvb3FJNV9rVDEwVDRXRUhCU2t1NWRoSy1vYnhhclE2SFBoUFlPMlctSjBvTjltdjFuOGdQSEZqSQ?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS-CoV",
-      "summary": "China reported home cases of Middle East Respiratory Syndrome (MERS). Africa CDC reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

@@ -1,18 +1,6 @@
 {
-  "lastFetched": "2026-12-31T08:43:04.487Z",
+  "lastFetched": "2026-12-31T20:28:46.632Z",
   "processedIds": [
-    "news-0ac5e4d9a8c6237b",
-    "news-8b97ec02f1cb7943",
-    "news-0c562e2d5e522048",
-    "news-77f3af7e621a886d",
-    "news-44ed3f53edbf4a98",
-    "news-dadbf1281c0e7def",
-    "news-b499eabd5d6fbb6e",
-    "news-81939c66d1618f07",
-    "cidrap-26b832a43abaa3e4",
-    "news-c59e5c1653108fcb",
-    "news-044fa17f11f88615",
-    "news-c038b156cd30fc30",
     "news-2a002468b7a2a94b",
     "news-161382a43782e875",
     "news-5ce52ae7e4929bcf",
@@ -1000,7 +988,19 @@
     "news-5eeafd45a36a0cf4",
     "news-30cf94b082929de9",
     "news-55995f87d5465bc9",
-    "news-bd116889a6a56383"
+    "news-bd116889a6a56383",
+    "news-a8654f2bc6118eec",
+    "news-50f0bcc3a6fadf30",
+    "news-dcf5548985fe5dfd",
+    "news-e7b06a81a5c11cb9",
+    "news-edf8825a3cf920c3",
+    "news-e37d44fd52a8c95d",
+    "news-15e5173a304b3508",
+    "news-e384fa50fe4a4e64",
+    "news-267361e8e99a5ba6",
+    "news-389151e46f35baa0",
+    "news-0c83a5b996497ab5",
+    "news-a609f50ab335320a"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,26 @@
       "date": "2026-12-31",
       "source": "Google News — US measles cases",
       "summary": "Nearly 10,000 US measles cases in 2026 resulted from the willful abandonment of public health, World Socialist Web Site reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-15e5173a304b3508",
+      "title": "Florida measles cases hit 164 in 2026 as disease resurges. See where - Naples Daily News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWG4yZ3pFbGRzeXY3Y3NvZGlaY3JHWlBxN0Q5czFEZWtLeEtLaFVYNVQ4UV8xVktaU3JhSG9QdVA5Q1Vwc3NRVHUyTjdTeDN4RTFaVXVxVlRkTmRKMURKTHh4U0xzVGpxa1RaWGR1WGlYUldiNmM3MUcwYTd4M1hZSU9DVjN2dWREZEJJVVVZaDdqMEpKRDBZUFNpNVhHa05QMkJ1Z0RiSQ?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Florida measles cases reached 164 in 2026 as the disease resurged, Naples Daily News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-50f0bcc3a6fadf30",
+      "title": "Wisconsin Now Has Most Measles Cases In The Country - Volume One",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3ZRNG0xTUQ2VVhUQjFCb3hQdVhfdGhKWk1MNDluSkFJVU51cF9UODZCRE1KNVdyYnZ4aFFNN1I5QU1WbkFrMjZJdUREVXN5cC1CLVpxdVlSRWFxQVhSazRSc3F3VkdSa0xqXzh6SEhfTzJrM3FyQktXNHNBSV9BWFdzOHVBdzItbU53NDBON0xqV1lGakw4YUpXaHNpVGlnRl9GeG9vNk5OcjRmMW91TlpxbWlReHJmMkY4WTVvOWVfTjVVOGhjMGJiMlQ4Y0E?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — US measles cases",
+      "summary": "Wisconsin has the most measles cases in the country, Volume One reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1024,12 +1044,52 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-dcf5548985fe5dfd",
+      "title": "CDC Reports Nearly Ten Thousand Measles Cases in 2026 - www.wtyefm.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQUViaFNKbGM2ODFDckRhVGZERk5MUEp0VDV2Q2pjMUpYQm1CbkVCdzl2Z3NVa0txWmZiMXRzR0hsMW1acWN3WHFLMENiS1BrNFM4S252SVVoaXRpdTRQWS1Wc01scWdhYUxsRmdNQ3h5c0FkdnZudnhSN3FQSDd1UWgxVUsyV3BUcG1yeGFIRXBxdw?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — US measles cases",
+      "summary": "The CDC reported nearly ten thousand measles cases in 2026. www.wtyefm.com reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-e384fa50fe4a4e64",
+      "title": "U.S. measles cases near 10,000 as Minnesota outbreak grows to 457 - MPR News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnRUUlA2b1lXQm9mSWNtdjY3VTlwNTJWMENoSHVZa1dXc1VfOXBaS3MyeUhEeHByd0RfcVd0a0JtVTVhZHlzRURkbWxhVHNFYlRZU2w1Mlo5V3FqR2VkT3FrS2lHUmgyaGtrcmpSX0FwSTBFR1QzT1FHeGpYTTNEaG1OV3lkMzJS?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — measles outbreak United States",
+      "summary": "U.S. measles cases approach 10,000 as the Minnesota outbreak expands to 457. MPR News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-267361e8e99a5ba6",
+      "title": "Pa. among states hardest hit as U.S. measles cases approach 10,000 - WGAL",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjV1ZHI4M1VDSDNNVTlZLUl4VlBfSzd2TVpGR1JydXpDbjA4YzRhNnh0OUZyQTJscW5pRERqODZNMzZXS1NkMWVtNmZjbEQzM1VsdjVxSU5rdDlsLWF6eXJyQzh2UTByZktvd2NOU1M2bG1EZlkzNTJEbkF4SF9SZ2NUWml6cWJyaXJPYzBUY1plMUtiZFZWT3ZMVXpfaVhvZDMw?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Pennsylvania is among the hardest hit states as U.S. measles cases approach 10,000, WGAL reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-30cf94b082929de9",
       "title": "US Measles Cases Approach 10,000 as Health Officials Report 23 Deaths - St. Lucia News Now",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHRwSDZQQW5lbUpUWEhMZ2Z6VTlndEF3cnJsVVhMdzRUTER6Ul91NEZiX1pzeW04WFJENFVOc0ZLME9BVHJXTGl3RkEwNVRGYnFDTmlUNWtfeW92aUVER1N3TF9WNkVBWnl3cGo1dm5pSWFSVnRUOTVtZ2ZoZDZPbFQtOU1nY3luTjhMNENHMHZ0emVXaVpJNUxfNEI?oc=5",
       "date": "2026-12-30",
       "source": "Google News — US measles cases",
       "summary": "Measles cases in the US neared 10,000 while health officials reported 23 deaths. St. Lucia News Now reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-389151e46f35baa0",
+      "title": "Wisconsin measles outbreak surpasses 3K cases, highest in US - FOX 9 Minneapolis-St. Paul",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmM5bFYxLWc3amQ5R01vRlhrRTRrZXJTeVprWGVlbzM4NkE3bE9QQ3RaOERRdjNUSGsza0phZW43aVUwMFZoUy1XMmlQTzVpWkRJQlhBZk1RWVRsaGUzVkp6SXNneXozbVFBXzkweGFpSVVaRGxxMzRQOW1vc29iVk1CY2stdk9ZSVg5WEhB0gGTAUFVX3lxTE5DLWg5TmNJVTFXZExDSGhmSzRmYnZuRXdvNFZTRl81MjcwcHVfellkcDh0NWpBTHlLVXVRNEhldVd6SmdieUFVTHl5bkgyRzU5ZVhqQXBqNXZlUlRZcU4yNjhZdXpGcEpPX1hCdklxRmZrU2IwUVQ1YUVOVmdmRkVhQUQyWFFGNkV6U1R6b2E1UDI4VQ?oc=5",
+      "date": "2026-12-30",
+      "source": "Google News — measles outbreak United States",
+      "summary": "A Wisconsin measles outbreak surpassed 3,000 cases, becoming the largest in the United States.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1140,66 +1200,6 @@
       "date": "2026-12-30",
       "source": "Google News — measles outbreak United States",
       "summary": "Measles cases in New York increased to 511 in 2026. Voice of Healthcare reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b340e273533010ca",
-      "title": "U.S. measles cases near 10,000 as vaccination rates lag - The San Joaquin Valley Sun",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEhzRWE4V05RRTlRM3VWTlpYZ1o5aFQwem02aElRSmFDNElNQlNkRlZtVWMtVGNtZUItYjZLa3FTUjFESmxnZ09BYTRWN25yZDVNbV9YTmZyajAzc0dXcV9pY2RrSTh3UnhHbmxRczgwNUJXVy14bFdmTFJmTmkwUlItdw?oc=5",
-      "date": "2026-12-30",
-      "source": "Google News — US measles cases",
-      "summary": "U.S. measles cases near 10,000 as vaccination rates lag. The San Joaquin Valley Sun reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-c818ec147b2816a9",
-      "title": "Measles cases reach 2,068 in 47 Pennsylvania counties - The River Reporter",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNblBlV0FtNTJ0d2dfNU15aGdydkljNHlPd3NRUGVwM1pyN19OV3hGa0c1MXR2a0QtR2hnYTd0cnpxODQ3RFVaMnhnbWR3NEQyaFZkTnFCSmIyMVdjWGdqcTVLR3Q5N1hVU0FnQ2Z1U2twR0xjNWZNWkg2VmVzT3J1UVNaSF95eDk3ZGFlZzdYNHdYRVdQTF96Xw?oc=5",
-      "date": "2026-12-30",
-      "source": "Google News — Pennsylvania measles outbreak",
-      "summary": "Measles cases reached 2,068 across 47 Pennsylvania counties, The River Reporter reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d434e93801641d90",
-      "title": "U.S. records nearly 10,000 measles cases in 2026 - سانا",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54ZWJEaVBFaUozN1ZRYzR6bE8tWElwRVpqMkN6amxYa1NhRkd1Tm9KcEJMMUVkcnJaeWZDVkRRSG9HOWpXUHlmdmpR?oc=5",
-      "date": "2026-12-30",
-      "source": "Google News — US measles cases",
-      "summary": "The United States recorded nearly 10,000 measles cases in 2026, سانا reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-d54337a96ad1b3d3",
-      "title": "Can The U.S. Eliminate Measles Again? Inside The CDC’s New Plan - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVdLRVhrbmZaQmw3M29rRkxva1JndlVlQXJwNVBNQlV4enNwZkpqN3RuWVNhWXVIR0NqTmRQVFJpaE9nMEpnSUJyd1k4YjRpRDIzMVJaeXdfYXU5V1phM19RdnJwaXZiLVNpLTFiZFJxNG9sM0Rwd29LYkR1WUthbGxMUC1PbWNfZEp0cXdXcw?oc=5",
-      "date": "2026-12-30",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC’s new plan aims to answer whether the U.S. can eliminate measles again, Yahoo reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2573a13f404dced5",
-      "title": "CDC Plan to Regain Measles Elimination Status Leaves Payment Questions - DocWireNews",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2NGdElRRnJTZFdEeWRCeGdrb0phWV9BZ0dWdkVQbk9XR2NUd2x1WU1PQTFiWjR3OHRkZVRwdTZNR3h0RVBBSE9hYnQ1WDNCMEtXUFhyYlRyenp3Vzh3emxJcHh3TlA4VS04X1ZTUHpfX0x1eDFyV1piRTlUX0JSQ2V6Q1dHS2xpdW0yMnBSMS01Mlg4cnBlNDFFM0YwLXNYRnlrS0ZR?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC plan to regain measles elimination status leaves payment questions unanswered, DocWireNews reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-386a464a4a38dacc",
-      "title": "New York measles cases rise to 511 this year, state health department says - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2lFbHZULTdtdU81WDJmUTJQSUNZVEk0dG1FYWJmaTJLVVotZVdzMWJjWlFrRG90YVlxaWVYMFFBcjhrd2wxRUpMaGVFZGVFdkl1RGtvSk5UY0p4MmdnOEFCeTNIdHZiYV9kb0FjYWUtUjIwbkxtQ0d2cldhU05ET1pjMnpiTTlt?oc=5",
-      "date": "2026-12-29",
-      "source": "Google News — measles outbreak United States",
-      "summary": "New York measles cases have risen to 511 this year, according to the state health department, Yahoo reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

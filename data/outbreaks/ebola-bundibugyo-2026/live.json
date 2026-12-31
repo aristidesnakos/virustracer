@@ -1,16 +1,6 @@
 {
-  "lastFetched": "2026-12-31T08:43:01.527Z",
+  "lastFetched": "2026-12-31T20:28:43.561Z",
   "processedIds": [
-    "news-1544a4e66646c8d2",
-    "news-683d67883ef28f43",
-    "news-5f91e4dfc2e36125",
-    "news-63e7525475276ded",
-    "news-2ea4138eba80fab9",
-    "news-606df5d8b7d10a3d",
-    "news-c00f4a19a58cf70f",
-    "news-03c398bdf0017ad4",
-    "news-63cb7ba7421eee10",
-    "news-9a2b95823932bc3c",
     "who-17d5f9cda0edff60",
     "news-4de658e492c7a964",
     "news-5bb7750dbdac053d",
@@ -1000,9 +990,69 @@
     "who-9c8c64b541ad60d9",
     "news-4d7dd1c5473fcdda",
     "news-b579688fd010590d",
-    "who-dabd4642c23ec66a"
+    "who-dabd4642c23ec66a",
+    "news-32954c7ecdbb0285",
+    "news-268cb0f64f0e74dc",
+    "news-36d0eb5fc5a48ebf",
+    "news-1e0b8ce4730f95ba",
+    "news-63430d478c0d45f0",
+    "news-5391fd7f460adbb3",
+    "news-3ffe27016a2c3a87",
+    "news-41139ac86228410b",
+    "news-3fc42d303bfbb539",
+    "news-c0fee10adf127d21"
   ],
   "recentItems": [
+    {
+      "id": "news-268cb0f64f0e74dc",
+      "title": "Ebola infections in Congo reach 14,000; death toll surpasses 7,000 - Ekantipur",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb1RISDVaUFdKUkY3WUItc3FmaFBFUXZBcDQ1cDZ1Zk00bWVZTVN6bnhFTU1rSm83SzczVHl4QVdMWTZWcjl6WTFiMk1TaTc3dVJ5YTFVWmJ0X0h3OS1IVTJiM3liSElRa3RxSkdlVi1RdkVtNEtLVThsLVQwU0llS0pJZWgtQTE2TFZGcFhDSVZVcDdrY3M3SElUVDVtaDJmT2RJNnBUUTZodUlGeFpta1V1MA?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola infections in Congo reached 14,000, and the death toll surpassed 7,000. Ekantipur reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-32954c7ecdbb0285",
+      "title": "DR Congo's Ebola death toll reaches 7,184 - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWsyRUI4Q0R1THNBR284X1AycUZ3OGI5dWg4ZFg5Tm9DVzh3andEZUlyZExzeTJRUkdPeTBJcTRUWUlmUWV0YkZ2V19MVGtUMGNWUjJoV3k4Y3BFczdMeXpHRXZmYzlYX2pRb0Zxb2tseDZXaVVLTU12c0k5S2wwS0pqSEJHY0FDSENRNjFtdjlFTTFXMkE?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — Ebola death toll",
+      "summary": "DR Congo's Ebola death toll in the 2026 Bundibugyo outbreak reached 7,184, 巴士的報 reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-36d0eb5fc5a48ebf",
+      "title": "DRC Ebola death toll reaches 7 184 as conflict hampers outbreak response - Channel Africa",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVUNDZmJIdDJsemVxZjBOUXE0Z0RGbU5hNHpvS3BSYVFiaUduYmViMl9aM2lXTFdvakduS3ZxWEhYbnZIYkJaRWJYb1JUSi11Ry1UZzRmV29XR3lxMlJYNEZrRmZhWnFEbXVSaTRkdjdoWF9hbWxpQThSVVVfWHliWjJabDFyOG1aREFXQktrbEtaNnc5VFJsel9sZVFqVGNTUDlwZUc0LXdac1BJSnlUUDJ3SDFnMlNFUHlMVEtYbHBnUQ?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — Ebola death toll",
+      "summary": "DRC Ebola death toll reaches 7,184 as conflict hampers outbreak response, Channel Africa reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-3ffe27016a2c3a87",
+      "title": "Proposed IPC Framework Tailors Ebola Response to Facility-Level Risk - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEpMd1dWUUd4MU9KZGU4OGFEZXdGU0h1QzFzSXNnNzBRN1ZBbGdOT2xrNVpiMWhqdkhtWEpUODNabXhjODJ5ejFQLTZmOUhETjR1eW1VdGNFTDhfa3Z0RXhYdkdJdnBQb1F3WEF2SC1KQWxLZEZxM19CdW1hMzhKdHB4a1NKVTRNY0xkMXZkS2ZDMENlRXpwUg?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "A proposed IPC framework tailors Ebola response to facility-level risk. Bioengineer.org reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-5391fd7f460adbb3",
+      "title": "AMADIRA Proposes Dynamic Partner Alignment for Congo’s Bundibugyo Outbreak - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDNRNnc1aW10Nk5BVnVZMHNydG85SUFCNWtsc3ZnZVJDVS1BMVFXM2dpTExoaUN5dGV3M3NhVmNPSVpWWDl0X19KTWdMczJ6ek9RbXU2Z2RXOW94X2IxRktoWHEtWVV6SkF6ZENoaUhPMGVJSHhYQUN0SGlrWGdYRGpqODZsajVmLUdfMjFzMDJOTjIwaTJIWGphbEU5a28?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — Bundibugyo outbreak",
+      "summary": "AMADIRA proposed dynamic partner alignment for the Bundibugyo outbreak. Bioengineer.org reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-0ada29b4bbf3b4d8",
       "title": "Ebola Outbreak In Congo: Over 7,000 Deaths As Cases Cross 14,000; WHO Warns Conflict Is Hampering Containme - News18",
@@ -1084,6 +1134,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-1e0b8ce4730f95ba",
+      "title": "Congo Ebola outbreak tops 14,000 cases, death toll exceeds 7,000 - Arab Times Kuwait News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVRZcFVXMzYxdy1vdnEwX3VKSWdnMHhWSy1GNTNOS3JaeXloZjVqajJNc2d3bUNzT1NfZGxBNkRKVnJjajNwcmZhSXo0RGQ0SmNBeEhYY0FZMzNvSzJoMFE4V0M0MnVObFpIQ1BWckdzYWZJOC1RaWd0ZHFfX0xuZmlubTNXdG5BMnJ1RWY1QXEyclhZNnBSb0V1eEJET1JS?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News — Ebola death toll",
+      "summary": "The Congo Ebola outbreak has exceeded 14,000 cases and 7,000 deaths, Arab Times Kuwait News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-7d9e378494c3dfa0",
       "title": "Ebola cases surpass 14,000 in the DRC as death toll tops 7,000 - upi",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSG90MTRaMXU5elUzcC1wUWNsb056amhkdHBfTFdrYktlVEhoVEJBejV0YkNvWTRad3N1RFhHNzA0OUtWbzRyeEJSZmJjRHN4MEgwamZUdmZWQzM4QUNPREtMaUFIVWZHbG9xNjhSSW5YcTN0d2x5NVM0ZFpqQkRkNWlCb0J0cWZmcFhDZEE2VU9LOU9VS2xVVl9xTdIBoAFBVV95cUxOYnNXUDIzYmNkUjF2R29iRTJVV2d5amFYeUtpTWtNTldmTHhYV0dFQWFkOVRlSzZ6NVVBZzhsaGFINEhTa0NCcExHYW04bmFxUjhOcXV6a0NaeEtOTGVDaU9jSlcxQlp2TlZpaE9PYUtKdkpRdk1ILTNoSVVKVEJTWVcxa2R5UVBvWWVQaFhVV0J4VTZod0NOR0JPUHhuNGpF?oc=5",
@@ -1140,66 +1200,6 @@
       "date": "2026-12-27",
       "source": "Google News — Ebola death toll",
       "summary": "The Congo Ebola death toll surpassed 7,000 as infections topped 14,000, NTD News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-64a40302b969cf63",
-      "title": "Number of people infected with Ebola in Congo exceeds 14,000 - ukranews",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEdWV0hiQ2lpWllwc2psZFdoOHdKdGZZTVlKUTdPQU1Fd3QzWUh3Y25WY2l1Uk1iYVZxMUtCSUthajg3d1VyMTdmY2xGRjkzM2hYNUc1eHpuZ2RTejBTbmQtOENxVERPV2pHOEcwZ3ZCMG9QWkpPaXRWRHRqMVQ3d3FaemcxbEpWc3BTWjA2SVRnUnpLdXhJSDVkM1F1QdIBowFBVV95cUxNT1MxR1R4VkZaRVlHOW9BOHc0NEZDYjB2d09kZVA4ZlB1R2dEVURmWWpEZWdjLUV1TDE2Vl9Hel9wV2FQNDEyc0NwY3JtbDBVV3hmZEUxMFBxWldZajFqSmJxWmh4TklIZ0pqR2N6UUx0cjBQRF9uVUw0X0pfNkNYUHJKWmRQTmRfaF9wcE16UkVnNGdDYld5ZFgtYXY1SjZWaExn?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — Ebola death toll",
-      "summary": "The number of people infected with Ebola in Congo has exceeded 14,000, ukranews reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6b74b106f7059286",
-      "title": "DR Congo Ebola cases soar to 14,000 - Qazinform",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GNFk0akt3eFI3OFN1aWVnd1M2RjNvS2ZtTjNscVQwSjBScWx3MThGbFo1T1M1cGxldmxQdzNheTJWdVlFeEI0ZVFZOGx1MUdTREhHRzRiNWE5ZFBndk1oRlpBUnRHWDUtczRpNV9GUk1xSmo3UHdz0gF3QVVfeXFMT2VIbnRwdTI0Y3VyelpIU193d1N2NU5IN0tOSDh6MzlXRm5LQWNMYlZ2bjZhQkpMYktOXzNydVlkbVRWNFVPc2JwcVFMY1dCRDVzZUJxdC16Nl91X1Z0MzhBaG1jQUpJdDRMUHlyRW5RV25ZVnZ3d1k?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — Ebola death toll",
-      "summary": "The number of Ebola cases in DR Congo has increased to 14,000. Qazinform reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-86cb2623b88ee9ea",
-      "title": "Congo Ebola Outbreak: Death Toll Exceeds 7,000 - Voice of Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNempKVDBaQnVBa0plMWhSTDBXdVg3TDF3UUZlSG1JT3FQMnlDYTdHNEczTTg2NmNjTXlFVElzUW1COUhmZ3J4emNrMGU4M1RsdTE1MGl4Ml83U014bENYVFdrMTBrWldlZkZNUEtDVHQtYkRIV0wtNW5QSFFnQTBhM1NJaXZWMjJNT0E?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Congo Ebola outbreak death toll has exceeded 7,000. Voice of Healthcare reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8cd99ee945c5e6c4",
-      "title": "Congo says Ebola outbreak death toll tops 7,000 - Daily Nation",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlZDNWtxOTV4dVR2d19KdzNGbEptWnlHT0JWNnFMczhOWDAzS2dveFUyQmwyakkxWWc1Vk5kcExFZDFKMmR5b21tVmRPMGZfenVlR2FqRUpNN1NBVlJrZGFyR1pFWno1dnhzTm9lTHFCcU1yRjF5R1ZPTnBsNUJnQjR0QUc0cC1Wc1JUTFRxbGVlZVkyT3JlMXRWMGdrUQ?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Congolese government announced the Ebola outbreak death toll has exceeded 7,000, Daily Nation reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-8ed72ce81c7091d7",
-      "title": "DR Congo Ebola cases surpass 14,000, death toll reaches 7,066 - United News of Bangladesh",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFBFSG9jbW9YdjF5clhXYmttUG1VWldlRzJ2ekNUbUJjNHlJYm1DMnQ0NEd0QndFRU5FRHBoYV9jc2g1UVN1T2ZCc3pKZ0NQbWgwWFg1TC1Ea1pIa0YtSWtLV1VKTU5kVXVUSVVCTlIxZ1Z1cXdITTc5WDdNX3QwVzNKVHRWVHJZNTQ3a3JMWTN6V0xuUkdEV09TamQtTVd2?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — Ebola death toll",
-      "summary": "Ebola cases in DR Congo have exceeded 14,000, with a death toll of 7,066, United News of Bangladesh reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-9943b9b57f5bf7e5",
-      "title": "Ebola outbreak death toll in Congo surpasses 7,000 - Qatar Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXdhVmxzMDVkUjVNMFloMHNxWXc3Ukd0TlY1ZUYyNF9ZcUM5a19aNFNSdDJYN1dFNHZiUnhyVTB1cGUwTGxOQ292RTJPb2QzMkhPSTlHSlNxb2ZHaXhPUVBwaXREam5HUmJ2MVJ2LVB0SVRSTEZSX1BoQjREZWVCSmVBSE9Rdk9GSmJOS1I3WGxlN3ZoZXR5UzRuMWdnTFdUeFE?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Ebola outbreak death toll in Congo has surpassed 7,000, Qatar Tribune reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

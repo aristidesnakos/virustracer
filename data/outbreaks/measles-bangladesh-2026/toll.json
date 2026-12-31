@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-31T08:42:45.037Z",
+  "lastChecked": "2026-12-31T20:28:27.379Z",
   "snapshots": [
     {
       "date": "2026-04-05",
@@ -715,6 +715,19 @@
       "revisionTimestamp": "2026-11-05T20:53:05Z",
       "rawPath": "data/raw/infobox/1383958782.txt",
       "rawSha256": "1ea7fe8608996a1b02eabc5d7b5dfc9fad72ea4c9f8d1254f61191a3b474ff50"
+    },
+    {
+      "date": "2026-12-31",
+      "confirmed": 28274,
+      "suspected": 297233,
+      "deaths": 107,
+      "recovered": null,
+      "source": "Wikipedia infobox (cites DGHS Bangladesh)",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1394220728",
+      "revid": 1394220728,
+      "revisionTimestamp": "2026-12-31T12:06:28Z",
+      "rawPath": "data/raw/infobox/1394220728.txt",
+      "rawSha256": "eb352d2bef537ee7f9caf72188713e6a573004b40ba4bedee4ef6ec1cdfdfaa3"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-31T08:43:08.302Z",
+  "lastFetched": "2026-12-31T20:28:49.634Z",
   "processedIds": [
     "news-e9f6d581787d998a",
     "news-add3e99b7fed3d3a",
@@ -330,9 +330,21 @@
     "news-79c4e1c91a3295d9",
     "news-f9ec9bfd65fe7c3a",
     "news-81912855d035a833",
-    "news-fdbccb92545da32e"
+    "news-fdbccb92545da32e",
+    "news-30c037ec6323f8d6",
+    "news-d5ff26f991fb3c3d"
   ],
   "recentItems": [
+    {
+      "id": "news-30c037ec6323f8d6",
+      "title": "SHEA Consensus Statement on Preventing Pediatric Candida auris Infections - Infectious Disease Special Edition",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnlvNzZVaDB1b3Zib1VNVjllTlhVR3Baa2ZSY0VzWkN6Z1JtZXh0LUxsM3pPMlZkLXp1UURWekdzWm41QTBpenVtMnVHZUhkVlEySWFSMy04U0E5d0VhZGtiblBnOXRmSW9say1iZDJJaWVqaDh0Y0ZFOUU5SmFtVWNXeG1nUUF6RWJIRWZZX3dBWFRVVy1GRVE3aUdrR1h4VVg5Y3JERlFqN3hGeXVXTlROQkNvUUZHYjlDRGU2TGVieWRLd2pRVjBHTQ?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News — Candida auris cases",
+      "summary": "SHEA issued a consensus statement on preventing pediatric Candida auris infections. Infectious Disease Special Edition reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-deb5d612ea07c570",
       "title": "Reported Candida auris Cases Continue to Rise - Infectious Disease Special Edition",
@@ -434,6 +446,16 @@
       "summaryVersion": 2
     },
     {
+      "id": "news-d5ff26f991fb3c3d",
+      "title": "Hong Kong hospital reports six Candida auris cases in ward - clb.org.hk",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU0gtNUFLUzM2REZjcXZtd2YtaGlHV1J2TGpKdG52QWlkaVBKdkRmaGVuNGphZkV1WkpfZmFqOHpBSG1vNGM5TjhQanpuTzhaUm9TcF9yVkNYbWdrS252NjctX0JUd2lPN3JCaEpJV1VzWlFOclJtTThlbERzVUlqOURIei00aTVqTnFlTEhERjdBb2ZSRG1WNFBLNlVCZw?oc=5",
+      "date": "2026-11-23",
+      "source": "Google News — Candida auris cases",
+      "summary": "Six cases of Candida auris were reported in a Hong Kong hospital ward. clb.org.hk reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
       "id": "news-231026325ead71e6",
       "title": "Candida Auris Fungus Spreads in North Carolina in 2026 - Hoodline",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcUtfNGxsXzJ6czh2RHpBM1VfODBkTXhycVVSTGZGSmFTLVZYbXJRd3h4UkJPRFluclprTmJSZkpmc1V1QmVlQmZIdDU5QzcyQUF5T3lyZEEyaWVEeF9HQlVCaHdLUDlLU1BQVnJlTUFEN0RPYXJfdXhxSEtOVHZ0YkgtWEp0S3gxRGFtRkRlaXJYYk1nMnRpa1hDQmgxRlBRbkg4cA?oc=5",
@@ -510,26 +532,6 @@
       "date": "2026-09-17",
       "source": "Google News — Candida auris cases",
       "summary": "Candida auris cases are increasing, and infection prevention must adapt to the threat, ECRI reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-ab464d64cb2707e6",
-      "title": "Drug-Resistant Candida auris Reached Hospital Workers' Gloves or Gowns in 29 Percent of Patient Care Contacts - Medical Daily",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2o2WmY1cTNKbG9HQkh2ZmkzUWprTzFNYy1USUdZZE4yYUhfd0JyMVNWeFY1MkdlQVFaN3Rib1A5dEpPTWdncHRUVkYwb0l5RTlCU2ZoS1pHVWJ6bEFVZ3IyZWpLeDlCTHBhUmVNT3pSOFVvQlgzYUVlcUdxejZwUEpzS05ZeHV3X25MWDAtdTVPWm15NTRCSm5KWmV6dVdUZnp6d190WTl4TTlyeW1rTF95UWNyNi1JOFFaNDYzRzlTbGJH?oc=5",
-      "date": "2026-09-11",
-      "source": "Google News — Candida auris nursing home",
-      "summary": "Drug-resistant Candida auris reached hospital workers' gloves or gowns in 29 percent of patient care contacts, Medical Daily reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-1f05d961dd9f9935",
-      "title": "Study: Candida auris often spreads from patients to gloves, gowns of healthcare workers - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDNwTVVVUTVfY0R6aldSQ0ZvSUtSSlpmOU1kX1BudEh1c3hVbWIxNFNyUzI4dmNUc1lwRGgzSWp3R2w3Y3NBNk13Y010NU0tU3ZZT2tLSzdNczlrMGNRVW1fMjZqejd6QThTNFRpckllTjNzVmZ1bExDZ0VIZHRDUTFZQjh5OTN0S2dXVnk1c2VyZm96cEVCYnJzRUNWa2pnRGZiMWtOQ01YRjlFenNYaDM1aVJBQQ?oc=5",
-      "date": "2026-09-09",
-      "source": "Google News — Candida auris nursing home",
-      "summary": "Candida auris frequently transfers from patients to healthcare workers' gloves and gowns, a study found. CIDRAP reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

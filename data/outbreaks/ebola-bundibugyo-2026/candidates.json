@@ -1,5 +1,5 @@
 {
-  "lastExtracted": "2026-12-31T08:43:02.145Z",
+  "lastExtracted": "2026-12-31T20:28:45.211Z",
   "candidates": [
     {
       "id": "news-7713a81e219e898b",
@@ -269,15 +269,6 @@
     }
   ],
   "checkedIds": [
-    "news-a1f6de51009e8c41",
-    "news-72aa0633e717c3c0",
-    "news-618ea149843dbace",
-    "news-22a620d99e13f7f9",
-    "news-1af8f546a2f3a2c0",
-    "news-a41363ba774a761f",
-    "news-a6608d105e4fae09",
-    "who-d5cf70a0b5dde570",
-    "news-7e85cf343b52be9a",
     "news-56d32a41aeb8df2a",
     "news-8488850632850f37",
     "news-4ee7decdf9d5b23b",
@@ -1268,6 +1259,15 @@
     "news-0a75c6116285ad85",
     "news-4d7dd1c5473fcdda",
     "news-b579688fd010590d",
-    "who-dabd4642c23ec66a"
+    "who-dabd4642c23ec66a",
+    "news-32954c7ecdbb0285",
+    "news-268cb0f64f0e74dc",
+    "news-36d0eb5fc5a48ebf",
+    "news-1e0b8ce4730f95ba",
+    "news-63430d478c0d45f0",
+    "news-5391fd7f460adbb3",
+    "news-3ffe27016a2c3a87",
+    "news-41139ac86228410b",
+    "news-c0fee10adf127d21"
   ]
 }
