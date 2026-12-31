@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30T20:31:54.357Z",
+  "lastRun": "2026-12-31T08:43:12.757Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -6748,6 +6748,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54ZWJEaVBFaUozN1ZRYzR6bE8tWElwRVpqMkN6amxYa1NhRkd1Tm9KcEJMMUVkcnJaeWZDVkRRSG9HOWpXUHlmdmpR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "U.S. records nearly 10,000 measles cases in 2026 - سانا",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XZjVnczdGVDRSTEltbGxRa0c2Nkc5dzNHaWtfckN2VU9SbGl3Yzd6QjhEYjRnMHBtc2dtaDRSZ2xUMzh0cVZOREJB?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -8711,6 +8724,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yMndRQUVVc0l4b29xY2d4RVNfRzJTSUh4MlNnTE8yWG5OTUtKSEZYWXJ1ckpBam1WOXUwYXVaNENnYTdFdF82QzJMR0hwZFRXeHYzb1BjX3YwWFdw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US measles death toll rises to 23 amid worst outbreak in 35 years - Sharjah24",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEVmpNajcxQ1QzaThZTFR2cURMc1I1dnZNRldrVThzSGkwcS1fMEhNSnk4aS11MVN4WmhwZU9qcmdwd2VVRk5LSEJSYURhQ1F2UDV4N0hKNHdVeGxQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -9710,6 +9736,32 @@
       "source": "Google News — Bangladesh measles deaths",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95S2taa1NjRE1tX0wtRERaZ3lJOExQdUhXTFY2TGFYLXQtSXB5NXI3Wk1rR2JiSDRVNVlvOEtNOGtsOTdITlpjcWFESlhJRHNWNVYxemFjdGpzM181M0F6MjdQLTE5N3J2?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Nearly 10,000 US measles cases in 2026: The willful abandonment of public health - World Socialist Web Site",
+      "publishedAt": "2026-12-31",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaUIyXzZCVy16OUVNa0czaHI5bzhXR01TNlR4Q1A0dE1obHhnVHhHWEpZNmN5UUd2OWtuUm9jNHVLUzB5eVEwUnhUaHE3LUtSUWNSd090OFlUT3hQTGczd0Z2cnJNQ19C?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "MERS-CoV alert in China raises concern after three cases and one death - International Business Times",
+      "publishedAt": "2026-12-31",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WUGIzYXQ3cFc5cjhULTFZT2kzZFBwdktHeGZ4a0F6NUVMWEQ2dUZWOFBoaG0tU1IyT093WTNEeWFSWXdLdFpWejVmcjFOckF4UlRDUDR3VUthYVg0YjZ0WGN1V3JOc19J?oc=5": {
@@ -12453,6 +12505,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWZ4NXB6SGlfb1hDa0p6VktOc1pubDA5cENjZzVtdVVHT1BwLTcwSGl5UnoyT3NvTVR3QzJUSWFWd1BGNnlrcVh3LVk0MEJRMTlhc001QkRlMlFTSms2dDdKYUE4Y09RRnBaOXlLXzZ0ZEJyZGtCYm9LYkhWMnd2bg?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO: MERS virus from China case is 99.87% identical to Kazakhstan camel sequence - astig.ph",
+      "publishedAt": "2026-12-25",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ2d1MzlQbjVlM2FpSThXRXMxWTlQQUc0STZOdndac09YcmFCU1Q5S2dHOTExLUdqcEtTMHR6U29pVHgwS1lMOGdQZHVKc3dEYXQyV0stUlNCVEgzeEszeHAxcGdWeXhTUkUyX2NubTNHeDl5Smg4NVVLSl9LVkxCNg?oc=5": {
@@ -16628,6 +16693,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVdLRVhrbmZaQmw3M29rRkxva1JndlVlQXJwNVBNQlV4enNwZkpqN3RuWVNhWXVIR0NqTmRQVFJpaE9nMEpnSUJyd1k4YjRpRDIzMVJaeXdfYXU5V1phM19RdnJwaXZiLVNpLTFiZFJxNG9sM0Rwd29LYkR1WUthbGxMUC1PbWNfZEp0cXdXcw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Can The U.S. Eliminate Measles Again? Inside The CDC’s New Plan - Yahoo",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbnYyRHgzQVZKREpzVGl3ZDYxWkFmalpwNmRJN0kwdVN6YjZpdnNTM3JXeDkzemh0VWZFTmo0SkRha3FpeUY3VnhWc1I3eFpMQmUwT0FBTmtrd09zM3pRcmpBZXg4cnRMWTRZODhoQkpMbTdxem9seVZkdDFVNGhFTmZubmw1c3hrRkxRYnd0UQ?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -19436,6 +19514,19 @@
       "outbreak": "measles-bangladesh-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVW1iRkFvNWV2d2tpSWtKNUN0dldkVm9RbFM3dTFSa0sxai1FZGdHbVhtYm9GV2wwZld5TzlnTG15c18wQzNzbmdVdHRqS2c0S1QtZDlwZ2N4SUxudmVqbHJUQ2ZZd1JVOFF3VmFKQmw5UHJUellqeXo2VmQ4V2NBekNKVi1YeTBUQTVfbkFubldtY1k5d1dXUGdR0gGfAUFVX3lxTFBiM3NBdENFRUlEQVhEMzdlbldwMFUxYlVLZ3RPeU55cTRiTzlTUExuRE40akJXMUVTVXFBX3hSWF9MNS15MmdiQVFJdGZBYTFDa3lrNGcyUVJNU0Y3UjY0Tmt4UWk3Z0d5LWdKcU9fcHU5UjlhdTU0Z1l0UHVrT3dmR2NIaUV1WXEzUHo0Qzd6VmdvS2tobmtwYTR5cTFsWQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "U.S. measles cases near 10,000 for 2026, CDC says - upi",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdjBlal9MVDRoMHc4WjZ2TmRvUHU1M1lHaFNTdXcxUFVIb2N1WEpjNnRuZWF0ZW8zZkpBM2J3c1RiS3pJZmhqQTlNMnVWYTRuVHdIck5RMy00a0hMSjh2b2pESWpaV0xHNWxVNVRSTFJwWDQ3cGMzdTNYMlMyU2JYdTc2VGVEVzVNX0JJejhEYzZUV3l6N0xIWmZn?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -20227,6 +20318,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHRwSDZQQW5lbUpUWEhMZ2Z6VTlndEF3cnJsVVhMdzRUTER6Ul91NEZiX1pzeW04WFJENFVOc0ZLME9BVHJXTGl3RkEwNVRGYnFDTmlUNWtfeW92aUVER1N3TF9WNkVBWnl3cGo1dm5pSWFSVnRUOTVtZ2ZoZDZPbFQtOU1nY3luTjhMNENHMHZ0emVXaVpJNUxfNEI?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US Measles Cases Approach 10,000 as Health Officials Report 23 Deaths - St. Lucia News Now",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalNJMjlqRE0zRzhPRTVxeV9LLVJxbTRqQll3TDBTc0p4alJUSE5wV0pjb0VKRVNZRE5XQ2J3a2E2NzBiVGE4V3NHN2lSTXlnZTVqRkRSUG9zVkRHc2cwd0JLSHpnVHBPQUU0MjAtTVhObVJOd201YmtDdzBfbmIxVkI2ZTk5UkttbGliRElGVjMxWnk2WUF5NUtNY1o?oc=5": {
@@ -22720,6 +22824,19 @@
       "lastAttempt": null,
       "title": "Bangladesh Measles - DREF Operation Update (MDRBD039) - October 2026 - ReliefWeb",
       "publishedAt": "2026-10-22",
+      "source": "Google News — Bangladesh measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFlnc0hJakcwNGFxU1FFaFpFMVJ0blRuZ0lZQ0ZGbF9oLUVrSTNRejZsWE1FNUxoTVRodGdpTkJ0MFZCaHlwSHFsR0o2ME1nWThtbm1OOE5Id1JGRTk0alo4cTM0cXVtb2JlakRKN0ZJYS1jRjVuOW9oc1A1N3dEVEJkS3B3cVZoTUNKX3E5WEhhV3F2amJWNTJqRzU2NXR5cFE1aQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Bangladesh Measles Outbreak Claims 2 More Lives, Deaths Cross 1500 - NDTV",
+      "publishedAt": "2026-12-31",
       "source": "Google News — Bangladesh measles outbreak",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
@@ -25554,6 +25671,19 @@
       "lastAttempt": null,
       "title": "US CDC Confirms Six Measles-Related Deaths in 2026 Amid Rising Outbreak - Voice of Healthcare",
       "publishedAt": "2026-11-13",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdThYRHJsVFp3QTl5REh6T0hKaFlTTEMyTkc2RnEyaHZZa2RYb2ZMWVNfaFhLSmpVSlZKVE03TkFZYW1ocU5kdE5fUVg4ZkZvQ0U5NzhsM1Z0bW9WRjdhczM1VGppdkQ0Zlg2SDlQd3llczZrV0t1dGxsa214d2E0bXg2alNad3JZQlp4NTBqZlZydkZGOWhmbDhrRVAwaVFRZjBDUVhWQ2ZObTNF0gGoAUFVX3lxTFAyOHFRLUViZ3RqUlVWV19WeXh5eEs4LVBkWVdsOWdqQmhKVjJ6MDJDbFhCYmo2OF9lbnRibF9PWjVIMHE4R1YwM0g5MW1ocW5idFVWazk2ZWV1VlVrazVXbWwteFNiOHJGay1pXy03QXBmTDNBbVlmSi1UcE9wYk1fS3AzWUh4RURsSDBsZlJuTjZoTU1NZFRLQ0w1ZDRUMDZtMThVYlI2RA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC reports nearly 10,000 US measles cases as death toll reaches 23 - The News International",
+      "publishedAt": "2026-12-31",
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
@@ -30380,6 +30510,19 @@
       "source": "Google News — Bangladesh measles outbreak",
       "kind": "news",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHdVMTZkZHVfeDdUVkdXRWJ0Y1ZfMDRVWG03UzdCWWxIaTExWXB6ZWl1c2xPNkJBX19feE44elVEQ2Z5c3RhS3BVZGRHRkplV0Q2U0puMllHVHFobEJPSXkwcW1OM0Y3TVRBNmdKZFl0QV9WblFhQXpDTDd1YnM3VnQ3T2dpY1l1TlRHX1ZGQ18zanlTSV9WMi1WcVdEMjBxUzVXbnF6MHE4OHd0VzRMSW9nSUx2ZHM4X0IyN1Y4THo5dUHSAdcBQVVfeXFMUDUzMjd6NXkzaWp4dHZpajAtTnBYOWhjUk0yYXhNUGFnUGp0N3hJRjNQbmxGUXFpNDhLRm5IbmJ2aFpib3dGSWllX240cmlJQXVKeF9tazVhVklnWDlFOTNlT0h3MUctYnp3VllOODFQemI1V0dDUTBYMnlzZTFOSGtEMXZkQzdvenI1ZkpYYTJ1VkhqWjktQl80eEZzZ3ZMV0tuS2MteXNqcWpRWW5QeFQtcDdSak5YdF9CMUxkcV9HTHo2U3JpMmswOGJJaEhJbTNCMGNOWlU?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Lawrence County reports first cases of measles in Pennsylvania outbreak - WPXI",
+      "publishedAt": "2026-12-30",
+      "source": "Google News — Pennsylvania measles outbreak",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnRtemxFRlpEaElhblN3NWNRczVscXlPejUzcjFtbjQ4Wkl4Q2dZYW9pV20wZjNHTm9mWjE3NV9ybUd4azJuNkt1blFfYWJlOWoxOVNhQnpBNkJyQWg4dUFZSnVQNFBvVzRFYW8yVENUalNCWjhPaF9pZ2tLX0JCVjIxVFB4WmdYeXhJZTJIT1NnVEd3SHVzQlFEbzl3QW5PR2dNOVpsS1I1eUdZVEt2NXNKNWxMSEFJS3ZZR1czRlFZZW_SAcgBQVVfeXFMTzM2U3dXZzF4bTc4SEo1Szc2dU1LZXNURGZEYlRqWk1MX0JhRHJMNGhhM2t3Rll5MTVYZ0VsY0VxeEg5U2s3Ml9aNG9xRVZlTVpRQmZfeU5vV3ZQNEhkMHVSa1cxVG9NOEdJam5RWHBvSUtkYlljT0lYenMyampRbEExQ19oaldEOVBfc205aUxqUy16bFYtWDhzVDFITXJweU5heENLNXpxTWdkVUh1N29IakhvTDQxNnhOUzFCUGJnUUJJenNJcWM?oc=5": {
