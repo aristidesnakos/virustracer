@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-31T20:28:53.857Z",
+  "lastRun": "2027-01-01T08:42:25.106Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -3483,6 +3483,19 @@
       "source": "Wikipedia",
       "kind": "toll",
       "outbreak": "measles-bangladesh-2026",
+      "resolvedUrl": null
+    },
+    "https://en.wikipedia.org/w/index.php?oldid=1394304894": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Wikipedia toll snapshot 2027-01-01: 14355 confirmed, 7274 deaths",
+      "publishedAt": "2027-01-01T02:00:24Z",
+      "source": "Wikipedia",
+      "kind": "toll",
+      "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
     "https://en.wikipedia.org/wiki/2026_Bangladesh_measles_outbreak": {
@@ -9465,6 +9478,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXZHIwTmpQWGlUbThkbmduN3NHS05sLVJ6M0xTRXlKTHlHLUVucnhVdEw4REk2TFhQSnlqVXZQeGxsZDFsS21mT0ZtdmJxLVhhc25TSzNUQmdGdFB2MF9wc1JkU3F0d9IBa0FVX3lxTE9wUEFNQXNjU19ZVXh1LUl4LUR4bTF5dUtjN0tHQzllcEszcTA4djJvTXlTeXBZX0hEMHdYN3ZUUHRCYU9iaGdfNjlnQzRFQU1JdG8tQ00xWmV1d2RobHVxSzZfendLaU9nLW1v?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "US measles cases surge toward 10K - FOX 13 Seattle",
+      "publishedAt": "2026-12-31",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeENvUWN6WWpGYWVBNGxDQUxKRXFTSXlDQks3ak5HQllzRlA4a3VpTU1saXRQNTRZTWxseEJMemlxYUVwalZYUDZsQVJORHZ3RFFZSjNvRVNsRFI1akJ0dnhyempDcl9LM2VPZUo3Sy1iTldscml5Q016TFRtQk41LVNvQXQ5WFlfMHIwNUI0Y0JLSm0wcnRxRjdfMUJYNGRkMkhWMmtDZEZNWmw1dkRwNHdqaExGdElkcDhULWtJNm5uTHB1b1FyMlJzSWF4UjdXeUhnWXY5LUY5MDlldjE1QjBkMFNjVTNCYkcxQ0g0dGNzUkZPUzQ2T05VR1Q?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -11140,6 +11166,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE92ZlRRY1pDeUNFdkVmZG1EYU9kOVZMSDJ4QlVJVENLWWVhcnlscDJqOC1UZXR6U0txQTZqdmdVZmdDcXo1QWZhVlpJMTZOZkVvclJZQUk4Q09SLW9hTmxGbzJNQWF6MVdoYi1vNFdHYVJGNzcwR1dfeldEWQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "China Has Detected Its First Locally Acquired Cases of Middle East Respiratory Syndrome, With One Patient Dead - SFG Media",
+      "publishedAt": "2026-12-31",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BY1RSWlJnTE9Cbkx4RE9BWF9ZVnptZy1ib1BJWHh5c2VkZFkwLWtHOFFuNV94Z1JQRE94NHl2UFIxbXRvaU9OX0hZVEtZR0ZqX0FMSm04bzRUanhVZU9WSGNLMjlDUm5mb3JhQ2RWT3ZNUEVna1RDVmdlVQ?oc=5": {
@@ -14088,6 +14127,19 @@
       "lastAttempt": null,
       "title": "Pennsylvania Asks CDC for Help With Measles Outbreak - Cleaning & Maintenance Management",
       "publishedAt": "2026-11-25",
+      "source": "Google News — US measles cases",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa2o3cVFsZ2tZdzhFakZ0OEg3RXBVdkxKYm1aTUpEQnVxbDliOWVJcnMzVGRMLTd3blIwMWFGU2xteFJ1Tk1nSmlQTUR2Nko2OWlWa3JpWmlpVjhsOENZdUhGUGhGYzZUTmJkOU43THBJbHVEeTNKWTl3aV9JZFJSUkRtMy1FUQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "CDC: US Measles Cases Near 10,000, Most Since 1990 - Yahoo",
+      "publishedAt": "2026-12-30",
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
@@ -30991,6 +31043,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUXJTeWtmZzJLVGFhbGxsNTBwQlFtTkhIaUR3OGg0T2dubkJnRm9wSXFhWnRSVi1QeVFmVGx2RmNVeDdEYW1ObVA0elRWWndiX05wbGxPVFhYb2JUbXBUaWhSSi16b3hORnl1UEtTYndDMlNVb1hfamF6OFdFbC14VVhKcERVQTM2bXhoS2JyaHdPRWdLdnRvN1h5Q1pkdlc0N2VYVC1BLXlQY0JkeTViYnpIcEQ3ZUgwaFI0bURJV19jdmJR?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) – China - World Health Organization (WHO)",
+      "publishedAt": "2027-01-01",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlZGMkhWeTZudFhUSWNScnFWOVhvWjJRa0g2ZmJZOG1wV3NaTnEzRlFmVmVRSHZaU1FrVWdTUjNIUVd1aFFkd3VCYjh0YkxtZkhwcUVKWTU5QzlrNnRCSWNTZ1pJZ25LU2g5UERwS2FLZzB2cFVkaHVYWkRDXzhaZUdNYklHcU5yNHJ4aU9kOGlUYkNUWDk4T016UGUzdFFhaEtZTmpNMlg1SC0wbF9BR3c0Y0tRN1hianZJQURydmtGWUgz?oc=5": {
