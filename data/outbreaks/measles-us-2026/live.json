@@ -1,7 +1,6 @@
 {
-  "lastFetched": "2027-01-01T08:42:18.788Z",
+  "lastFetched": "2027-01-01T20:27:26.911Z",
   "processedIds": [
-    "news-47bf991c1088e23c",
     "news-26a674e463f9f137",
     "news-d7cea8abb8bffa12",
     "news-dd6c8542681055dc",
@@ -1000,9 +999,20 @@
     "news-286359f4d7014357",
     "news-88bbcd58145bf1a4",
     "news-ee75ff42c5f00646",
-    "news-77f3af7e621a886d"
+    "news-77f3af7e621a886d",
+    "news-1cc9dde21efc7c1d"
   ],
   "recentItems": [
+    {
+      "id": "news-1cc9dde21efc7c1d",
+      "title": "Utah health officials declared the measles outbreak over. So why was another case just reported? - The Salt Lake Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXM2U3akt3S1l3Ml9iQlU2WnRRMUlRdkVzcUZEZzI3LUdsUDhBU3RvRVBkal9QRk9TeExiRHZlVnJENksyaVh4eTVmUDBzUVJEdHNyRXNzREdReTZSNmtKaUhTN3B5eGVyZFB6QjBQLUVsZ0JUQWw2SUJ3?oc=5",
+      "date": "2027-01-01",
+      "source": "Google News — measles outbreak United States",
+      "summary": "Utah health officials declared the measles outbreak over, but another case was reported. The Salt Lake Tribune reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-10bdc2b21631ad0a",
       "title": "Nearly 10,000 US measles cases in 2026: The willful abandonment of public health - World Socialist Web Site",
@@ -1190,16 +1200,6 @@
       "date": "2026-12-30",
       "source": "Google News — US measles cases",
       "summary": "The CDC's new plan addresses whether the United States can eliminate measles again. Blavity News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-88bbcd58145bf1a4",
-      "title": "CDC: US Measles Cases Near 10,000, Most Since 1990 - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa2o3cVFsZ2tZdzhFakZ0OEg3RXBVdkxKYm1aTUpEQnVxbDliOWVJcnMzVGRMLTd3blIwMWFGU2xteFJ1Tk1nSmlQTUR2Nko2OWlWa3JpWmlpVjhsOENZdUhGUGhGYzZUTmJkOU43THBJbHVEeTNKWTl3aV9JZFJSUkRtMy1FUQ?oc=5",
-      "date": "2026-12-30",
-      "source": "Google News — US measles cases",
-      "summary": "The CDC announced US measles cases are near 10,000, the most since 1990. Yahoo reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

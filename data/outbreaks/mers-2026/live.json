@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2027-01-01T08:42:22.672Z",
+  "lastFetched": "2027-01-01T20:27:28.910Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -214,9 +214,34 @@
     "news-d28f3229581ed24a",
     "news-e72583af7d0c94a3",
     "news-aeb8dc056b33d241",
-    "news-db1ab4cc67482b46"
+    "news-db1ab4cc67482b46",
+    "news-c3e5aab2ec11305f",
+    "news-9ce2a82873264c7c",
+    "news-0c93eec7b4a06ebd",
+    "news-81d97c0449057ad3",
+    "news-52693e77386c6674"
   ],
   "recentItems": [
+    {
+      "id": "news-9ce2a82873264c7c",
+      "title": "Preprint: MERS-CoV Seroprevalence in Humans in Ethiopia: A Cross-Sectional Study 2021–2024 - Avian Flu Diary",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTkUyWld5YWJKZUhOZzlaUVpyVm1idUZzVWdVMW0zSEFyUkkxUHh2dVlmeTJlWXRsRjVDOVVDQmtqUjZXSVp6ZUpGWnVlUzBQejlZT19qaTd0N3lreThfSFVTSkp0R0Rrck5pNGh0UGpONWFESnZhdHpqS0hVMUZFMnJ5dW1Ydw?oc=5",
+      "date": "2027-01-01",
+      "source": "Google News — MERS-CoV",
+      "summary": "A preprint study on MERS-CoV seroprevalence in humans in Ethiopia from 2021 to 2024 was published. Avian Flu Diary reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-c3e5aab2ec11305f",
+      "title": "WHO confirms three MERS-CoV cases, including one death, in China - DZRH",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2hxVW9mS2kzZGdvZW5wVTFGWDdqbVN1eFNUcU5FeU9FYzNaVnFtWkJ6enNSc082M3BvMmJ1ekRyMjlnTlpsV1FZNzMyUlZRZmJNNWw5OGpXUjk5OHBIcl9CcVRSdDNoWDNpYUFoeTdueHdVRlExRmRkUDRIQVV3ZWhYcXg1Y00yYTIybV81cFZ1d2NDRGc?oc=5",
+      "date": "2027-01-01",
+      "source": "Google News — MERS China",
+      "summary": "The WHO confirmed three MERS-CoV cases, including one death, in China, DZRH reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-d28f3229581ed24a",
       "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) – China - World Health Organization (WHO)",
@@ -224,6 +249,16 @@
       "date": "2027-01-01",
       "source": "Google News — MERS-CoV",
       "summary": "A disease outbreak of Middle East respiratory syndrome (MERS) occurred in China, World Health Organization (WHO) reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-0c93eec7b4a06ebd",
+      "title": "WHO reports family member of MERS patient in Urumqi tests positive - China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHF4d2l6WjZic1RNMTFqU3JXOHl0UHI1M1Zmak1QblFJVHVHdXVpbUlTRGVfdFlkS0RSY2VHUWxuNnlrV3JCSy10V19IaXNMbkJhM0dYdi0yRXctN3R1bkdkNVpDdHpEeEFaWi1JbkZVQnY5TnpaMFJ2eExFWXBjSElGMHA2UVFUX18wOTFFcUlYVThFdHFsOEloOA?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — MERS China",
+      "summary": "The WHO reported a family member of a MERS patient in Urumqi tested positive. China Labour Bulletin reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -384,36 +419,6 @@
       "date": "2026-12-25",
       "source": "Google News — MERS-CoV",
       "summary": "The WHO reviewed MERS cases in China after a genetic link to Kazakhstan camels emerged. NDTV reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-78513983f63f0465",
-      "title": "WHO Reviews MERS-CoV Cases and Virus Evolution in China - Voice of Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CMWJqY2NLajNra0x0NU8wYkR1OENGdW1OTGxnemQzWjZTYm5TWElWSDhOQVRSYUgteDJ4d20zc2JNcWt1ak5XNllhNi00YUZPM1dDRzlhcTJ2VVhjbFZ0QVJxRUVYb3hSWUdzQUxPZ2trZko1OEo3Sm1lajc?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS-CoV",
-      "summary": "The WHO reviewed MERS-CoV cases and virus evolution in China. Voice of Healthcare reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-abc7fe808fcbdff9",
-      "title": "WHO investigates three MERS cases in China, raises surveillance concerns over camel-to-human transmission - EnviroNews Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQWZvSURZUzNzY2Vsal8zTllsUlVXb2dVajU4Umd4TjJmNjFXbjZUb1N4ZWlVd1UxMmRlc1lFV04yZ08wOTdlaDNkVW1zUHhnakp1RlFtSzBLdkQ1bXRaS1lEVHE0UHlrOUtBZUswaDd5ZjZDTE1BRmtVSmRlRHB2ci1IeUx4MzVTQnFaU1VldGM5WGJObFFwYnBmb1V5cGsyblh0cEhiNWZpSUNodVhYMWFNN0hReERWZWlyY2g4XzQ1T0RaQ0VYdWkzSk8zZmk3dXFtelRB?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS-CoV",
-      "summary": "The WHO is investigating three MERS cases in China and raising concerns about camel-to-human transmission surveillance. EnviroNews Nigeria reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-b84b8352fdf88916",
-      "title": "Proactive measures to prevent MERS-CoV - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82YVJXLU9UV2tNZXFuUTVTZUJ2TUZuemFLQl9XWUpUb3F5dHdCTjVRN1NwVlFGWS1mWUhVQVlGMEotODFZVnZMZnpfODIwcXF4NThZbFFYLUNBdDBCUGVtYVRySjE?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS Saudi Arabia",
-      "summary": "Proactive measures are being taken to prevent MERS-CoV, Vietnam.vn reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
