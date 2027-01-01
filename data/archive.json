@@ -1,5 +1,5 @@
 {
-  "lastRun": "2027-01-01T08:42:25.106Z",
+  "lastRun": "2027-01-01T20:27:31.542Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -11714,6 +11714,19 @@
       "outbreak": "ebola-bundibugyo-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXM2U3akt3S1l3Ml9iQlU2WnRRMUlRdkVzcUZEZzI3LUdsUDhBU3RvRVBkal9QRk9TeExiRHZlVnJENksyaVh4eTVmUDBzUVJEdHNyRXNzREdReTZSNmtKaUhTN3B5eGVyZFB6QjBQLUVsZ0JUQWw2SUJ3?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Utah health officials declared the measles outbreak over. So why was another case just reported? - The Salt Lake Tribune",
+      "publishedAt": "2027-01-01",
+      "source": "Google News — measles outbreak United States",
+      "kind": "news",
+      "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlUm1hZ2VRNHNaODBRZU5qWmNDaDJZWWx0TVNQelN4M20zTldsd0VGc2NVWDFZaTQ2OG1RQXQzZ3ZhYlpaRGlxeU9PUUlpQ2VwTm8xZWtjOFFXQ1d4Z3A1V2dyWXpTMnljaTVkeVBuR3BGMmxBTHBDZzZn?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -14013,6 +14026,19 @@
       "source": "Google News — Bundibugyo outbreak",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTkUyWld5YWJKZUhOZzlaUVpyVm1idUZzVWdVMW0zSEFyUkkxUHh2dVlmeTJlWXRsRjVDOVVDQmtqUjZXSVp6ZUpGWnVlUzBQejlZT19qaTd0N3lreThfSFVTSkp0R0Rrck5pNGh0UGpONWFESnZhdHpqS0hVMUZFMnJ5dW1Ydw?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Preprint: MERS-CoV Seroprevalence in Humans in Ethiopia: A Cross-Sectional Study 2021–2024 - Avian Flu Diary",
+      "publishedAt": "2027-01-01",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQkZGS2xRNDFWd25QZ0JsUExVQlcxVUp5b1dTRXNCcXZsZ2JPdk45WkloVGpPbHlpdG5uMUlKaDlGVzJhTVJ3Tkp0Ny11YlJVZmNNWmNrUlVCenN2YndtSDktaDVtLWRraHIxaEVWSkdhOHZEU1BPV0VzbWM4REZuMUdwdU4yQdIBiwFBVV95cUxNWUhOYmNpWHRqNEFCdzhmaS13VjZNUnlsQnlWRXlYX0NOcFR3Z3JTRVJOSzNxblBpaDAwLVNlTER1U3E3LS13WmljM0I3N2lyQ05rcVp4bXF0QWpMeDFtREktUWJSWEtYN25COU1BOXpGUUFnS1BIdFZOWUY4X0dVVmpMNHhQU1U2c21R?oc=5": {
@@ -18448,6 +18474,19 @@
       "outbreak": "measles-us-2026",
       "resolvedUrl": null
     },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2hxVW9mS2kzZGdvZW5wVTFGWDdqbVN1eFNUcU5FeU9FYzNaVnFtWkJ6enNSc082M3BvMmJ1ekRyMjlnTlpsV1FZNzMyUlZRZmJNNWw5OGpXUjk5OHBIcl9CcVRSdDNoWDNpYUFoeTdueHdVRlExRmRkUDRIQVV3ZWhYcXg1Y00yYTIybV81cFZ1d2NDRGc?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO confirms three MERS-CoV cases, including one death, in China - DZRH",
+      "publishedAt": "2027-01-01",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
+      "resolvedUrl": null
+    },
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGZpN3MyZm5fQWtGYjV0Znc3MlhGdC1EckNKVlVvbmVPYVB0SXM2bWZodEdFR0dCVTRTWF9UUVlpUTNHSHBReG5NU1JrSlNNLTYtTXVYeDR2cVdVVFl2MXZiTWxlampmSl8tYUFxakhaS01CVXRDTUU1X1dUUXBIMGEwSWo3XzRZaFBWX0NFWHdMaW56YXc?oc=5": {
       "archivedUrl": null,
       "archivedAt": null,
@@ -19967,6 +20006,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHF4d2l6WjZic1RNMTFqU3JXOHl0UHI1M1Zmak1QblFJVHVHdXVpbUlTRGVfdFlkS0RSY2VHUWxuNnlrV3JCSy10V19IaXNMbkJhM0dYdi0yRXctN3R1bkdkNVpDdHpEeEFaWi1JbkZVQnY5TnpaMFJ2eExFWXBjSElGMHA2UVFUX18wOTFFcUlYVThFdHFsOEloOA?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "WHO reports family member of MERS patient in Urumqi tests positive - China Labour Bulletin",
+      "publishedAt": "2026-12-31",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUZtc2tGQ1VQZlQ5cHdqUERfX0daY1gyN1EzSWZlV3FPVENPWTBUUy1HZERDRTJBTkxnVzZqMkxOQlQwSHBzblEtdnVMT216VFlUalhOdGp4TVdFdHlaY29NWlBycjhFaVphX2t3R08zVHJKM1pwZXJfU2toQWJlU1BmWU5jNzdVNjREX0hRVGJlLWl4WDA3N2JqVQ?oc=5": {
