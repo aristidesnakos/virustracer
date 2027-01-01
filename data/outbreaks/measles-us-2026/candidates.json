@@ -1,10 +1,7 @@
 {
-  "lastExtracted": "2026-12-31T20:28:48.198Z",
+  "lastExtracted": "2027-01-01T08:42:21.373Z",
   "candidates": [],
   "checkedIds": [
-    "news-940dec0754877934",
-    "news-8155a2d5b537bedc",
-    "news-88ca281bb5f28b61",
     "news-233866281b3753e3",
     "cidrap-91eda7d923487674",
     "news-795bae533a93ec61",
@@ -1001,6 +998,9 @@
     "news-15e5173a304b3508",
     "news-e384fa50fe4a4e64",
     "news-267361e8e99a5ba6",
-    "news-389151e46f35baa0"
+    "news-389151e46f35baa0",
+    "news-286359f4d7014357",
+    "news-88bbcd58145bf1a4",
+    "news-ee75ff42c5f00646"
   ]
 }

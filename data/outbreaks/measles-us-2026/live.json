@@ -1,10 +1,6 @@
 {
-  "lastFetched": "2026-12-31T20:28:46.632Z",
+  "lastFetched": "2027-01-01T08:42:18.788Z",
   "processedIds": [
-    "news-2a002468b7a2a94b",
-    "news-161382a43782e875",
-    "news-5ce52ae7e4929bcf",
-    "news-fd63216bf746fcbe",
     "news-47bf991c1088e23c",
     "news-26a674e463f9f137",
     "news-d7cea8abb8bffa12",
@@ -1000,7 +996,11 @@
     "news-267361e8e99a5ba6",
     "news-389151e46f35baa0",
     "news-0c83a5b996497ab5",
-    "news-a609f50ab335320a"
+    "news-a609f50ab335320a",
+    "news-286359f4d7014357",
+    "news-88bbcd58145bf1a4",
+    "news-ee75ff42c5f00646",
+    "news-77f3af7e621a886d"
   ],
   "recentItems": [
     {
@@ -1020,6 +1020,16 @@
       "date": "2026-12-31",
       "source": "Google News — measles outbreak United States",
       "summary": "Florida measles cases reached 164 in 2026 as the disease resurged, Naples Daily News reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-286359f4d7014357",
+      "title": "US measles cases surge toward 10K - FOX 13 Seattle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXZHIwTmpQWGlUbThkbmduN3NHS05sLVJ6M0xTRXlKTHlHLUVucnhVdEw4REk2TFhQSnlqVXZQeGxsZDFsS21mT0ZtdmJxLVhhc25TSzNUQmdGdFB2MF9wc1JkU3F0d9IBa0FVX3lxTE9wUEFNQXNjU19ZVXh1LUl4LUR4bTF5dUtjN0tHQzllcEszcTA4djJvTXlTeXBZX0hEMHdYN3ZUUHRCYU9iaGdfNjlnQzRFQU1JdG8tQ00xWmV1d2RobHVxSzZfendLaU9nLW1v?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — US measles cases",
+      "summary": "Measles cases in the United States are approaching 10,000, FOX 13 Seattle reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1184,22 +1194,12 @@
       "summaryVersion": 2
     },
     {
-      "id": "news-92a3bddc23ad5997",
-      "title": "US Measles Death Toll Rises To 23 In 2026, Cases Near 10,000: CDC - Health and Me",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkg4RWlOVTRrbk03Uk95Rm1zWmppbFROZGVLdDlTWmphOGFnTVl6RHZHMThiUHVlOEVWY2pEQlZ1R2t1M0dBcWZUU1pveE1ESzFta0xLTFQ0TGxlMkExRHREQkZjeDhpeE5wRFBjOTN0WHc5eVpvcFFRSlduVXZ5TkFOdEFod29ObmlNd1ZVMzNIcWJUQVh1dmhoYUFLdHhtSjJUb1d0SkdtbHI5S1lzR2RKYXZDcEs3RFo1ag?oc=5",
+      "id": "news-88bbcd58145bf1a4",
+      "title": "CDC: US Measles Cases Near 10,000, Most Since 1990 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa2o3cVFsZ2tZdzhFakZ0OEg3RXBVdkxKYm1aTUpEQnVxbDliOWVJcnMzVGRMLTd3blIwMWFGU2xteFJ1Tk1nSmlQTUR2Nko2OWlWa3JpWmlpVjhsOENZdUhGUGhGYzZUTmJkOU43THBJbHVEeTNKWTl3aV9JZFJSUkRtMy1FUQ?oc=5",
       "date": "2026-12-30",
       "source": "Google News — US measles cases",
-      "summary": "The CDC reported the US measles death toll reached 23 in 2026, with cases approaching 10,000.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-a9aa1013b02d90a6",
-      "title": "New York Measles Cases Rise to 511 in 2026 - Voice of Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzc3RjQ20wSWx1VDhHNDh5NEpZUXpiUWZ6T2EwWVl2LTJRbFhpeFBPN0dqWXhUTU0wU3Npd0tPMTQ4Y0dLVWlXWG5KbjFOWFVBcnMzcW1BblVFVHkybjlWeXhad0t5NGoyWk80VTg1V25YcnM4aWdrNkJCaw?oc=5",
-      "date": "2026-12-30",
-      "source": "Google News — measles outbreak United States",
-      "summary": "Measles cases in New York increased to 511 in 2026. Voice of Healthcare reported.",
+      "summary": "The CDC announced US measles cases are near 10,000, the most since 1990. Yahoo reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }

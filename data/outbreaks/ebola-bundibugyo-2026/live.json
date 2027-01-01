@@ -1,8 +1,6 @@
 {
-  "lastFetched": "2026-12-31T20:28:43.561Z",
+  "lastFetched": "2027-01-01T08:42:15.472Z",
   "processedIds": [
-    "who-17d5f9cda0edff60",
-    "news-4de658e492c7a964",
     "news-5bb7750dbdac053d",
     "news-c5b4026fa61cb83e",
     "news-37294562fd27369c",
@@ -1000,7 +998,9 @@
     "news-3ffe27016a2c3a87",
     "news-41139ac86228410b",
     "news-3fc42d303bfbb539",
-    "news-c0fee10adf127d21"
+    "news-c0fee10adf127d21",
+    "news-315fbda680bcb014",
+    "news-3b36286aa995bd6d"
   ],
   "recentItems": [
     {
@@ -1010,6 +1010,16 @@
       "date": "2026-12-31",
       "source": "Google News — Ebola death toll",
       "summary": "Ebola infections in Congo reached 14,000, and the death toll surpassed 7,000. Ekantipur reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-315fbda680bcb014",
+      "title": "Ebola Death Toll Hits 5,904 In DR Congo As Fighting Disrupts Response - LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTk5RblV5SEdsaXRsMHBHTDlPeG9fRkRpdTdPNHd5R2NVQkh6Nl9xMlBmQUI2SVlZWFdrd3hnWUtkS3FqeG8waHBrVmx1eGM3SXdMYmZZb3V6c3dFSndTa2ZvOVRzdFhIREhwOTNzS0s2YU1wWUFxX2ZaOFJsUXpnOGNJRzhGUnB6bFp4SWc0MkthNjJWY3c?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News — Ebola death toll",
+      "summary": "Ebola death toll hits 5,904 in DR Congo as fighting disrupts response. LEADERSHIP Newspapers reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -1190,16 +1200,6 @@
       "date": "2026-12-27",
       "source": "Google News — Ebola death toll",
       "summary": "The Congolese government says the Ebola outbreak has surpassed 14,000 cases. Global News reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-48984f757e7cb3d4",
-      "title": "Congo Ebola Death Toll Surpasses 7,000 as Infections Top 14,000 - NTD News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR19QRUJfcEZhdTJRXzN1YUNKWGxJRmZXZ1dyN3hDZllKbHZVaVkzdFJlbFdBVlFSY3RqSFlQQWdzMnVPNUt0Q0EtUFZCR2RYZUd6QzcyaFAtSlc2ZktQQ3liTHhISnNIc05pRGNnVlZJUk5hbUczWkhZekxJdlM5b2pNblhmMnlNbVdGbUZRSnBCX0FxcmxJQ25n?oc=5",
-      "date": "2026-12-27",
-      "source": "Google News — Ebola death toll",
-      "summary": "The Congo Ebola death toll surpassed 7,000 as infections topped 14,000, NTD News reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
