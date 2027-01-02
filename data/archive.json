@@ -1,5 +1,5 @@
 {
-  "lastRun": "2027-01-01T20:27:31.542Z",
+  "lastRun": "2027-01-02T08:32:41.601Z",
   "entries": {
     "https://applications.emro.who.int/docs/WHOEMCSR860E-eng.pdf": {
       "archivedUrl": null,
@@ -4809,6 +4809,19 @@
       "source": "Google News — US measles cases",
       "kind": "news",
       "outbreak": "measles-us-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdzFWUHZuVW0zTklwYi1uMGpwVjJGOW1YbXVEbE1mWDc1d05BdUNMVFF6aXNNaFhvWHNESlYzTjcxV2JxdEZadWJmaS1ETTY1eFJPdDhtLTcyQ2xkMjUxY1lGSWZGRk9yb1VaMGRBM2o5UzB4SlR6YjhyWjF0NFp3UndMLWExSV9FcWE5WWhkdE9FVV84TFg1VXBWUUtOTXhzZDB3X0NVMnhFWXpRRlZxOXYyakFiVDlKV18welRrc2t6Rkh1TmVaS3NQblF3RVdvVWtsOWtkRQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "Family member of Xinjiang MERS patient tests positive, WHO assesses possibility of human-to-human transmission - 联合早报",
+      "publishedAt": "2027-01-01",
+      "source": "Google News — MERS China",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLThJXzJXLUlWQ0plQUFrZXp2QlNhQ04tWER1Wkt4Wi1KRVZTay1TYVkzSS1FaUkyUGJ5N0xJNHRHXzJ6THNaQWt6MFd0SzFobnRwM1RLWFRkTkkyRHRONWhoZzVzYm1oVWZYNzVFUTN1Y3VjRk9hNzhHaWJfNmdEU0V3VzZ0NGNzUGxKWC05VEtHc0R3RXVDTnEyOVRfYmxpTUVGNGdERmRlcXNzWjdKMWZfLWRUQ3hHUFZybldOMWEtU3YyTXFwRER0OG1nYlduOGlCT1BNWQ?oc=5": {
@@ -16431,6 +16444,19 @@
       "source": "Google News — Ebola death toll",
       "kind": "news",
       "outbreak": "ebola-bundibugyo-2026",
+      "resolvedUrl": null
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjZGNnp4OGl3T1JmeHpwanowZ2hhVW05Vk55dlJmblYwekU5aDUtQ3dORTVfY05yajdjY1pSNi1WUHBYNVhYNFo1UkZHUmNQT19YRlhqbkxvM2JvSTZNLTUxaEZGaUNqZExLcmFpV1QzV1VoVEdUMDJvX21SNElyUkZ2V29MbkpnWGRPc1k2RQ?oc=5": {
+      "archivedUrl": null,
+      "archivedAt": null,
+      "status": "pending",
+      "attempts": 0,
+      "lastAttempt": null,
+      "title": "MERS-CoV in China: New asymptomatic case, family contact - Atlas Global de Riesgo",
+      "publishedAt": "2027-01-01",
+      "source": "Google News — MERS-CoV",
+      "kind": "news",
+      "outbreak": "mers-2026",
       "resolvedUrl": null
     },
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUVmTTRsQXg4THVrQ1k1UlRHeGF3SGxualNINkFtOU1sWl8yQWQ3cW1QdGZBWXU2dTNIY1RSRE5ieHBtU3JZZF9paHFORUc5QlphTGZ4QVBGZkR2TThtaS1TbmdueERnd3ZkTWo4YWIwUG5jRlJBYmpLMUFyTktYNE9QUUE1X0JiZG4tQ2I3OA?oc=5": {
