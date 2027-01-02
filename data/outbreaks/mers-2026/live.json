@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2027-01-01T20:27:28.910Z",
+  "lastFetched": "2027-01-02T08:32:39.505Z",
   "processedIds": [
     "news-3125b0e25c8e1b1b",
     "news-0d688171ae116c0a",
@@ -219,9 +219,21 @@
     "news-9ce2a82873264c7c",
     "news-0c93eec7b4a06ebd",
     "news-81d97c0449057ad3",
-    "news-52693e77386c6674"
+    "news-52693e77386c6674",
+    "news-dd753cc58261010d",
+    "news-328848b6d954b3ee"
   ],
   "recentItems": [
+    {
+      "id": "news-328848b6d954b3ee",
+      "title": "MERS-CoV in China: New asymptomatic case, family contact - Atlas Global de Riesgo",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjZGNnp4OGl3T1JmeHpwanowZ2hhVW05Vk55dlJmblYwekU5aDUtQ3dORTVfY05yajdjY1pSNi1WUHBYNVhYNFo1UkZHUmNQT19YRlhqbkxvM2JvSTZNLTUxaEZGaUNqZExLcmFpV1QzV1VoVEdUMDJvX21SNElyUkZ2V29MbkpnWGRPc1k2RQ?oc=5",
+      "date": "2027-01-01",
+      "source": "Google News — MERS-CoV",
+      "summary": "A new asymptomatic MERS-CoV case and a family contact were reported in China. Atlas Global de Riesgo reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
     {
       "id": "news-9ce2a82873264c7c",
       "title": "Preprint: MERS-CoV Seroprevalence in Humans in Ethiopia: A Cross-Sectional Study 2021–2024 - Avian Flu Diary",
@@ -249,6 +261,16 @@
       "date": "2027-01-01",
       "source": "Google News — MERS-CoV",
       "summary": "A disease outbreak of Middle East respiratory syndrome (MERS) occurred in China, World Health Organization (WHO) reported.",
+      "summaryFallback": false,
+      "summaryVersion": 2
+    },
+    {
+      "id": "news-dd753cc58261010d",
+      "title": "Family member of Xinjiang MERS patient tests positive, WHO assesses possibility of human-to-human transmission - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdzFWUHZuVW0zTklwYi1uMGpwVjJGOW1YbXVEbE1mWDc1d05BdUNMVFF6aXNNaFhvWHNESlYzTjcxV2JxdEZadWJmaS1ETTY1eFJPdDhtLTcyQ2xkMjUxY1lGSWZGRk9yb1VaMGRBM2o5UzB4SlR6YjhyWjF0NFp3UndMLWExSV9FcWE5WWhkdE9FVV84TFg1VXBWUUtOTXhzZDB3X0NVMnhFWXpRRlZxOXYyakFiVDlKV18welRrc2t6Rkh1TmVaS3NQblF3RVdvVWtsOWtkRQ?oc=5",
+      "date": "2027-01-01",
+      "source": "Google News — MERS China",
+      "summary": "A family member of a Xinjiang MERS patient tested positive, and WHO assessed human-to-human transmission possibility, 联合早报 reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     },
@@ -399,26 +421,6 @@
       "date": "2026-12-25",
       "source": "Google News — MERS-CoV",
       "summary": "WHO is investigating a possible camel link to MERS cases in China, Egyptian Gazette reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-2c1538c51bfdaa5d",
-      "title": "WHO: MERS virus from China case is 99.87% identical to Kazakhstan camel sequence - astig.ph",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWZ4NXB6SGlfb1hDa0p6VktOc1pubDA5cENjZzVtdVVHT1BwLTcwSGl5UnoyT3NvTVR3QzJUSWFWd1BGNnlrcVh3LVk0MEJRMTlhc001QkRlMlFTSms2dDdKYUE4Y09RRnBaOXlLXzZ0ZEJyZGtCYm9LYkhWMnd2bg?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS China",
-      "summary": "The World Health Organization reported a MERS virus case from China is 99.87% identical to a Kazakhstan camel sequence, astig.ph reported.",
-      "summaryFallback": false,
-      "summaryVersion": 2
-    },
-    {
-      "id": "news-6a70dd21ccbf1dc6",
-      "title": "WHO Reviews MERS Cases In China After Genetic Link To Kazakhstan Camels Emerges - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1lidkxiT1VnX3pMWlNMdERMb0JsUmdOczhEWVZpSDZTZ1BpUTB3ajVWckpsVHRnWVl0SmtNNzZGM3QxR0E3Z0NQU2g3WEFObzFuMXhHMGNBVVRDdE5QdTRDNF9YQUJxLW43UUNyVGc5eXN3U1ZWZm1WZ3ZhTTBfbUJ1T1pFSERVd0kybzB6WXN4ZHM4NTBySHlyeUpFaXJZbmFxNkR4bDBaVWZZY24zcEtBbm82SzQ?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News — MERS-CoV",
-      "summary": "The WHO reviewed MERS cases in China after a genetic link to Kazakhstan camels emerged. NDTV reported.",
       "summaryFallback": false,
       "summaryVersion": 2
     }
